@@ -1,0 +1,10 @@
+---
+import { gameArt } from '../lib/game-art';
+const { slug, title } = Astro.props as { slug: string; title: string };
+const { image, logo } = gameArt(slug);
+---
+{image && <div class="publisher-art publisher-guide-banner" aria-hidden="true">
+  <img class="publisher-backdrop" src={image} alt="" decoding="async" fetchpriority="high" />
+  {logo && <img class="publisher-wordmark" src={logo} alt="" decoding="async" />}
+  {!logo && <span class="wrap">{title}</span>}
+</div>}

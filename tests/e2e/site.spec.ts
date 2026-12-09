@@ -105,6 +105,9 @@ test('homepage supports a narrow screen and routes the hero Ask mode to the Code
   }));
   await page.goto('/');
   await page.evaluate(() => document.fonts.ready);
+  await expect(page.getByText('stages mapped')).toHaveCount(0);
+  await expect(page.locator('#featured-guides a')).toHaveCount(5);
+  await expect(page.locator('#grid .publisher-backdrop')).toHaveCount(30);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(360);
   const mode = page.getByRole('group',{name:'Guide search mode'}).getByRole('button',{name:/Ask the Codex/});
   await mode.press('Enter');

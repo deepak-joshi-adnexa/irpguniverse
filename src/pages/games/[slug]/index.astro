@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
+import GameBanner from '../../../components/GameBanner.astro';
 export async function getStaticPaths() {
   return (await getCollection('games')).map(({ data }) => ({ params: { slug: data.slug }, props: data }));
 }
@@ -10,10 +11,14 @@ const path = '/games/' + slug + '/';
 <Base {title} description={title} styles={['/pages.css','/polish.css']} schema={[{'@context':'https://schema.org','@type':'VideoGame',name:title,url:new URL(path,Astro.site).href}]}>
   <main class="wrap runtime-section">
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/games/">Games</a></nav>
-    <h1>{title}</h1><p>Draft walkthrough. Entries marked ⚠ are unverified.</p>
-    <nav class="runtime-nav" aria-label="Guide sections">
-      <a class="btn" href={path + 'boss/'}>Bosses</a><a class="btn" href={path + 'build/'}>Build</a><a class="btn" href={path + 'endings/'}>Endings</a>
+    <GameBanner {slug} {title} />
+    <h1>{title}</h1><p class="muted">Entries marked ⚠ are unverified.</p>
+    <nav class="publisher-guide-links" aria-label="Guide sections">
+      <a class="card" href={path + 'boss/'}><b>Boss strategies</b><span>Weaknesses and fight tactics →</span></a>
+      <a class="card" href={path + 'build/'}><b>Character builds</b><span>Gear and progression →</span></a>
+      <a class="card" href={path + 'endings/'}><b>Ending routes</b><span>Requirements and choices →</span></a>
     </nav>
-    <h2>Walkthrough</h2><ol>{sections.map(section => <li><a href={path + 'stage/' + section.number + '/'}>{section.title}</a></li>)}</ol>
+    <h2>Walkthrough</h2>
+    <ol class="publisher-stage-list">{sections.map(section => <li><a href={path + 'stage/' + section.number + '/'}>{section.title}</a></li>)}</ol>
   </main>
 </Base>

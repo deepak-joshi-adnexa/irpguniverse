@@ -17,3 +17,7 @@ Build with npm run build and start with npm run start. Pagefind indexes the gene
 The delivered package is kept under source. Edit the matching walkthrough, mockup or generator data and run npm run import:mockup with Python 3 installed. Set PYTHON to the interpreter path if it is named differently. The importer reads Python literal data without running the source generators. Update the corresponding mockup when a data edit changes display content, then commit the generated collection files and public assets. Review the clean URLs before publishing.
 
 For a new game, add its metadata, walkthrough and corresponding mockup pages. Keep slug names consistent. For a news item, update the source news list and news mockup. Do not remove the unverified markers until a source check supports the change.
+
+## Game imagery
+
+Game artwork and wordmarks belong to their respective rights holders. The editorial guides use publisher promotional assets from Steam, Nintendo, Atlus, and PlayStation. The WebP files in `public/game-art` use the guide slug for key art and the same slug plus `-logo` for standalone wordmarks where available.

@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import { publisherLayout } from '../lib/publisher-layout';
 export async function getStaticPaths() {
   return (await getCollection('templates')).map(({ data }) => ({
     params: { path: data.route.slice(1, -1) || undefined }, props: data,
@@ -20,6 +21,6 @@ const breadcrumbs = {
 };
 ---
 <Base chrome={false} {title} {description} {styles} {scripts} schema={segments.length ? [breadcrumbs] : []}>
-  <Fragment set:html={body} />
+  <Fragment set:html={publisherLayout(route, body)} />
 </Base>
 

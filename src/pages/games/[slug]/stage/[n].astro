@@ -1,17 +1,19 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../../../layouts/Base.astro';
+import GameBanner from '../../../../components/GameBanner.astro';
 export async function getStaticPaths() {
   return (await getCollection('games')).flatMap(({ data }) => data.sections.map(section => ({
-    params: { slug: data.slug, n: String(section.number) }, props: { game: data.slug, section },
+    params: { slug: data.slug, n: String(section.number) }, props: { game: data.slug, title: data.title, section },
   })));
 }
-const { game, section } = Astro.props;
+const { game, title, section } = Astro.props;
 const hub = '/games/' + game + '/';
 ---
 <Base title={section.title} description={section.title + ' walkthrough'} styles={['/pages.css','/polish.css']}>
   <main class="wrap runtime-section">
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/games/">Games</a> › <a href={hub}>Game hub</a></nav>
+    <GameBanner slug={game} {title} />
     <p>Draft walkthrough. Entries marked ⚠ are unverified.</p>
     {section.number > 0 && <h1>{section.title}</h1>}
     <Fragment set:html={section.number > 0 ? section.html.replace(/^<h2>.*?<\/h2>\s*/s, '') : section.html} />

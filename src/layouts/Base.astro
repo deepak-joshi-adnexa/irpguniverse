@@ -7,7 +7,7 @@ const { title, description, styles = [], scripts = [], schema = [], chrome = tru
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const previewId = Astro.url.pathname.split('/').filter(Boolean).join('--') || 'home';
 const image = new URL('/og/' + previewId + '.png', Astro.site);
-const stylesheets = ['/fonts/type.css', ...styles, '/runtime.css'];
+const stylesheets = ['/fonts/type.css', ...new Set(styles), '/runtime.css', '/publisher.css'];
 const css = stylesheets.map(file => readFileSync('public' + file, 'utf8')
   .replace(/@import\s+url\(["']?https:\/\/fonts\.googleapis\.com[^)]*\)\s*;/g, '')).join('\n');
 ---

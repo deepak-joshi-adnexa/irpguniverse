@@ -1,0 +1,97 @@
+import { load } from 'cheerio';
+import { gameArt } from './game-art';
+
+const featuredGames = [
+  ['elden-ring', 'Elden Ring', 'Explore the Lands Between'],
+  ['baldurs-gate-3', "Baldur’s Gate 3", 'Plan your next move'],
+  ['clair-obscur-expedition-33', 'Clair Obscur: Expedition 33', 'Follow the expedition'],
+  ['hades-ii', 'Hades II', 'Find a build for your next run'],
+] as const;
+
+export function publisherLayout(route: string, body: string) {
+  const slug = route.startsWith('/games/') ? route.split('/')[2]
+    : ['/game/', '/boss/', '/build/', '/endings/'].includes(route) ? 'elden-ring' : '';
+  if (!slug && !['/', '/games/', '/news/'].includes(route)) return body;
+  const $ = load(body, undefined, false);
+  const addImage = (target: ReturnType<typeof $>, slug: string, eager = false) => {
+    const { image, logo } = gameArt(slug);
+    if (!target.length || !image) return;
+    target.addClass('publisher-art');
+    target.prepend($('<img>').addClass('publisher-backdrop').attr({
+      src: image, alt: '', decoding: 'async', loading: eager ? 'eager' : 'lazy',
+      ...(eager ? { fetchpriority: 'high' } : {}),
+    }));
+    if (logo) target.prepend($('<img>').addClass('publisher-wordmark').attr({
+      src: logo, alt: '', decoding: 'async', loading: eager ? 'eager' : 'lazy',
+    }));
+  };
+
+  if (route === '/') {
+    $('.stats, .scrollcue, .ticker, #continue, #tools, #reads, #news, .social, .hero .art').remove();
+    $('nav a[href="#tools"], nav a[href="#reads"], a[href="#continue"]').remove();
+    $('.hero .eyebrow').text('The RPG guide library');
+    $('.hero h1').html('Find your next <em>quest.</em>');
+    $('.hero .sub').text('Find the route, learn the fight, or try a new build. Explore walkthroughs, boss strategies, and endings for 30 RPGs.');
+    $('.hero .nowcard .badge').remove();
+    $('.hero .nowcard small').text('Featured guide');
+    $('.hero .nowcard p').text('Walkthroughs, boss strategies and endings');
+    $('.hero .nowcard a').first().attr('href', '/games/elden-ring/');
+    $('.hero .nowcard a').last().attr('href', '/games/elden-ring/boss/');
+    $('header .mega span').each((_, el) => {
+      const placeholder = $(el);
+      if (!placeholder.find('span').length) placeholder.remove();
+    });
+    $('.hero').append($('<div>').addClass('publisher-hero-field').attr('aria-hidden', 'true'));
+    addImage($('.publisher-hero-field'), 'elden-ring', true);
+    $('.publisher-hero-field .publisher-wordmark').remove();
+    addImage($('.ncart'), 'elden-ring', true);
+    addImage($('.feat > .img'), 'elden-ring');
+    $('#lib h2').text('Browse the RPG library');
+    $('#lib .row').append('<a class="chip" href="/games/">Open the game directory →</a>');
+    $('#grid a.game').each((_, el) => {
+      const slug = $(el).attr('href')?.split('/')[2];
+      if (slug) addImage($(el).find('.cv'), slug);
+    });
+    const shelf = $('<section id="featured-guides" class="wrap publisher-shelf"></section>');
+    shelf.append('<div class="row"><h2>Pick a game to start</h2><a class="chip" href="/news/">Gaming news →</a></div>');
+    const cards = $('<div class="publisher-shelf-grid"></div>').appendTo(shelf);
+    for (const [slug, title, label] of featuredGames) {
+      const card = $('<a class="card publisher-pick"></a>').attr('href', '/games/' + slug + '/');
+      const art = $('<div class="publisher-pick-art"></div>').appendTo(card);
+      addImage(art, slug);
+      card.append($('<h3>').text(title), $('<p>').text(label));
+      cards.append(card);
+    }
+    $('.hero').after(shelf);
+    $('#lib').insertAfter(shelf);
+    const realmGames = ['elden-ring', 'baldurs-gate-3', 'cyberpunk-2077', 'ff7-rebirth', 'ffxiv', 'stardew-valley'];
+    $('#realms .realm').each((index, el) => {
+      const realm = $(el);
+      realm.find('.thumbs').remove();
+      addImage(realm, realmGames[index]);
+      realm.find('img.publisher-wordmark').remove();
+    });
+    $('.tabbar a').first().attr('href', '/');
+    $('.site-footer a[href="/#tools"]').remove();
+    $('.site-footer a').filter((_, el) => $(el).text() === 'ads.txt').attr('href', '/ads.txt');
+    $('.site-footer a').filter((_, el) => $(el).text() === 'Sitemap').attr('href', '/sitemap-index.xml');
+    $('.hero').nextUntil('footer').addBack().wrapAll('<main class="publisher-home"></main>');
+  } else if (route === '/games/') {
+    $('article[data-g]').each((_, el) => {
+      const slug = $(el).find('h3 a').attr('href')?.split('/')[2];
+      if (slug) addImage($(el).find('.cv'), slug);
+    });
+  } else if (route === '/news/') {
+    addImage($('.ntop .lead'), 'path-of-exile-2');
+    $('article').each((_, el) => {
+      const slug = $(el).find('a[href^="/games/"]').first().attr('href')?.split('/')[2];
+      if (slug && gameArt(slug).image) {
+        $(el).prepend('<div class="publisher-news-art"></div>');
+        addImage($(el).find('.publisher-news-art'), slug);
+      }
+    });
+  } else {
+    if (slug) addImage($('section').first().addClass('publisher-guide-banner'), slug, true);
+  }
+  return $.html();
+}
