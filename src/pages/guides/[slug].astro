@@ -1,0 +1,32 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import GameBanner from '../../components/GameBanner.astro';
+import { gameArt } from '../../lib/game-art';
+export async function getStaticPaths() {
+  return (await getCollection('fieldNotes')).map(({ data }) => ({ params: { slug: data.id }, props: data }));
+}
+const { title, answer, game, sections, links } = Astro.props;
+const image = gameArt(game).image;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const schema = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: title, description: answer,
+  mainEntityOfPage: url, image: image && new URL(image, Astro.site).href, inLanguage: 'en',
+  author: { '@type': 'Organization', name: 'IRPGUniverse', url: new URL('/legal/about/', Astro.site).href },
+  publisher: { '@type': 'Organization', name: 'AdNexa Tech', logo: { '@type': 'ImageObject', url: new URL('/brand/mark.png', Astro.site).href } },
+};
+---
+<Base {title} description={answer} article styles={['/pages.css','/polish.css']} schema={[schema]}>
+  <main class="wrap runtime-section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/#field-notes">Field notes</a></nav>
+    <GameBanner slug={game} {title} />
+    <article class="publisher-field-note">
+      <p class="eyebrow">Field notes</p>
+      <h1>{title}</h1>
+      <p class="publisher-answer">{answer}</p>
+      <p class="muted">By IRPGUniverse</p>
+      {sections.map(section => <section><h2>{section.heading}</h2><p>{section.text}</p></section>)}
+      <nav aria-label="Related guides"><h2>Keep playing</h2><ul>{links.map(link => <li><a href={link.url}>{link.label}</a></li>)}</ul></nav>
+    </article>
+  </main>
+</Base>

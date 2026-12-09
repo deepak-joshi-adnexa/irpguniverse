@@ -14,6 +14,14 @@ await copyFile('src/content/ask-index.json', 'dist/server/ask-index.json');
 
 const client = 'dist/client';
 await mkdir(client + '/og', { recursive: true });
+const artwork = new Set(await readdir(client + '/game-art'));
+const guideGames = new Map(JSON.parse(await readFile('src/content/field-notes.json', 'utf8')).map(note => [note.id, note.game]));
+const brandMark = await sharp(client + '/brand/mark.png').resize(56, 56).png().toBuffer();
+const previews = new Map();
+function previewBackground(asset) {
+  if (!previews.has(asset)) previews.set(asset, sharp(client + asset).resize(1200, 630, { fit: 'cover' }).toBuffer());
+  return previews.get(asset);
+}
 const pages = (await readdir(client, { recursive: true })).map(file => file.replaceAll('\\', '/'))
   .filter(file => file.endsWith('index.html') || file === '404.html');
 for (let offset = 0; offset < pages.length; offset += 8) {
@@ -22,7 +30,12 @@ for (let offset = 0; offset < pages.length; offset += 8) {
     const title = (html.match(/<title>(.*?)<\/title>/s)?.[1] || 'IRPGUniverse').split(' · IRPGUniverse')[0];
     const safe = title.replaceAll(/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-f]+;)/gi, '&amp;').replaceAll('<','&lt;');
     const name = file === '404.html' ? '404' : file.split('/').slice(0, -1).join('--') || 'home';
-    const image = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#0e0f13"/><circle cx="1010" cy="310" r="235" fill="#16181f" stroke="#d4af6a" stroke-width="2"/><path d="m1010 175 115 135-115 135-115-135z" fill="none" stroke="#8a7cf0" stroke-width="6"/><text x="75" y="215" fill="#d4af6a" font-family="sans-serif" font-size="34">IRPGUNIVERSE</text><svg x="75" y="286" width="1045" height="120"><text x="0" y="65" fill="#ece8e1" font-family="serif" font-size="${safe.length > 50 ? 38 : 54}">${safe.slice(0, 105).replace(/&[^;]*$/, '')}</text></svg></svg>`;
-    await sharp(Buffer.from(image)).png().toFile(client + '/og/' + name + '.png');
+    const [section, slug] = file.split('/');
+    const game = section === 'games' ? slug : section === 'guides' ? guideGames.get(slug) : undefined;
+    const asset = artwork.has(game + '.webp') ? '/game-art/' + game + '.webp' : '/brand/atlas.webp';
+    const image = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><defs><linearGradient id="shade"><stop stop-color="#11111b" stop-opacity=".99"/><stop offset="1" stop-color="#11111b" stop-opacity=".45"/></linearGradient></defs><rect width="1200" height="630" fill="url(#shade)"/><text x="142" y="216" fill="#eed499" font-family="sans-serif" font-size="31">IRPGUNIVERSE</text><svg x="75" y="286" width="1060" height="120"><text x="0" y="65" fill="#fff9ed" font-family="serif" font-size="${safe.length > 50 ? 34 : 51}">${safe.slice(0, 80).replace(/&[^;]*$/, '')}</text></svg></svg>`;
+    await sharp(await previewBackground(asset)).composite([
+      { input: Buffer.from(image) }, { input: brandMark, left: 73, top: 176 },
+    ]).png({ palette: true }).toFile(client + '/og/' + name + '.png');
   }));
 }

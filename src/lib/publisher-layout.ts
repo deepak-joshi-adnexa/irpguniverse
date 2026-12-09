@@ -1,5 +1,6 @@
 import { load } from 'cheerio';
 import { gameArt } from './game-art';
+import fieldNotes from '../content/field-notes.json';
 
 const featuredGames = [
   ['elden-ring', 'Elden Ring', 'Explore the Lands Between'],
@@ -11,8 +12,10 @@ const featuredGames = [
 export function publisherLayout(route: string, body: string) {
   const slug = route.startsWith('/games/') ? route.split('/')[2]
     : ['/game/', '/boss/', '/build/', '/endings/'].includes(route) ? 'elden-ring' : '';
-  if (!slug && !['/', '/games/', '/news/'].includes(route)) return body;
   const $ = load(body, undefined, false);
+  $('header .logo .mark, .site-footer .logo .mark').replaceWith(
+    '<img class="publisher-brand-mark" src="/brand/mark.png" width="28" height="28" alt="">',
+  );
   const addImage = (target: ReturnType<typeof $>, slug: string, eager = false) => {
     const { image, logo } = gameArt(slug);
     if (!target.length || !image) return;
@@ -35,6 +38,11 @@ export function publisherLayout(route: string, body: string) {
     $('.hero .nowcard .badge').remove();
     $('.hero .nowcard small').text('Featured guide');
     $('.hero .nowcard p').text('Walkthroughs, boss strategies and endings');
+    $('#feat .badge').text('Walkthrough in review');
+    $('.trust').closest('section').find('.row').first().replaceWith(
+      '<div class="row"><h2>From the editors</h2><a class="chip" href="/legal/how-we-verify/">How we review guides →</a></div>',
+    );
+    $('.trust').remove();
     $('.hero .nowcard a').first().attr('href', '/games/elden-ring/');
     $('.hero .nowcard a').last().attr('href', '/games/elden-ring/boss/');
     $('header .mega span').each((_, el) => {
@@ -64,6 +72,18 @@ export function publisherLayout(route: string, body: string) {
     }
     $('.hero').after(shelf);
     $('#lib').insertAfter(shelf);
+    const notes = $('<section id="field-notes" class="wrap publisher-shelf"></section>');
+    notes.append('<div class="publisher-notes-title"><h2>Field notes</h2><p>Quick reads for your next session.</p></div>');
+    const noteCards = $('<div class="publisher-shelf-grid publisher-note-grid"></div>').appendTo(notes);
+    for (const article of fieldNotes) {
+      const card = $('<a class="card publisher-pick"></a>').attr('href', '/guides/' + article.id + '/');
+      const art = $('<div class="publisher-pick-art"></div>').appendTo(card);
+      addImage(art, article.game);
+      card.append($('<h3>').text(article.title), $('<p>').text(article.answer));
+      noteCards.append(card);
+    }
+    shelf.after(notes);
+    $('header nav a[href="/news/"]').after('<a href="#field-notes">Field notes</a>');
     const realmGames = ['elden-ring', 'baldurs-gate-3', 'cyberpunk-2077', 'ff7-rebirth', 'ffxiv', 'stardew-valley'];
     $('#realms .realm').each((index, el) => {
       const realm = $(el);

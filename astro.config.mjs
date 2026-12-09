@@ -8,5 +8,5 @@ export default defineConfig({
   trailingSlash: 'always',
   vite: { build: { assetsInlineLimit: 0 } },
   adapter: node({ mode: 'standalone' }),
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: page => new URL(page).pathname !== '/search/' })],
 });

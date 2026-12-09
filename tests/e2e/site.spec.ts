@@ -5,7 +5,7 @@ const pages: { original: string; route: string }[] = JSON.parse(readFileSync('sr
 
 const samples = ['/', '/games/', '/games/elden-ring/', '/games/elden-ring/stage/1/',
   '/games/elden-ring/boss/', '/games/elden-ring/build/', '/games/elden-ring/endings/',
-  '/news/', '/legal/privacy/', '/legal/contact/', '/search/'];
+  '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/guides/elden-ring-first-hour/'];
 
 for (const url of samples) {
   test('serves ' + url, async ({ page }) => {
@@ -115,5 +115,18 @@ test('homepage supports a narrow screen and routes the hero Ask mode to the Code
   await page.locator('#q').fill('Where do I start in Elden Ring?');
   await page.locator('#hs').getByRole('button',{name:'Go'}).click();
   await expect(page.locator('#askf [role=status]')).toHaveText('See the Elden Ring guide.');
+});
+
+test('homepage field notes lead to answer-first articles with indexable metadata', async ({ page, request }) => {
+  await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":false}'));
+  await page.goto('/');
+  await page.locator('#field-notes a').first().click();
+  await expect(page.getByRole('heading', { name: 'What to do in your first hour of Elden Ring' })).toBeVisible();
+  await expect(page.locator('.publisher-answer')).toContainText('Church of Elleh');
+  await expect(page.getByRole('link', { name: 'Limgrave walkthrough' })).toHaveAttribute('href', '/games/elden-ring/stage/3/');
+  await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', /\/guides\/elden-ring-first-hour\/$/);
+  const preview = await request.get('/og/guides--elden-ring-first-hour.png');
+  expect(preview.ok()).toBe(true);
+  expect((await request.get('/brand/favicon.png')).ok()).toBe(true);
 });
 

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "elden-ring-first-hour",
+    "game": "elden-ring",
+    "title": "What to do in your first hour of Elden Ring",
+    "answer": "Start with the Church of Elleh and the Gatefront area. Use nearby Sites of Grace as checkpoints, and leave the fight with the mounted Tree Sentinel for later if it stops you from exploring.",
+    "sections": [
+      {"heading":"Give yourself a short route","text":"From The First Step, set your sights on the Church of Elleh. The goal is to learn the terrain and establish a route you can repeat. You can come back to anything that feels like a wall. Leaving a fight for later is part of exploring the Lands Between."},
+      {"heading":"Use Gatefront as a practice area","text":"Approach a small group from the edge and try to separate one enemy. Pay attention to how much time your attacks leave you to recover. If you change weapons, repeat the same approach so you can tell what the new moveset changes."},
+      {"heading":"Pick one thing to improve","text":"Choose a clear objective before leaving a Site of Grace. You might explore one nearby landmark, practice a counterattack, or try a second route into an encounter. Give yourself a chance to learn something even when you lose the fight."}
+    ],
+    "links":[
+      {"label":"Limgrave walkthrough","url":"/games/elden-ring/stage/3/"},
+      {"label":"Elden Ring boss strategies","url":"/games/elden-ring/boss/"}
+    ]
+  },
+  {
+    "id": "baldurs-gate-3-first-party",
+    "game": "baldurs-gate-3",
+    "title": "How to choose your first party in Baldur’s Gate 3",
+    "answer": "Start by giving your party a front-line option, a ranged option, and ways to handle conversations and exploration. A character can cover several roles, so choose around what you enjoy and what your current party struggles to do.",
+    "sections": [
+      {"heading":"Build around jobs you actually need","text":"Look at your current companions and ask who can hold a doorway, act from a safe distance, and help outside combat. If two characters do the same job, keep both when the overlap serves your plan. Otherwise, try someone who covers a gap."},
+      {"heading":"Try one combination at a time","text":"Swap a single party member when you want to understand what a different companion adds. Try that group through a conversation, a stretch of exploration, and a combat encounter before deciding whether it works for you."},
+      {"heading":"Check the route before committing to the next area","text":"Use the Act 1 walkthrough to see which areas and companions you want to explore. If you want to keep future story details hidden, stop at the section covering your current location."}
+    ],
+    "links":[
+      {"label":"Act 1 walkthrough","url":"/games/baldurs-gate-3/stage/2/"},
+      {"label":"Baldur’s Gate 3 builds","url":"/games/baldurs-gate-3/build/"}
+    ]
+  },
+  {
+    "id": "hades-ii-practice-runs",
+    "game": "hades-ii",
+    "title": "How to get more from a Hades II practice run",
+    "answer": "Pick one weapon, one attack pattern, and one encounter to practice. Keep the first two familiar while you learn the encounter so you can tell whether your timing is improving from run to run.",
+    "sections": [
+      {"heading":"Set a target before you leave","text":"Try to reach a familiar room with more health, recognize a particular attack, or stay in position long enough to punish a recovery window. A narrow goal gives you something to take back from a run that ends earlier than you hoped."},
+      {"heading":"Change your build with a reason","text":"When a run feels slow or unsafe, identify the problem first. If you rarely get close enough to land an attack, extra damage will only help when you can stay in range. Try a more comfortable attack pattern before judging the build."},
+      {"heading":"Use the route guide when you get stuck","text":"Open the walkthrough for the path you are currently playing. If one boss ends several runs in a row, read that boss entry and practice a single response until it feels familiar."}
+    ],
+    "links":[
+      {"label":"Hades II route guide","url":"/games/hades-ii/"},
+      {"label":"Hades II boss strategies","url":"/games/hades-ii/boss/"}
+    ]
+  }
+]

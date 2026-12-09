@@ -21,3 +21,5 @@ For a new game, add its metadata, walkthrough and corresponding mockup pages. Ke
 ## Game imagery
 
 Game artwork and wordmarks belong to their respective rights holders. The editorial guides use publisher promotional assets from Steam, Nintendo, Atlus, and PlayStation. The WebP files in `public/game-art` use the guide slug for key art and the same slug plus `-logo` for standalone wordmarks where available.
+
+The homepage Field Notes are original editorial explainers in `src/content/field-notes.json`. Link each new note to the relevant guide sections and keep its opening answer visible in the article. The compass mark and atlas artwork in `public/brand` were generated with built-in image generation using a flat antique-gold compass with a violet core on transparency and a lantern-lit fantasy cartographer's desk with a dark left side.

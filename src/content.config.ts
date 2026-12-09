@@ -1,6 +1,6 @@
 import { defineCollection } from 'astro:content';
 import { file } from 'astro/loaders';
-import { gameSchema, templateSchema, codexSchema, newsSchema, legalSchema } from './content/config';
+import { gameSchema, templateSchema, codexSchema, newsSchema, legalSchema, fieldNoteSchema } from './content/config';
 
 export const collections = {
   templates: defineCollection({ loader: file('src/content/templates.json'), schema: templateSchema }),
@@ -8,5 +8,6 @@ export const collections = {
   news: defineCollection({ loader: file('src/content/news.json'), schema: newsSchema }),
   legal: defineCollection({ loader: file('src/content/legal.json'), schema: legalSchema }),
   games: defineCollection({ loader: file('src/content/games.json'), schema: gameSchema }),
+  fieldNotes: defineCollection({ loader: file('src/content/field-notes.json'), schema: fieldNoteSchema }),
 };
 

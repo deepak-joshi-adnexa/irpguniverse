@@ -2,13 +2,29 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { publisherLayout } from '../lib/publisher-layout';
+import { gameArt } from '../lib/game-art';
 export async function getStaticPaths() {
+  const names = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data.name]));
   return (await getCollection('templates')).map(({ data }) => ({
-    params: { path: data.route.slice(1, -1) || undefined }, props: data,
+    params: { path: data.route.slice(1, -1) || undefined }, props: { ...data, gameName: names.get(data.route.split('/')[2]) },
   }));
 }
-const { route, title, description, body, styles, scripts } = Astro.props;
+const { route, body, styles, scripts, gameName } = Astro.props;
 const segments = route.split('/').filter(Boolean);
+const topics: Record<string, string> = {
+  boss: 'Boss Strategies', build: 'Character Builds', endings: 'Ending Requirements',
+};
+const summaries: Record<string, string> = {
+  boss: 'Find boss locations, weaknesses, and fight tactics',
+  build: 'Plan character stats, choose gear, and follow build progression',
+  endings: 'Find ending requirements and choices with spoiler controls',
+};
+const topic = gameName && topics[segments[2]];
+const title = route === '/' ? 'RPG Walkthroughs, Builds and Boss Guides'
+  : route === '/games/' ? 'RPG Game Library' : topic ? `${gameName} ${topic}` : Astro.props.title;
+const description = route === '/' ? 'Explore guides for 30 RPGs. Find your walkthrough, plan a build, get boss strategies, or read about your next game.'
+  : route === '/games/' ? 'Browse the RPG guide library by genre and find walkthroughs, boss strategies, builds, and endings.'
+  : topic ? `${summaries[segments[2]]} for ${gameName}.` : Astro.props.description;
 const breadcrumbs = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: [
@@ -19,8 +35,20 @@ const breadcrumbs = {
     })),
   ],
 };
+const url = new URL(route, Astro.site).href;
+const brand = { '@type': 'Organization', name: 'IRPGUniverse', url: new URL('/', Astro.site).href };
+const homeSchema = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'IRPGUniverse', url, publisher: brand },
+  { '@context': 'https://schema.org', ...brand, logo: new URL('/brand/mark.png', Astro.site).href },
+];
+const art = topic ? gameArt(segments[1]).image : undefined;
+const schema: object[] = segments.length ? [breadcrumbs] : homeSchema;
+if (topic) schema.push({
+  '@context': 'https://schema.org', '@type': 'Article', headline: title, description,
+  mainEntityOfPage: url, image: art && new URL(art, Astro.site).href, author: brand,
+});
 ---
-<Base chrome={false} {title} {description} {styles} {scripts} schema={segments.length ? [breadcrumbs] : []}>
+<Base chrome={false} {title} {description} {styles} {scripts} {schema} article={Boolean(topic)}>
   <Fragment set:html={publisherLayout(route, body)} />
 </Base>
 

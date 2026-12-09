@@ -41,14 +41,34 @@
 }
 .hero:has(.publisher-hero-field) {
   isolation: isolate;
+  min-height: auto;
+  padding: clamp(30px, 5vw, 68px) 0;
   color: #fbf8ff;
   --muted: #e0dbe9;
+  --gold: #e0bf7e;
 }
+.hero:has(.publisher-hero-field)::after { content: none; }
 .hero:has(.publisher-hero-field) .nowcard { background: #171722; color: #fbf8ff; }
 .ncart.publisher-art { min-height: 165px; padding: 16px; }
 .ncart.publisher-art .publisher-wordmark { height: 64px; margin-top: 70px; }
 .publisher-shelf { padding-block: 30px 42px; }
 .publisher-home { padding: 0; }
+.publisher-brand-mark { display: inline-block; flex: none; vertical-align: middle; object-fit: contain; }
+.publisher-notes-title {
+  padding: 26px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #12121de8, #12121d72), url('/brand/atlas.webp') center / cover, #181825;
+  color: #fff;
+}
+.publisher-notes-title p { margin: 5px 0 0; color: #ddd8ea; }
+.publisher-note-grid { grid-template-columns: repeat(auto-fit, minmax(min(245px, 100%), 1fr)); }
+.publisher-field-note { max-width: 760px; margin: 0 auto; }
+.publisher-field-note section { padding: 18px 0; }
+.publisher-field-note p { line-height: 1.65; }
+.publisher-field-note h2 { font-size: 1.55rem; margin-bottom: 5px; }
+.publisher-answer { padding: 16px 19px; margin: 16px 0; border-left: 3px solid var(--gold); background: var(--surface); }
+.publisher-field-note ul { padding-inline-start: 1.3rem; }
 .publisher-shelf .row { flex-wrap: wrap; gap: 12px; }
 .publisher-shelf-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .publisher-pick { display: block; overflow: hidden; text-decoration: none; }
