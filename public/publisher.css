@@ -178,6 +178,8 @@ body:has(.publisher-home) header {
 .publisher-menu-panel a:is(:hover, :focus-visible) { background: #392c35; color: #fff6e6; }
 .publisher-menu-panel a > span:last-child { color: #eac783; }
 @media (max-width: 650px) {
+  header:has(.publisher-menu) > .wrap { flex-wrap: wrap; }
+  header .hr:has(.publisher-menu) { margin-inline-start: auto; }
   .publisher-menu > summary { padding-inline: 8px; }
   .publisher-menu-mark { display: none; }
 }
