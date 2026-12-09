@@ -8,8 +8,9 @@ const games = (await getCollection('games')).map(({ data }) => ({
   slug: data.slug, name: names.get(data.slug) ?? data.title, image: gameArt(data.slug).image,
   stages: data.sections.filter(part => part.number > 0),
 })).sort((a, b) => a.name.localeCompare(b.name));
-const bosses = codex.flatMap(game => game.bosses.map(([boss, encounter, weakness]) => ({
-  boss, encounter, weakness, game: game.name, url: '/games/' + game.slug + '/boss/',
+const bosses = (await getCollection('combatGuides')).flatMap(({ data }) => data.boss.entries.map(entry => ({
+  boss: entry.title, encounter: entry.summary, game: names.get(data.id) ?? data.id,
+  url: '/games/' + data.id + '/boss/#' + entry.id,
 })));
 ---
 <Base title="RPG Tools, Boss Finder and Progress Tracker" description="Find an RPG boss, jump to a fight guide, or track your walkthrough progress on this device." styles={['/pages.css','/polish.css']}>
@@ -20,7 +21,7 @@ const bosses = codex.flatMap(game => game.bosses.map(([boss, encounter, weakness
     <nav class="runtime-nav" aria-label="Tools on this page"><a href="#boss-finder">Boss finder</a><a href="#walkthrough-progress">Walkthrough progress</a></nav>
 
     <section class="publisher-start-panel publisher-boss-finder" id="boss-finder" aria-labelledby="boss-heading">
-      <div><h2 id="boss-heading">Boss finder</h2><p>Search for a boss or a game. Open its guide for tactics and check any detail marked ⚠.</p></div>
+      <div><h2 id="boss-heading">Boss finder</h2><p>Search for a boss or a game. Jump straight to its tactics and references.</p></div>
       <div hidden data-boss-search>
         <label for="tool-boss">Find a boss</label>
         <input type="search" id="tool-boss" autocomplete="off" placeholder="Try Margit or Lies of P" />

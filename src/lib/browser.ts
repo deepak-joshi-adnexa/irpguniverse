@@ -72,7 +72,7 @@ const bossFinder = document.querySelector<HTMLElement>('[data-boss-search]');
 const bossCatalog = document.querySelector('[data-boss-catalog]');
 if (bossFinder && bossCatalog) {
   const entries = JSON.parse(bossCatalog.textContent || '[]') as {
-    boss: string; encounter: string; weakness: string; game: string; url: string;
+    boss: string; encounter: string; game: string; url: string;
   }[];
   const field = bossFinder.querySelector('input')!;
   const status = bossFinder.querySelector('[data-boss-status]')!;
@@ -94,9 +94,7 @@ if (bossFinder && bossCatalog) {
       link.textContent = entry.boss + ' · ' + entry.game;
       const location = document.createElement('span');
       location.textContent = entry.encounter;
-      const weakness = document.createElement('span');
-      weakness.textContent = 'Weakness notes: ' + entry.weakness;
-      row.append(link, location, weakness);
+      row.append(link, location);
       results.append(row);
     }
   });

@@ -265,12 +265,31 @@ test('game hubs, release briefings and tools link to useful playing routes', asy
   await page.goto('/tools/');
   await page.getByRole('searchbox', { name: 'Find a boss' }).fill('Margit');
   const result = page.getByRole('link', { name: /Margit.*Elden Ring/ }).first();
-  await expect(result).toHaveAttribute('href', '/games/elden-ring/boss/');
+  await expect(result).toHaveAttribute('href', '/games/elden-ring/boss/#margit');
   await page.getByRole('searchbox', { name: 'Find a game' }).fill('Undertale');
   const game = page.locator('[data-tool-game="Undertale"]');
   await game.locator('summary').click();
   await game.getByRole('checkbox').first().check();
   await expect(game.locator('[data-completion]')).toHaveText('1 of 6 sections complete');
+});
+
+test('specialist guides show sources and keep ending details closed by default', async ({ page, request }) => {
+  await page.goto('/games/elden-ring-nightreign/boss/#caligo');
+  const boss = page.getByRole('region', { name: /Caligo/ });
+  await expect(boss).toContainText('Bring fire');
+  await expect(page.getByRole('heading', { name: 'Sources' })).toBeVisible();
+  await page.getByRole('link', { name: 'Character builds', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Wylder greatsword all-rounder' })).toBeVisible();
+  await page.getByRole('link', { name: 'Ending requirements', exact: true }).click();
+  const outcome = page.locator('details#expansion');
+  await expect(outcome).not.toHaveAttribute('open', '');
+  await expect(outcome.locator('ol')).toBeHidden();
+  await outcome.locator('summary').focus();
+  await page.keyboard.press('Enter');
+  await expect(outcome.locator('ol')).toBeVisible();
+  const legacy = await request.get('/games/elden-ring/boss.html', { maxRedirects: 0 });
+  expect(legacy.status()).toBe(301);
+  expect(legacy.headers().location).toBe('/games/elden-ring/boss/');
 });
 
 test('homepage supports compressed responses and safe identity requests', async ({ request }) => {

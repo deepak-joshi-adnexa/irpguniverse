@@ -416,3 +416,16 @@ body:has(.publisher-home) header {
   .publisher-start-panel, .publisher-boss-finder, .publisher-briefing-grid { grid-template-columns: minmax(0,1fr); }
   .publisher-briefing-grid .publisher-pick-art { aspect-ratio: 2 / 1; }
 }
+
+.publisher-specialist .publisher-page-lead { max-width: 72ch; }
+.publisher-specialist-nav { margin-block: 16px 28px; }
+.publisher-specialist-nav [aria-current=page] { color: var(--gold); font-weight: 700; }
+.publisher-specialist-list { display: grid; gap: 14px; min-width: 0; max-width: 76ch; }
+.publisher-specialist-card { border: 1px solid var(--line); border-radius: 12px; padding: clamp(14px, 3vw, 26px); scroll-margin-top: 100px; }
+.publisher-specialist-card:target { border-color: var(--gold); }
+.publisher-specialist-card h2, .publisher-specialist-card summary { color: var(--text); font-size: clamp(1.18rem, 2.3vw, 1.48rem); line-height: 1.35; font-weight: 700; overflow-wrap: anywhere; }
+.publisher-specialist-card summary { cursor: pointer; }
+.publisher-specialist-card p { margin-block: 10px; }
+.publisher-specialist-card ol { display: grid; gap: 9px; margin-block: 14px 0; padding-inline-start: 1.35rem; }
+.publisher-specialist-card li { padding-inline-start: .25rem; }
+.publisher-specialist-sources { scroll-margin-top: 100px; }

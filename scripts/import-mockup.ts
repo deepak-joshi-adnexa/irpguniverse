@@ -4,6 +4,8 @@ import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { posix } from 'node:path';
 import { load } from 'cheerio';
 import { marked } from 'marked';
+import { specialistRoute, specialistTopics } from '../src/lib/game-guide-topics';
+import reviewed from '../src/content/combat-guides.json';
 
 const root = 'source/mockup';
 const sourceData = JSON.parse(execFileSync(process.env.PYTHON || 'python3', ['scripts/read-source.py'], { encoding: 'utf8' })) as {
@@ -142,11 +144,25 @@ for (const file of files.filter(path => path.endsWith('.html'))) {
   });
   const body = $('body').html() || '';
   const game = file.match(/^games\/([^/]+)\//)?.[1];
-  if (game) {
+  if (game && !specialistRoute.test(route)) {
     const guide = $('main').text().replace(/\s+/g, ' ').trim();
     ask.push({ id, url: route, title, game, text: guide, stage: null });
   }
   rows.push({ id, route, original: '/' + file, title, description, body, styles, scripts });
+}
+
+for (const game of reviewed) {
+  for (const topic of Object.keys(specialistTopics) as (keyof typeof specialistTopics)[]) {
+    const url = '/games/' + game.id + '/' + topic + '/';
+    for (const entry of game[topic].entries) {
+      ask.push({
+        id: [game.id, topic, entry.id].join('-'),
+        url: topic === 'endings' ? url : url + '#' + entry.id,
+        title: entry.title, game: game.id, stage: null,
+        text: [entry.summary, ...entry.steps].join('\n'),
+      });
+    }
+  }
 }
 
 const games = [];

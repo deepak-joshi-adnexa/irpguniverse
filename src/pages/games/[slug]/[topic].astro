@@ -1,0 +1,95 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import GameBanner from '../../../components/GameBanner.astro';
+import { gameArt } from '../../../lib/game-art';
+import { specialistTopics } from '../../../lib/game-guide-topics';
+
+export async function getStaticPaths() {
+  const games = await getCollection('codex');
+  const reviewed = new Map((await getCollection('combatGuides')).map(({ data }) => [data.id, data]));
+  const topics = Object.keys(specialistTopics) as (keyof typeof specialistTopics)[];
+  return games.flatMap(({ data }) => {
+    const guide = reviewed.get(data.slug);
+    if (!guide) throw new Error('Missing specialist guides for ' + data.slug);
+    return topics.map(topic => ({
+      params: { slug: data.slug, topic },
+      props: { name: data.name, topic, guide: guide[topic] },
+    }));
+  });
+}
+const { name, topic, guide } = Astro.props;
+const slug = Astro.params.slug;
+const hub = '/games/' + slug + '/';
+const heading = specialistTopics[topic];
+const title = name + ' ' + heading;
+const description = guide.intro;
+const art = gameArt(slug).image;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const trail = [['Home', '/'], ['Games', '/games/'], [name, hub], [heading, Astro.url.pathname]];
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'Article', headline: title, description,
+    mainEntityOfPage: url, image: art && new URL(art, Astro.site).href,
+    author: { '@type': 'Organization', name: 'IRPGUniverse' },
+    citation: guide.sources.map(source => source.url),
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: trail.map(([label, path], index) => ({
+      '@type': 'ListItem', position: index + 1, name: label, item: new URL(path, Astro.site).href,
+    })),
+  },
+];
+---
+<Base {title} {description} {schema} article styles={['/pages.css', '/polish.css']}>
+  <main class="wrap runtime-section publisher-specialist" data-game-topic={topic}>
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/games/">Games</a> › <a href={hub}>{name}</a></nav>
+    <GameBanner {slug} title={name} />
+    <h1>{heading} for {name}</h1>
+    <p class="publisher-page-lead">{description}</p>
+    <nav class="runtime-nav publisher-specialist-nav" aria-label={'More guides for ' + name}>
+      <a href={hub + '#walkthrough'}>Walkthrough</a>
+      {Object.entries(specialistTopics).map(([key, label]) => (
+        <a href={hub + key + '/'} aria-current={key === topic ? 'page' : undefined}>{label}</a>
+      ))}
+    </nav>
+    {topic === 'endings' ?
+      <div class="publisher-specialist-list">
+        <p>Open a route to reveal its requirements and story spoilers.</p>
+        {guide.entries.map(entry => (
+          <details class="publisher-specialist-card" id={entry.id}>
+            <summary>{entry.title}</summary>
+            <div data-pagefind-ignore>
+              <p>{entry.summary}</p>
+              <ol>{entry.steps.map(step => <li>{step}</li>)}</ol>
+            </div>
+          </details>
+        ))}
+      </div>
+      :
+      <div class="publisher-reading-layout">
+        <div class="publisher-specialist-list">
+          {guide.entries.map(entry => (
+            <section class="publisher-specialist-card" id={entry.id} aria-labelledby={entry.id + '-title'}>
+              <h2 id={entry.id + '-title'}>{entry.title}</h2>
+              <p>{entry.summary}</p>
+              <ol>{entry.steps.map(step => <li>{step}</li>)}</ol>
+            </section>
+          ))}
+        </div>
+        <aside class="publisher-stage-index">
+          <details>
+            <summary>On this page</summary>
+            <ol>{guide.entries.map(entry => <li><a href={'#' + entry.id}>{entry.title}</a></li>)}</ol>
+          </details>
+          <nav aria-label="Reference navigation"><a href="#sources">Sources</a></nav>
+        </aside>
+      </div>
+    }
+    <section class="publisher-stage-notes publisher-specialist-sources" aria-labelledby="sources">
+      <h2 id="sources">Sources</h2>
+      <ul>{guide.sources.map(source => <li><a href={source.url}>{source.label}</a></li>)}</ul>
+    </section>
+  </main>
+</Base>

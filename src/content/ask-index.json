@@ -1,723 +1,1683 @@
 [
   {
-    "id": "games--baldurs-gate-3--boss",
-    "url": "/games/baldurs-gate-3/boss/",
-    "title": "Bosses",
-    "game": "baldurs-gate-3",
-    "text": "Auntie EthelAct 1 📍 Riverside Teahouse / Sunlit Wetlands Weak toRadiant, fire ⚠ How to beat itKill the illusion copies to find the real one.Bring see-invisibility or area attacks. Minthara / Dror Ragzlin / Priestess GutAct 1 📍 Goblin Camp Weak toVaries How to beat itFight them one at a time.Use high ground. Ketheric ThormAct 2 📍 Moonrise Towers Weak toRadiant ⚠ How to beat itDestroy the Nightsong-protection first (story).Phase 2 becomes the Apostle of Myrkul. Advertisement Orin the RedAct 3 📍 Temple of Bhaal Weak toVaries How to beat itRescue the hostage early.She shapeshifts. The NetherbrainFinal 📍 Upper City finale Weak toStory How to beat itHold the Astral Prism choices you made.Use your full party and allies. 5 bossesAuntie EthelMinthara / Dror Ragzlin / Priestess GutKetheric ThormOrin the RedThe Netherbrain ✦ Ask about a bossAdvertisement",
-    "stage": null
-  },
-  {
-    "id": "games--baldurs-gate-3--build",
-    "url": "/games/baldurs-gate-3/build/",
-    "title": "Builds",
-    "game": "baldurs-gate-3",
-    "text": "Battle Master FighterMartial · Strength Stats EarlyMidEnd STR17DEX14CON16Gear & choicesWeaponGreatsword / HalberdAct 1 tradersArmourHeavy armourGrymforgeFeatGreat Weapon MasterLevel 4 Advertisement ✓ StrengthsThree attacks at level 11.Manoeuvres control the field. ✕ WeaknessesLimited magic utility.",
-    "stage": null
-  },
-  {
-    "id": "games--baldurs-gate-3--endings",
-    "url": "/games/baldurs-gate-3/endings/",
-    "title": "Endings",
-    "game": "baldurs-gate-3",
-    "text": "2 endings. Each card is hidden until you tap it.Many epiloguesDecided by the Netherbrain choice, the Emperor vs Orpheus decision, Karlach's fate, and the Dark Urge choice. Seen it Reveal ending 1Dark Urge endingOrigin-only: embrace or reject Bhaal. Seen it Reveal ending 2",
-    "stage": null
-  },
-  {
-    "id": "games--clair-obscur-expedition-33--boss",
-    "url": "/games/clair-obscur-expedition-33/boss/",
-    "title": "Bosses",
-    "game": "clair-obscur-expedition-33",
-    "text": "EvequeAct I 📍 Spring Meadows Weak to⚠ How to beat itParry-heavy. RenoirAct II 📍 Act II Weak to⚠ How to beat itLearn parry timing. The PaintressAct II 📍 Act II Weak to⚠ How to beat itStory fight. Advertisement 3 bossesEvequeRenoirThe Paintress ✦ Ask about a bossAdvertisement",
-    "stage": null
-  },
-  {
-    "id": "games--clair-obscur-expedition-33--build",
-    "url": "/games/clair-obscur-expedition-33/build/",
-    "title": "Builds",
-    "game": "clair-obscur-expedition-33",
-    "text": "Gustave/MaelleTurn-based with parries StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesPictosPictosExploration Advertisement ✓ StrengthsPerfect parries. ✕ Weaknesses—",
-    "stage": null
-  },
-  {
-    "id": "games--clair-obscur-expedition-33--endings",
-    "url": "/games/clair-obscur-expedition-33/endings/",
-    "title": "Endings",
-    "game": "clair-obscur-expedition-33",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.Two endingsChosen in the final chapter ⚠. Seen it Reveal ending 1",
-    "stage": null
-  },
-  {
-    "id": "games--cyberpunk-2077--boss",
-    "url": "/games/cyberpunk-2077/boss/",
-    "title": "Bosses",
-    "game": "cyberpunk-2077",
-    "text": "RoyceAct 1 📍 The Pickup Weak toTech/headshots How to beat itHit the backpack. Adam SmasherFinal 📍 Arasaka Tower Weak toElectric How to beat itTake out his back pack. Sandayu OdaAct 2 📍 Play It Safe (Act 2) Weak toShock ⚠ How to beat itFight starts after you unplug the netrunner.Hack his optics; you can spare or kill him. Advertisement 3 bossesRoyceAdam SmasherSandayu Oda ✦ Ask about a bossAdvertisement",
-    "stage": null
-  },
-  {
-    "id": "games--cyberpunk-2077--build",
-    "url": "/games/cyberpunk-2077/build/",
-    "title": "Builds",
-    "game": "cyberpunk-2077",
-    "text": "NetrunnerQuickhacks · Intelligence Stats EarlyMidEnd Body3Reflexes3Technical3Intelligence10Cool3Gear & choicesCyberdeckTetratronic RipplerRipperdocHacksOverheat, Short CircuitHack shops Advertisement ✓ StrengthsClear rooms unseen. ✕ WeaknessesFew options vs bosses with no hacks.",
-    "stage": null
-  },
-  {
-    "id": "games--cyberpunk-2077--endings",
-    "url": "/games/cyberpunk-2077/endings/",
-    "title": "Endings",
-    "game": "cyberpunk-2077",
-    "text": "7 endings. Each card is hidden until you tap it.The DevilArasaka. Seen it Reveal ending 1The StarAldecaldos. Seen it Reveal ending 2The SunRogue/Johnny. Seen it Reveal ending 3TemperanceJohnny lives. Seen it Reveal ending 4Secret endingHigh Johnny relationship ⚠. Seen it Reveal ending 5Path of Least ResistanceGive up. Seen it Reveal ending 6The TowerPhantom Liberty. Seen it Reveal ending 7",
-    "stage": null
-  },
-  {
-    "id": "games--dark-souls-iii--boss",
-    "url": "/games/dark-souls-iii/boss/",
-    "title": "Bosses",
-    "game": "dark-souls-iii",
-    "text": "Iudex GundyrTutorial 📍 Cemetery of Ash Weak toFire How to beat itPhase 2: use a Firebomb when he transforms.Stay behind him. Vordt of the Boreal ValleyLv 15–20 📍 High Wall of Lothric Weak toFire, Dark How to beat itFight from his rear left leg.Bring frost resistance. Abyss WatchersLv 35–45 📍 Farron Keep Weak toPhysical How to beat itPhase 1: let the red-eyed Watchers attack the others.Phase 2: dodge the fire trail late. Advertisement Pontiff SulyvahnLv 60 📍 Irithyll Weak toPhysical How to beat itKill the phantom clone fast in phase 2.Parryable. Nameless KingLv 80+ 📍 Archdragon Peak (optional) Weak toPhysical on the King How to beat itTarget the dragon's head in phase 1.Dodge the King's lightning late. Soul of CinderFinal 📍 Kiln of the First Flame Weak toPhysical How to beat itSwitches movesets each phase.Phase 2 copies Gwyn: parry him. 6 bossesIudex GundyrVordt of the Boreal ValleyAbyss WatchersPontiff SulyvahnNameless KingSoul of Cinder ✦ Ask about a bossAdvertisement",
-    "stage": null
-  },
-  {
-    "id": "games--dark-souls-iii--build",
-    "url": "/games/dark-souls-iii/build/",
-    "title": "Builds",
-    "game": "dark-souls-iii",
-    "text": "Quality knightMelee · Strength + Dexterity Stats EarlyMidEnd Vigor20Endurance15Strength16Dexterity14Gear & choicesWeaponClaymoreHigh Wall of LothricShieldGrass Crest ShieldFarron KeepRingChloranthy RingHigh Wall Advertisement ✓ StrengthsClaymore is strong all game. ✕ WeaknessesNeeds refined/heavy infusion choice.",
-    "stage": null
-  },
-  {
-    "id": "games--dark-souls-iii--endings",
-    "url": "/games/dark-souls-iii/endings/",
-    "title": "Endings",
-    "game": "dark-souls-iii",
-    "text": "4 endings. Each card is hidden until you tap it.To Link the First FlameDefault: link the fire after the final boss. Seen it Reveal ending 1The End of FireGive the Fire Keeper the Eyes of a Fire Keeper (Untended Graves); summon her after the boss. Seen it Reveal ending 2The Usurpation of FireYuria/Anri questline with the Rite of Avowal, plus eight Dark Sigils. Seen it Reveal ending 3Lord of HollowsYuria's questline without the full Usurpation steps ⚠. Seen it Reveal ending 4",
-    "stage": null
-  },
-  {
-    "id": "games--diablo-iv--boss",
-    "url": "/games/diablo-iv/boss/",
-    "title": "Bosses",
-    "game": "diablo-iv",
-    "text": "AndarielCampaign 📍 Act IV Weak toPoison resistance helps How to beat itDodge the blade spins. DurielCampaign 📍 Act V Weak toPhysical How to beat itBurrow attacks; keep moving. LilithFinal 📍 Act VI, Hell Weak to— How to beat itTwo phases; the platforms crumble. Advertisement 3 bossesAndarielDurielLilith ✦ Ask about a bossAdvertisement",
-    "stage": null
-  },
-  {
-    "id": "games--diablo-iv--build",
-    "url": "/games/diablo-iv/build/",
-    "title": "Builds",
-    "game": "diablo-iv",
-    "text": "Paladin (Lord of Hatred)Holy melee StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesSkillBlessed HammerPaladinAuraAura skillsPaladin Advertisement ✓ StrengthsReturns Diablo II favourites. ✕ WeaknessesSeason balance changes ⚠.",
-    "stage": null
-  },
-  {
-    "id": "games--diablo-iv--endings",
-    "url": "/games/diablo-iv/endings/",
-    "title": "Endings",
-    "game": "diablo-iv",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.Campaign endLilith's defeat; continues into Vessel of Hatred and Lord of Hatred. Seen it Reveal ending 1",
-    "stage": null
-  },
-  {
-    "id": "games--disco-elysium--boss",
-    "url": "/games/disco-elysium/boss/",
-    "title": "Bosses",
-    "game": "disco-elysium",
-    "text": "The TribunalStory 📍 Day 4, the Whirling Weak toSkill checks How to beat itSave before; it's a chain of checks. The DeserterFinal 📍 The Island Weak toDialogue How to beat itBring your strongest thoughts. 2 bossesThe TribunalThe Deserter ✦ Ask about a bossAdvertisement",
-    "stage": null
-  },
-  {
-    "id": "games--disco-elysium--build",
-    "url": "/games/disco-elysium/build/",
-    "title": "Builds",
-    "game": "disco-elysium",
-    "text": "Thinker detectiveIntellect Stats EarlyMidEnd Intellect5Psyche2Physique1Motorics4Gear & choicesThoughtsThought Cabinet picksUnlock in dialogue Advertisement ✓ StrengthsHuge logic checks. ✕ WeaknessesLow health/morale.",
-    "stage": null
-  },
-  {
-    "id": "games--disco-elysium--endings",
-    "url": "/games/disco-elysium/endings/",
-    "title": "Endings",
-    "game": "disco-elysium",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.One ending, many shapesYour politics, Kim's respect and your case solving shape the closing scenes. Seen it Reveal ending 1",
-    "stage": null
-  },
-  {
-    "id": "games--divinity-original-sin-2--boss",
-    "url": "/games/divinity-original-sin-2/boss/",
-    "title": "Bosses",
-    "game": "divinity-original-sin-2",
-    "text": "AlexandarAct 1 📍 Fort Joy Weak toVaries How to beat itFight during the escape; pick off the magisters first. Bloodmoon Island trial ⚠Act 2 📍 Reaper's Coast Weak to⚠ How to beat itUse teleport and elevation. Braccus RexFinal 📍 Arx finale Weak toPhysical armour first How to beat itHis death ends the fight; focus him. Advertisement 3 bossesAlexandarBloodmoon Island trialBraccus Rex ✦ Ask about a bossAdvertisement",
-    "stage": null
-  },
-  {
-    "id": "games--divinity-original-sin-2--build",
-    "url": "/games/divinity-original-sin-2/build/",
-    "title": "Builds",
-    "game": "divinity-original-sin-2",
-    "text": "Summoner + PolymorphSupport · Intelligence StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesSkillsSummoning (Incarnate)Fort Joy vendorsSkillsPolymorph (Chicken Claw)Fort JoyTalentPet PalLevel up Advertisement ✓ StrengthsIncarnate soaks damage. ✕ WeaknessesSlow start.",
-    "stage": null
-  },
-  {
-    "id": "games--divinity-original-sin-2--endings",
-    "url": "/games/divinity-original-sin-2/endings/",
-    "title": "Endings",
-    "game": "divinity-original-sin-2",
-    "text": "3 endings. Each card is hidden until you tap it.Ascend to DivinityBecome the Divine. Seen it Reveal ending 1Release the SourceFree the Source to all. Seen it Reveal ending 2Share DivinityGive it to a companion or ally, e.g. The Doctor. Seen it Reveal ending 3",
-    "stage": null
-  },
-  {
-    "id": "games--dragon-quest-xi-s--boss",
-    "url": "/games/dragon-quest-xi-s/boss/",
-    "title": "Bosses",
-    "game": "dragon-quest-xi-s",
-    "text": "Jasper UnboundAct 2 ⚠ 📍 Tower of Terror ⚠ Weak to— How to beat itStory fight; Hendrik also duels Shadow Jasper post-game. MordegonAct 2 📍 Act 2 Weak to— How to beat itFinal of Act 2. CalasmosTrue final 📍 Post-game Weak to— How to beat itTrue ending boss. Advertisement 3 bossesJasper UnboundMordegonCalasmos ✦ Ask about a bossAdvertisement",
-    "stage": null
-  },
-  {
-    "id": "games--dragon-quest-xi-s--build",
-    "url": "/games/dragon-quest-xi-s/build/",
-    "title": "Builds",
-    "game": "dragon-quest-xi-s",
-    "text": "Luminary heroSword + magic StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesWeaponSword of LightStory Advertisement ✓ StrengthsPep powers. ✕ Weaknesses—",
-    "stage": null
-  },
-  {
-    "id": "games--dragon-quest-xi-s--endings",
-    "url": "/games/dragon-quest-xi-s/endings/",
-    "title": "Endings",
-    "game": "dragon-quest-xi-s",
-    "text": "2 endings. Each card is hidden until you tap it.Act 2 endingBeat Mordegon. Seen it Reveal ending 1True endingBeat Calasmos. Seen it Reveal ending 2",
-    "stage": null
-  },
-  {
-    "id": "games--elden-ring-nightreign--boss",
-    "url": "/games/elden-ring-nightreign/boss/",
-    "title": "Bosses",
-    "game": "elden-ring-nightreign",
-    "text": "Gladius, Beast of NightDay 3 📍 Tricephalos expedition Weak toHoly (some guides: Madness) How to beat itSplit up so its three heads separate.Holy damage speeds up the kill. Adel, Baron of NightDay 3 📍 Gaping Jaw Weak toPoison How to beat itBait the bite, then hit its side.Poison weapons and incantations. Gnoster, Wisdom of NightDay 3 📍 Sentient Pest Weak toFire How to beat itTwo targets: focus the moth first.Fire builds shine here. Advertisement Maris, Fathom of NightDay 3 📍 Augur Weak toLightning How to beat itStay mobile; it fights from range.Lightning damage. Libra, Creature of NightDay 3 📍 Equilibrious Beast Weak toMadness How to beat itRefuse its deals unless you know the cost.Madness builds up fast on it. Fulghor, Champion of NightglowDay 3 📍 Darkdrift Knight Weak toLightning How to beat itWatch its charging lance.Lightning damage. Caligo, Miasma of NightDay 3 📍 Fissure in the Fog Weak toHoly How to beat itBring frost resistance.Holy damage. Heolstor the NightlordAfter 4 Nightlords 📍 Night Aspect (final) Weak toHoly How to beat itUnlocks after beating 4 Nightlords (Tricephalos counts).Holy damage; save ultimates for phase 2. The BalancersDLC 📍 Forsaken Hollows DLC Weak toSleep How to beat itUnlocks after the new Nightfarers plus two bosses.Sleep is its main weakness. DreglordDLC 📍 Forsaken Hollows DLC Weak toNone How to beat itFaced after the Balancers.No weakness: bring your best all-round damage. 10 bossesGladius, Beast of NightAdel, Baron of NightGnoster, Wisdom of NightMaris, Fathom of NightLibra, Creature of NightFulghor, Champion of NightglowCaligo, Miasma of NightHeolstor the NightlordThe BalancersDreglord ✦ Ask about a bossAdvertisement",
-    "stage": null
-  },
-  {
-    "id": "games--elden-ring-nightreign--build",
-    "url": "/games/elden-ring-nightreign/build/",
-    "title": "Builds",
-    "game": "elden-ring-nightreign",
-    "text": "Wylder all-rounderMelee · team carry StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesCharacterWylderStarter NightfarerWeaponAny greatsword you findField dropsRelicsHealth and damage relicsRoundtable Hold Advertisement ✓ StrengthsGrappling hook skill closes gaps.Ultimate staggers bosses. ✕ WeaknessesFew ranged options.",
-    "stage": null
-  },
-  {
-    "id": "games--elden-ring-nightreign--endings",
-    "url": "/games/elden-ring-nightreign/endings/",
-    "title": "Endings",
-    "game": "elden-ring-nightreign",
-    "text": "2 endings. Each card is hidden until you tap it.Story completionBeat Heolstor the Nightlord. Seen it Reveal ending 1Nightfarer remembrancesEach character has its own story ending in their Remembrance quest. Seen it Reveal ending 2",
-    "stage": null
-  },
-  {
-    "id": "games--elden-ring--boss",
-    "url": "/games/elden-ring/boss/",
-    "title": "Bosses",
+    "id": "elden-ring-boss-margit",
+    "url": "/games/elden-ring/boss/#margit",
+    "title": "Margit, the Fell Omen",
     "game": "elden-ring",
-    "text": "Margit, the Fell OmenLv 20–25 📍 Stormhill Weak toHoly How to beat itUse Margit's Shackle (Patches sells it for 5,000 runes, Murkwater Cave) to pin him twice.Punish after his delayed hammer slam.Summon Spirit Ashes. Godrick the GraftedLv 30–40 📍 Stormveil Castle Weak toBleed, poison, scarlet rot (guides differ on lightning) How to beat itStay at his side, away from the axe.Phase 2 adds a dragon-head arm: back off from its fire.Summon Nepheli Loux. Rennala, Queen of the Full MoonLv 50–60 📍 Raya Lucaria Weak toPhysical; resists Magic How to beat itHit the gold-glowing students to break her shield.Phase 2: roll late through the Full Moon.Spirit Ashes work in phase 2 only. Advertisement Starscourge RadahnLv 60–80 📍 Redmane Castle (festival) Weak toScarlet Rot How to beat itUse the many summon signs on the battlefield.Ride Torrent to dodge his arrows.Watch for his meteor dive in phase 2. Malenia, Blade of MiquellaLv 120+ 📍 Elphael, Haligtree Weak toFrostbite ⚠ How to beat itShe heals on every hit, even blocked ones.Waterfowl Dance: run away from the first flurry, then roll through.Bleed and frost stack fast. 5 bossesMargit, the Fell OmenGodrick the GraftedRennala, Queen of the Full MoonStarscourge RadahnMalenia, Blade of Miquella ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "stage": null,
+    "text": "Stormhill. His delayed staff swings punish early rolls.\nWait for the release of the staff or hammer, then roll toward his side and take a short punish.\nGet Margit's Shackle from Patches if you want a guaranteed opening. It works in the first phase.\nStay clear of the bridge edge and heal after a leap recovery, when the throwing knives are less likely to catch you."
   },
   {
-    "id": "games--elden-ring--build",
-    "url": "/games/elden-ring/build/",
-    "title": "Builds",
+    "id": "elden-ring-boss-godrick",
+    "url": "/games/elden-ring/boss/#godrick",
+    "title": "Godrick the Grafted",
     "game": "elden-ring",
-    "text": "Moonlight SorcererRanged + melee · Intelligence Stats EarlyMidEnd Vigor20Mind14Endurance10Intelligence30Gear & choicesWeaponDark Moon GreatswordEnd of Ranni's questStaffMeteorite StaffCaelid, Street of Sages RuinsSpellsRock Sling, Comet AzurCaelid; Hermit VillageTalismanGraven-Mass TalismanAlbinauric Rise Advertisement ✓ StrengthsMost bosses die before reaching you.Rock Sling hits magic-resistant bosses. ✕ WeaknessesLow health early.Heavy FP use.",
-    "stage": null
+    "stage": null,
+    "text": "Stormveil Castle. Save stamina for the ground shockwaves and the phase-two fire sweep.\nBait the heavy axe slam and avoid the second shockwave before re-entering melee.\nAt the dragon-arm transition, get outside the fire arc or sprint around it toward him from a safe angle.\nMeet Nepheli Loux off the courtyard before the fight if you want her summon."
   },
   {
-    "id": "games--elden-ring--endings",
+    "id": "elden-ring-boss-rennala",
+    "url": "/games/elden-ring/boss/#rennala",
+    "title": "Rennala, Queen of the Full Moon",
+    "game": "elden-ring",
+    "stage": null,
+    "text": "Raya Lucaria. Bring a physical option if sorceries are struggling against her resistance.\nHit three singing students with golden auras, then attack Rennala when she drops.\nMove sideways through the phase-two opening beam and punish the long casting recoveries.\nLet temporary summons expire when needed instead of pursuing them across the arena."
+  },
+  {
+    "id": "elden-ring-boss-radahn",
+    "url": "/games/elden-ring/boss/#radahn",
+    "title": "Starscourge Radahn",
+    "game": "elden-ring",
+    "stage": null,
+    "text": "Redmane Festival. Use the summon signs and cover on the battlefield.\nDodge the opening gravity arrows and activate the nearby signs as you cross the field.\nStrike while allies hold his attention. Scarlet Rot is useful if you can apply it without giving up a safe position.\nWhen Radahn leaves the arena, look up and sprint across the meteor's incoming path."
+  },
+  {
+    "id": "elden-ring-boss-malenia",
+    "url": "/games/elden-ring/boss/#malenia",
+    "title": "Malenia, Blade of Miquella",
+    "game": "elden-ring",
+    "stage": null,
+    "text": "Elphael. Hits heal her even when your shield blocks damage.\nUse quick attacks and keep space to run when she rises for Waterfowl Dance.\nWhen you can, sprint away from the opening flurry and dodge the later ones based on her direction.\nAfter her phase-two dive, wait outside the scarlet flower until its cloud clears. Heal or cast from outside it."
+  },
+  {
+    "id": "elden-ring-build-moonlight",
+    "url": "/games/elden-ring/build/#moonlight",
+    "title": "Moonlight Sorcerer",
+    "game": "elden-ring",
+    "stage": null,
+    "text": "A ranged Intelligence start with a midgame greatsword upgrade.\nStart with a staff, cheap spell and usable melee backup. Split your flasks so you can still heal when FP runs low.\nFind Meteorite Staff and Rock Sling in the Street of Sages Ruins in Caelid. Rock Sling's physical damage helps against magic resistance.\nFinish Ranni's quest for the Dark Moon Greatsword. Meet 16 Strength, 11 Dexterity and 38 Intelligence, and reinforce it with Somber Smithing Stones.\nBuff the blade with its skill and use the ranged heavy waves after a long boss recovery. Carry a quicker option for enemies that can close during the windup."
+  },
+  {
+    "id": "elden-ring-endings-fracture",
     "url": "/games/elden-ring/endings/",
-    "title": "Endings",
+    "title": "Age of Fracture",
     "game": "elden-ring",
-    "text": "6 endings. Each card is hidden until you tap it.Age of FractureDefault ending. Seen it Reveal ending 1Age of the StarsFinish Ranni's quest; summon her at the throne. Seen it Reveal ending 2Lord of Frenzied FlameAccept the Three Fingers' flame (overrides the others). Seen it Reveal ending 3Age of OrderGoldmask's quest; Mending Rune of Perfect Order. Seen it Reveal ending 4Age of the DuskbornFia's quest; Mending Rune of the Death-Prince. Seen it Reveal ending 5Blessing of DespairDung Eater's quest; Mending Rune of the Fell Curse. Seen it Reveal ending 6",
-    "stage": null
+    "stage": null,
+    "text": "The default repair of the Elden Ring.\nDefeat the final encounter and resolve any Frenzied Flame lock.\nApproach Fractured Marika instead of an optional summon sign.\nChoose the default mending option."
   },
   {
-    "id": "games--elder-scrolls-online--boss",
-    "url": "/games/elder-scrolls-online/boss/",
-    "title": "Bosses",
-    "game": "elder-scrolls-online",
-    "text": "Molag BalMain Quest 📍 Coldharbour Weak to— How to beat itFinal main quest fight. 1 bossesMolag Bal ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "elden-ring-endings-stars",
+    "url": "/games/elden-ring/endings/",
+    "title": "Age of the Stars",
+    "game": "elden-ring",
+    "stage": null,
+    "text": "Ranni's quest unlocks a separate sign after the final fight.\nRetrieve the Fingerslayer Blade from Nokron after Radahn and give it to Ranni.\nFollow her route through Ainsel and the Lake of Rot. Complete the Cathedral of Manus Celes encounter with the Dark Moon Ring.\nUse Ranni's blue sign after the final fight."
   },
   {
-    "id": "games--elder-scrolls-online--build",
-    "url": "/games/elder-scrolls-online/build/",
-    "title": "Builds",
-    "game": "elder-scrolls-online",
-    "text": "Any classRole-based StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesSetsTwo 5-piece setsDungeons Advertisement ✓ StrengthsLight-attack weave. ✕ Weaknesses—",
-    "stage": null
+    "id": "elden-ring-endings-flame",
+    "url": "/games/elden-ring/endings/",
+    "title": "Lord of Frenzied Flame",
+    "game": "elden-ring",
+    "stage": null,
+    "text": "The Three Fingers brand you below Leyndell.\nDescend through the Shunning-Grounds and the passage beneath the Cathedral of the Forsaken.\nRemove your armour at the door and accept the Flame.\nFinish the game with the brand active. To pursue another ending, obtain Miquella's Needle and use it in Placidusax's arena."
   },
   {
-    "id": "games--elder-scrolls-online--endings",
-    "url": "/games/elder-scrolls-online/endings/",
-    "title": "Endings",
-    "game": "elder-scrolls-online",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.Ongoing storySeasons from 2 Apr 2026. Seen it Reveal ending 1",
-    "stage": null
+    "id": "elden-ring-endings-order",
+    "url": "/games/elden-ring/endings/",
+    "title": "Age of Order",
+    "game": "elden-ring",
+    "stage": null,
+    "text": "Goldmask provides the Mending Rune of Perfect Order.\nProgress Goldmask and Corhyn to Leyndell and solve the statue revelation using Law of Regression.\nTell Goldmask, then follow the quest through the Mountaintops to the Ashen Capital for the rune.\nPick the rune's named option at Fractured Marika."
   },
   {
-    "id": "games--ff16--boss",
-    "url": "/games/ff16/boss/",
-    "title": "Bosses",
-    "game": "ff16",
-    "text": "GarudaEarly 📍 Part 1 Weak to— How to beat itEikon battle; dodge wind gusts. TitanMid 📍 Part 2 Weak to— How to beat itMulti-stage Eikon fight. UltimaFinal 📍 Origin Weak to— How to beat itFinal battle. Advertisement 3 bossesGarudaTitanUltima ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "elden-ring-endings-duskborn",
+    "url": "/games/elden-ring/endings/",
+    "title": "Age of the Duskborn",
+    "game": "elden-ring",
+    "stage": null,
+    "text": "Fia provides the Mending Rune of the Death-Prince.\nFollow Fia to Deeproot Depths and defeat her champions.\nBring the Cursemark of Death and finish her dream encounter.\nCollect her rune and use it at Fractured Marika."
   },
   {
-    "id": "games--ff16--build",
-    "url": "/games/ff16/build/",
-    "title": "Builds",
-    "game": "ff16",
-    "text": "Eikon comboAction StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesAbilitiesPhoenix, Garuda, TitanStory Advertisement ✓ StrengthsMix cooldowns. ✕ Weaknesses—",
-    "stage": null
+    "id": "elden-ring-endings-despair",
+    "url": "/games/elden-ring/endings/",
+    "title": "Blessing of Despair",
+    "game": "elden-ring",
+    "stage": null,
+    "text": "Dung Eater provides the Mending Rune of the Fell Curse.\nShow him a Seedbed Curse and free his physical body in the sewers.\nResolve his moat invasion, then deliver five Seedbed Curses to his physical body.\nTake the rune and choose that repair after the finale."
   },
   {
-    "id": "games--ff16--endings",
-    "url": "/games/ff16/endings/",
-    "title": "Endings",
-    "game": "ff16",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.Single endingClive's story ends at Origin. Seen it Reveal ending 1",
-    "stage": null
+    "id": "elden-ring-nightreign-boss-gladius",
+    "url": "/games/elden-ring-nightreign/boss/#gladius",
+    "title": "Gladius, Beast of Night",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "Tricephalos. Bring holy damage.\nAttack after the sword sweep finishes.\nIn the split, keep the other bodies in view and avoid chasing one away from the team.\nRejoin for burst damage as the three recombine."
   },
   {
-    "id": "games--ff7-rebirth--boss",
-    "url": "/games/ff7-rebirth/boss/",
-    "title": "Bosses",
-    "game": "ff7-rebirth",
-    "text": "Materia GuardianCh. 1 📍 Nibelheim (Ch. 1) Weak toIce ⚠ How to beat itStagger it with Sephiroth. DyneCh. 7 📍 Corel Prison (Ch. 7) Weak to— How to beat itBarret solo-style fight. SephirothFinal 📍 End of the World (Ch. 14) Weak to— How to beat itUse elemental spells when he plants the Masamune. Advertisement 3 bossesMateria GuardianDyneSephiroth ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "elden-ring-nightreign-boss-adel",
+    "url": "/games/elden-ring-nightreign/boss/#adel",
+    "title": "Adel, Baron of Night",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "Gaping Jaw. Poison can interrupt it.\nBring a repeatable source of poison.\nDodge the long bite or grab when the head drives forward.\nHit the flank while it recovers, then clear spreading ground effects before committing again."
   },
   {
-    "id": "games--ff7-rebirth--build",
-    "url": "/games/ff7-rebirth/build/",
-    "title": "Builds",
-    "game": "ff7-rebirth",
-    "text": "Cloud punisherMelee StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesMateriaLightning, HealingShopsWeaponBuster SwordStart Advertisement ✓ StrengthsPunisher counters. ✕ WeaknessesRanged foes.",
-    "stage": null
+    "id": "elden-ring-nightreign-boss-gnoster",
+    "url": "/games/elden-ring-nightreign/boss/#gnoster",
+    "title": "Gnoster and Faurtis",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "Sentient Pest. Fire helps against airborne Gnoster.\nLet ranged players track the moth while melee handles Faurtis.\nKeep both enemies in view and concentrate attacks during a reachable opening.\nWhen they combine, dodge across the rush rather than retreating along its line."
   },
   {
-    "id": "games--ff7-rebirth--endings",
-    "url": "/games/ff7-rebirth/endings/",
-    "title": "Endings",
-    "game": "ff7-rebirth",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.Single endingLeads into the trilogy's final part. Seen it Reveal ending 1",
-    "stage": null
+    "id": "elden-ring-nightreign-boss-maris",
+    "url": "/games/elden-ring-nightreign/boss/#maris",
+    "title": "Maris, Fathom of Night",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "Augur. Prepare lightning and a ranged attack.\nUse ranged hits while it floats and melee only while its body is low.\nWalk laterally to preserve a safe strip between bubbles and waves.\nStrike during the sleep windup if you can reach it without crossing active hazards."
   },
   {
-    "id": "games--ffxiv--boss",
-    "url": "/games/ffxiv/boss/",
-    "title": "Bosses",
-    "game": "ffxiv",
-    "text": "LahabreaARR end 📍 The Praetorium Weak to— How to beat itMSQ duty. Emet-SelchShadowbringers 📍 Amaurot Weak to— How to beat itParty trial. MeteionEndwalker 📍 Endwalker Weak to— How to beat itFinal trial. Advertisement 3 bossesLahabreaEmet-SelchMeteion ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "elden-ring-nightreign-boss-libra",
+    "url": "/games/elden-ring-nightreign/boss/#libra",
+    "title": "Libra, Creature of Night",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "Equilibrious Beast. Madness is valuable for interrupts.\nRead any proposed bargain before confirming it.\nBreak reachable golden sigils with quick attacks during its ritual.\nSpread during the large patterns and regroup during the recovery."
   },
   {
-    "id": "games--ffxiv--build",
-    "url": "/games/ffxiv/build/",
-    "title": "Builds",
-    "game": "ffxiv",
-    "text": "Any jobRole-based StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesJobTank/Healer/DPSClasses Advertisement ✓ StrengthsFollow rotation guides. ✕ Weaknesses—",
-    "stage": null
+    "id": "elden-ring-nightreign-boss-fulghor",
+    "url": "/games/elden-ring-nightreign/boss/#fulghor",
+    "title": "Fulghor, Champion of Nightglow",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "Darkdrift Knight. Bring lightning for its long charge.\nSave a usable lightning attack for the charged sequence.\nMove across the lance's line rather than retreating straight ahead of it.\nRest your stamina during a completed pass, then attack from the side."
   },
   {
-    "id": "games--ffxiv--endings",
-    "url": "/games/ffxiv/endings/",
-    "title": "Endings",
-    "game": "ffxiv",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.Ongoing storyContinues into Evercold (8.0, 23 Feb 2027). Seen it Reveal ending 1",
-    "stage": null
+    "id": "elden-ring-nightreign-boss-caligo",
+    "url": "/games/elden-ring-nightreign/boss/#caligo",
+    "title": "Caligo, Miasma of Night",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "Fissure in the Fog. Bring fire and prepare for frost.\nStay where you can track its head and wings.\nLeave lingering frost and use available ice cover when the encounter calls for it.\nSpend longer fire attacks on a grounded recovery, before the next dive."
   },
   {
-    "id": "games--fire-emblem-three-houses--boss",
-    "url": "/games/fire-emblem-three-houses/boss/",
-    "title": "Bosses",
-    "game": "fire-emblem-three-houses",
-    "text": "Death KnightMid 📍 Part 1 Weak to— How to beat itLure him with ranged units. Rhea (Immaculate One)Final 📍 Crimson Flower and Silver Snow Weak to— How to beat itKill the summons. NemesisFinal 📍 Verdant Wind Weak to— How to beat itBreak his barriers. Advertisement 3 bossesDeath KnightRhea (Immaculate One)Nemesis ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "elden-ring-nightreign-boss-heolstor",
+    "url": "/games/elden-ring-nightreign/boss/#heolstor",
+    "title": "Heolstor the Nightlord",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "Night Aspect. The profile recommends holy.\nTake short openings in the first form and conserve healing.\nWait out the delayed landings and ground effects after its transformation.\nStagger Ultimate Arts across the team so an emergency revive can still be covered."
   },
   {
-    "id": "games--fire-emblem-three-houses--build",
-    "url": "/games/fire-emblem-three-houses/build/",
-    "title": "Builds",
-    "game": "fire-emblem-three-houses",
-    "text": "Dark Flier BylethMobile mage StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesClassDark FlierFemale, Part 2 Advertisement ✓ StrengthsWarp + Physic. ✕ Weaknesses—",
-    "stage": null
+    "id": "elden-ring-nightreign-boss-balancers",
+    "url": "/games/elden-ring-nightreign/boss/#balancers",
+    "title": "Weapon-Bequeathed Harmonia",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "Forsaken Hollows. The Balancers are susceptible to sleep.\nUse sleep to control a reachable member and focus the team on an isolated target.\nReposition if multiple rushes point toward the same player.\nDraw the group away from a fallen ally before attempting a revive."
   },
   {
-    "id": "games--fire-emblem-three-houses--endings",
-    "url": "/games/fire-emblem-three-houses/endings/",
-    "title": "Endings",
-    "game": "fire-emblem-three-houses",
-    "text": "4 endings. Each card is hidden until you tap it.Crimson FlowerSide with Edelgard. Seen it Reveal ending 1Azure MoonBlue Lions. Seen it Reveal ending 2Verdant WindGolden Deer. Seen it Reveal ending 3Silver SnowBlack Eagles, side with the Church. Seen it Reveal ending 4",
-    "stage": null
+    "id": "elden-ring-nightreign-boss-dreglord",
+    "url": "/games/elden-ring-nightreign/boss/#dreglord",
+    "title": "Dreglord, Traitorous Straghess",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "Forsaken Hollows. Fire and holy work without a special affinity stagger.\nPrefer an upgraded familiar weapon to a weak one chosen just for its element.\nReposition as floor effects spread, then use short hits during recovery.\nSave a ranged option or quick skill for phase two and avoid building the run around sleep."
   },
   {
-    "id": "games--genshin-impact--boss",
-    "url": "/games/genshin-impact/boss/",
-    "title": "Bosses",
-    "game": "genshin-impact",
-    "text": "Stormterror DvalinPrologue 📍 Mondstadt Weak to— How to beat itAim at the weak points. La SignoraCh. II 📍 Inazuma Weak to— How to beat itTwo phases. 2 bossesStormterror DvalinLa Signora ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "elden-ring-nightreign-build-wylder",
+    "url": "/games/elden-ring-nightreign/build/#wylder",
+    "title": "Wylder greatsword all-rounder",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "Mobile melee with a grappling skill and a powerful ultimate.\nEquip a starting-affinity or survivability relic at Relic Rites.\nTake a familiar greatsword and keep a faster or target-affinity backup if one drops. Level up on day one rather than chasing perfect loot.\nGrapple after the enemy commits, then use Onslaught Stake for a burst or revival window."
   },
   {
-    "id": "games--genshin-impact--build",
-    "url": "/games/genshin-impact/build/",
-    "title": "Builds",
-    "game": "genshin-impact",
-    "text": "Team buildingElemental reactions StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesTeamVaporize/FreezeBanners Advertisement ✓ StrengthsBuild reactions. ✕ WeaknessesGacha.",
-    "stage": null
+    "id": "elden-ring-nightreign-build-ironeye",
+    "url": "/games/elden-ring-nightreign/build/#ironeye",
+    "title": "Ironeye ranged support",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "A backup plan for mobile targets and ranged revives.\nStart with the bow and relic bonuses that actually apply to it.\nMark a target during a close opening and coordinate attacks to break the mark.\nMaintain a sightline to both the boss and your allies rather than shooting from the furthest possible corner."
   },
   {
-    "id": "games--genshin-impact--endings",
-    "url": "/games/genshin-impact/endings/",
-    "title": "Endings",
-    "game": "genshin-impact",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.Ongoing storyContinues each version. Seen it Reveal ending 1",
-    "stage": null
+    "id": "elden-ring-nightreign-endings-main",
+    "url": "/games/elden-ring-nightreign/endings/",
+    "title": "Night Aspect and main completion",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "The base game's finale is a Nightlord expedition.\nClear Tricephalos and continue until you have four distinct base-game clears.\nSelect Night Aspect and survive both preliminary nights.\nDefeat Heolstor using the Nightfarer whose ending you want to see."
   },
   {
-    "id": "games--hades-ii--boss",
-    "url": "/games/hades-ii/boss/",
-    "title": "Bosses",
-    "game": "hades-ii",
-    "text": "HecateBiome 1 📍 Erebus Weak to— How to beat itWatch for her clones. ChronosUnderworld final 📍 Tartarus Weak to— How to beat itDodge the time zones. TyphonSurface final 📍 Summit Weak to— How to beat itFour phases; hidden health bar. Advertisement 3 bossesHecateChronosTyphon ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "elden-ring-nightreign-endings-remembrances",
+    "url": "/games/elden-ring-nightreign/endings/",
+    "title": "Nightfarer Remembrances",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "A character’s journal and personal objectives unlock additional scenes.\nPick the character and read their newest available Journal chapter.\nBegin the Remembrance and complete its named hold or expedition objective.\nContinue until their personal story is complete, then clear the final expedition if their journal calls for it."
   },
   {
-    "id": "games--hades-ii--build",
-    "url": "/games/hades-ii/build/",
-    "title": "Builds",
-    "game": "hades-ii",
-    "text": "Witch's StaffMelee/spell StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesWeaponWitch's StaffStart Advertisement ✓ StrengthsPick boons with Cast. ✕ Weaknesses—",
-    "stage": null
+    "id": "elden-ring-nightreign-endings-expansion",
+    "url": "/games/elden-ring-nightreign/endings/",
+    "title": "Forsaken Hollows completion",
+    "game": "elden-ring-nightreign",
+    "stage": null,
+    "text": "The DLC has its own encounter sequence.\nInstall the expansion and beat Tricephalos plus one other base-game boss.\nFollow the Iron Menial's dialogue to unlock Scholar and Undertaker, then visit the chapel by the Small Jar Merchant.\nClear the Balancers expedition, then defeat the Dreglord when its expedition appears."
   },
   {
-    "id": "games--hades-ii--endings",
-    "url": "/games/hades-ii/endings/",
-    "title": "Endings",
-    "game": "hades-ii",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.True endingBeat Typhon with the Entropy reagent. Seen it Reveal ending 1",
-    "stage": null
+    "id": "dark-souls-iii-boss-iudex-gundyr",
+    "url": "/games/dark-souls-iii/boss/#iudex-gundyr",
+    "title": "Iudex Gundyr",
+    "game": "dark-souls-iii",
+    "stage": null,
+    "text": "Cemetery of Ash. The first transformation has its own damaging area.\nPull the sword and move to one side before attacking.\nDodge the halberd as it comes down and counter once before it resets.\nBack away from the transformation and use a firebomb or quick close hits while a swing is recovering."
   },
   {
-    "id": "games--honkai-star-rail--boss",
-    "url": "/games/honkai-star-rail/boss/",
-    "title": "Bosses",
-    "game": "honkai-star-rail",
-    "text": "CocoliaStory 📍 Jarilo-VI Weak to— How to beat itBreak weakness bars. PhantyliaStory 📍 Xianzhou Luofu Weak to— How to beat itMulti-phase. 2 bossesCocoliaPhantylia ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "dark-souls-iii-boss-vordt",
+    "url": "/games/dark-souls-iii/boss/#vordt",
+    "title": "Vordt of the Boreal Valley",
+    "game": "dark-souls-iii",
+    "stage": null,
+    "text": "High Wall. Expect repeated charges and a long breath recovery.\nMove underneath the mace swing toward his side.\nCount the charge sequence and keep one more roll available before swinging.\nDuring frost breath, circle behind the cone and attack his back."
   },
   {
-    "id": "games--honkai-star-rail--build",
-    "url": "/games/honkai-star-rail/build/",
-    "title": "Builds",
-    "game": "honkai-star-rail",
-    "text": "Team buildingWeakness break StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesTeamDPS + support + sustainBanners Advertisement ✓ StrengthsMatch weaknesses. ✕ WeaknessesGacha.",
-    "stage": null
+    "id": "dark-souls-iii-boss-abyss-watchers",
+    "url": "/games/dark-souls-iii/boss/#abyss-watchers",
+    "title": "Abyss Watchers",
+    "game": "dark-souls-iii",
+    "stage": null,
+    "text": "Farron Keep. The red-eyed Watcher can distract the others.\nMove until the fighters engage each other rather than taking all their openings at once.\nCounter the main Watcher at the end of its lunge from the side or rear.\nIn the second phase, dodge both the weapon line and the trailing fire before committing."
   },
   {
-    "id": "games--honkai-star-rail--endings",
-    "url": "/games/honkai-star-rail/endings/",
-    "title": "Endings",
-    "game": "honkai-star-rail",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.Ongoing storyPlanarcadia from 4.0. Seen it Reveal ending 1",
-    "stage": null
+    "id": "dark-souls-iii-boss-pontiff",
+    "url": "/games/dark-souls-iii/boss/#pontiff",
+    "title": "Pontiff Sulyvahn",
+    "game": "dark-souls-iii",
+    "stage": null,
+    "text": "Irithyll. The clone can show the attack Pontiff will follow with.\nRoll past the opening leap and learn where the long chains finish.\nDamage or defeat the clone during its summon animation if you have room.\nIf it survives, dodge both copies of the attack before countering."
   },
   {
-    "id": "games--lies-of-p--boss",
-    "url": "/games/lies-of-p/boss/",
-    "title": "Bosses",
+    "id": "dark-souls-iii-boss-nameless-king",
+    "url": "/games/dark-souls-iii/boss/#nameless-king",
+    "title": "Nameless King",
+    "game": "dark-souls-iii",
+    "stage": null,
+    "text": "Archdragon Peak. Target the dragon’s head first.\nKeep the rider and dragon on camera and draw openings in front of its head.\nRun out of downward fire and return when it lands.\nAgainst the King on foot, wait for each delayed release and heal only during a long recovery."
+  },
+  {
+    "id": "dark-souls-iii-boss-soul-of-cinder",
+    "url": "/games/dark-souls-iii/boss/#soul-of-cinder",
+    "title": "Soul of Cinder",
+    "game": "dark-souls-iii",
+    "stage": null,
+    "text": "Kiln. Standard dodges and stamina management work across both phases.\nChange distance to suit the first phase's current weapon or casting stance.\nTake short windows until a moveset switch gives you time to reset.\nIn phase two, retreat when the long combo starts and wait for the blast before returning. This boss cannot be parried."
+  },
+  {
+    "id": "dark-souls-iii-build-quality",
+    "url": "/games/dark-souls-iii/build/#quality",
+    "title": "Claymore quality knight",
+    "game": "dark-souls-iii",
+    "stage": null,
+    "text": "A Strength and Dexterity greatsword build with an early usable weapon.\nGet the Claymore in the High Wall dragon-fire area. Meet 16 Strength and 13 Dexterity for one-handed use, then work on Vigor and reinforcement.\nKeep equipment load under 70% for the normal roll and raise Endurance if a swing plus escape roll drains you.\nCompare Heavy, Sharp and Refined infusions at your current stats. Grow both offensive stats toward 40 only after taking care of health and stamina.\nUse thrusts in narrow spaces and wide swings in groups. Carry a faster weapon for enemies that reliably evade the Claymore."
+  },
+  {
+    "id": "dark-souls-iii-endings-link-fire",
+    "url": "/games/dark-souls-iii/endings/",
+    "title": "To Link the First Flame",
+    "game": "dark-souls-iii",
+    "stage": null,
+    "text": "The default route uses the final bonfire.\nPlace the Lords' cinders at Firelink and reach the Kiln.\nBeat Soul of Cinder.\nUse the bonfire without the completed Usurpation conditions or the Fire Keeper summon."
+  },
+  {
+    "id": "dark-souls-iii-endings-end-fire",
+    "url": "/games/dark-souls-iii/endings/",
+    "title": "The End of Fire",
+    "game": "dark-souls-iii",
+    "stage": null,
+    "text": "Give the Fire Keeper the Eyes from Untended Graves.\nFind the Eyes behind the hidden wall in the dark shrine.\nGive them to the Fire Keeper in your regular shrine and accept her proposal.\nUse her summon sign after Soul of Cinder. The brief opportunity to attack during the scene leads to a different variant."
+  },
+  {
+    "id": "dark-souls-iii-endings-usurpation",
+    "url": "/games/dark-souls-iii/endings/",
+    "title": "The Usurpation of Fire",
+    "game": "dark-souls-iii",
+    "stage": null,
+    "text": "The Lord of Hollows route requires eight Dark Sigils.\nRecruit Yoel and use Draw Out True Strength five times before his deadline.\nFollow Yuria and Anri to the Darkmoon Tomb ceremony, and do not heal the acquired Dark Sigils.\nDefeat Soul of Cinder and use the final bonfire while the route is complete."
+  },
+  {
+    "id": "lies-of-p-boss-parade-master",
+    "url": "/games/lies-of-p/boss/#parade-master",
+    "title": "Parade Master",
     "game": "lies-of-p",
-    "text": "Parade MasterTutorial 📍 Krat Central Station (Ch. 1) Weak to⚠ How to beat itHit and run; stay patient.Watch for the spinning wrecking-ball attack. King's Flame FuocoEarly 📍 Venigni Works ⚠ Weak toAcid ⚠ How to beat itBreak its arm.Stay under it. Romeo, King of PuppetsMid 📍 Estella Opera House (Ch. 6) Weak toElectric (P1), Acid (P2) How to beat itTwo phases.Learn the delayed swings. Advertisement Champion VictorMid 📍 Grand Exhibition Gallery (Ch. 7) Weak toAcid or Fire (guides differ) How to beat itCorrupts on hit.Fable Art on stagger. Laxasia the CompleteLate 📍 Arche Abbey (Ch. 11) Weak to⚠ How to beat itLightning sword arcs: dodge sideways. Nameless PuppetFinal 📍 Arche Abbey (final) Weak to⚠ How to beat itVery fast; learn the guard timing.Use your strongest Legion Arm. 6 bossesParade MasterKing's Flame FuocoRomeo, King of PuppetsChampion VictorLaxasia the CompleteNameless Puppet ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "stage": null,
+    "text": "Before Hotel Krat. Watch the weight shift of his delayed arm swings.\nDodge as the arm drives forward and move to a flank.\nStep clear of the belly flop, then take one short punish.\nAllow more room for the phase-two club and repair only after a longer opening."
   },
   {
-    "id": "games--lies-of-p--build",
-    "url": "/games/lies-of-p/build/",
-    "title": "Builds",
+    "id": "lies-of-p-boss-fuoco",
+    "url": "/games/lies-of-p/boss/#fuoco",
+    "title": "King’s Flame, Fuoco",
     "game": "lies-of-p",
-    "text": "Motivity heavyMelee · Motivity Stats EarlyMidEnd Vitality15Capacity10Motivity20Gear & choicesWeaponPuppet Ripper / heavy bladeShopsLegion ArmPuppeteerStarter ⚠AmuletMotivity amuletsExploration Advertisement ✓ StrengthsBig stagger damage. ✕ WeaknessesSlow; needs guard timing.",
-    "stage": null
+    "stage": null,
+    "text": "Venigni Works. Electric Blitz is useful against this puppet.\nMove aside at the end of the drill charge and hit a flank.\nBack away from the floor fire and use a surviving pillar if its cover is useful.\nWhen its health bar gets the white stagger outline, use a charged heavy during an actual opening."
   },
   {
-    "id": "games--lies-of-p--endings",
+    "id": "lies-of-p-boss-romeo",
+    "url": "/games/lies-of-p/boss/#romeo",
+    "title": "King of Puppets and Romeo",
+    "game": "lies-of-p",
+    "stage": null,
+    "text": "Opera House. The fight changes from a large puppet to a quick duel.\nUse short punishes after the first body's sweeps and save healing for Romeo.\nDodge to the side of Romeo's first scythe swing and watch for the rest of the string.\nTry to interrupt the fire-blade windup if you have a strong hit ready. Otherwise preserve stamina to escape or guard the sequence."
+  },
+  {
+    "id": "lies-of-p-boss-victor",
+    "url": "/games/lies-of-p/boss/#victor",
+    "title": "Champion Victor",
+    "game": "lies-of-p",
+    "stage": null,
+    "text": "Grand Exhibition. Delayed fists make the end of the chain important.\nBait a committed punch and move around the outer shoulder.\nExpect late follow-ups, especially once his moves speed up.\nApply weapon buffs or charge a hit only after a long recovery."
+  },
+  {
+    "id": "lies-of-p-boss-laxasia",
+    "url": "/games/lies-of-p/boss/#laxasia",
+    "title": "Laxasia the Complete",
+    "game": "lies-of-p",
+    "stage": null,
+    "text": "Arche Abbey. Perfect Guard can turn her lightning projectiles back on her.\nUse the slower phase to practice the full strings and save healing.\nTime Perfect Guards separately for the airborne bolts.\nSave stamina for the dive that follows, then attack when she lands and recovers."
+  },
+  {
+    "id": "lies-of-p-boss-nameless",
+    "url": "/games/lies-of-p/boss/#nameless",
+    "title": "Nameless Puppet",
+    "game": "lies-of-p",
+    "stage": null,
+    "text": "Under the Abyss if you refuse Geppetto.\nUse Guard Regain or dodges to deal with the first sword chains.\nIn phase two, get off the line of the fast lunge and let the red follow-up trails finish.\nKeep a repair option for late durability issues and take quick punishes."
+  },
+  {
+    "id": "lies-of-p-build-motivity",
+    "url": "/games/lies-of-p/build/#motivity",
+    "title": "Motivity heavy weapon",
+    "game": "lies-of-p",
+    "stage": null,
+    "text": "Short, powerful strikes using a compact handle.\nStart with Path of the Sweeper if you want the Greatsword of Fate. Raise Vitality, Vigor and Capacity so you can sustain guarding and heavier gear.\nReinforce one blade first. Test the Krat Police Baton Handle with a compatible strike blade such as the Big Pipe Wrench head when you obtain it.\nUse a Motivity Crank when it improves the handle for your stat spread. Swap to lighter parts if equip weight makes recovery awkward.\nRecover Guard Regain with a short counter, then use a charged heavy on the visible stagger opening."
+  },
+  {
+    "id": "lies-of-p-endings-real-boy",
     "url": "/games/lies-of-p/endings/",
-    "title": "Endings",
+    "title": "Real Boy",
     "game": "lies-of-p",
-    "text": "3 endings. Each card is hidden until you tap it.Free from the Puppet StringHand your heart to Geppetto. Seen it Reveal ending 1Rise of PRefuse, fight the final boss; low humanity. Seen it Reveal ending 2Real BoyRefuse, beat the final boss, high humanity (lie often) ⚠. Seen it Reveal ending 3",
-    "stage": null
+    "stage": null,
+    "text": "Geppetto's final request determines this branch.\nBeat Simon Manus and take the lift to Under the Abyss.\nChoose to give Geppetto the heart.\nDecline the new cycle to read the follow-up letter at Hotel Krat if you want it."
   },
   {
-    "id": "games--metaphor-refantazio--boss",
-    "url": "/games/metaphor-refantazio/boss/",
-    "title": "Bosses",
-    "game": "metaphor-refantazio",
-    "text": "Grand Cathedral boss ⚠Early 📍 Grand Cathedral Weak to⚠ How to beat itFirst dungeon. Helmsman Cabio, Grand Chief SalvaLate 📍 Skybound Avatar Weak to⚠ How to beat itPenultimate dungeon. Destroyer Charadrius (Louis)Final 📍 Final Weak to— How to beat itBreak the three masks. Advertisement 3 bossesGrand Cathedral bossHelmsman Cabio, Grand Chief SalvaDestroyer Charadrius (Louis) ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "lies-of-p-endings-puppet-string",
+    "url": "/games/lies-of-p/endings/",
+    "title": "Free from the Puppet String",
+    "game": "lies-of-p",
+    "stage": null,
+    "text": "A refusal branch available with enough Humanity.\nBuild enough Humanity to unlock refusal.\nChoose to let Sophia live for this branch.\nRefuse Geppetto and defeat the Nameless Puppet."
   },
   {
-    "id": "games--metaphor-refantazio--build",
-    "url": "/games/metaphor-refantazio/build/",
-    "title": "Builds",
-    "game": "metaphor-refantazio",
-    "text": "ArchetypesClass mixing StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesArchetypeSeeker → Prince ⚠Progress Advertisement ✓ StrengthsInherit skills. ✕ Weaknesses—",
-    "stage": null
+    "id": "lies-of-p-endings-rise",
+    "url": "/games/lies-of-p/endings/",
+    "title": "Rise of P",
+    "game": "lies-of-p",
+    "stage": null,
+    "text": "The high-Humanity peace branch requires a final refusal.\nGain Humanity through character choices and fully played records at the Hotel.\nGive Sophia peace at high Humanity. The white-hair scene confirms the condition.\nRefuse Geppetto, win the optional fight, and return to the Hotel if you want the additional letter."
   },
   {
-    "id": "games--metaphor-refantazio--endings",
-    "url": "/games/metaphor-refantazio/endings/",
-    "title": "Endings",
-    "game": "metaphor-refantazio",
-    "text": "2 endings. Each card is hidden until you tap it.True endingWin the tournament. Seen it Reveal ending 1Bad endingsFail objectives. Seen it Reveal ending 2",
-    "stage": null
+    "id": "baldurs-gate-3-boss-ethel",
+    "url": "/games/baldurs-gate-3/boss/#ethel",
+    "title": "Auntie Ethel",
+    "game": "baldurs-gate-3",
+    "stage": null,
+    "text": "Overgrown Tunnel. Separate the rescue from the hag’s illusion sequence.\nUse water or the control orb to deal with Mayrina's burning cage.\nClear copies with cheap hits while keeping a character free to rescue or heal.\nIf you want the hag's bargain, bring the real Ethel low and give her a turn to speak."
   },
   {
-    "id": "games--monster-hunter-wilds--boss",
-    "url": "/games/monster-hunter-wilds/boss/",
-    "title": "Bosses",
-    "game": "monster-hunter-wilds",
-    "text": "ChatacabraCh. 1 📍 Windward Plains Weak toIce, Thunder How to beat itBreak its tongue. Rey DauStory 📍 Windward Plains Weak toGuides differ (Ice?) ⚠; resists Water/Thunder How to beat itAvoid the railgun beam. ArkveldStory 📍 Ruins of Wyveria Weak toDragon (mainly ends its rage) How to beat itWatch its chain whips. Advertisement Zoh ShiaFinal 📍 Final Weak toDragon How to beat itFinal story fight. 4 bossesChatacabraRey DauArkveldZoh Shia ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "baldurs-gate-3-boss-gut",
+    "url": "/games/baldurs-gate-3/boss/#gut",
+    "title": "Priestess Gut",
+    "game": "baldurs-gate-3",
+    "stage": null,
+    "text": "Shattered Sanctum. Her private room can isolate the fight.\nFollow her to the side room and position before starting combat.\nInterrupt a call for aid and place a defender by the doorway.\nIf the hall joins, use the door as a choke point and remove the closest threats first."
   },
   {
-    "id": "games--monster-hunter-wilds--build",
-    "url": "/games/monster-hunter-wilds/build/",
-    "title": "Builds",
-    "game": "monster-hunter-wilds",
-    "text": "Great SwordBig hits StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesWeaponGreat SwordSmithySkillFocus ModeDefault Advertisement ✓ StrengthsTrue Charged Slash. ✕ WeaknessesSlow.",
-    "stage": null
+    "id": "baldurs-gate-3-boss-ragzlin",
+    "url": "/games/baldurs-gate-3/boss/#ragzlin",
+    "title": "Dror Ragzlin",
+    "game": "baldurs-gate-3",
+    "stage": null,
+    "text": "Shattered Sanctum. The camp can become hostile after his defeat.\nFinish other conversations before provoking his hall.\nUse rafters or corners to avoid being surrounded, and watch for shoves near edges.\nControl ranged support and prevent reinforcements from reaching the fight."
   },
   {
-    "id": "games--monster-hunter-wilds--endings",
-    "url": "/games/monster-hunter-wilds/endings/",
-    "title": "Endings",
-    "game": "monster-hunter-wilds",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.Story endLow Rank then High Rank continues. Seen it Reveal ending 1",
-    "stage": null
+    "id": "baldurs-gate-3-boss-minthara",
+    "url": "/games/baldurs-gate-3/boss/#minthara",
+    "title": "Minthara",
+    "game": "baldurs-gate-3",
+    "stage": null,
+    "text": "Goblin Camp. Decide beforehand if you want to recruit her later.\nKeep a route to the war drum covered.\nUse non-lethal melee to knock her out if pursuing recruitment while siding against the goblins. Avoid ongoing effects that could finish her.\nWhen the Act 2 route opens, check for her at Moonrise Towers."
   },
   {
-    "id": "games--path-of-exile-2--boss",
-    "url": "/games/path-of-exile-2/boss/",
-    "title": "Bosses",
-    "game": "path-of-exile-2",
-    "text": "Count GeonorAct 1 📍 Act 1 Weak to⚠ How to beat itDodge-roll his charges. JamanraAct 2 📍 Act 2 Weak to⚠ How to beat itClear adds first. DoryaniAct 3 📍 Act 3 Weak to⚠ How to beat itFinal boss of Act 3. Advertisement 3 bossesCount GeonorJamanraDoryani ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "baldurs-gate-3-boss-ketheric",
+    "url": "/games/baldurs-gate-3/boss/#ketheric",
+    "title": "Ketheric Thorm and the Apostle of Myrkul",
+    "game": "baldurs-gate-3",
+    "stage": null,
+    "text": "Moonrise rooftop, then the colony. Dame Aylin’s status can gate the fight.\nFinish the rooftop phase and keep a movement option ready for the chamber below.\nNeutralize the mind flayer and use Help on Aylin when applicable.\nUse ranged attacks off the platform when you need healing outside the Apostle's aura. Stop necromites reaching it."
   },
   {
-    "id": "games--path-of-exile-2--build",
-    "url": "/games/path-of-exile-2/build/",
-    "title": "Builds",
-    "game": "path-of-exile-2",
-    "text": "Starter buildVaries by class StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesClassPick a classStartGemsSkill gemsDrops Advertisement ✓ StrengthsCheck builds after 1.0 launch (11 Dec 2026). ✕ WeaknessesPre-1.0 data.",
-    "stage": null
+    "id": "baldurs-gate-3-boss-orin",
+    "url": "/games/baldurs-gate-3/boss/#orin",
+    "title": "Orin the Red",
+    "game": "baldurs-gate-3",
+    "stage": null,
+    "text": "Temple of Bhaal. Party combat and the Dark Urge duel behave differently.\nIn the party encounter, strip Unstoppable stacks with multiple small hits before spending a heavy attack.\nUse area attacks or positioning to handle ritualists when direct targeting is blocked.\nOn the Dark Urge route, prepare one character for the duel before starting the conversation."
   },
   {
-    "id": "games--path-of-exile-2--endings",
-    "url": "/games/path-of-exile-2/endings/",
-    "title": "Endings",
-    "game": "path-of-exile-2",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.Campaign endActs 5–6 added with 1.0; endgame Atlas follows. Seen it Reveal ending 1",
-    "stage": null
+    "id": "baldurs-gate-3-boss-netherbrain",
+    "url": "/games/baldurs-gate-3/boss/#netherbrain",
+    "title": "The Netherbrain",
+    "game": "baldurs-gate-3",
+    "stage": null,
+    "text": "The crown channel opens a second combat space.\nMove the stone wielder to the crown and protect them while they channel.\nBring attackers through the portal quickly and vacate platforms marked to disappear.\nOn Honour Mode, plan different damage types for later turns if the brain adapts to the last round's attacks."
   },
   {
-    "id": "games--persona-3-reload--boss",
-    "url": "/games/persona-3-reload/boss/",
-    "title": "Bosses",
-    "game": "persona-3-reload",
-    "text": "MagicianFull moon 📍 9 Apr Weak to— How to beat itDorm roof. Hanged ManFull moon 📍 3 Nov Weak to— How to beat itStory fight. Nyx AvatarFinal 📍 31 Jan Weak toVaries by arcana How to beat itEach phase changes arcana. Advertisement 3 bossesMagicianHanged ManNyx Avatar ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "baldurs-gate-3-build-battle-master",
+    "url": "/games/baldurs-gate-3/build/#battle-master",
+    "title": "Strength Battle Master Fighter",
+    "game": "baldurs-gate-3",
+    "stage": null,
+    "text": "A frontline controller with a reliable burst turn.\nStart with Strength and Constitution, then choose Defence or a two-handed Fighting Style. Wear proficiency-matched armour.\nAt level 3, take Battle Master. Precision Attack improves a crucial roll, while Trip and Menacing give different control options.\nIncrease Strength when accuracy lags. Add Great Weapon Master when you can offset its penalty, and toggle it off against high AC.\nUse Action Surge once an ally has controlled a target or when the round needs a quick kill. Refill superiority dice with a short rest."
   },
   {
-    "id": "games--persona-3-reload--build",
-    "url": "/games/persona-3-reload/build/",
-    "title": "Builds",
-    "game": "persona-3-reload",
-    "text": "Protagonist wildcardPersona fusion StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesPersonaMessiahFusion Advertisement ✓ StrengthsMax Social Links. ✕ Weaknesses—",
-    "stage": null
+    "id": "baldurs-gate-3-endings-destroy",
+    "url": "/games/baldurs-gate-3/endings/",
+    "title": "Destroy the Netherbrain",
+    "game": "baldurs-gate-3",
+    "stage": null,
+    "text": "Destroying it leads to the survival and companion epilogues.\nGather the Netherstones and resolve your companion priorities before the Morphic Pool.\nDecide who wields the stones and finish the final fight.\nChoose destruction, then resolve the available dock and epilogue conversations."
   },
   {
-    "id": "games--persona-3-reload--endings",
-    "url": "/games/persona-3-reload/endings/",
-    "title": "Endings",
-    "game": "persona-3-reload",
-    "text": "2 endings. Each card is hidden until you tap it.Normal endingBeat Nyx. Seen it Reveal ending 1Bad endingAccept Ryoji's offer. Seen it Reveal ending 2",
-    "stage": null
+    "id": "baldurs-gate-3-endings-control",
+    "url": "/games/baldurs-gate-3/endings/",
+    "title": "Control the Netherbrain",
+    "game": "baldurs-gate-3",
+    "stage": null,
+    "text": "Domination is an alternate choice after the last encounter.\nKeep a save before the finale if you want to compare endings.\nComplete the fight and read the domination prompt for your chosen character and alliances.\nConfirm control and see the corresponding cinematic, which can vary with your origin."
   },
   {
-    "id": "games--persona-5-royal--boss",
-    "url": "/games/persona-5-royal/boss/",
-    "title": "Bosses",
-    "game": "persona-5-royal",
-    "text": "KamoshidaLv 10 📍 Castle of Lust Weak toVaries How to beat itSteal the crown with Ryuji. OkumuraLv 45 📍 Spaceport of Greed Weak to— How to beat itKill robots fast. ShidoLv 65 📍 Cruiser of Pride Weak to— How to beat itMulti-phase. Advertisement MarukiLv 80 📍 Maruki's Lab Weak to— How to beat itRoyal final boss. 4 bossesKamoshidaOkumuraShidoMaruki ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "baldurs-gate-3-endings-dark-urge",
+    "url": "/games/baldurs-gate-3/endings/",
+    "title": "Bhaal and the Dark Urge",
+    "game": "baldurs-gate-3",
+    "stage": null,
+    "text": "The origin's duel leads to a personal route choice.\nPlay the Dark Urge and win the confrontation with Orin.\nAccept or reject Bhaal according to the outcome you want.\nContinue to the Netherbrain and read the origin-specific prompt before confirming the final choice."
   },
   {
-    "id": "games--persona-5-royal--build",
-    "url": "/games/persona-5-royal/build/",
-    "title": "Builds",
-    "game": "persona-5-royal",
-    "text": "Joker fusionPersona fusion StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesPersonaSatanaelStoryPersonaLuciferFusion Advertisement ✓ StrengthsMax Confidants. ✕ WeaknessesDeadlines.",
-    "stage": null
+    "id": "divinity-original-sin-2-boss-alexandar",
+    "url": "/games/divinity-original-sin-2/boss/#alexandar",
+    "title": "Bishop Alexandar",
+    "game": "divinity-original-sin-2",
+    "stage": null,
+    "text": "Fort Joy harbour. The Voidwoken Drillworm changes who is fighting whom.\nSpread out before the pull and use the quarry’s height for ranged units.\nWhen the Drillworm erupts, see which enemies target it and use that time to recover armour.\nFinish isolated enemies after stripping their relevant armour instead of spreading damage over every target."
   },
   {
-    "id": "games--persona-5-royal--endings",
-    "url": "/games/persona-5-royal/endings/",
-    "title": "Endings",
-    "game": "persona-5-royal",
-    "text": "3 endings. Each card is hidden until you tap it.Normal endingStory end 24 Dec. Seen it Reveal ending 1Third SemesterMax Akechi, Maruki, Kasumi by deadlines ⚠. Seen it Reveal ending 2Bad endingsMiss deadlines or accept bad deals. Seen it Reveal ending 3",
-    "stage": null
+    "id": "divinity-original-sin-2-boss-advocate",
+    "url": "/games/divinity-original-sin-2/boss/#advocate",
+    "title": "The Advocate and the Black Ring",
+    "game": "divinity-original-sin-2",
+    "stage": null,
+    "text": "Bloodmoon Island has several encounters rather than one boss called the island trial.\nDecide whether you want the Advocate’s Source offer before starting hostilities.\nPreserve movement spells for the island’s funnels and keep the party apart against area damage.\nFocus a single armour type per target so knockdowns or magic control can land."
   },
   {
-    "id": "games--pillars-of-eternity-2--boss",
-    "url": "/games/pillars-of-eternity-2/boss/",
-    "title": "Bosses",
+    "id": "divinity-original-sin-2-boss-braccus",
+    "url": "/games/divinity-original-sin-2/boss/#braccus",
+    "title": "Braccus Rex",
+    "game": "divinity-original-sin-2",
+    "stage": null,
+    "text": "Lucian’s tomb. The second phase adds threats and changes the terrain.\nSave before speaking and decide how you will respond to Lucian’s offer.\nKeep a resurrection or escape route available and avoid bunching up when the field changes.\nPrioritize Braccus once he is exposed in the second phase. Use height or teleportation to separate your team from the Kraken’s summons."
+  },
+  {
+    "id": "divinity-original-sin-2-build-summoner",
+    "url": "/games/divinity-original-sin-2/build/#summoner",
+    "title": "Summoner with utility",
+    "game": "divinity-original-sin-2",
+    "stage": null,
+    "text": "Summoning scales the Incarnate. Intelligence helps your own spells rather than the summon.\nLearn Conjure Incarnate and Elemental Totem. Choose blood for physical damage or a matching elemental surface for magic.\nRaise Summoning toward 10 for the stronger Incarnate. Use Power and Farsight Infusions, and check the enemy’s armour before choosing which surface to use.\nAdd movement, armour restoration or Polymorph utility only when the summon is established. Keep the caster out of focus and summons in range of relevant targets."
+  },
+  {
+    "id": "divinity-original-sin-2-endings-ascend",
+    "url": "/games/divinity-original-sin-2/endings/",
+    "title": "Ascend to Divinity",
+    "game": "divinity-original-sin-2",
+    "stage": null,
+    "text": "Keep divine authority for the character making the final choice.\nBring your chosen Godwoken through the tomb sequence.\nFinish the final fight and resolve any companion claim to Divinity.\nSelect the option to ascend yourself."
+  },
+  {
+    "id": "divinity-original-sin-2-endings-share",
+    "url": "/games/divinity-original-sin-2/endings/",
+    "title": "Give Source to everyone",
+    "game": "divinity-original-sin-2",
+    "stage": null,
+    "text": "Distribute Source rather than reserving it for a single Divine.\nFinish the tomb encounter with the distribution option available.\nChoose to release Source to everyone at the final decision.\nCompare the epilogue slides with your previous regional decisions."
+  },
+  {
+    "id": "divinity-original-sin-2-endings-purge",
+    "url": "/games/divinity-original-sin-2/endings/",
+    "title": "Surrender or purge Source",
+    "game": "divinity-original-sin-2",
+    "stage": null,
+    "text": "The closing of the Veil follows Lucian’s plan.\nListen to Lucian’s plan before committing to the confrontation.\nComplete the necessary combat.\nConfirm the option to surrender Source rather than taking or sharing it."
+  },
+  {
+    "id": "pillars-of-eternity-2-boss-ukaizo",
+    "url": "/games/pillars-of-eternity-2/boss/#ukaizo",
+    "title": "Guardian of Ukaizo",
     "game": "pillars-of-eternity-2",
-    "text": "Eothas (story)Final 📍 Ukaizo Weak toStory How to beat itTalk, not fight; your choices decide. Ship captainsAny 📍 Open sea Weak toVaries How to beat itBoard ships when your crew is strong. 2 bossesEothas (story)Ship captains ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "stage": null,
+    "text": "Ukaizo. Prepare for a large opponent and attacks that cover space.\nInspect armour and defences at engagement to pick a suitable damage type and attack roll.\nPut a frontline character between the Guardian and your casters, leaving the latter room to step sideways.\nRotate healing and reinforcements across the encounter instead of using your whole resource pool on the opening."
   },
   {
-    "id": "games--pillars-of-eternity-2--build",
-    "url": "/games/pillars-of-eternity-2/build/",
-    "title": "Builds",
+    "id": "pillars-of-eternity-2-boss-ship-captains",
+    "url": "/games/pillars-of-eternity-2/boss/#ship-captains",
+    "title": "Ship captains and boarding crews",
     "game": "pillars-of-eternity-2",
-    "text": "ChanterSupport StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesClassChanterStartPhraseAncient MemoryLevel up Advertisement ✓ StrengthsStrong passive buffs. ✕ WeaknessesLow burst.",
-    "stage": null
+    "stage": null,
+    "text": "Boarding turns a ship encounter into a party battle.\nRepair and provision before closing on a strong ship.\nOn deck, use control to protect ranged allies and separate exposed crew from reinforcements.\nFinish enemies one at a time rather than switching targets while boarding allies are being surrounded."
   },
   {
-    "id": "games--pillars-of-eternity-2--endings",
+    "id": "pillars-of-eternity-2-build-chanter",
+    "url": "/games/pillars-of-eternity-2/build/#chanter",
+    "title": "Troubadour support Chanter",
+    "game": "pillars-of-eternity-2",
+    "stage": null,
+    "text": "Support and summon pressure built around phrase timing.\nEquip a defensive weapon set and choose a repeatable phrase that supports nearby allies.\nTake an early summon invocation to block access to weaker allies or distract a flank.\nUse the Troubadour’s modal when you need phrases quickly. Leave it off when overlapping chant effects matter more.\nAdd a defensive or control invocation and select which one will matter before spending the accumulated phrases."
+  },
+  {
+    "id": "pillars-of-eternity-2-endings-faction",
     "url": "/games/pillars-of-eternity-2/endings/",
-    "title": "Endings",
+    "title": "Reach Ukaizo with a faction",
     "game": "pillars-of-eternity-2",
-    "text": "2 endings. Each card is hidden until you tap it.Faction endingsHuana, Príncipi, RDC, Vailian or independent. Seen it Reveal ending 1Watcher's choiceYour talk with Eothas shapes the epilogue. Seen it Reveal ending 2",
-    "stage": null
+    "stage": null,
+    "text": "Huana, Royal Deadfire Company, Vailian Trading Company or Principi support changes the political outcome.\nAdvance the chosen faction’s quest chain until it offers access to Ukaizo.\nRead the final commitment before accepting. It can close rival faction paths.\nReach Ukaizo and finish the island objective; faction and earlier regional outcomes determine the slides."
   },
   {
-    "id": "games--stardew-valley--boss",
-    "url": "/games/stardew-valley/boss/",
-    "title": "Bosses",
-    "game": "stardew-valley",
-    "text": "Skull CavernYear 1+ 📍 Calico Desert Weak to— How to beat itBring bombs and staircases. 1 bossesSkull Cavern ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "pillars-of-eternity-2-endings-independent",
+    "url": "/games/pillars-of-eternity-2/endings/",
+    "title": "Reach Ukaizo independently",
+    "game": "pillars-of-eternity-2",
+    "stage": null,
+    "text": "The Watcher can make the crossing without promising Ukaizo to a faction.\nPreserve a save before accepting a faction’s final commitment.\nFit Blackwood Hull and Dragonwing Sails for the independent crossing, then follow the quest into Ondra’s Mortar.\nFinish the island and choose the final response to Eothas. Companion and island outcomes remain separate."
   },
   {
-    "id": "games--stardew-valley--build",
-    "url": "/games/stardew-valley/build/",
-    "title": "Builds",
-    "game": "stardew-valley",
-    "text": "Year 1 money planFarming StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesCropStrawberries/BlueberriesPierre's Advertisement ✓ StrengthsKeg everything. ✕ Weaknesses—",
-    "stage": null
+    "id": "disco-elysium-boss-tribunal",
+    "url": "/games/disco-elysium/boss/#tribunal",
+    "title": "The Tribunal",
+    "game": "disco-elysium",
+    "stage": null,
+    "text": "Outside the Whirling-in-Rags. Prepare before returning from Ruby’s lead.\nFinish investigations and relevant conversations beforehand. Keep a save before talking to Ruby.\nCheck the dialogue and visible modifiers. Earlier knowledge and the equipment you brought can change your options.\nWhen the prompt to warn Kim appears, take it if you want to protect him. The check matters for who can continue to the island."
   },
   {
-    "id": "games--stardew-valley--endings",
-    "url": "/games/stardew-valley/endings/",
-    "title": "Endings",
-    "game": "stardew-valley",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.No endingGrandpa's evaluation in Year 3. Seen it Reveal ending 1",
-    "stage": null
+    "id": "disco-elysium-boss-deserter",
+    "url": "/games/disco-elysium/boss/#deserter",
+    "title": "The Deserter",
+    "game": "disco-elysium",
+    "stage": null,
+    "text": "Sea Fortress island. Treat the conversation as the last evidence review.\nBring the available partner or witness and follow the fortress path to the suspect.\nWork through weapon, motive and timeline prompts before leaving, using evidence collected on the mainland.\nContinue to the island’s final encounter as it appears. Save before returning if you want to revisit the conclusion."
   },
   {
-    "id": "games--triangle-strategy--boss",
-    "url": "/games/triangle-strategy/boss/",
-    "title": "Bosses",
-    "game": "triangle-strategy",
-    "text": "Route finales ⚠Late 📍 Chapter 17 onward Weak to— How to beat itFinal battle depends on your route. 1 bossesRoute finales ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "id": "disco-elysium-build-thinker",
+    "url": "/games/disco-elysium/build/#thinker",
+    "title": "Thinker detective",
+    "game": "disco-elysium",
+    "stage": null,
+    "text": "Use Intellect for evidence and dialogue, with a plan for fragile health and morale.\nChoose the Thinker preset or raise Intellect at creation. Start with Logic, Encyclopedia or Visual Calculus according to the conversations you enjoy.\nKeep health and morale recovery items on hand. Carry spare clothes for checks outside your primary attributes.\nHold back a skill point when a white check fails, then gather more evidence or raise the associated skill to reopen it. Treat a red check as one attempt."
   },
   {
-    "id": "games--triangle-strategy--build",
-    "url": "/games/triangle-strategy/build/",
-    "title": "Builds",
-    "game": "triangle-strategy",
-    "text": "Balanced partyTactics StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesUnitsHealer + archerRecruit Advertisement ✓ StrengthsUse height. ✕ Weaknesses—",
-    "stage": null
+    "id": "disco-elysium-endings-case",
+    "url": "/games/disco-elysium/endings/",
+    "title": "Case conclusion",
+    "game": "disco-elysium",
+    "stage": null,
+    "text": "The island evidence leads to the return and debrief.\nGet through the Tribunal and arrange transport to the Sea Fortress.\nQuestion the Deserter and finish the remaining island investigation before taking the boat back.\nAnswer the precinct’s questions during the debrief. Earlier choices determine several dialogue and personnel variations."
   },
   {
-    "id": "games--triangle-strategy--endings",
-    "url": "/games/triangle-strategy/endings/",
-    "title": "Endings",
-    "game": "triangle-strategy",
-    "text": "4 endings. Each card is hidden until you tap it.Roland routeRoland. Seen it Reveal ending 1Frederica routeFrederica. Seen it Reveal ending 2Benedict routeBenedict. Seen it Reveal ending 3Golden RouteAll Golden Route flags; decided in Chapter 17. Seen it Reveal ending 4",
-    "stage": null
+    "id": "disco-elysium-endings-partner",
+    "url": "/games/disco-elysium/endings/",
+    "title": "Partner and precinct variations",
+    "game": "disco-elysium",
+    "stage": null,
+    "text": "Kim’s condition and your investigation shape the last scene.\nProtect Kim in the Tribunal if you want the route where he accompanies you afterward.\nContinue with the available partner or investigate alone if that route is open.\nUse your final conversations to discuss the case and recruitment where the choices appear."
   },
   {
-    "id": "games--undertale--boss",
-    "url": "/games/undertale/boss/",
-    "title": "Bosses",
-    "game": "undertale",
-    "text": "TorielArea 1 📍 Ruins Weak to— How to beat itSpare repeatedly. PapyrusArea 2 📍 Snowdin Weak to— How to beat itSpare him. UndyneArea 3 📍 Waterfall Weak to— How to beat itFlee to Hotland. Advertisement SansFinal 📍 Genocide final Weak to— How to beat itHardest fight. 4 bossesTorielPapyrusUndyneSans ✦ Ask about a bossAdvertisement",
-    "stage": null
-  },
-  {
-    "id": "games--undertale--build",
-    "url": "/games/undertale/build/",
-    "title": "Builds",
-    "game": "undertale",
-    "text": "PacifistSpare everyone StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesItemNone— Advertisement ✓ StrengthsSpare. ✕ Weaknesses—",
-    "stage": null
-  },
-  {
-    "id": "games--undertale--endings",
-    "url": "/games/undertale/endings/",
-    "title": "Endings",
-    "game": "undertale",
-    "text": "3 endings. Each card is hidden until you tap it.NeutralAny mix. Seen it Reveal ending 1True PacifistNo kills, befriend all. Seen it Reveal ending 2GenocideKill all. Seen it Reveal ending 3",
-    "stage": null
-  },
-  {
-    "id": "games--unicorn-overlord--boss",
-    "url": "/games/unicorn-overlord/boss/",
-    "title": "Bosses",
-    "game": "unicorn-overlord",
-    "text": "Emperor GaleriusFinal 📍 Fevrith/Zenoira ⚠ Weak to— How to beat itFinal battle. 1 bossesEmperor Galerius ✦ Ask about a bossAdvertisement",
-    "stage": null
-  },
-  {
-    "id": "games--unicorn-overlord--build",
-    "url": "/games/unicorn-overlord/build/",
-    "title": "Builds",
-    "game": "unicorn-overlord",
-    "text": "Tactics setupIf/then rules StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesUnitHoplite frontRecruit Advertisement ✓ StrengthsSet tactics. ✕ Weaknesses—",
-    "stage": null
-  },
-  {
-    "id": "games--unicorn-overlord--endings",
-    "url": "/games/unicorn-overlord/endings/",
-    "title": "Endings",
-    "game": "unicorn-overlord",
-    "text": "This game has one ending (or an ongoing story), so there is nothing to miss here.Main endingBeat Galerius. Seen it Reveal ending 1",
-    "stage": null
-  },
-  {
-    "id": "games--witcher-3--boss",
-    "url": "/games/witcher-3/boss/",
-    "title": "Bosses",
+    "id": "witcher-3-boss-griffin",
+    "url": "/games/witcher-3/boss/#griffin",
+    "title": "Royal Griffin",
     "game": "witcher-3",
-    "text": "GriffinLv 3 📍 White Orchard Weak toGrapeshot, Aard How to beat itShoot it down with the crossbow. The CronesMid 📍 Velen Weak toStory How to beat itFollow the quest choices. ImlerithLate 📍 Bald Mountain Weak toGolden Oriole, Grapeshot, Aard How to beat itBreak his shield.Silver sword with Elementa Oil. Advertisement EredinFinal 📍 Tedd Deireadh Weak toSpecter oil How to beat itUse Quen; strike after combos. 4 bossesGriffinThe CronesImlerithEredin ✦ Ask about a bossAdvertisement",
-    "stage": null
+    "stage": null,
+    "text": "White Orchard. Use the crossbow to bring the griffin down.\nComplete Vesemir’s lure objectives and set Quen before the fight.\nFire during a useful aerial pass, then take sword hits while the griffin is grounded.\nMove around the wing and claw line and follow it after the arena changes."
   },
   {
-    "id": "games--witcher-3--build",
-    "url": "/games/witcher-3/build/",
-    "title": "Builds",
+    "id": "witcher-3-boss-crones",
+    "url": "/games/witcher-3/boss/#crones",
+    "title": "The Crones",
     "game": "witcher-3",
-    "text": "Alchemy/Sign hybridSigns + bombs StatsThis game has no stat points to plan; the build is about choices and gear below.Gear & choicesGearGriffin School setWitcher gear huntsMutagensRed/blueAlchemy Advertisement ✓ StrengthsIgni burns crowds. ✕ WeaknessesWeak in long melee.",
-    "stage": null
+    "stage": null,
+    "text": "Bald Mountain. This is a Ciri encounter with a different moveset.\nUse Ciri’s dash to get off the common attack line while the three spread out.\nAttack one isolated Crone during her recovery and withdraw before the others close.\nRepeat until pressure drops. Save long actions for when the nearest target is recovering."
   },
   {
-    "id": "games--witcher-3--endings",
+    "id": "witcher-3-boss-imlerith",
+    "url": "/games/witcher-3/boss/#imlerith",
+    "title": "Imlerith",
+    "game": "witcher-3",
+    "stage": null,
+    "text": "Bald Mountain. Shield coverage and teleports deny long frontal strings.\nLet the club swing commit, then move to his side instead of attacking the shield.\nAfter a later teleport, wait for the actual swing before rolling again.\nAnswer the long recovery after his heavy string and reset Quen or heal once clear."
+  },
+  {
+    "id": "witcher-3-boss-eredin",
+    "url": "/games/witcher-3/boss/#eredin",
+    "title": "Eredin",
+    "game": "witcher-3",
+    "stage": null,
+    "text": "On Thin Ice. His portals and ground patterns change the available space.\nUse short hits after his sword finishes and keep room for a teleport.\nDuring the separate arena phase, move across the ice effects and watch for the next line.\nFollow through the portal when he returns to the ship and finish the fight."
+  },
+  {
+    "id": "witcher-3-build-alchemy-signs",
+    "url": "/games/witcher-3/build/#alchemy-signs",
+    "title": "Quen and alchemy hybrid",
+    "game": "witcher-3",
+    "stage": null,
+    "text": "A flexible story build for enemy types that switch from humans to monsters.\nImprove a reliable fast attack and unlock a Quen option while your early skill slots are limited.\nLearn oils and two repeatable potions. Check the bestiary before a new boss and unlock or equip alchemy skills that improve your actual consumable routine.\nGroup compatible skills beside matching mutagens and compare gear before replacing a working set. Use the remaining slots for an alternative sign or stamina support."
+  },
+  {
+    "id": "witcher-3-endings-witcher",
     "url": "/games/witcher-3/endings/",
-    "title": "Endings",
+    "title": "Ciri becomes a witcher",
     "game": "witcher-3",
-    "text": "3 endings. Each card is hidden until you tap it.Ciri becomes a WitcherPositive choices with Ciri (snowballs, Skjall, Avallac'h, the Lodge). Seen it Reveal ending 1Ciri becomes EmpressVisit Emhyr with her, plus the right choices. Seen it Reveal ending 2Ciri lostToo many negative choices. Seen it Reveal ending 3",
-    "stage": null
+    "stage": null,
+    "text": "Ciri survives and is not routed into the succession.\nSecure at least three supportive decisions. Start with the snowball fight, then give Ciri independence at the Lodge, let her vent in Avallac’h’s lab and go with her to Skjall’s grave.\nSkip the Emperor visit for the direct witcher route.\nFinish the story and continue the epilogue after her survival conditions are met."
+  },
+  {
+    "id": "witcher-3-endings-empress",
+    "url": "/games/witcher-3/endings/",
+    "title": "Ciri becomes Empress",
+    "game": "witcher-3",
+    "stage": null,
+    "text": "Survival combines with an Emperor visit and a Nilfgaard victory.\nVisit Emhyr with Ciri during Blood on the Battlefield. Refusing payment helps preserve the three supportive decisions you need for her survival.\nResolve Reason of State so Radovid falls and Roche, Ves and Thaler survive. This leads to the required war result.\nComplete the final battle and look for the empress epilogue."
+  },
+  {
+    "id": "witcher-3-endings-lost",
+    "url": "/games/witcher-3/endings/",
+    "title": "Ciri does not return",
+    "game": "witcher-3",
+    "stage": null,
+    "text": "Too few supportive decisions sends the finale to the darker branch.\nTrack the earlier choices rather than looking for a switch at the final battle.\nFinish the Wild Hunt sequence with the less supportive choice pattern.\nKeep a save before the relevant chapter decisions if you want to compare the outcome."
+  },
+  {
+    "id": "cyberpunk-2077-boss-royce",
+    "url": "/games/cyberpunk-2077/boss/#royce",
+    "title": "Royce",
+    "game": "cyberpunk-2077",
+    "stage": null,
+    "text": "The Pickup. Dialogue decisions can avoid the battle or change its circumstances.\nOpen from solid cover and clear a path around the room.\nWork toward a side or rear angle on his exoskeleton rather than firing into his protected front.\nMove between cover during the charge windup and counter afterward."
+  },
+  {
+    "id": "cyberpunk-2077-boss-oda",
+    "url": "/games/cyberpunk-2077/boss/#oda",
+    "title": "Sandayu Oda",
+    "game": "cyberpunk-2077",
+    "stage": null,
+    "text": "Play It Safe. Keep pressure during his cloak so he has less room to recover.\nDodge the close blade string and shoot or quickhack from an open angle.\nUse cover when he shifts to the ranged weapon. Reload while he changes position.\nWhen he cloaks, look for his movement and interrupt the recovery if you can reach him safely."
+  },
+  {
+    "id": "cyberpunk-2077-boss-smasher",
+    "url": "/games/cyberpunk-2077/boss/#smasher",
+    "title": "Adam Smasher",
+    "game": "cyberpunk-2077",
+    "stage": null,
+    "text": "Arasaka finale. Clear splash zones between long moves and deal with reinforcements.\nPut hard cover between you and ranged bursts and roll out of marked projectile areas.\nAttack exposed components if they are safely visible, and move before he rushes your cover.\nRemove adds when they steal your flank. Save healing and control for the faster stages."
+  },
+  {
+    "id": "cyberpunk-2077-build-netrunner",
+    "url": "/games/cyberpunk-2077/build/#netrunner",
+    "title": "Intelligence netrunner",
+    "game": "cyberpunk-2077",
+    "stage": null,
+    "text": "Control first, then damage, with a firearm to cover RAM downtime.\nInstall and upgrade a cyberdeck. Start with a cheap control quickhack and a reliable damage quickhack rather than using every slot on expensive effects.\nInvest in Intelligence and Hack Queue, then test a control-plus-damage queue on one target. Use cameras and cover to reduce the risk of trace.\nUnlock Overclock as you progress and pair it with health recovery before leaning on it for long fights. Retain a weapon that works when hacks are unavailable."
+  },
+  {
+    "id": "cyberpunk-2077-endings-devil",
+    "url": "/games/cyberpunk-2077/endings/",
+    "title": "The Devil",
+    "game": "cyberpunk-2077",
+    "stage": null,
+    "text": "The Arasaka route is available through Hanako’s offer.\nChoose the plan to trust Arasaka at the rooftop.\nFinish the Arasaka assault route. Saving Takemura earlier changes his presence and the related achievement.\nRead the final orbital-station decision before choosing the contract or return."
+  },
+  {
+    "id": "cyberpunk-2077-endings-star",
+    "url": "/games/cyberpunk-2077/endings/",
+    "title": "The Star",
+    "game": "cyberpunk-2077",
+    "stage": null,
+    "text": "Panam’s help opens the Aldecaldos route.\nFinish Panam’s quest chain through Queen of the Highway before Embers.\nCall Panam from the rooftop and complete the assault.\nChoose V retaining the body to leave with the Aldecaldos."
+  },
+  {
+    "id": "cyberpunk-2077-endings-sun",
+    "url": "/games/cyberpunk-2077/endings/",
+    "title": "The Sun",
+    "game": "cyberpunk-2077",
+    "stage": null,
+    "text": "A solo or Rogue assault can lead to this outcome.\nFor Rogue’s route, complete her and Johnny’s side jobs to unlock the rooftop plan.\nComplete that assault, or take the hidden solo assault if unlocked.\nChoose V retaining the body after Mikoshi."
+  },
+  {
+    "id": "cyberpunk-2077-endings-temperance",
+    "url": "/games/cyberpunk-2077/endings/",
+    "title": "Temperance",
+    "game": "cyberpunk-2077",
+    "stage": null,
+    "text": "A Mikoshi choice lets Johnny keep the body.\nFinish an assault route that goes through Mikoshi.\nRead the choice from the perspective of the character you are controlling.\nChoose the option that leaves the body to Johnny."
+  },
+  {
+    "id": "cyberpunk-2077-endings-reaper",
+    "url": "/games/cyberpunk-2077/endings/",
+    "title": "Don’t Fear the Reaper",
+    "game": "cyberpunk-2077",
+    "stage": null,
+    "text": "The secret assault depends on Johnny’s oil-field dialogue.\nIn Chippin’ In at the oil fields, call out that Johnny has already broken your trust, ask what he wants and agree to a second chance. The relationship percentage alone does not unlock this.\nAt the rooftop, linger around the Johnny and Rogue plan dialogue until he proposes the solo raid.\nAccept and clear it, then choose the corresponding Mikoshi outcome."
+  },
+  {
+    "id": "cyberpunk-2077-endings-least-resistance",
+    "url": "/games/cyberpunk-2077/endings/",
+    "title": "Path of Least Resistance",
+    "game": "cyberpunk-2077",
+    "stage": null,
+    "text": "A rooftop choice ends the story without the assault.\nSave before deciding on the rooftop if you want to compare other routes.\nSelect the option to end the confrontation immediately and confirm when the second prompt appears.\nThe credits and calls follow directly, without a Mikoshi decision."
+  },
+  {
+    "id": "cyberpunk-2077-endings-tower",
+    "url": "/games/cyberpunk-2077/endings/",
+    "title": "The Tower",
+    "game": "cyberpunk-2077",
+    "stage": null,
+    "text": "Phantom Liberty can unlock an alternate treatment ending.\nComplete a Phantom Liberty branch in which Songbird is delivered alive to the FIA.\nFollow Reed’s treatment contact and the associated main job.\nCommit to the operation when prompted to see the resulting epilogue."
+  },
+  {
+    "id": "diablo-iv-boss-andariel",
+    "url": "/games/diablo-iv/boss/#andariel",
+    "title": "Andariel",
+    "game": "diablo-iv",
+    "stage": null,
+    "text": "Act IV. Keep one escape path open when chains and red effects fill the area.\nMove before a telegraph resolves instead of finishing a channel inside it.\nDeal with a binding mechanic as it appears, then return to the boss.\nUse short bursts after the major sweep and check poison mitigation if repeated hits end the fight."
+  },
+  {
+    "id": "diablo-iv-boss-duriel",
+    "url": "/games/diablo-iv/boss/#duriel",
+    "title": "Duriel",
+    "game": "diablo-iv",
+    "stage": null,
+    "text": "Act VI. Watch the ground during burrows and move away from the exit point.\nTake hits from the side during ordinary attacks and avoid frontal exchanges.\nMove out of burrow and emergence markers before attacking again.\nClear nearby threats if they block movement and heal after a committed attack passes."
+  },
+  {
+    "id": "diablo-iv-boss-lilith",
+    "url": "/games/diablo-iv/boss/#lilith",
+    "title": "Lilith",
+    "game": "diablo-iv",
+    "stage": null,
+    "text": "Base campaign finale. The later form reduces safe floor.\nClear the telegraphed impact and follow-up lines before spending burst.\nMove to stable floor as platforms become unsafe in the final phase.\nReserve a movement skill and potion for the last stretch rather than spending them on early damage."
+  },
+  {
+    "id": "diablo-iv-build-hammer",
+    "url": "/games/diablo-iv/build/#hammer",
+    "title": "Blessed Hammer Paladin",
+    "game": "diablo-iv",
+    "stage": null,
+    "text": "Requires Paladin access. A story-oriented build that teaches position and resource management.\nEquip a one-handed weapon and shield. Unlock a generator, Blessed Hammer and a defensive skill as points become available.\nPut hammers where enemies are going to move and alternate with the generator when your resource runs low.\nUpgrade weapon damage and useful resistances before spending time farming perfect affixes. Add hammer synergy through the current skill tree and confirm the season before copying a gear list."
+  },
+  {
+    "id": "diablo-iv-endings-base",
+    "url": "/games/diablo-iv/endings/",
+    "title": "Finish the base campaign",
+    "game": "diablo-iv",
+    "stage": null,
+    "text": "Defeat Lilith and close the epilogue quests for that character.\nComplete the acts through the Burning Hells.\nDefeat the story version of Lilith.\nTrack and complete the epilogue prompt before choosing a new campaign state."
+  },
+  {
+    "id": "diablo-iv-endings-expansion",
+    "url": "/games/diablo-iv/endings/",
+    "title": "Finish the expansion campaign sequence",
+    "game": "diablo-iv",
+    "stage": null,
+    "text": "Vessel of Hatred and Lord of Hatred have distinct story completions.\nPlay the Nahantu campaign with Vessel of Hatred selected if you want Neyrelle’s full route.\nContinue the Lord of Hatred story into Skovos if you own it, then finish its campaign.\nReturn to Temis and use the command table after the Lord of Hatred finale to start War Plans."
+  },
+  {
+    "id": "path-of-exile-2-boss-geonor",
+    "url": "/games/path-of-exile-2/boss/#geonor",
+    "title": "Count Geonor",
+    "game": "path-of-exile-2",
+    "stage": null,
+    "text": "Ogham Manor. Keep moving through the fog.\nTake short hits after the sword chain and leave room to dodge back across the room.\nDuring fog, use the voice and movement cue for each lunge rather than spending the dodge at the start of a line.\nReturn to damage when the boss is visible, then heal outside the next telegraph."
+  },
+  {
+    "id": "path-of-exile-2-boss-jamanra",
+    "url": "/games/path-of-exile-2/boss/#jamanra",
+    "title": "Jamanra, the Abomination",
+    "game": "path-of-exile-2",
+    "stage": null,
+    "text": "Dreadnought Vanguard. The storm has a specific shelter.\nKeep an escape path around persistent hazards when the arena is crowded.\nWhen the sandstorm comes, use Asala’s protection instead of trying to heal outside it.\nShift sideways from spear and projectile lanes after the change of arena."
+  },
+  {
+    "id": "path-of-exile-2-boss-doryani",
+    "url": "/games/path-of-exile-2/boss/#doryani",
+    "title": "Doryani",
+    "game": "path-of-exile-2",
+    "stage": null,
+    "text": "The Black Chambers. Look for the safe gap in the machine phase.\nStart with quick attacks against the mobile human form.\nAfter the machine appears, move across the projected line attacks and watch the floor ahead.\nPut longer attacks into the stationary recovery instead of chasing through hazards."
+  },
+  {
+    "id": "path-of-exile-2-build-slam",
+    "url": "/games/path-of-exile-2/build/#slam",
+    "title": "Physical slam Warrior",
+    "game": "path-of-exile-2",
+    "stage": null,
+    "text": "A mace starter with a separate plan for packs and bosses.\nUse an available slam such as Rolling Slam when it fits the current gem level. Upgrade physical weapon damage and maintain life and resistances.\nUse Boneshatter on primed targets if your gem setup offers it. Bring a strong short attack for lone enemies that will not give you pack explosions.\nTake a compatible support only if it improves the active skill or makes it safer. Add a mobility skill and reassess armour before the next region."
+  },
+  {
+    "id": "path-of-exile-2-endings-campaign",
+    "url": "/games/path-of-exile-2/endings/",
+    "title": "Campaign to the Atlas",
+    "game": "path-of-exile-2",
+    "stage": null,
+    "text": "The early-access route used Act 4 and interludes before mapping.\nComplete the last available numbered act for your installed version.\nIn the earlier route, complete the three interludes after Act 4. If your current client shows later numbered acts, use its campaign prompts instead.\nWhen an Atlas and waystone objective appears, finish that introduction and choose an accessible first map."
+  },
+  {
+    "id": "monster-hunter-wilds-boss-chatacabra",
+    "url": "/games/monster-hunter-wilds/boss/#chatacabra",
+    "title": "Chatacabra",
+    "game": "monster-hunter-wilds",
+    "stage": null,
+    "text": "Early Forbidden Lands hunt. It coats its forelimbs and strikes around its head.\nStay by a rear leg when it braces for a front slam.\nAfter the tongue sweep, step in for a short head or forelimb punish.\nUse Focus Mode on a visible wound during recovery or after it falls."
+  },
+  {
+    "id": "monster-hunter-wilds-boss-rey-dau",
+    "url": "/games/monster-hunter-wilds/boss/#rey-dau",
+    "title": "Rey Dau",
+    "game": "monster-hunter-wilds",
+    "stage": null,
+    "text": "Windward Plains. Many dangerous attacks follow a visible electrical windup.\nMove off the head’s line before the large discharge.\nClose in once the shot passes and use exposed head or wing openings.\nWhen it shifts position, heal or sharpen rather than sprinting straight into the next charged line."
+  },
+  {
+    "id": "monster-hunter-wilds-boss-arkveld",
+    "url": "/games/monster-hunter-wilds/boss/#arkveld",
+    "title": "Arkveld",
+    "game": "monster-hunter-wilds",
+    "stage": null,
+    "text": "Track the chainblades before aiming for the body.\nStep outside the lines made by the extended chains.\nHit a forelimb or exposed wound when it finishes a sweeping combination.\nWatch the recovery carefully near charged effects and keep a second exit if the first is covered."
+  },
+  {
+    "id": "monster-hunter-wilds-boss-zoh-shia",
+    "url": "/games/monster-hunter-wilds/boss/#zoh-shia",
+    "title": "Zoh Shia",
+    "game": "monster-hunter-wilds",
+    "stage": null,
+    "text": "Main Low Rank climax and later High Rank encounter. Expect large breath and fire patterns.\nUse the side of the monster rather than staying in front of a charging breath.\nReset your position during crystal or fire attacks instead of committing to a long swing.\nAttack exposed wounds in recovery. Use the assignment name to check which rank variant you are learning."
+  },
+  {
+    "id": "monster-hunter-wilds-build-great-sword",
+    "url": "/games/monster-hunter-wilds/build/#great-sword",
+    "title": "Great Sword charge and counter",
+    "game": "monster-hunter-wilds",
+    "stage": null,
+    "text": "A raw progression build with Focus and an optional offset attack.\nCraft the largest usable raw upgrade in your current tree and compare sharpness. Keep healing and sharpening items on the radial menu.\nUse draw slashes on small recoveries and charge only when you know the boss cannot move. Use Focus Mode to adjust aim and target wounds.\nFit Focus when it fits the armour you can craft. Practice Tackle and the Offset Rising Slash separately before expecting them to solve every incoming attack.\nIn High Rank, build around your best repeatable punish rather than taking all damage skills and losing comfortable sharpness or survivability."
+  },
+  {
+    "id": "monster-hunter-wilds-endings-credits",
+    "url": "/games/monster-hunter-wilds/endings/",
+    "title": "Low Rank story credits",
+    "game": "monster-hunter-wilds",
+    "stage": null,
+    "text": "Follow the assignments through the main confrontation.\nFinish the assigned story hunts instead of farming optional quests to look for a branch.\nClear the Low Rank Zoh Shia assignment.\nReturn to the hub after the credits and take the next named assignment to continue into High Rank."
+  },
+  {
+    "id": "monster-hunter-wilds-endings-high-rank",
+    "url": "/games/monster-hunter-wilds/endings/",
+    "title": "High Rank continuation",
+    "game": "monster-hunter-wilds",
+    "stage": null,
+    "text": "Hunter Rank requirements and new assignments extend progression.\nCheck the current assignment and its rank requirement.\nClear repeatable quests or investigations when rank is the blocker.\nFollow later assignments from Alma and check the specific unlock for an event or post-launch monster separately."
+  },
+  {
+    "id": "ff7-rebirth-boss-materia-guardian",
+    "url": "/games/ff7-rebirth/boss/#materia-guardian",
+    "title": "Materia Guardian",
+    "game": "ff7-rebirth",
+    "stage": null,
+    "text": "Nibelheim flashback. Watch the boss as it climbs or grabs an ally.\nUse Assess and respond to its fire vulnerability when casts can land.\nIf it grabs a party member, switch to the free fighter and target the holding limb.\nDuring the elevated phase, aim at the relevant limb or use a spell until the boss comes down."
+  },
+  {
+    "id": "ff7-rebirth-boss-dyne",
+    "url": "/games/ff7-rebirth/boss/#dyne",
+    "title": "Dyne",
+    "game": "ff7-rebirth",
+    "stage": null,
+    "text": "Corel Prison. Barret fights this encounter alone.\nAttack from cover, then reposition when the firing line or explosives make it unsafe.\nBuild ATB from safe ranged attacks and save enough for healing.\nDuring the late phase, avoid the scrap attacks and fire while Dyne recovers rather than trading shots."
+  },
+  {
+    "id": "ff7-rebirth-boss-sephiroth",
+    "url": "/games/ff7-rebirth/boss/#sephiroth",
+    "title": "Sephiroth finale",
+    "game": "ff7-rebirth",
+    "stage": null,
+    "text": "Chapter 14 ends in multiple phases and changing lineups.\nBuild useful Materia loadouts for the reserves before beginning the chapter.\nSave ATB for healing and use character-specific ranged damage when melee access is limited.\nIn the closing duel, respect the obvious telegraphs and spend the largest attacks during pressure or stagger."
+  },
+  {
+    "id": "ff7-rebirth-build-cloud",
+    "url": "/games/ff7-rebirth/build/#cloud",
+    "title": "Cloud Punisher setup",
+    "game": "ff7-rebirth",
+    "stage": null,
+    "text": "A flexible Cloud build using stance changes, pressure and ATB.\nKeep a healing option and one reliable damage spell while levelling weapon abilities. Equip Fire for the early fights that call for it.\nUse Punisher Mode for close physical counters. Swap to a more mobile stance or dodge against ranged, aerial or unblockable attacks.\nLearn Focused Thrust for building stagger while an enemy is pressured. Use Braver or other damage abilities once the gauge breaks.\nUpgrade the rest of the party before chapters with forced rosters. Elemental coverage and healing on another character can matter more than another damage Materia on Cloud."
+  },
+  {
+    "id": "ff7-rebirth-endings-finale",
+    "url": "/games/ff7-rebirth/endings/",
+    "title": "Main ending and chapter select",
+    "game": "ff7-rebirth",
+    "stage": null,
+    "text": "Finish the final chapter rather than pursuing an alignment gate.\nComplete the Temple of the Ancients and proceed into Chapter 14.\nBeat the required boss sequence and finish the credits.\nUse Chapter Select for side content you missed and to replay the Chapter 12 events if desired."
+  },
+  {
+    "id": "ff7-rebirth-endings-affinity",
+    "url": "/games/ff7-rebirth/endings/",
+    "title": "Chapter 12 date variations",
+    "game": "ff7-rebirth",
+    "stage": null,
+    "text": "Affinity determines the side scene in the first playthrough.\nBuild affinity with the intended companion through their supported dialogue, quests and combat interactions.\nFinish the story beats that bring you back to the Gold Saucer.\nAfter clearing the game, use the available extra settings and Chapter Select to revisit a different date where eligible."
+  },
+  {
+    "id": "ff16-boss-garuda",
+    "url": "/games/ff16/boss/#garuda",
+    "title": "Garuda",
+    "game": "ff16",
+    "stage": null,
+    "text": "Eye of the Tempest. The encounter shifts into an Eikon battle.\nWatch for short claw chains and move out of tornado effects rather than pursuing the target through them.\nUse close recovery windows to deal damage, keeping a dodge available for the next leap.\nIn the Eikon sequence, follow the displayed controls and cinematic evasion prompts."
+  },
+  {
+    "id": "ff16-boss-titan",
+    "url": "/games/ff16/boss/#titan",
+    "title": "Titan and Titan Lost",
+    "game": "ff16",
+    "stage": null,
+    "text": "Drake's Fang. Large terrain hazards and transitions matter as much as melee damage.\nMove out of the incoming body and ground effects before attacking a reachable limb or target.\nDuring the chase, read the lanes for incoming obstacles and react to the timed prompts.\nTake the clear recovery after each committed attack, then reset for the next phase without draining all resources."
+  },
+  {
+    "id": "ff16-boss-ultima",
+    "url": "/games/ff16/boss/#ultima",
+    "title": "Ultima and the final forms",
+    "game": "ff16",
+    "stage": null,
+    "text": "Origin. The finale changes movesets several times.\nEquip healing and a mixture of stagger and damage abilities before setting out.\nKeep moving through projected patterns, then use short counters until the stagger gauge breaks.\nHold a burst for each major stagger window and respond to transition prompts instead of treating it as a single health bar."
+  },
+  {
+    "id": "ff16-build-eikon",
+    "url": "/games/ff16/build/#eikon",
+    "title": "Phoenix and Garuda stagger setup",
+    "game": "ff16",
+    "stage": null,
+    "text": "An early combination that expands as more Eikons become available.\nStart with Phoenix Shift to close distance and Rising Flames as a quick punish. Keep a dodge available instead of using every approach tool.\nOnce Garuda unlocks, use Gouge for Will damage. Use Deadly Embrace on the half-stagger opening against larger enemies.\nPair the fast stagger tool with a high-damage skill you spend once the gauge breaks. Use later Eikons to swap in a defensive option for unfamiliar fights."
+  },
+  {
+    "id": "ff16-endings-origin",
+    "url": "/games/ff16/endings/",
+    "title": "Origin and the main ending",
+    "game": "ff16",
+    "stage": null,
+    "text": "The final mission follows the Waloed and Drake’s Spine route.\nComplete those story quests and return to the Hideaway when directed.\nRestock, choose Origin on the world map and clear the final encounter.\nFinish the epilogue and record Clear Data if you want to continue with New Game Plus."
+  },
+  {
+    "id": "persona-5-royal-boss-kamoshida",
+    "url": "/games/persona-5-royal/boss/#kamoshida",
+    "title": "Kamoshida",
+    "game": "persona-5-royal",
+    "stage": null,
+    "text": "Castle throne room. Follow the objective to weaken his recovery.\nDestroy the trophy when it starts restoring his health.\nSend a teammate for the crown when prompted, then keep the rest attacking to distract him.\nSave a party heal for the large attack and resume damage after the crown falls."
+  },
+  {
+    "id": "persona-5-royal-boss-okumura",
+    "url": "/games/persona-5-royal/boss/#okumura",
+    "title": "Okumura",
+    "game": "persona-5-royal",
+    "stage": null,
+    "text": "Spaceport. Robot waves test whether you can clear a group in time.\nBring items and Personas covering the wave weaknesses, including Psy or Curse for the green robots.\nHit individual weaknesses with several characters to build a Baton Pass chain, then spend the strongest area attack.\nUse defence buffs or guard against the marked big attack, and keep an eye on the round and overall battle timers."
+  },
+  {
+    "id": "persona-5-royal-boss-shido",
+    "url": "/games/persona-5-royal/boss/#shido",
+    "title": "Shido",
+    "game": "persona-5-royal",
+    "stage": null,
+    "text": "Cruiser. Form changes and the late duel reward keeping Joker prepared individually.\nRotate buffs, healing and physical or magical damage as the current form demands.\nSave SP and use an item if one character has been rendered ineffective by an affinity.\nFor the final part, have Joker carry his own recovery and damage rather than depending on the team."
+  },
+  {
+    "id": "persona-5-royal-boss-maruki",
+    "url": "/games/persona-5-royal/boss/#maruki",
+    "title": "Maruki and Azathoth",
+    "game": "persona-5-royal",
+    "stage": null,
+    "text": "Royal laboratory finale. The tendrils decide what attacks are efficient.\nHit exposed tendrils with their different weaknesses to build Baton Pass.\nSpend the strongest attack once the protective parts are down, and watch for the fight to forbid a battle action.\nDefend the team during the biggest scripted turns and conserve recovery for the later encounter."
+  },
+  {
+    "id": "persona-5-royal-build-fusion",
+    "url": "/games/persona-5-royal/build/#fusion",
+    "title": "Joker elemental and support fusion",
+    "game": "persona-5-royal",
+    "stage": null,
+    "text": "A campaign setup that prioritizes coverage over one high-level Persona.\nRegister useful Personas and fuse replacements that inherit missing elements or recovery. Keep a Persona with few dangerous weaknesses for incoming boss turns.\nCarry a cheap single-target attack for Baton Pass and an area attack for the last pass. Add a separate Persona with healing or debuffs.\nUse spare Confidant time to improve fusion options and compare the resulting skills before paying to summon components again. Keep one offensive setup and one defensive swap for the final Palaces."
+  },
+  {
+    "id": "persona-5-royal-endings-original",
+    "url": "/games/persona-5-royal/endings/",
+    "title": "Original story ending",
+    "game": "persona-5-royal",
+    "stage": null,
+    "text": "The Royal semester is skipped when the Counsellor requirement is unmet.\nProceed without reaching Maruki rank 9 by November 17.\nRefuse the betrayal or shortcut offers in the interrogation and late Mementos route.\nFinish the December confrontation and watch the original style of ending."
+  },
+  {
+    "id": "persona-5-royal-endings-royal",
+    "url": "/games/persona-5-royal/endings/",
+    "title": "Royal third semester ending",
+    "game": "persona-5-royal",
+    "stage": null,
+    "text": "Maruki’s rank requirement opens January and February.\nReach Counsellor rank 9 by November 17 and let the story award the final rank.\nRefuse the new reality when those options appear.\nClear the final Palace before the required date and finish its last confrontation."
+  },
+  {
+    "id": "persona-5-royal-endings-early-exits",
+    "url": "/games/persona-5-royal/endings/",
+    "title": "Betrayal and acceptance endings",
+    "game": "persona-5-royal",
+    "stage": null,
+    "text": "Several decisions can close the story early.\nSave before Sae’s interrogation, the late Mementos offer or the Royal reality decision.\nAccept the applicable offer only if you are intentionally viewing that branch.\nReload the earlier save to continue toward the full route."
+  },
+  {
+    "id": "persona-3-reload-boss-priestess",
+    "url": "/games/persona-3-reload/boss/#priestess",
+    "title": "Arcana Priestess",
+    "game": "persona-3-reload",
+    "stage": null,
+    "text": "May 9 monorail operation. The fight has a countdown rather than an ordinary Tartarus checkpoint.\nGo straight through the cars to the source of the attack. Clear enemies blocking the path and do not spend the limited time on unnecessary detours.\nAgainst Priestess, prioritize reliable attacks over building a long combo. Use a non-Ice option because the boss blocks Ice damage.\nWatch the timer as she accelerates the train. Deal with a summoned Shadow when its actions are slowing your damage, then return to the main target."
+  },
+  {
+    "id": "persona-3-reload-boss-hanged-man",
+    "url": "/games/persona-3-reload/boss/#hanged-man",
+    "title": "Arcana Hanged Man",
+    "game": "persona-3-reload",
+    "stage": null,
+    "text": "November operation. Its airborne phase depends on statues and smaller targets.\nRemove the statues holding the main target out of reach.\nSwitch to the Hanged Man when it comes down, keeping recovery available.\nDeal with summoned targets before they overwhelm the platform or deny safe damage turns."
+  },
+  {
+    "id": "persona-3-reload-boss-nyx",
+    "url": "/games/persona-3-reload/boss/#nyx",
+    "title": "Nyx Avatar",
+    "game": "persona-3-reload",
+    "stage": null,
+    "text": "Tartarus summit. Protect your party through the changing Arcana phases.\nRecheck affinities when the Arcana changes rather than repeating one element every turn.\nApply buffs and debuffs through longer phases, and hold healing or status recovery for the late mechanics.\nWhen Moonless Gown is active, wait or use support rather than attacking through reflection."
+  },
+  {
+    "id": "persona-3-reload-build-wildcard",
+    "url": "/games/persona-3-reload/build/#wildcard",
+    "title": "Wild Card coverage build",
+    "game": "persona-3-reload",
+    "stage": null,
+    "text": "Use fusion for weaknesses, neutral damage, buffs and emergency healing.\nRegister old Personas before fusion and cover more than one element in the early blocks.\nKeep a second Persona for healing or debuffs and check the weakness added by every swap.\nIn January, fuse around consistent damage and recovery over several phases. Use a strong neutral attack when testing unfamiliar affinities."
+  },
+  {
+    "id": "persona-3-reload-endings-full",
+    "url": "/games/persona-3-reload/endings/",
+    "title": "Full January route",
+    "game": "persona-3-reload",
+    "stage": null,
+    "text": "Spare Ryoji to continue past New Year's Eve.\nSave before talking to Ryoji on December 31.\nChoose to let him live and confirm that choice when asked again.\nClear the last Tartarus block, reach the summit on the appointed date and defeat Nyx Avatar."
+  },
+  {
+    "id": "persona-3-reload-endings-early",
+    "url": "/games/persona-3-reload/endings/",
+    "title": "Early ending",
+    "game": "persona-3-reload",
+    "stage": null,
+    "text": "Accepting Ryoji's proposal closes the story before the summit.\nReach the December 31 decision.\nChoose to kill Ryoji and confirm.\nWatch the abbreviated ending. Reload the earlier file for January if you want the full route."
+  },
+  {
+    "id": "metaphor-refantazio-boss-cathedral",
+    "url": "/games/metaphor-refantazio/boss/#cathedral",
+    "title": "Zorba and Homo Avades",
+    "game": "metaphor-refantazio",
+    "stage": null,
+    "text": "Grand Cathedral. Zorba and the later encounter need different priorities.\nControl Zorba’s bodies as they appear so their turns do not undo your progress.\nAgainst Homo Avades, target the shell to expose its vulnerable main part.\nPreserve one way to remove reinforcements or cover their burst while you resume damage."
+  },
+  {
+    "id": "metaphor-refantazio-boss-cabio-salva",
+    "url": "/games/metaphor-refantazio/boss/#cabio-salva",
+    "title": "Helmsman Cabio and Grand Chief Salva",
+    "game": "metaphor-refantazio",
+    "stage": null,
+    "text": "Charadrius. Several targets share a limited-turn assignment sequence.\nStart with elements that match the abilities you have equipped and check exposed affinities immediately.\nFocus each officer's actual tactics rather than using the same rotation for both.\nAvoid spending extra turns on missed attacks. Make a separate save before the ship if you want to rework the lineup."
+  },
+  {
+    "id": "metaphor-refantazio-boss-destroyer",
+    "url": "/games/metaphor-refantazio/boss/#destroyer",
+    "title": "Destroyer Charadrius",
+    "game": "metaphor-refantazio",
+    "stage": null,
+    "text": "Tyrant’s Star. The side bosses influence how hard the finale is.\nClear the star’s side encounters to weaken the final target unless you are intentionally pursuing the harder fight.\nBring buff removal or debuff recovery and keep several characters able to heal or support.\nAfter the fight changes its turn pattern, spend long Synthesis sequences only when the team can safely take the next enemy round."
+  },
+  {
+    "id": "metaphor-refantazio-build-archetypes",
+    "url": "/games/metaphor-refantazio/build/#archetypes",
+    "title": "Balanced Archetype squad",
+    "game": "metaphor-refantazio",
+    "stage": null,
+    "text": "Seeker or Mage utility alongside a durable front and a reliable healer.\nRaise Healer and Mage access early, then keep a Warrior or Knight available for physical work or defence.\nInherit a missing element or recovery skill on characters likely to start an encounter. Check which ally Archetypes enable an important Synthesis attack.\nAt each late boss, reassign inherited skills and accessories before switching your entire lineup. Build around stable turns against neutral enemies as well as exploiting weaknesses."
+  },
+  {
+    "id": "metaphor-refantazio-endings-full",
+    "url": "/games/metaphor-refantazio/endings/",
+    "title": "Full Tyrant’s Star ending",
+    "game": "metaphor-refantazio",
+    "stage": null,
+    "text": "Keep pursuing the expedition’s original goal through the late decision points.\nContinue through the major Altabury and late campaign prompts instead of accepting an offer to abandon the route.\nRefuse Louis’s offered alternative when the story gives the choice.\nReach Tyrant’s Star, finish its final encounters and play the epilogue."
+  },
+  {
+    "id": "metaphor-refantazio-endings-short",
+    "url": "/games/metaphor-refantazio/endings/",
+    "title": "Early story outcomes",
+    "game": "metaphor-refantazio",
+    "stage": null,
+    "text": "Accepting a key alternative can end the story before the final dungeon.\nKeep a separate save before a late offer.\nChoose the early outcome if you want to see that branch.\nReturn to the save before the conversation to continue toward the final campaign."
+  },
+  {
+    "id": "dragon-quest-xi-s-boss-jasper",
+    "url": "/games/dragon-quest-xi-s/boss/#jasper",
+    "title": "Jasper Unbound",
+    "game": "dragon-quest-xi-s",
+    "stage": null,
+    "text": "Fortress of Fear. Protect a healer while managing extra targets.\nPut up useful defensive support and keep a backup heal available.\nRemove a summoned threat when its turns become a problem, then resume the focus on Jasper.\nRestore buffs after an interruption and spend your largest hits once the team can survive the next round."
+  },
+  {
+    "id": "dragon-quest-xi-s-boss-mordegon",
+    "url": "/games/dragon-quest-xi-s/boss/#mordegon",
+    "title": "Mordegon",
+    "game": "dragon-quest-xi-s",
+    "stage": null,
+    "text": "The Act 2 climax requires consecutive forms.\nTake a balanced party with group healing and replenished MP.\nHandle each form’s setup before spending your whole resource pool.\nAgainst the later paired body, watch both health bars and use stable group damage and healing rather than chasing one burst."
+  },
+  {
+    "id": "dragon-quest-xi-s-boss-calasmos",
+    "url": "/games/dragon-quest-xi-s/boss/#calasmos",
+    "title": "Calasmos",
+    "game": "dragon-quest-xi-s",
+    "stage": null,
+    "text": "Act 3. The Super Sword of Light removes his dark aura.\nPut the Super Sword of Light where the Luminary can use it in battle.\nUse the sword as an item to strip the protection, rather than merely equipping it.\nKeep group recovery and a way to refresh buffs, and address dangerous extra targets before focusing on the main body."
+  },
+  {
+    "id": "dragon-quest-xi-s-build-luminary",
+    "url": "/games/dragon-quest-xi-s/build/#luminary",
+    "title": "Durable sword-and-shield Luminary",
+    "game": "dragon-quest-xi-s",
+    "stage": null,
+    "text": "One-handed story progression with a reserve heal or Zap option.\nBuy or forge an appropriate sword, equip a shield and unlock compatible Sword skills first.\nPick up healing or elemental coverage when it solves a real party gap. Use another character for main healing so the Luminary can keep pressure.\nIf you want to switch to greatswords later, reset the relevant panel at a church or statue and compare equipment before spending again."
+  },
+  {
+    "id": "dragon-quest-xi-s-endings-act-two",
+    "url": "/games/dragon-quest-xi-s/endings/",
+    "title": "Act 2 ending",
+    "game": "dragon-quest-xi-s",
+    "stage": null,
+    "text": "Finish the main Fortress of Fear story.\nRestore the party and forge the story weapon as the journal requires.\nClear the Fortress of Fear and beat Mordegon.\nFinish the credits and save Clear Data if you want to continue."
+  },
+  {
+    "id": "dragon-quest-xi-s-endings-act-three",
+    "url": "/games/dragon-quest-xi-s/endings/",
+    "title": "Act 3 true ending",
+    "game": "dragon-quest-xi-s",
+    "stage": null,
+    "text": "The Tower of Lost Time begins a separate continuation.\nLoad the cleared file and follow the relic and Tower of Lost Time leads.\nSave before the time decision and continue through the new chronology.\nDefeat Calasmos, using the Super Sword of Light as an item to make the final fight manageable."
+  },
+  {
+    "id": "clair-obscur-expedition-33-boss-eveque",
+    "url": "/games/clair-obscur-expedition-33/boss/#eveque",
+    "title": "Évêque",
+    "game": "clair-obscur-expedition-33",
+    "stage": null,
+    "text": "Spring Meadows. Watch the string all the way through rather than repeating the first dodge rhythm.\nStart with safe dodges and take note of the delay before each hit.\nDeal with extra targets that steal actions or threaten a wounded ally.\nSpend AP on a reliable damage or Break option after you have time to read the next pattern."
+  },
+  {
+    "id": "clair-obscur-expedition-33-boss-renoir",
+    "url": "/games/clair-obscur-expedition-33/boss/#renoir",
+    "title": "Renoir",
+    "game": "clair-obscur-expedition-33",
+    "stage": null,
+    "text": "Old Lumière and later encounters use different patterns. Check the region before following a phase cue.\nSet up healing and reserve AP before continuing the main route into the encounter.\nLearn the end of his long strings and the distinct cue for special reactions.\nShift to plain dodges if a parry repeatedly starts too early. Use the turns you gain to heal or break his guard."
+  },
+  {
+    "id": "clair-obscur-expedition-33-boss-paintress",
+    "url": "/games/clair-obscur-expedition-33/boss/#paintress",
+    "title": "The Paintress",
+    "game": "clair-obscur-expedition-33",
+    "stage": null,
+    "text": "End of the Monolith route. Expect multiple phases and changes in reaction cues.\nRefill at the flag, then bring a team whose healing does not require every character to be healthy.\nWatch the attacks for jumps, normal dodges and Gradient Counter prompts rather than using one response for all.\nPreserve AP and a revive for the later phase, then burst once the party has a clean damage window."
+  },
+  {
+    "id": "clair-obscur-expedition-33-build-maelle",
+    "url": "/games/clair-obscur-expedition-33/build/#maelle",
+    "title": "Maelle Burn into Virtuose",
+    "game": "clair-obscur-expedition-33",
+    "stage": null,
+    "text": "Use a teammate to set Burn, then move Maelle into her damage stance.\nPut a reliable Burn skill on Maelle or another early party member. Equip Swift Stride so Maelle can enter Virtuose against a burning target.\nUse the stance window for a strong single-target hit such as Percee where you have it. Keep a separate way to build AP when Burn is unavailable.\nLearn useful Pictos by keeping them equipped through wins, then fit their Luminas around available points. Use defensive Pictos while learning the parry timings."
+  },
+  {
+    "id": "clair-obscur-expedition-33-endings-verso",
+    "url": "/games/clair-obscur-expedition-33/endings/",
+    "title": "Verso’s ending",
+    "game": "clair-obscur-expedition-33",
+    "stage": null,
+    "text": "Choose Verso for his side of the final duel.\nFinish the required encounters after returning to Lumière in Act III.\nChoose to fight as Verso when asked to select a side.\nWin the duel and watch the corresponding ending."
+  },
+  {
+    "id": "clair-obscur-expedition-33-endings-maelle",
+    "url": "/games/clair-obscur-expedition-33/endings/",
+    "title": "Maelle’s ending",
+    "game": "clair-obscur-expedition-33",
+    "stage": null,
+    "text": "Choose Maelle for the alternative outcome.\nKeep a pre-choice save if you want to see both sides.\nChoose to fight as Maelle in the final decision.\nWin the duel from her side and watch the resulting scene."
+  },
+  {
+    "id": "ffxiv-boss-lahabrea",
+    "url": "/games/ffxiv/boss/#lahabrea",
+    "title": "Lahabrea at the A Realm Reborn finale",
+    "game": "ffxiv",
+    "stage": null,
+    "text": "The modern quest sequence splits the old Praetorium finale across separate instances.\nClear the current Praetorium group duty, then follow the quest to The Porta Decumana.\nAfter the Ultima Weapon trial, continue the quest into the Lahabrea sequence.\nFollow the solo duty's telegraphs and story prompts. Do not use a pre-rework Praetorium boss timeline."
+  },
+  {
+    "id": "ffxiv-boss-hades",
+    "url": "/games/ffxiv/boss/#hades",
+    "title": "Hades, or Emet-Selch",
+    "game": "ffxiv",
+    "stage": null,
+    "text": "The Dying Gasp. Handle normal-duty markers and later adds.\nUse the cast bar and move clear of marked circles and lines.\nStack for a shared party marker and keep separate when marked individually.\nSwitch to the add or objective when the phase changes, then rejoin the boss with mitigation for raid-wide damage."
+  },
+  {
+    "id": "ffxiv-boss-endsinger",
+    "url": "/games/ffxiv/boss/#endsinger",
+    "title": "The Endsinger",
+    "game": "ffxiv",
+    "stage": null,
+    "text": "The Final Day. Planet collisions and the add check are key story-mode mechanics.\nIn Elegeia, watch where the slower planet is heading and move away from that collision side.\nOn Galaxias, avoid being pushed off by positioning centrally or using knockback immunity.\nFinish the add phase, then use the required tank Limit Break for Ultimate Fate when the duty calls for it."
+  },
+  {
+    "id": "ffxiv-build-white-mage",
+    "url": "/games/ffxiv/build/#white-mage",
+    "title": "White Mage normal-duty healing",
+    "game": "ffxiv",
+    "stage": null,
+    "text": "An accessible spell and lily setup for Main Scenario duties.\nComplete your Conjurer and White Mage job quests and equip the job stone. Prioritize appropriate Mind gear and item level.\nKeep Regen or another appropriate recovery on the tank when needed. Use Holy on packs when you have the level and room, and use normal attacks or damage spells between heals.\nUse lilies when available for movement or necessary recovery, spend Afflatus Misery once prepared, and plan a party heal around known raid-wide damage."
+  },
+  {
+    "id": "ffxiv-endings-expansion",
+    "url": "/games/ffxiv/endings/",
+    "title": "Expansion credits and patch quests",
+    "game": "ffxiv",
+    "stage": null,
+    "text": "Each expansion has a main finale and a patch continuation.\nFollow the Main Scenario Guide and meet duty level and item level requirements.\nComplete the final quest and view the credits for the expansion you are playing.\nResume the named patch quest after the credits. Finish required patch chapters before starting the next expansion."
+  },
+  {
+    "id": "genshin-impact-boss-dvalin",
+    "url": "/games/genshin-impact/boss/#dvalin",
+    "title": "Stormterror Dvalin",
+    "game": "genshin-impact",
+    "stage": null,
+    "text": "Mondstadt Trounce Domain. Break the shield to reach the vulnerable spike.\nWait until Dvalin lands within reach and hit accessible claws or his head to reduce the shield.\nClimb to attack the exposed spike once he falls, or use a usable ranged angle.\nWhen your platform becomes hazardous, use the wind currents to glide to a safer one."
+  },
+  {
+    "id": "genshin-impact-boss-signora",
+    "url": "/games/genshin-impact/boss/#signora",
+    "title": "La Signora",
+    "game": "genshin-impact",
+    "stage": null,
+    "text": "Inazuma. Cold and heat buildup change the safe parts of the arena.\nMove near the corner objects to manage the current temperature effect and preserve them when you do not need an instant reset.\nUse Crimson Lotus Moths to break the ice cocoon during the transition.\nIn the later fire phase, escape floor patterns and wait to burst until Signora is reachable."
+  },
+  {
+    "id": "genshin-impact-build-reverse-vape",
+    "url": "/games/genshin-impact/build/#reverse-vape",
+    "title": "Xiangling reverse Vaporize core",
+    "game": "genshin-impact",
+    "stage": null,
+    "text": "Xiangling, Bennett and Xingqiu give Pyro damage, buffs and Hydro application.\nInvest in Xiangling’s Burst and Energy Recharge before chasing perfect crit ratios. Put sufficient recharge on Xingqiu and Bennett as well.\nApply Xingqiu’s Hydro using normal attacks during his Burst. Cast Xiangling’s Pyronado while Bennett’s buff applies to her.\nUse Bennett’s Skill and collect the Pyro particles on Xiangling when she needs energy. Add an Anemo support or another flexible slot based on your available roster."
+  },
+  {
+    "id": "genshin-impact-endings-archon",
+    "url": "/games/genshin-impact/endings/",
+    "title": "Finish an Archon Quest arc",
+    "game": "genshin-impact",
+    "stage": null,
+    "text": "The Temple, region or story finale is tracked by act in the quest menu.\nSelect the active Archon Quest and clear the displayed rank or named quest prerequisite.\nFinish the region’s final act and any required bridge quest before switching regions.\nCheck the menu after the finale for the next released chapter. Treat limited-time stories and early access selections as separate."
+  },
+  {
+    "id": "honkai-star-rail-boss-cocolia",
+    "url": "/games/honkai-star-rail/boss/#cocolia",
+    "title": "Cocolia, Mother of Deception",
+    "game": "honkai-star-rail",
+    "stage": null,
+    "text": "Belobog finale. Check the current phase and available story support.\nBring damage types listed on the boss and keep a sustain character available.\nRemove lances or other summoned threats when they cut into your survival plan.\nUse the story assistance and Break or protect the party against large charged attacks."
+  },
+  {
+    "id": "honkai-star-rail-boss-phantylia",
+    "url": "/games/honkai-star-rail/boss/#phantylia",
+    "title": "Phantylia the Undying",
+    "game": "honkai-star-rail",
+    "stage": null,
+    "text": "Luofu finale. Her lotus summons affect resources and maximum health.\nKeep a way to restore the party and track what each kind of lotus is doing.\nDestroy or Break the troublesome lotus before losing too many turns or skill points to it.\nUse the encounter’s Dragon support when available and time major skills around weakness and recovery."
+  },
+  {
+    "id": "honkai-star-rail-build-balanced",
+    "url": "/games/honkai-star-rail/build/#balanced",
+    "title": "Weakness-aware story team",
+    "game": "honkai-star-rail",
+    "stage": null,
+    "text": "A resource-balanced squad that you can build with available characters.\nPick a main damage dealer whose element matches at least one current target, then add a healer or shielder for the fight.\nPair the attacker with a speed, damage or debuff support. Use a basic-attack-heavy teammate if you keep running out of Skill Points.\nImprove weapons and survival first, then tune Speed and damage. Spend enough actions on toughness to create a safe Break before a large enemy attack."
+  },
+  {
+    "id": "honkai-star-rail-endings-trailblaze",
+    "url": "/games/honkai-star-rail/endings/",
+    "title": "Finish a Trailblaze chapter",
+    "game": "honkai-star-rail",
+    "stage": null,
+    "text": "Proceed through the story mission on the active version.\nTrack the main Trailblaze series and satisfy the listed world or level prerequisite.\nClear the chapter’s final encounter and continue through its follow-up scenes.\nFor chronological play, leave Finality's Vision jumps until the earlier chapter is complete."
+  },
+  {
+    "id": "elder-scrolls-online-boss-molag-bal",
+    "url": "/games/elder-scrolls-online/boss/#molag-bal",
+    "title": "Molag Bal",
+    "game": "elder-scrolls-online",
+    "stage": null,
+    "text": "God of Schemes. Follow the empowered encounter and the story prompts.\nComplete the quest’s preparation and the conversation at the staging area to enter the finale.\nMove away from large telegraphed attacks and clear spawned threats that block your path.\nFollow the fight’s scripted prompts and speak to the required NPCs after victory before leaving the instance."
+  },
+  {
+    "id": "elder-scrolls-online-build-dragonknight",
+    "url": "/games/elder-scrolls-online/build/#dragonknight",
+    "title": "Stamina Dragonknight story build",
+    "game": "elder-scrolls-online",
+    "stage": null,
+    "text": "A two-handed or melee class setup that can survive without group support.\nChoose Stamina as the main resource, start with available Dragonknight and weapon skills, and place a heal on the accessible bar.\nOpen with a damage-over-time skill, then use a repeatable direct hit while effects tick. Block a heavy attack or roll out of the marked area.\nLevel with easily replaced gear and use your current skill tooltips before copying a named endgame set. Add sustain or defence if boss retries end with no resources."
+  },
+  {
+    "id": "elder-scrolls-online-endings-base",
+    "url": "/games/elder-scrolls-online/endings/",
+    "title": "Base-game Main Quest finale",
+    "game": "elder-scrolls-online",
+    "stage": null,
+    "text": "Close the Harborage and Coldharbour route.\nContinue the Five Companions and Coldharbour quests until God of Schemes opens.\nSelect the available story choice, complete the Molag Bal encounter and finish the return dialogue.\nFollow Cadwell or your chosen zone quest afterward rather than looking for a universal credits ending."
+  },
+  {
+    "id": "fire-emblem-three-houses-boss-death-knight",
+    "url": "/games/fire-emblem-three-houses/boss/#death-knight",
+    "title": "Death Knight",
+    "game": "fire-emblem-three-houses",
+    "stage": null,
+    "text": "Optional in several White Clouds battles. Check counterattack range before fighting.\nSee whether this map requires the Death Knight’s defeat. Leave his range if your objective is elsewhere.\nIf engaging him, use the forecast and a cavalry-effective attack such as Dark Spikes where available.\nSpend a gambit or defensive support first when a regular retaliation would kill your attacker."
+  },
+  {
+    "id": "fire-emblem-three-houses-boss-immaculate-one",
+    "url": "/games/fire-emblem-three-houses/boss/#immaculate-one",
+    "title": "The Immaculate One",
+    "game": "fire-emblem-three-houses",
+    "stage": null,
+    "text": "Crimson Flower and Silver Snow use different maps around the encounter.\nCheck the route’s exact chapter and starting positions so you know which terrain and support enemies to clear.\nUse gambits to break barrier tiles and control the upcoming area attack.\nAttack during the safe opening, then withdraw injured units while taking the remaining health bars."
+  },
+  {
+    "id": "fire-emblem-three-houses-boss-nemesis",
+    "url": "/games/fire-emblem-three-houses/boss/#nemesis",
+    "title": "Nemesis",
+    "game": "fire-emblem-three-houses",
+    "stage": null,
+    "text": "Verdant Wind finale. The Ten Elites matter before you fight him.\nMap the ten targets and advance behind a safe frontline instead of rushing the boss.\nDefeat the Elites to remove his associated protection.\nRegroup healing and high-accuracy attackers, then focus Nemesis from forecasted safe positions."
+  },
+  {
+    "id": "fire-emblem-three-houses-build-dark-flier",
+    "url": "/games/fire-emblem-three-houses/build/#dark-flier",
+    "title": "Dark Flier Byleth",
+    "game": "fire-emblem-three-houses",
+    "stage": null,
+    "text": "A mobile black-magic option for female Byleth with DLC access.\nAim for B+ Reason and C Flying using faculty training and class practice. Use an Abyssian Exam Pass when certification is available.\nEquip a compatible flying battalion and keep a spell covering your intended targets. Use flight and Canto to escape attack range after acting.\nKeep your healing and sword options if useful, but plan around the class’s magic and movement. Use an available grounded spell class if the DLC or eligibility condition is missing."
+  },
+  {
+    "id": "fire-emblem-three-houses-endings-crimson",
+    "url": "/games/fire-emblem-three-houses/endings/",
+    "title": "Crimson Flower",
+    "game": "fire-emblem-three-houses",
+    "stage": null,
+    "text": "The Edelgard side of the Black Eagles branch.\nChoose Black Eagles and see Edelgard’s C+ support by Chapter 11.\nSpeak to her during exploration and accompany her to Enbarr.\nProtect Edelgard after the Holy Tomb. Finish her route through the final Fhirdiad map."
+  },
+  {
+    "id": "fire-emblem-three-houses-endings-azure",
+    "url": "/games/fire-emblem-three-houses/endings/",
+    "title": "Azure Moon",
+    "game": "fire-emblem-three-houses",
+    "stage": null,
+    "text": "The Blue Lions route.\nLead Blue Lions from the academy phase.\nAdvance through the shared chapters and Reunion at Dawn.\nFinish Dimitri’s campaign through the Imperial Palace."
+  },
+  {
+    "id": "fire-emblem-three-houses-endings-verdant",
+    "url": "/games/fire-emblem-three-houses/endings/",
+    "title": "Verdant Wind",
+    "game": "fire-emblem-three-houses",
+    "stage": null,
+    "text": "The Golden Deer route.\nLead Golden Deer through White Clouds.\nFollow Claude’s post-timeskip chapters to Shambhala.\nClear the final battlefield against Nemesis."
+  },
+  {
+    "id": "fire-emblem-three-houses-endings-silver",
+    "url": "/games/fire-emblem-three-houses/endings/",
+    "title": "Silver Snow",
+    "game": "fire-emblem-three-houses",
+    "stage": null,
+    "text": "The church-side Black Eagles route.\nChoose Black Eagles and reach the Holy Tomb.\nSide with the Church after the tomb, or proceed with the default route if the Edelgard option never unlocked.\nComplete Seteth’s route and the final monastery encounter."
+  },
+  {
+    "id": "triangle-strategy-boss-avlora",
+    "url": "/games/triangle-strategy/boss/#avlora",
+    "title": "Avlora at Wolffort",
+    "game": "triangle-strategy",
+    "stage": null,
+    "text": "Protecting Roland leads to a defence where using the fire traps affects Golden Path eligibility.\nPut durable units where they can cover a narrow approach and hold a safe healer lane.\nUse elevation and ranged attacks to reduce the advancing group before facing Avlora.\nIf aiming for the Golden Path and you defended Roland, win without triggering the hawk-statue traps."
+  },
+  {
+    "id": "triangle-strategy-boss-route-finales",
+    "url": "/games/triangle-strategy/boss/#route-finales",
+    "title": "Route finale battles",
+    "game": "triangle-strategy",
+    "stage": null,
+    "text": "The Benedict, Roland, Frederica and Golden paths end on different maps.\nIdentify the branch from the final mission name and read its objective before deployment.\nReserve control and healing for reinforcements or the boss phase that opens later.\nOn the Golden route, equip the split teams before the earlier three maps so each detachment has damage and sustain."
+  },
+  {
+    "id": "triangle-strategy-build-balanced",
+    "url": "/games/triangle-strategy/build/#balanced",
+    "title": "Serenoa frontline and ranged control",
+    "game": "triangle-strategy",
+    "stage": null,
+    "text": "A widely available core with Erador, Geela and Hughette.\nPut Serenoa behind or beside your frontline so he can punish enemies engaged by Erador. Give Geela a route to heal without exposing her to a flank.\nUse Hughette’s height and ranged control to delay attacks while your main group clears a choke point.\nInvest scarce weapon upgrades in a tank, healer and repeatable source of damage first. Build substitutes for battles that split the party or deny elevation."
+  },
+  {
+    "id": "triangle-strategy-endings-benedict",
+    "url": "/games/triangle-strategy/endings/",
+    "title": "Benedict’s route",
+    "game": "triangle-strategy",
+    "stage": null,
+    "text": "Choose Benedict’s plan at the Chapter 17 vote.\nSave before Chapter 17.\nPersuade enough votes for Benedict’s proposal and confirm.\nFollow his branch to the Dance of the Automaton finale."
+  },
+  {
+    "id": "triangle-strategy-endings-roland",
+    "url": "/games/triangle-strategy/endings/",
+    "title": "Roland’s route",
+    "game": "triangle-strategy",
+    "stage": null,
+    "text": "Choose Roland’s plan at the Chapter 17 vote.\nSave before Chapter 17.\nObtain the votes for Roland’s proposal and finish the branch.\nClear The Bell Tolls for No One."
+  },
+  {
+    "id": "triangle-strategy-endings-frederica",
+    "url": "/games/triangle-strategy/endings/",
+    "title": "Frederica’s route",
+    "game": "triangle-strategy",
+    "stage": null,
+    "text": "Choose Frederica’s plan at the Chapter 17 vote.\nSave before Chapter 17.\nObtain the votes for Frederica’s proposal and follow the subsequent route.\nClear Blessed Freedom."
+  },
+  {
+    "id": "triangle-strategy-endings-golden",
+    "url": "/games/triangle-strategy/endings/",
+    "title": "Golden Path",
+    "game": "triangle-strategy",
+    "stage": null,
+    "text": "The alternative plan requires consistency across earlier chapters.\nIf you defended Roland in Chapter 7, win without using the wildfire traps. Surrendering him at that vote can also keep this route open.\nSmuggle the salt in Chapter 9, reveal Roland to Svarog in Chapter 10 and defend the Roselle in Chapter 11.\nReturn to Wolffort in Chapter 15. In Chapter 17 choose the alternative to the ordinary vote and answer the follow-up plan prompts.\nPrepare the three separate squads, then finish the route’s battles through For Norzelia."
+  },
+  {
+    "id": "unicorn-overlord-boss-galerius",
+    "url": "/games/unicorn-overlord/boss/#galerius",
+    "title": "Galerius",
+    "game": "unicorn-overlord",
+    "stage": null,
+    "text": "Final liberation battle. Plan to break through limited-hit protection.\nLead with units that can land several hits before the heavy attack.\nSet your targeting and action order in the forecast and bring support to cover vulnerable units after his opening effect.\nRecheck the forecast after rearranging the formation. Save strong single hits for after protection is stripped."
+  },
+  {
+    "id": "unicorn-overlord-boss-baltro",
+    "url": "/games/unicorn-overlord/boss/#baltro",
+    "title": "Baltro",
+    "game": "unicorn-overlord",
+    "stage": null,
+    "text": "The follow-up true-ending boss requires the Ring route and the applicable choice after Galerius.\nFinish the Maiden and sanctuaries requirements before entering the final fight.\nUse your anti-debuff and recovery options to keep the damage formation online.\nCheck action conditions when an ally repeatedly spends points on an unsuitable target. Retake the engagement with the new formation."
+  },
+  {
+    "id": "unicorn-overlord-build-formation",
+    "url": "/games/unicorn-overlord/build/#formation",
+    "title": "Early Alain formation",
+    "game": "unicorn-overlord",
+    "stage": null,
+    "text": "A durable front with back-row recovery and anti-armour help.\nPlace Alain in front of a caster or healer. Use a complementary attacker who can handle an armoured enemy.\nPrioritize low-health allies for limited heals, and one attack condition that sends anti-armour or anti-flying damage to the right target.\nUse the forecast and mock battles to catch passive point conflicts. Add another formation with a different movement or damage profile instead of asking one group to solve every map."
+  },
+  {
+    "id": "unicorn-overlord-endings-true",
+    "url": "/games/unicorn-overlord/endings/",
+    "title": "Emancipation and the final follow-up",
+    "game": "unicorn-overlord",
+    "stage": null,
+    "text": "Finish the Rite, sanctuaries and additional confrontation in order.\nChoose the Maiden and complete the Rite of Covenant in Elheim.\nVisit all six shrines in To the Sanctuaries before completing the capital battle.\nDefeat Galerius, choose emancipation rather than striking him down and defeat Baltro."
+  },
+  {
+    "id": "unicorn-overlord-endings-alternate",
+    "url": "/games/unicorn-overlord/endings/",
+    "title": "Earlier or alternate resolution",
+    "game": "unicorn-overlord",
+    "stage": null,
+    "text": "The final battle can lead to another outcome if the full prerequisites or choice are missing.\nSave before the final liberation if you want to compare branches.\nCheck the Rite and sanctuary quest flags before fighting, since skipping them changes the result.\nResolve the final choice and reload before the battle if you want to finish the required quests for the full route."
+  },
+  {
+    "id": "stardew-valley-boss-skull-cavern",
+    "url": "/games/stardew-valley/boss/#skull-cavern",
+    "title": "Skull Cavern enemy waves",
+    "game": "stardew-valley",
+    "stage": null,
+    "text": "Use the Skull Key and bus access. There is no five-floor elevator checkpoint.\nBring non-buff healing food, a strong available weapon and staircases for bad floors.\nBomb useful rock clusters and use shafts if you can absorb fall damage. Retreat or place a staircase if too many serpents arrive.\nFinish downed Mummies with an explosion unless your weapon has an alternative that keeps them dead. Prioritize surviving over clearing every floor."
+  },
+  {
+    "id": "stardew-valley-boss-volcano",
+    "url": "/games/stardew-valley/boss/#volcano",
+    "title": "Volcano Dungeon and the forge",
+    "game": "stardew-valley",
+    "stage": null,
+    "text": "Ginger Island’s dungeon ends at the forge. The watering can opens paths over lava.\nCarry the watering can, healing food and a weapon you can use in short fights.\nMake a lava path, then use doors and floor buttons as the area requires. Do not assume every floor needs to be cleared of enemies.\nComplete the forge approach and unlock the exit shortcut so that future forge visits can skip the long climb."
+  },
+  {
+    "id": "stardew-valley-build-year-one",
+    "url": "/games/stardew-valley/build/#year-one",
+    "title": "Year-one crop, mine and sprinkler plan",
+    "game": "stardew-valley",
+    "stage": null,
+    "text": "Balance immediate cash with setup that frees time later in the year.\nPlant a manageable spring field and save crops needed by your actual bundle layout before shipping. Keep some gold for Summer 1.\nUse rainy days and elevator checkpoints to gather ore. Work toward Farming level 6 and Quality Sprinklers if automating a modest plot fits your goals.\nExpand to match your sprinklers and growing calendar, then save a reserve for livestock and tools. Choose short crops when a slow one would miss the season."
+  },
+  {
+    "id": "stardew-valley-endings-evaluation",
+    "url": "/games/stardew-valley/endings/",
+    "title": "Grandpa’s evaluation",
+    "game": "stardew-valley",
+    "stage": null,
+    "text": "The first evaluation happens at the beginning of Year 3.\nImprove milestones such as earnings, skills, friendships and community progress.\nVisit the shrine after the Year 3 check and read the candle result.\nOffer a Diamond for a reevaluation if you want another attempt after improving the farm."
+  },
+  {
+    "id": "stardew-valley-endings-perfection",
+    "url": "/games/stardew-valley/endings/",
+    "title": "Perfection summit sequence",
+    "game": "stardew-valley",
+    "stage": null,
+    "text": "The optional completion goal is tracked in Qi’s Walnut Room.\nRepair Willy’s boat, reach Ginger Island and collect enough Golden Walnuts to enter the room.\nFollow the tracker’s categories until the Perfection requirement is met.\nVisit the newly accessible summit and view the scene. Keep playing the same farm afterward."
+  },
+  {
+    "id": "undertale-boss-toriel",
+    "url": "/games/undertale/boss/#toriel",
+    "title": "Toriel",
+    "game": "undertale",
+    "stage": null,
+    "text": "Ruins exit. Repeated Mercy is the reliable nonlethal option.\nChoose Spare repeatedly even when her name has not turned yellow.\nUse healing if the fire patterns leave you low and stay mobile inside the battle box.\nContinue the Mercy sequence until the story scene resolves instead of lowering her HP with a final attack."
+  },
+  {
+    "id": "undertale-boss-papyrus",
+    "url": "/games/undertale/boss/#papyrus",
+    "title": "Papyrus",
+    "game": "undertale",
+    "stage": null,
+    "text": "Snowdin exit. Blue SOUL movement changes the bone patterns.\nUse controlled jump heights after the SOUL turns blue.\nSurvive the later sequences until Mercy becomes available.\nSpare him and visit his house afterward if you want the friendship event."
+  },
+  {
+    "id": "undertale-boss-undyne",
+    "url": "/games/undertale/boss/#undyne",
+    "title": "Undyne",
+    "game": "undertale",
+    "stage": null,
+    "text": "Waterfall chase. Normal Undyne and Undyne the Undying are different fights.\nWhen green, block the directional arrows. When red, flee on a nonlethal route and move toward Hotland.\nGive her water when she collapses if following the friendship route.\nOn Genocide, prepare separately for Undyne the Undying and her reversed-arrow patterns rather than expecting to flee."
+  },
+  {
+    "id": "undertale-boss-sans",
+    "url": "/games/undertale/boss/#sans",
+    "title": "Sans",
+    "game": "undertale",
+    "stage": null,
+    "text": "Judgment Hall on the Genocide route. Survival matters more than weapon damage.\nPrepare high-healing food and learn the opening sequence. His attacks can hurt while you move through them.\nStay still for blue bones where appropriate, and watch the two SOUL movement styles and menu hazards.\nDecline the deceptive Mercy offer if you intend to finish this encounter. Continue through the later scripted actions."
+  },
+  {
+    "id": "undertale-build-pacifist",
+    "url": "/games/undertale/build/#pacifist",
+    "title": "Pacifist defence and healing",
+    "game": "undertale",
+    "stage": null,
+    "text": "Carry armour, safe healing and a plan for each encounter’s nonlethal action.\nCheck that EXP stays at zero. Inspect ACT options or flee rather than weakening targets with attacks that might kill.\nUpgrade armour when it helps and carry healing food for demanding boss patterns.\nAfter Snowdin and Waterfall, finish Papyrus’s and Undyne’s friendship events. After your Neutral completion, follow the letter and lab route instead of grinding for levels."
+  },
+  {
+    "id": "undertale-endings-neutral",
+    "url": "/games/undertale/endings/",
+    "title": "Neutral",
+    "game": "undertale",
+    "stage": null,
+    "text": "Complete the ordinary finale when the full Pacifist or Genocide conditions are unmet.\nProgress through New Home and finish the closing encounter.\nContinue to the epilogue call, whose outcome reflects characters you spared or killed.\nIf the file has zero EXP, return to it for the friendship and lab requirements if you want True Pacifist."
+  },
+  {
+    "id": "undertale-endings-true-pacifist",
+    "url": "/games/undertale/endings/",
+    "title": "True Pacifist",
+    "game": "undertale",
+    "stage": null,
+    "text": "A Neutral completion plus zero EXP and three friendship sequences.\nMaintain zero EXP, spare Papyrus and give Undyne water. Complete both friendship events.\nAfter Neutral, receive Undyne’s letter and complete the Alphys date, then proceed to True Lab.\nRestore the True Lab generator and follow the return to New Home for the final sequence."
+  },
+  {
+    "id": "undertale-endings-genocide",
+    "url": "/games/undertale/endings/",
+    "title": "Genocide",
+    "game": "undertale",
+    "stage": null,
+    "text": "The encounter quota matters before each area’s boss.\nOn a separate run, exhaust each required area’s encounter pool before defeating its boss.\nCheck the remaining counter at SAVE points and follow the route-specific boss encounters.\nClear the final route including Sans. Be aware that completing this path can affect later ending sequences outside a single run."
+  },
+  {
+    "id": "hades-ii-boss-hecate",
+    "url": "/games/hades-ii/boss/#hecate",
+    "title": "Headmistress Hecate",
+    "game": "hades-ii",
+    "stage": null,
+    "text": "Erebus. Look for the real target and keep room to escape her hex.\nWatch the movement of the projectiles and stay clear of broad sweeps before closing.\nDuring the clone pattern, identify the actual target through its attacks or hit feedback.\nMove away from the tracking transformation hex and use a safe recovery to resume damage once it clears."
+  },
+  {
+    "id": "hades-ii-boss-chronos",
+    "url": "/games/hades-ii/boss/#chronos",
+    "title": "Chronos",
+    "game": "hades-ii",
+    "stage": null,
+    "text": "Tartarus. Learn the late clock-face safe zones instead of trying to dash through every attack.\nStay mobile around thrown weapons and avoid committing to the start of a long scythe string.\nIn the clock phase, move to the visible safe section when large sections of the arena are marked.\nDeal with nearby summons only when their attacks block your path or damage window, then return to the boss."
+  },
+  {
+    "id": "hades-ii-boss-typhon",
+    "url": "/games/hades-ii/boss/#typhon",
+    "title": "Typhon",
+    "game": "hades-ii",
+    "stage": null,
+    "text": "The Summit. Broad telegraphs punish standing still through a full Omega cast.\nApproach from a visible safe lane and avoid staying beside a spreading hazard.\nDuring additional threats or projectiles, keep the arena and attack origin in view instead of following damage numbers.\nUse the longest openings for Omega moves and save a dash or Death Defiance for the overlapping late patterns."
+  },
+  {
+    "id": "hades-ii-build-staff",
+    "url": "/games/hades-ii/build/#staff",
+    "title": "Witch’s Staff Omega starter",
+    "game": "hades-ii",
+    "stage": null,
+    "text": "A ranged and mid-range plan using the Melinoë aspect.\nStart with the basic Staff and pick an Attack or Special boon you can activate repeatedly. Avoid spending every early reward on setup for a rare synergy.\nTake a Gain boon when you start using Omega attacks frequently, and use the Cast to hold small enemies at a predictable distance.\nUse Omega attacks after a Guardian finishes an attack. Prioritize health or a defensive Arcana when the run keeps failing before reaching the boss."
+  },
+  {
+    "id": "hades-ii-endings-credits",
+    "url": "/games/hades-ii/endings/",
+    "title": "House rescue and credits",
+    "game": "hades-ii",
+    "stage": null,
+    "text": "Progress the Underworld memory chain and the Surface finale before the last Underworld run.\nCollect the relevant Zagreus memories until Gigaros is available. Complete the Surface requirement by defeating Typhon after Disintegration of Monstrosity.\nEnter an ordinary Erebus run without a Chaos Trial or bounty to see the story event replacing Hecate’s fight.\nDefeat Chronos after that event and follow the House scenes to the credits."
+  },
+  {
+    "id": "hades-ii-endings-epilogue",
+    "url": "/games/hades-ii/endings/",
+    "title": "The Fates epilogue",
+    "game": "hades-ii",
+    "stage": null,
+    "text": "A post-credits prophecy with character conversations on both routes.\nMeet post-ending Chronos on both routes, then clear the relevant Hecate and Moros bond events.\nCollect the required field conversations and return to Moros when the Fated List updates.\nFollow the Oceanus clue on the prophecy. Its final room condition includes spending three Death Defiances on the run."
   },
   {
     "id": "elden-ring-0",

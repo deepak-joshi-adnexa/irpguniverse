@@ -25,6 +25,18 @@ export const codexSchema = z.object({
   endings: z.array(z.tuple([text,text])),
   checked: z.array(text).optional(), online: z.boolean().optional(),
 }).strict();
+const guideKey = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+const guideSource = z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict();
+const specialistGuide = z.object({
+  intro: text,
+  entries: z.array(z.object({
+    id: guideKey, title: text, summary: text, steps: z.array(text).min(3),
+  }).strict()).min(1).refine(entries => new Set(entries.map(entry => entry.id)).size === entries.length),
+  sources: z.array(guideSource).min(1),
+}).strict();
+export const combatGuideSchema = z.object({
+  id: guideKey, boss: specialistGuide, build: specialistGuide, endings: specialistGuide,
+}).strict();
 export const newsSchema = z.object({
   id: text, date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), game: text, slug: z.string(),
   type: text, title: text, notes: z.array(text).min(1), source: text, checked: z.boolean(),

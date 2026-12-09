@@ -6,6 +6,8 @@ import pages from '../../src/content/templates.json';
 import games from '../../src/content/games.json';
 import starts from '../../src/content/game-starts.json';
 import codex from '../../src/content/codex.json';
+import specialist from '../../src/content/combat-guides.json';
+import askIndex from '../../src/content/ask-index.json';
 import news from '../../src/content/news.json';
 
 describe('source parity', () => {
@@ -14,6 +16,25 @@ describe('source parity', () => {
       .filter(file => file.endsWith('.html')).map(file => '/' + file.replaceAll('\\', '/')).sort();
     expect(pages.map(page => page.original).sort()).toEqual(originals);
     expect(new Set(pages.map(page => page.route)).size).toBe(originals.length);
+  });
+  it('publishes sourced boss, build and ending guides for all games', () => {
+    expect(specialist.map(game => game.id).sort()).toEqual(codex.map(game => game.slug).sort());
+    for (const game of specialist) {
+      for (const topic of ['boss', 'build', 'endings'] as const) {
+        const guide = game[topic];
+        const path = '/games/' + game.id + '/' + topic + '/';
+        expect(guide.sources.length, path).toBeGreaterThan(0);
+        expect(guide.sources.every(source => new URL(source.url).protocol === 'https:'), path).toBe(true);
+        expect(guide.entries.length, path).toBeGreaterThan(0);
+        expect(new Set(guide.entries.map(entry => entry.id)).size, path).toEqual(guide.entries.length);
+        for (const entry of guide.entries) {
+          expect(entry.steps.length, entry.title).toBeGreaterThanOrEqual(3);
+          expect([entry.title, entry.summary, ...entry.steps].join(' ')).not.toMatch(/⚠|unverified|text draft/i);
+          const url = topic === 'endings' ? path : path + '#' + entry.id;
+          expect(askIndex).toContainEqual(expect.objectContaining({ title: entry.title, url, stage: null }));
+        }
+      }
+    }
   });
   it('has all 30 games and corresponding boss, build and ending pages', () => {
     expect(games).toHaveLength(30);

@@ -16,7 +16,9 @@ Build with npm run build and start with npm run start. Pagefind indexes the gene
 
 The delivered package is kept under source. Edit the matching walkthrough, mockup or generator data and run npm run import:mockup with Python 3 installed. Set PYTHON to the interpreter path if it is named differently. The importer reads Python literal data without running the source generators. Update the corresponding mockup when a data edit changes display content, then commit the generated collection files and public assets. Review the clean URLs before publishing.
 
-For a new game, add its metadata, walkthrough and corresponding mockup pages. Keep slug names consistent. For a news item, update the source news list and news mockup. Do not remove the unverified markers until a source check supports the change.
+Edit published boss, build and ending guides in `src/content/combat-guides.json`. Keep each encounter ID stable so Boss Finder links continue to work. Include HTTPS references for each guide and run the importer to refresh Ask the Codex.
+
+For a new game, add its metadata, walkthrough, combat guides and corresponding mockup pages. Keep slug names consistent. For a news item, update the source news list and news mockup. Do not remove the unverified markers until a source check supports the change.
 
 ## Game imagery
 
