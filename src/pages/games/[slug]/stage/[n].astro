@@ -13,8 +13,10 @@ const hub = '/games/' + game + '/';
   <main class="wrap runtime-section">
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/games/">Games</a> › <a href={hub}>Game hub</a></nav>
     <p>Draft walkthrough. Entries marked ⚠ are unverified.</p>
-    <Fragment set:html={section.html} />
+    {section.number > 0 && <h1>{section.title}</h1>}
+    <Fragment set:html={section.number > 0 ? section.html.replace(/^<h2>.*?<\/h2>\s*/s, '') : section.html} />
     <nav class="runtime-nav" aria-label="Guide sections"><a href={hub+'boss/'}>Bosses</a><a href={hub+'build/'}>Build</a><a href={hub+'endings/'}>Endings</a></nav>
     <form data-ask data-game={game} data-stage={section.number}><label for="stage-question">Ask the Codex</label><input id="stage-question" name="question" minlength="3" maxlength="500" required><button class="btn">Ask</button><div role="status"></div></form>
   </main>
 </Base>
+

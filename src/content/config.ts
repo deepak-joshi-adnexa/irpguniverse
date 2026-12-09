@@ -13,3 +13,20 @@ export const gameSchema = z.object({
     text: z.string().min(1), html: z.string().min(1),
   }).strict()).min(1),
 }).strict();
+const text = z.string().min(1);
+const tuple3 = z.tuple([text, text, text]);
+export const codexSchema = z.object({
+  id: text, slug: text, name: text, genre: text, art: text,
+  bosses: z.array(z.tuple([text,text,text,text,z.array(text)])),
+  build: z.object({
+    name: text, style: text, stats: z.record(z.tuple([z.number(),z.number(),z.number()])).nullable(),
+    gear: z.array(tuple3), tips: z.array(text), weak: z.array(text),
+  }).strict(),
+  endings: z.array(z.tuple([text,text])),
+  checked: z.array(text).optional(), online: z.boolean().optional(),
+}).strict();
+export const newsSchema = z.object({
+  id: text, date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), game: text, slug: z.string(),
+  type: text, title: text, notes: z.array(text).min(1), source: text, checked: z.boolean(),
+}).strict();
+export const legalSchema = z.object({ id: text, title: text, markdown: text }).strict();

@@ -1,6 +1,7 @@
 import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import pages from '../../src/content/templates.json';
+import { readFileSync } from 'node:fs';
+const pages: { original: string; route: string }[] = JSON.parse(readFileSync('src/content/templates.json','utf8'));
 
 const samples = ['/', '/games/', '/games/elden-ring/', '/games/elden-ring/stage/1/',
   '/games/elden-ring/boss/', '/games/elden-ring/build/', '/games/elden-ring/endings/',
@@ -34,3 +35,42 @@ for (const url of samples) {
     expect(result.violations.filter(item => item.impact === 'serious' || item.impact === 'critical')).toEqual([]);
   });
 }
+test('Pagefind searches the built guides', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":false}'));
+  await page.goto('/search/');
+  const search = page.locator('.pagefind-ui__search-input');
+  await expect(search).toBeVisible();
+  await search.fill('Margit');
+  await expect(page.locator('.pagefind-ui__result').first()).toBeVisible();
+});
+
+test('keyboard-accessible cookie controls and GPC', async ({ page }) => {
+  await page.goto('/');
+  const dialog = page.getByRole('dialog');
+  await expect(dialog).toBeVisible();
+  await dialog.getByRole('button',{name:'Reject optional'}).press('Enter');
+  await expect(dialog).not.toBeVisible();
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('irpg-consent') || '{}'))).toEqual({analytics:false,ads:false});
+  await page.addInitScript(() => {
+    localStorage.removeItem('irpg-consent');
+    Object.defineProperty(navigator,'globalPrivacyControl',{ get: () => true });
+  });
+  await page.reload();
+  await expect(dialog).not.toBeVisible();
+  await page.getByRole('button',{name:'Cookie settings'}).first().click();
+  await expect(dialog.getByRole('checkbox',{name:'Advertising'})).toBeDisabled();
+});
+
+test('the stage Ask box displays streamed text and a citation', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":false}'));
+  await page.route('**/api/ask', route => route.fulfill({
+    status:200, contentType:'text/event-stream',
+    body:'event: text\ndata: "Guide answer."\n\nevent: citations\ndata: [{"title":"Stage guide","url":"/games/elden-ring/stage/1/"}]\n\n',
+  }));
+  await page.goto('/games/elden-ring/stage/1/');
+  await page.getByRole('textbox',{name:'Ask the Codex'}).fill('Where should I start?');
+  await page.getByRole('button',{name:'Ask',exact:true}).click();
+  await expect(page.getByRole('status')).toContainText('Guide answer.');
+  await expect(page.getByRole('link',{name:'Stage guide'})).toHaveAttribute('href','/games/elden-ring/stage/1/');
+});
+

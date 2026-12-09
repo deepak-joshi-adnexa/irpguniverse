@@ -1,0 +1,2 @@
+# False positive on the empty ANTHROPIC_API_KEY placeholder in the initial commit.
+4f29ae00b9ca03bddc567cfcd2306f28f81ccebb:.env.example:generic-api-key:2

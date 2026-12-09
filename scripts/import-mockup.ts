@@ -29,10 +29,10 @@ function rewrite(file: string, raw: string) {
 
 const files = (await readdir(root, { recursive: true })).map(path => path.replaceAll('\\', '/')).sort();
 for (const file of files.filter(path => /\.(?:css|js)$/.test(path))) {
-  await write('public/' + file, await readFile(root + '/' + file, 'utf8'));
+  await write('public/' + file, (await readFile(root + '/' + file, 'utf8')).replaceAll('\r\n', '\n'));
 }
 for (const file of files.filter(path => path.endsWith('.html'))) {
-  const html = await readFile(root + '/' + file, 'utf8');
+  const html = (await readFile(root + '/' + file, 'utf8')).replaceAll('\r\n', '\n');
   const $ = load(html);
   const route = urlFor(file);
   const id = route.slice(1, -1).replaceAll('/', '--') || 'home';
@@ -66,6 +66,51 @@ for (const file of files.filter(path => path.endsWith('.html'))) {
     item.attr('href', /cookie/.test(label) ? '/legal/cookies/' : /search|guide/.test(label) ? '/search/' : '/games/');
   });
   $('a').filter((_, node) => $(node).text().trim() === 'Search').attr('href', '/search/');
+  $('*').each((_, node) => {
+    if ('attribs' in node) for (const key of Object.keys(node.attribs)) {
+      if (/^on/i.test(key)) $(node).removeAttr(key);
+    }
+  });
+  $('button, a').filter((_, node) => $(node).text().trim() === 'Cookie settings').attr('data-cookie-settings', '');
+  $('#ck').remove();
+  if (file === 'index.html') {
+    $('.sbtn').removeAttr('aria-label').attr('data-focus-search', '').find('kbd').attr('aria-hidden', 'true');
+    for (const game of sourceData.games) {
+      const card = $('<a class="card game"><div class="cv"><h4></h4></div><div class="meta"></div></a>');
+      card.attr({ href: '/games/' + game.slug + '/', 'data-genre': game.genre });
+      card.find('.cv').addClass(game.art).find('h4').text(game.name);
+      card.find('.meta').text(game.genre);
+      $('#grid').append(card);
+    }
+    $('#askf').attr('data-ask', '').find('input').attr({ name: 'question', minlength: '3', maxlength: '500', required: '' });
+    $('#askf').append('<div role="status"></div>');
+    $('.msg').remove();
+    $('#hs').attr({ action: '/search/', method: 'get' }).find('input').attr('name', 'q');
+  }
+  if (file === 'games/index.html') {
+    $('article').each((_, node) => {
+      const card = $(node);
+      const boss = card.find('a[href$="/boss/"]').first().attr('href');
+      if (boss) card.find('h2,h3,h4').first().wrapInner('<a href="' + boss.replace(/boss\/$/, '') + '"></a>');
+    });
+  }
+  if (file === 'legal/contact.html') {
+    const form = $('form.cform').attr('data-contact', '');
+    form.find('input[autocomplete="name"]').attr({ name: 'name', maxlength: '120' });
+    form.find('input[autocomplete="email"]').attr({ name: 'email', maxlength: '254' });
+    form.find('select').attr('name', 'topic');
+    form.find('option').filter((_, option) => $(option).text() === 'Guide correction').attr('value', 'Correction');
+    form.find('option').filter((_, option) => $(option).text() === 'Copyright / takedown').attr('value', 'Copyright');
+    form.find('input[placeholder="e.g. Elden Ring"]').attr({ name: 'game', maxlength: '140' });
+    form.find('textarea').attr({ name: 'message', maxlength: '5000' });
+    form.find('input[type="checkbox"]').attr('name', 'consent');
+    form.append('<div role="status"></div>');
+  }
+  $('form').filter((_, node) => $(node).find('input[type="email"]').length > 0 && !$(node).is('[data-contact]')).each((_, node) => {
+    const form = $(node).attr('data-newsletter', '');
+    form.find('input[type="email"]').attr({ name: 'email', required: '' });
+    form.append('<label><input type="checkbox" name="consent" required> I agree to receive the newsletter.</label><div role="status"></div>');
+  });
   const body = $('body').html() || '';
   const game = file.match(/^games\/([^/]+)\//)?.[1];
   if (game) {
@@ -92,6 +137,21 @@ for (const file of stageFiles) {
       title: section.title, game: slug, text: section.text, stage: section.number });
   }
 }
+const legalNames = new Map([
+  ['privacy policy', 'privacy'], ['terms of use', 'terms'], ['cookie policy', 'cookies'],
+  ['contact us', 'contact'], ['about irpguniverse', 'about'], ['how we verify guides', 'how-we-verify'],
+  ['editorial policy', 'editorial-policy'], ['advertise with us', 'advertise'],
+  ['disclaimer', 'disclaimer'], ['copyright and takedown', 'copyright'], ['accessibility', 'accessibility'],
+]);
+const final = (await readFile('source/IRPGUniverse-FINAL.md', 'utf8')).replaceAll('\r\n', '\n');
+const legalPart = final.split('# Part 5:')[1]?.split('# Part 6:')[0] || '';
+const policies = legalPart.split(/(?=^### )/m).flatMap(section => {
+  const title = section.match(/^### (.+)$/m)?.[1]?.trim() || '';
+  const slug = legalNames.get(title.toLowerCase());
+  return slug ? [{ id: slug, title, markdown: section.trim() }] : [];
+});
+if (policies.length !== 11) throw new Error('Expected all 11 legal and publisher policies');
+await write('src/content/legal.json', json(policies));
 await write('src/content/codex.json', json(sourceData.games.map(game => ({ id: game.slug, ...game }))));
 await write('src/content/news.json', json(sourceData.news.map(([date, game, slug, type, title, notes, source, checked], index) =>
   ({ id: String(index + 1), date, game, slug, type, title, notes, source, checked }))));
@@ -99,3 +159,4 @@ await write('src/content/templates.json', json(rows));
 await write('src/content/games.json', json(games));
 await write('src/content/ask-index.json', json(ask));
 console.log(rows.length + ' mockup pages, ' + games.length + ' walkthroughs, ' + ask.length + ' guide sections');
+

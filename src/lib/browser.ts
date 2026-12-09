@@ -72,7 +72,8 @@ for (const form of document.querySelectorAll<HTMLFormElement>('form[data-ask]'))
 
 const dialog = document.createElement('dialog');
 dialog.className = 'consent-dialog';
-dialog.innerHTML = '<form method="dialog"><h2>Cookie settings</h2><p>Essential storage is always on. Choose whether to allow analytics and advertising.</p><label><input name="analytics" type="checkbox"> Analytics</label><label><input name="ads" type="checkbox"> Advertising</label><div><button value="reject">Reject optional</button> <button value="save">Save choices</button> <button value="accept">Accept all</button></div></form>';
+dialog.setAttribute('aria-labelledby', 'cookie-settings-title');
+dialog.innerHTML = '<form method="dialog"><h2 id="cookie-settings-title">Cookie settings</h2><p>Essential storage is always on. Choose whether to allow analytics and advertising.</p><label><input name="analytics" type="checkbox"> Analytics</label><label><input name="ads" type="checkbox"> Advertising</label><div><button value="reject">Reject optional</button> <button value="save">Save choices</button> <button value="accept">Accept all</button></div></form>';
 document.body.append(dialog);
 const gpc = (navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl === true;
 const consentForm = dialog.querySelector('form')!;
@@ -132,8 +133,18 @@ consentForm.addEventListener('submit', event => {
 });
 
 const filterGroup = document.querySelector('#filters');
+const searchInput = document.querySelector<HTMLInputElement>('#hs input');
+if (searchInput) {
+  document.querySelector('[data-focus-search]')?.addEventListener('click', () => searchInput.focus());
+  document.addEventListener('keydown', event => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+      event.preventDefault();
+      searchInput.focus();
+    }
+  });
+}
 const groupByGenre: Record<string, string> = {
-  Soulslike:'soul', CRPG:'crpg', ARPG:'arpg', JRPG:'jrpg', MMO:'mmo',
+  Soulslike:'soul', CRPG:'crpg', 'Action RPG':'arpg', JRPG:'jrpg', MMO:'mmo',
   Tactics:'cozy', Sim:'cozy', Roguelike:'arpg',
 };
 if (filterGroup) {

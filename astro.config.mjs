@@ -6,6 +6,7 @@ export default defineConfig({
   site: process.env.SITE_URL || 'https://irpguniverse.com',
   output: 'static',
   trailingSlash: 'always',
+  vite: { build: { assetsInlineLimit: 0 } },
   adapter: node({ mode: 'standalone' }),
   integrations: [sitemap()],
 });

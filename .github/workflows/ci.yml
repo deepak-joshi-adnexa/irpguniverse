@@ -6,6 +6,9 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     services:
+      mailpit:
+        image: axllent/mailpit:v1.27
+        ports: ['1025:1025', '8025:8025']
       mysql:
         image: mysql:8.4
         env:
@@ -16,6 +19,9 @@ jobs:
     env:
       DATABASE_URL: mysql://root:ephemeral-root@127.0.0.1:3306/irpg
       RATE_LIMIT_SECRET: ephemeral-ci-only
+      SMTP_HOST: 127.0.0.1
+      SMTP_PORT: 1025
+      MAIL_TO: ci@example.test
       HOST: 127.0.0.1
       PORT: 4321
     steps:
@@ -52,6 +58,4 @@ jobs:
           done
           npm run test:links
       - run: npm run test:lighthouse
-      - uses: gitleaks/gitleaks-action@v2
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: docker run --rm -v "${{ github.workspace }}:/repo" ghcr.io/gitleaks/gitleaks:v8.24.3 git --redact /repo

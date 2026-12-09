@@ -3,6 +3,7 @@ import { randomBytes } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 
 process.env.ASTRO_NODE_AUTOSTART = 'disabled';
+process.env.APP_VERSION ||= JSON.parse(readFileSync(new URL('../dist/server/version.json', import.meta.url), 'utf8')).version;
 const { handler } = await import('../dist/server/entry.mjs');
 const templates = JSON.parse(readFileSync(new URL('../src/content/templates.json', import.meta.url), 'utf8'));
 const redirects = new Map(templates.map(({ original, route }) => [original, route]));
@@ -16,7 +17,8 @@ const server = createServer((request, response) => {
   response.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
   response.setHeader('Content-Security-Policy', [
     "default-src 'self'",
-    "script-src 'self' 'nonce-" + nonce + "' https://www.googletagmanager.com https://pagead2.googlesyndication.com",
+    "script-src 'self' 'nonce-" + nonce + "' https://www.googletagmanager.com https://pagead2.googlesyndication.com" +
+      (url.pathname === '/search/' || url.pathname === '/pagefind/pagefind-worker.js' ? " 'wasm-unsafe-eval'" : ''),
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
     "font-src 'self' https://fonts.gstatic.com",
     "img-src 'self' data: https://www.google-analytics.com",
@@ -40,3 +42,4 @@ const server = createServer((request, response) => {
 const port = Number(process.env.PORT || 4321);
 const host = process.env.HOST || '0.0.0.0';
 server.listen(port, host, () => console.log('IRPGUniverse listening on ' + host + ':' + port));
+
