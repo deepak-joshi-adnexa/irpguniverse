@@ -12,6 +12,8 @@ Review application logs in the Node.js web app’s hPanel dashboard. To roll bac
 
 ## Waiting on owner
 
+- Release is on hold after the production dependency audit reported critical and high advisories in the required Astro 5 stack and transitive dependencies. The compatible Nodemailer and direct Sharp updates are applied. The registry still reports advisories for Astro, its Node adapter, and transitive packages. Resolve the framework version decision and rerun the audit before cutover.
+
 - Make the intended GitHub repository available to this checkout with push access. The current workspace has a local main branch and no configured remote or usable GitHub credential.
 - Connect the GitHub repository to Hostinger and authorize Hostinger’s GitHub App on it. Let green CI create production before attaching that branch.
 - Create or select the production MySQL database and sender mailbox. Enter SMTP, database, rate-limit and Anthropic credentials in hPanel. Verify version propagation from Hostinger.

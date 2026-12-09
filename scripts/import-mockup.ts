@@ -100,6 +100,10 @@ for (const file of files.filter(path => path.endsWith('.html'))) {
   $('#ck').remove();
   if (file === 'index.html') {
     $('.sbtn').removeAttr('aria-label').attr('data-focus-search', '').find('kbd').attr('aria-hidden', 'true');
+    $('.mode').attr({ role: 'group', 'aria-label': 'Guide search mode' }).find('button').each((_, node) => {
+      const button = $(node);
+      button.removeAttr('role').attr('aria-pressed', String(button.attr('data-m') === 'search'));
+    });
     for (const game of sourceData.games) {
       const card = $('<a class="card game"><div class="cv"><h4></h4></div><div class="meta"></div></a>');
       card.attr({ href: '/games/' + game.slug + '/', 'data-genre': game.genre });

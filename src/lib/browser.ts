@@ -135,6 +135,27 @@ consentForm.addEventListener('submit', event => {
 const filterGroup = document.querySelector('#filters');
 const searchInput = document.querySelector<HTMLInputElement>('#hs input');
 if (searchInput) {
+  const searchForm = searchInput.form;
+  const askForm = document.querySelector<HTMLFormElement>('#askf');
+  const askInput = askForm?.querySelector<HTMLInputElement>('input[name="question"]');
+  if (searchForm && askForm && askInput) {
+    const modes = [...document.querySelectorAll<HTMLButtonElement>('.mode button[data-m]')];
+    for (const mode of modes) mode.addEventListener('click', () => {
+      searchForm.dataset.m = mode.dataset.m;
+      for (const button of modes) {
+        button.classList.toggle('on', button === mode);
+        button.setAttribute('aria-pressed', String(button === mode));
+      }
+      searchInput.focus();
+    });
+    searchForm.addEventListener('submit', event => {
+      if (searchForm.dataset.m !== 'ask') return;
+      event.preventDefault();
+      askInput.value = searchInput.value.trim().slice(0, 500);
+      askInput.focus();
+      askForm.requestSubmit();
+    });
+  }
   document.querySelector('[data-focus-search]')?.addEventListener('click', () => searchInput.focus());
   document.addEventListener('keydown', event => {
     if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {

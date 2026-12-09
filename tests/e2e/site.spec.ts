@@ -74,3 +74,21 @@ test('the stage Ask box displays streamed text and a citation', async ({ page })
   await expect(page.getByRole('link',{name:'Stage guide'})).toHaveAttribute('href','/games/elden-ring/stage/1/');
 });
 
+test('homepage supports a narrow screen and routes the hero Ask mode to the Codex', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 900 });
+  await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":false}'));
+  await page.route('**/api/ask', route => route.fulfill({
+    status: 200, contentType: 'text/event-stream',
+    body: 'event: text\ndata: "See the Elden Ring guide."\n\n',
+  }));
+  await page.goto('/');
+  await page.evaluate(() => document.fonts.ready);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(360);
+  const mode = page.getByRole('group',{name:'Guide search mode'}).getByRole('button',{name:/Ask the Codex/});
+  await mode.press('Enter');
+  await expect(mode).toHaveAttribute('aria-pressed','true');
+  await page.locator('#q').fill('Where do I start in Elden Ring?');
+  await page.locator('#hs').getByRole('button',{name:'Go'}).click();
+  await expect(page.locator('#askf [role=status]')).toHaveText('See the Elden Ring guide.');
+});
+

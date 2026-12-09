@@ -70,6 +70,25 @@ describe('newsletter route', () => {
   });
 });
 describe('Ask and health routes', () => {
+  it('maps streamed citations to guide URLs and replaces refusals with a fallback', async () => {
+    const content = [{
+      type: 'text',
+      citations: [{ document_index: 0 }, { document_index: 0 }, { document_index: 99 }],
+    }];
+    const iterator = (async function* () {
+      yield { type: 'content_block_delta', delta: { type: 'text_delta', text: 'Use the stage guide.' } };
+    })();
+    fixture.ask.mockResolvedValueOnce({
+      iterator, first: await iterator.next(),
+      documents: [{ title: 'Stage 1', url: '/games/elden-ring/stage/1/' }],
+      stream: { finalMessage: async () => ({ stop_reason: 'refusal', content }) },
+    });
+    const result = await ask(context('ask', { question: 'Where should I start?' }));
+    const events = await result.text();
+    expect(events).toContain('Use the stage guide.');
+    expect(events).toContain('event: fallback');
+    expect(events.match(/\/games\/elden-ring\/stage\/1\//g)).toHaveLength(1);
+  });
   it('streams a clear answer with citations for missing coverage', async () => {
     const result = await ask(context('ask', { question:'What is a guide?' }));
     expect(result.headers.get('content-type')).toContain('text/event-stream');
