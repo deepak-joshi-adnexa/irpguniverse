@@ -8,12 +8,17 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 const previewId = Astro.url.pathname.split('/').filter(Boolean).join('--') || 'home';
 const image = new URL(ogPath ?? '/og/' + previewId + '.png', Astro.site);
 const stylesheets = ['/fonts/type.css', ...new Set(styles), '/runtime.css', '/publisher.css'];
+const homepage = canonical.pathname === '/';
 const css = stylesheets.map(file => {
   const css = readFileSync('public' + file, 'utf8')
     .replace(/@import\s+url\(["']?https:\/\/fonts\.googleapis\.com[^)]*\)\s*;/g, '');
-  return file === '/fonts/type.css' && canonical.pathname === '/'
+  return file === '/fonts/type.css' && homepage
     ? css.replaceAll('font-display: swap', 'font-display: optional') : css;
 }).join('\n');
+const mobileHero = homepage ? readFileSync('public/game-art/elden-ring-mobile.webp').toString('base64') : '';
+const mobileHeroCss = mobileHero ? `@media(max-width:640px){.publisher-home .hero{
+  background:linear-gradient(90deg,#101019ed,#1010199e),url(data:image/webp;base64,${mobileHero}) center/cover no-repeat,#101019
+}.publisher-hero-field{display:none}}` : '';
 ---
 <!doctype html>
 <html lang="en">
@@ -36,7 +41,7 @@ const css = stylesheets.map(file => {
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/brand/favicon.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
-  <style is:inline set:html={css}></style>
+  <style is:inline set:html={css + mobileHeroCss}></style>
   {schema.map(item => <script type="application/ld+json" set:html={JSON.stringify(item).replaceAll('<', '\\u003c')} />)}
 </head>
 <body data-ga={process.env.GA4_ID}>

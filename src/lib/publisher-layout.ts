@@ -57,7 +57,7 @@ export function publisherLayout(route: string, body: string) {
     addImage($('.publisher-hero-field'), 'elden-ring', true);
     $('.publisher-hero-field .publisher-wordmark').remove();
     $('.publisher-hero-field .publisher-backdrop').attr('decoding', 'sync').wrap('<picture></picture>')
-      .before('<source media="(max-width: 640px)" srcset="/game-art/elden-ring-mobile.webp">');
+      .before('<source media="(max-width: 640px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">');
     addImage($('.ncart'), 'elden-ring');
     addImage($('.feat > .img'), 'elden-ring');
     $('#lib h2').text('Explore by genre');
