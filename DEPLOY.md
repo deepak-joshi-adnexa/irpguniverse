@@ -8,6 +8,12 @@ The archive records its commit SHA automatically. Keep GitHub as the source back
 
 Hostinger provisioned a dedicated MySQL database for the live Node.js app on December 9, 2026. After the automatic restart, the homepage and `/api/health` returned HTTP 200, and health reported `db: up`. The earlier database remains assigned to the domain.
 
+## Archive and newsroom
+
+The WordPress archive contains the 44 published posts extracted from the pre-cutover SQL backup. Only the public article records and image files are in Git. The app serves the posts and uploads at their original paths, redirects WordPress post-ID queries and old page aliases, and provides a browsable archive at `/archive/`.
+
+Run `npm run newsroom:publish` from the active release directory. The job checks official Steam studio feeds for covered games and publishes up to one dispatch per UTC day, skipping days with no qualifying new source. The homepage and news desk fetch the same validated edition file. The initial edition ships with the release and subsequent editions are written atomically to `~/.irpguniverse/newsroom.json` outside the public directory. The deployment account runs the job daily through Hostinger Cron Jobs. For local testing, point `IRPG_NEWSROOM_FILE` to a scratch JSON path and use `npm run newsroom:publish -- --dry-run`.
+
 ## Hostinger
 
 In hPanel, use Websites → Add Website → Node.js web app → GitHub. Connect this repository through the Hostinger GitHub App and select production. Use Astro, Node 22, root /, build command npm ci && npm run build && npm run db:migrate, and start command npm run start. Set the values from .env.example in hPanel. Use a separate staging hostname until CI and smoke succeed, then switch the production domain.

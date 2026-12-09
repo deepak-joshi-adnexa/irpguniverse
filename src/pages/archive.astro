@@ -1,0 +1,19 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+const posts = (await getCollection('archive')).map(({ data }) => data)
+  .sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
+---
+<Base title="Original Stories and News Archive" description="Read the original IRPGUniverse articles on technology, science, mobility, and everyday life." styles={['/pages.css','/polish.css']}>
+  <main class="wrap runtime-section">
+    <h1>News archive</h1>
+    <p class="muted">Original IRPGUniverse stories, restored at their original URLs.</p>
+    <div class="publisher-shelf-grid publisher-note-grid">
+      {posts.map(post => <a class="card publisher-pick" href={'/' + post.slug + '/'}>
+        {post.image && <img class="publisher-archive-thumb" src={post.image} alt="" loading="lazy" decoding="async" />}
+        <h2>{post.title}</h2>
+        <p>{post.answer}</p>
+      </a>)}
+    </div>
+  </main>
+</Base>

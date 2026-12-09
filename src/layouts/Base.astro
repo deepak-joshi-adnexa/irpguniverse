@@ -2,11 +2,11 @@
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import { readFileSync } from 'node:fs';
-interface Props { title: string; description: string; styles?: string[]; scripts?: string[]; schema?: object[]; chrome?: boolean; article?: boolean; noindex?: boolean }
-const { title, description, styles = [], scripts = [], schema = [], chrome = true, article = false, noindex = false } = Astro.props;
+interface Props { title: string; description: string; styles?: string[]; scripts?: string[]; schema?: object[]; chrome?: boolean; article?: boolean; noindex?: boolean; ogPath?: string }
+const { title, description, styles = [], scripts = [], schema = [], chrome = true, article = false, noindex = false, ogPath } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const previewId = Astro.url.pathname.split('/').filter(Boolean).join('--') || 'home';
-const image = new URL('/og/' + previewId + '.png', Astro.site);
+const image = new URL(ogPath ?? '/og/' + previewId + '.png', Astro.site);
 const stylesheets = ['/fonts/type.css', ...new Set(styles), '/runtime.css', '/publisher.css'];
 const css = stylesheets.map(file => readFileSync('public' + file, 'utf8')
   .replace(/@import\s+url\(["']?https:\/\/fonts\.googleapis\.com[^)]*\)\s*;/g, '')).join('\n');

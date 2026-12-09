@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
 const pages: { original: string; route: string }[] = JSON.parse(readFileSync('src/content/templates.json','utf8'));
+const archive: { slug: string; title: string; image: string; wpId: number }[] = JSON.parse(readFileSync('src/content/wordpress-posts.json', 'utf8'));
 
 const samples = ['/', '/games/', '/games/elden-ring/', '/games/elden-ring/stage/1/',
   '/games/elden-ring/boss/', '/games/elden-ring/build/', '/games/elden-ring/endings/',
@@ -20,6 +21,21 @@ test('redirects every legacy mockup URL', async ({ request }) => {
     expect(response.status(), route.original).toBe(301);
     expect(new URL(response.headers().location, 'https://irpguniverse.com').pathname).toBe(route.route);
   }
+});
+test('all recovered WordPress posts and their covers serve at their original paths', async ({ page, request }) => {
+  for (const post of archive) {
+    const article = await request.get('/' + post.slug + '/');
+    expect(article.status(), post.slug).toBe(200);
+    if (post.image) expect((await request.get(post.image)).status(), post.image).toBe(200);
+  }
+  const representative = archive.find(post => post.slug === 'cutting-edge-gaming-gadgets')!;
+  const redirect = await request.get('/?p=' + representative.wpId, { maxRedirects: 0 });
+  expect(redirect.status()).toBe(301);
+  expect(redirect.headers().location).toBe('/' + representative.slug + '/');
+  await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
+  await page.goto('/');
+  await page.locator('#restored-stories a[href="/cutting-edge-gaming-gadgets/"]').click();
+  await expect(page.getByRole('heading', { name: representative.title, level: 1 })).toBeVisible();
 });
 test('rejects invalid contact, newsletter and Ask input', async ({ request }) => {
   for (const endpoint of ['contact', 'newsletter', 'ask']) {
@@ -107,7 +123,7 @@ test('homepage supports a narrow screen and routes the hero Ask mode to the Code
   await page.evaluate(() => document.fonts.ready);
   await expect(page.getByText('stages mapped')).toHaveCount(0);
   await expect(page.locator('#featured-guides a')).toHaveCount(5);
-  await expect(page.locator('#grid .publisher-backdrop')).toHaveCount(30);
+  await expect(page.locator('#grid .publisher-backdrop')).toHaveCount(12);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(360);
   const mode = page.getByRole('group',{name:'Guide search mode'}).getByRole('button',{name:/Ask the Codex/});
   await mode.press('Enter');
@@ -128,5 +144,20 @@ test('homepage field notes lead to answer-first articles with indexable metadata
   const preview = await request.get('/og/guides--elden-ring-first-hour.png');
   expect(preview.ok()).toBe(true);
   expect((await request.get('/brand/favicon.png')).ok()).toBe(true);
+});
+
+test('the newsroom story links to a full dispatch with the official source', async ({ page, request }) => {
+  const response = await request.get('/api/newsroom/');
+  expect(response.ok()).toBe(true);
+  const [story] = await response.json();
+  expect(story.href).toMatch(/^\/news\/dispatch\/\d+\/$/);
+  expect((await request.get(story.image)).ok()).toBe(true);
+  await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":false}'));
+  await page.goto('/');
+  const shelf = page.locator('[data-newsroom]');
+  await page.getByRole('heading', { name: 'Studio dispatches' }).scrollIntoViewIfNeeded();
+  await shelf.locator('a[href="' + story.href + '"]').click();
+  await expect(page.getByRole('heading', { name: story.title, level: 1 })).toBeVisible();
+  await expect(page.locator('a[href^="https://steamcommunity.com/ogg/"]')).toBeVisible();
 });
 

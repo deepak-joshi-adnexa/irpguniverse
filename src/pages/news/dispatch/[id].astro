@@ -1,0 +1,42 @@
+---
+import Base from '../../../layouts/Base.astro';
+import GameBanner from '../../../components/GameBanner.astro';
+import { readNewsroom } from '../../../../scripts/newsroom-store.mjs';
+export const prerender = false;
+const story = (await readNewsroom().catch(() => [])).find(item => item.id === Astro.params.id);
+if (!story) return new Response('Dispatch not found', { status: 404, headers: { 'X-Robots-Tag': 'noindex' } });
+const dateText = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(story.announced));
+const answer = story.editorial?.answer ?? `${story.name} published a ${story.kind.toLowerCase()} announcement on ${dateText}. Check the studio’s notes for platform availability and changes that affect your save, build, or next session.`;
+const guide = '/games/' + story.game + '/';
+const ogPath = '/og/games--' + story.game + '.png';
+const schema = {
+  '@context': 'https://schema.org', '@type': 'NewsArticle', headline: story.title,
+  description: answer, datePublished: story.published, isBasedOn: story.source,
+  image: new URL(ogPath, Astro.site).href, mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+  author: { '@type': 'Organization', name: 'IRPGUniverse' },
+};
+---
+<Base title={story.title} description={answer} article {ogPath} styles={['/pages.css','/polish.css']} schema={[schema]}>
+  <main class="wrap runtime-section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/news/dispatch/">Studio dispatches</a></nav>
+    <GameBanner slug={story.game} title={story.name} />
+    <article class="publisher-field-note">
+      <p class="eyebrow">Studio dispatch · <time datetime={story.announced}>{dateText}</time></p>
+      <h1>{story.title}</h1>
+      <p class="publisher-answer">{answer}</p>
+      <h2>What the studio announced</h2>
+      <p><a href={story.source}>{story.sourceTitle}</a></p>
+      {story.editorial && <>
+        {story.editorial.sections.map(section => <section><h2>{section.heading}</h2><p>{section.body}</p></section>)}
+        <p><a href={story.editorial.source}>Read the publisher’s full release notes</a></p>
+      </>}
+      <h2>Before your next session</h2>
+      {story.kind === 'Patch' ? <p>Compare the version shown in your game with the one in the notes. Scan the changes for the systems you use, especially if you’re following an older build or troubleshooting a save. If you play with mods, check their compatibility before loading a long-running save.</p>
+        : story.kind === 'Release' ? <p>Check the announcement for the exact release time, regions, and platforms. Look for ownership or progression requirements before planning a session around the release, and distinguish base-game changes from any separate expansion requirements.</p>
+        : <p>Start with the parts of the announcement that affect your current run. Check which changes are available now, which are scheduled later, and whether any access or platform restrictions apply.</p>}
+      <nav aria-label="Related guides"><h2>IRPGUniverse guides</h2>
+        <ul><li><a href={guide}>{story.name} walkthrough</a></li><li><a href={guide + 'build/'}>Character builds</a></li></ul>
+      </nav>
+    </article>
+  </main>
+</Base>

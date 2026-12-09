@@ -91,6 +91,12 @@ body:has(.publisher-home)::after { content: none; }
 .publisher-field-note h2 { font-size: 1.55rem; margin-bottom: 5px; }
 .publisher-answer { padding: 16px 19px; margin: 16px 0; border-left: 3px solid var(--gold); background: var(--surface); }
 .publisher-field-note ul { padding-inline-start: 1.3rem; }
+.publisher-archive-post h1 { margin-block: 14px; }
+.publisher-archive-post h2, .publisher-archive-post h3 { margin-top: 1.3em; }
+.publisher-archive-post img { max-width: 100%; height: auto; }
+.publisher-archive-post .publisher-archive-cover { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; margin-block: 20px; border-radius: 12px; }
+.publisher-archive-thumb { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.publisher-pick h2 { margin: 13px 15px 4px; font-size: 1.25rem; }
 .publisher-shelf .row { flex-wrap: wrap; gap: 12px; }
 .publisher-shelf-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .publisher-pick { display: block; overflow: hidden; text-decoration: none; }

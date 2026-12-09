@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1851095567590846",
+    "game": "cyberpunk-2077",
+    "name": "Cyberpunk 2077",
+    "title": "Cyberpunk 2077 2.51: what to check before you play",
+    "sourceTitle": "Patch 2.51 hits Cyberpunk 2077!",
+    "source": "https://steamcommunity.com/ogg/1091500/announcements/detail/671761540138929448",
+    "announced": "2026-12-08T11:11:12.000Z",
+    "published": "2026-12-09T12:05:51.796Z",
+    "kind": "Patch",
+    "editorial": {
+      "answer": "Cyberpunk 2077 patch 2.51 is available for PC, Mac, PlayStation 5, Xbox Series X|S, and Nintendo Switch 2. It revises dual wielding and Iconic weapons, adds more than 70 mods, and addresses quest and performance issues.",
+      "source": "https://www.cyberpunk.net/en/news/52183/patch-2-51-hits-cyberpunk-2077-across-all-platforms",
+      "sections": [
+        {
+          "heading": "Recheck a build that uses two weapons",
+          "body": "The patch caps firing rates for dual-wielded weapons and adds a cooldown to Heywood Hurricane. Try your usual setup in a short fight before committing to a perk change. If you use Sihil, check its revised interaction with Boar Carver instead of relying on an older quickhack setup."
+        },
+        {
+          "heading": "If mods get stuck, check the new settings",
+          "body": "The Clear Mod Data command is now available beyond Switch 2. CD Projekt Red points players with recurring mod download problems to Settings → Gameplay. On Switch 2, the notes also list performance work and fixes for lighting in Dogtown."
+        }
+      ]
+    }
+  }
+]

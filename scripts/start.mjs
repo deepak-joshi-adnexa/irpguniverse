@@ -7,6 +7,12 @@ process.env.APP_VERSION ||= JSON.parse(readFileSync(new URL('../dist/server/vers
 const { handler } = await import('../dist/server/entry.mjs');
 const templates = JSON.parse(readFileSync(new URL('../src/content/templates.json', import.meta.url), 'utf8'));
 const redirects = new Map(templates.map(({ original, route }) => [original, route]));
+const archivePosts = JSON.parse(readFileSync(new URL('../src/content/wordpress-posts.json', import.meta.url), 'utf8'));
+const postPaths = new Map(archivePosts.map(({ wpId, slug }) => [String(wpId), '/' + slug + '/']));
+for (const [path, target] of [['/home', '/'], ['/home-2', '/'], ['/blog', '/archive/'], ['/contact', '/legal/contact/']]) {
+  redirects.set(path, target);
+  redirects.set(path + '/', target);
+}
 
 const server = createServer((request, response) => {
   const url = new URL(request.url || '/', 'http://localhost');
@@ -31,8 +37,10 @@ const server = createServer((request, response) => {
     method: request.method, status: response.statusCode,
     surface: url.pathname.startsWith('/api/') ? 'api' : 'page',
   })));
-  const target = redirects.get(url.pathname);
+  const oldPost = url.pathname === '/' ? postPaths.get(url.searchParams.get('p')) : undefined;
+  const target = oldPost ?? redirects.get(url.pathname);
   if (target) {
+    if (oldPost) url.searchParams.delete('p');
     response.writeHead(301, { Location: target + url.search });
     response.end();
     return;

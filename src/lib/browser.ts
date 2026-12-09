@@ -195,3 +195,32 @@ if (!document.querySelector('script[src="/pages.js"]')) {
     element.dataset.theme = element.dataset.theme === 'light' ? '' : 'light';
   });
 }
+const newsroom = document.querySelector<HTMLElement>('[data-newsroom]');
+if (newsroom) {
+  const observer = new IntersectionObserver(entries => {
+    if (!entries.some(entry => entry.isIntersecting)) return;
+    observer.disconnect();
+    void fetch('/api/newsroom/').then(async response => {
+      if (!response.ok) return;
+      const stories = await response.json() as { href: string; title: string; game: string; image: string; announced: string }[];
+      for (const story of stories) {
+        const card = document.createElement('a');
+        card.className = 'card publisher-pick';
+        card.href = story.href;
+        const image = document.createElement('img');
+        image.className = 'publisher-archive-thumb';
+        image.alt = '';
+        image.loading = 'lazy';
+        image.decoding = 'async';
+        image.src = story.image;
+        const title = document.createElement('h3');
+        title.textContent = story.title;
+        const details = document.createElement('p');
+        details.textContent = story.game + ' · ' + story.announced.slice(0, 10);
+        card.append(image, title, details);
+        newsroom.append(card);
+      }
+    }).catch(() => undefined);
+  }, { rootMargin: '280px' });
+  observer.observe(newsroom);
+}

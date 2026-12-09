@@ -1,0 +1,19 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { readNewsroom } from '../../../../scripts/newsroom-store.mjs';
+export const prerender = false;
+const stories = await readNewsroom().catch(() => []);
+---
+<Base title="Studio Dispatches" description="Player briefings based on official RPG studio announcements, patches, and releases." styles={['/pages.css','/polish.css']} ogPath="/og/news.png">
+  <main class="wrap runtime-section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/news/">News</a></nav>
+    <h1>Studio dispatches</h1>
+    <p>Player briefings based on official studio announcements.</p>
+    {stories.length ? <div class="publisher-shelf-grid publisher-note-grid">
+      {stories.map(story => <a class="card publisher-pick" href={'/news/dispatch/' + story.id + '/'}>
+        <img class="publisher-archive-thumb" src={'/game-art/' + story.game + '.webp'} alt="" loading="lazy" decoding="async" />
+        <h2>{story.title}</h2><p>{story.name} · {story.announced.slice(0, 10)}</p>
+      </a>)}
+    </div> : <p>No studio dispatches have been published yet.</p>}
+  </main>
+</Base>

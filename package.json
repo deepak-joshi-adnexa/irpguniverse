@@ -18,7 +18,8 @@
     "test:a11y": "playwright test --grep @a11y",
     "test:links": "linkinator http://localhost:4321 --recurse --skip '^https?://(?!localhost:4321)'",
     "test:lighthouse": "lhci autorun",
-    "db:migrate": "tsx scripts/migrate.ts"
+    "db:migrate": "tsx scripts/migrate.ts",
+    "newsroom:publish": "node scripts/newsroom.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.72.0",

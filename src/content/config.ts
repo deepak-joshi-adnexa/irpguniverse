@@ -35,3 +35,8 @@ export const fieldNoteSchema = z.object({
   sections: z.array(z.object({ heading: text, text }).strict()).min(1),
   links: z.array(z.object({ label: text, url: path }).strict()).min(1),
 }).strict();
+export const archivePostSchema = z.object({
+  id: text, wpId: z.number().int().positive(), slug: z.string().regex(/^[a-z0-9-]+$/),
+  topic: text, title: text, answer: text, html: text, date: z.iso.datetime({ offset: true }),
+  image: z.string().regex(/^\/wp-content\/uploads\/[\w./%()-]+$/).or(z.literal('')),
+}).strict();

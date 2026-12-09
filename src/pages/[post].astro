@@ -1,0 +1,27 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  return (await getCollection('archive')).map(({ data }) => ({ params: { post: data.slug }, props: data }));
+}
+
+const { title, answer, html, image, date } = Astro.props;
+const schema = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: title, datePublished: date,
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+  image: image ? new URL(image, Astro.site).href : undefined,
+  publisher: { '@type': 'Organization', name: 'IRPGUniverse' },
+};
+---
+<Base {title} description={answer} styles={['/pages.css','/polish.css']} schema={[schema]} article>
+  <main class="wrap runtime-section">
+    <article class="publisher-field-note publisher-archive-post">
+      <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/archive/">Archive</a></nav>
+      <h1>{title}</h1>
+      <p class="muted">From the archive · <time datetime={date}>{new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date))}</time></p>
+      {image && <img class="publisher-archive-cover" src={image} alt="" decoding="async" fetchpriority="high" />}
+      <Fragment set:html={html} />
+    </article>
+  </main>
+</Base>

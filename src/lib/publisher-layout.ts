@@ -1,6 +1,10 @@
 import { load } from 'cheerio';
 import { gameArt } from './game-art';
 import fieldNotes from '../content/field-notes.json';
+import archivePosts from '../content/wordpress-posts.json';
+
+const archiveSpotlights = ['cutting-edge-gaming-gadgets', 'the-evolution-of-headphones', 'the-latest-breakthroughs-in-ai-technology'];
+const dispatchSection = '<section class="wrap publisher-shelf" aria-labelledby="dispatch-heading"><div class="row"><h2 id="dispatch-heading">Studio dispatches</h2><a class="chip" href="/news/dispatch/">All dispatches →</a></div><div class="publisher-shelf-grid publisher-note-grid" data-newsroom></div></section>';
 
 const featuredGames = [
   ['elden-ring', 'Elden Ring', 'Explore the Lands Between'],
@@ -56,11 +60,20 @@ export function publisherLayout(route: string, body: string) {
       .before('<source media="(max-width: 640px)" srcset="/game-art/elden-ring-mobile.webp">');
     addImage($('.ncart'), 'elden-ring');
     addImage($('.feat > .img'), 'elden-ring');
-    $('#lib h2').text('Browse the RPG library');
+    $('#lib h2').text('Explore by genre');
     $('#lib .row').append('<a class="chip" href="/games/">Open the game directory →</a>');
+    const genreCounts = new Map<string, number>();
     $('#grid a.game').each((_, el) => {
-      const slug = $(el).attr('href')?.split('/')[2];
-      if (slug) addImage($(el).find('.cv'), slug);
+      const card = $(el);
+      const genre = card.attr('data-genre') ?? '';
+      const count = genreCounts.get(genre) ?? 0;
+      if (count >= 2) {
+        card.remove();
+        return;
+      }
+      genreCounts.set(genre, count + 1);
+      const slug = card.attr('href')?.split('/')[2];
+      if (slug) addImage(card.find('.cv'), slug);
     });
     const shelf = $('<section id="featured-guides" class="wrap publisher-shelf"></section>');
     shelf.append('<div class="row"><h2>Pick a game to start</h2><a class="chip" href="/news/">Gaming news →</a></div>');
@@ -85,6 +98,19 @@ export function publisherLayout(route: string, body: string) {
       noteCards.append(card);
     }
     shelf.after(notes);
+    shelf.after(dispatchSection);
+    const archive = $('<section id="restored-stories" class="wrap publisher-shelf"></section>');
+    archive.append('<div class="row"><h2>From the archive</h2><a class="chip" href="/archive/">All restored stories →</a></div>');
+    const restoredCards = $('<div class="publisher-shelf-grid publisher-note-grid"></div>').appendTo(archive);
+    for (const slug of archiveSpotlights) {
+      const post = archivePosts.find(item => item.slug === slug);
+      if (!post) continue;
+      const card = $('<a class="card publisher-pick"></a>').attr('href', '/' + post.slug + '/');
+      card.append($('<img class="publisher-archive-thumb" alt="" loading="lazy" decoding="async">')
+        .attr('src', '/archive-art/' + slug + '.webp'), $('<h3>').text(post.title));
+      restoredCards.append(card);
+    }
+    notes.after(archive);
     $('header nav a[href="/news/"]').after('<a href="#field-notes">Field notes</a>');
     const realmGames = ['elden-ring', 'baldurs-gate-3', 'cyberpunk-2077', 'ff7-rebirth', 'ffxiv', 'stardew-valley'];
     $('#realms .realm').each((index, el) => {
@@ -104,6 +130,7 @@ export function publisherLayout(route: string, body: string) {
       if (slug) addImage($(el).find('.cv'), slug);
     });
   } else if (route === '/news/') {
+    $('.nhero').after(dispatchSection);
     addImage($('.ntop .lead'), 'path-of-exile-2');
     $('article').each((_, el) => {
       const slug = $(el).find('a[href^="/games/"]').first().attr('href')?.split('/')[2];
