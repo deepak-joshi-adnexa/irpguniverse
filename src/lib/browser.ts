@@ -111,9 +111,10 @@ for (const button of settings) button.addEventListener('click', event => {
   event.preventDefault();
   boxes[0].checked = Boolean(saved?.analytics) && !gpc;
   boxes[0].disabled = gpc;
+  if (dialog.open) dialog.close();
   dialog.showModal();
 });
-if (!saved && !gpc) dialog.showModal();
+if (!saved && !gpc) dialog.show();
 consentForm.addEventListener('submit', event => {
   const value = (event.submitter as HTMLButtonElement | null)?.value;
   const next = { analytics: !gpc && (value === 'accept' || (value === 'save' && boxes[0].checked)), ads: false };
