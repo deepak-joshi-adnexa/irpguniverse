@@ -53,7 +53,16 @@
 .ncart.publisher-art .publisher-wordmark { height: 64px; margin-top: 70px; }
 .publisher-shelf { padding-block: 30px 42px; }
 .publisher-home { padding: 0; }
-.publisher-home .grid > * { animation: none; }
+body:has(.publisher-home)::before,
+body:has(.publisher-home)::after { content: none; }
+.publisher-home > *,
+.publisher-home .grid > *,
+.publisher-home .publisher-art,
+.publisher-home .nowcard::before,
+.publisher-home .feat::before,
+.publisher-home .askp::before { animation: none; }
+.publisher-home .card,
+.publisher-home .btn.ghost { backdrop-filter: none; -webkit-backdrop-filter: none; }
 .publisher-home #lib, .publisher-home #realms, .publisher-home #feat {
   content-visibility: auto;
   contain-intrinsic-size: auto 760px;
