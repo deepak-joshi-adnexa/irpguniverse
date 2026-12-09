@@ -2,6 +2,10 @@
 
 RPG guides, walkthroughs, game news, and publisher pages for AdNexa Tech.
 
+## Author
+
+IRPGUniverse was written by Deepak Joshi, known in the coding community as **CodeHippies** and the founder of **Dharmarth Labs**.
+
 ## Local development
 
 Use Node.js 22 and npm. Run npm ci, then npm run dev. The content snapshot is already generated. Copy .env.example to .env for Astro development. For production commands, export the values in the environment or use the hosting app’s environment settings.
