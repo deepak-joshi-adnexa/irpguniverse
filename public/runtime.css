@@ -14,3 +14,15 @@
 [hidden]{display:none!important}
 .runtime-footer{border-top:1px solid var(--line);padding-block:1rem;margin-top:2rem}
 .runtime-footer nav{display:flex;flex-wrap:wrap;gap:12px}
+form[data-newsletter]{display:flex;flex-wrap:wrap;gap:8px;min-width:0;max-width:100%}
+form[data-newsletter] input[type=email]{flex:1 1 12ch;min-width:0;max-width:100%}
+form[data-newsletter] label{order:3;flex:1 0 100%;font-size:.85rem}
+form[data-newsletter] input[type=checkbox]{width:auto;min-width:0}
+form[data-newsletter] [role=status]{order:4;flex-basis:100%}
+@media(max-width:650px){
+  header:has(.hr) .wrap{gap:9px;min-width:0}
+  header:has(.hr) .main{display:none}
+  header:has(.hr) .hr{gap:6px}
+  header:has(.hr) .sbtn{display:none}
+  .askp,.askp>*{min-width:0}
+}
