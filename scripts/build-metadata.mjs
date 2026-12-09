@@ -6,7 +6,8 @@ function gitVersion() {
   try { return execFileSync('git', ['rev-parse', 'HEAD'], { encoding:'utf8', stdio:['ignore','pipe','ignore'] }).trim(); }
   catch { return ''; }
 }
-const version = [process.env.APP_VERSION, process.env.GITHUB_SHA, process.env.COMMIT_SHA, gitVersion()]
+const archiveVersion = await readFile('.release-commit', 'utf8').then(value => value.trim()).catch(() => '');
+const version = [process.env.APP_VERSION, process.env.GITHUB_SHA, process.env.COMMIT_SHA, archiveVersion, gitVersion()]
   .find(value => /^[a-f0-9]{40}$/i.test(value || '')) || 'local';
 await writeFile('dist/server/version.json', JSON.stringify({ version }) + '\n');
 await copyFile('src/content/ask-index.json', 'dist/server/ask-index.json');

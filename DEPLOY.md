@@ -1,5 +1,11 @@
 # Deployment
 
+## Direct Hostinger releases
+
+The production deployment can use a ZIP of the committed Git tree. Build with npm run build on Node 22.23.4 or later in the Node 22 line. Configure the Node app entry file as server.js. The entry point applies the idempotent MySQL migration when DATABASE_URL is configured before starting the app.
+
+The archive records its commit SHA automatically. Keep GitHub as the source backup and push the commit for each change. The archive excludes local tooling, build output, environment files, and credentials. Advertising remains disabled and ads.txt declares that there are no authorized sellers.
+
 ## Hostinger
 
 In hPanel, use Websites → Add Website → Node.js web app → GitHub. Connect this repository through the Hostinger GitHub App and select production. Use Astro, Node 22, root /, build command npm ci && npm run build && npm run db:migrate, and start command npm run start. Set the values from .env.example in hPanel. Use a separate staging hostname until CI and smoke succeed, then switch the production domain.
