@@ -6,7 +6,7 @@ const archive: { slug: string; title: string; image: string; wpId: number }[] = 
 
 const samples = ['/', '/games/', '/games/elden-ring/', '/games/elden-ring/stage/1/',
   '/games/elden-ring/boss/', '/games/elden-ring/build/', '/games/elden-ring/endings/',
-  '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/guides/elden-ring-first-hour/', '/tools/'];
+  '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/guides/', '/guides/elden-ring-first-hour/', '/tools/'];
 
 for (const url of samples) {
   test('serves ' + url, async ({ page }) => {
@@ -136,7 +136,13 @@ test('homepage supports a narrow screen and routes the hero Ask mode to the Code
 test('homepage field notes lead to answer-first articles with indexable metadata', async ({ page, request }) => {
   await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":false}'));
   await page.goto('/');
-  await page.locator('#field-notes a').first().click();
+  await page.getByRole('link', { name: /All field notes/ }).click();
+  expect(await page.locator('main a[href^="/guides/"]').count()).toBeGreaterThanOrEqual(10);
+  await page.getByRole('link', { name: /How to start the Community Center/ }).click();
+  await expect(page.getByRole('heading', { name: 'Sources' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Community Center unlock requirements' })).toHaveAttribute('href', 'https://stardewvalleywiki.com/Community_Center');
+  await page.goto('/games/elden-ring/');
+  await page.getByRole('link', { name: /What to do in your first hour/ }).click();
   await expect(page.getByRole('heading', { name: 'What to do in your first hour of Elden Ring' })).toBeVisible();
   await expect(page.locator('.publisher-answer')).toContainText('Church of Elleh');
   await expect(page.getByRole('link', { name: 'Limgrave walkthrough' })).toHaveAttribute('href', '/games/elden-ring/stage/3/');

@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { gameArt } from '../../lib/game-art';
+
+const notes = await getCollection('fieldNotes');
+---
+<Base title="Field Notes and RPG Explainers" description="Browse practical IRPGUniverse guides to RPG combat, character builds, gear and progression." styles={['/pages.css','/polish.css']}>
+  <main class="wrap runtime-section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › Field notes</nav>
+    <h1>Field notes</h1>
+    <p>Practical answers to questions that come up while you play.</p>
+    <div class="publisher-shelf-grid publisher-note-grid">
+      {notes.map(({ data: note }) => <a class="card publisher-pick" href={'/guides/' + note.id + '/'}>
+        {gameArt(note.game).image && <img class="publisher-archive-thumb" src={gameArt(note.game).image} alt="" loading="lazy" decoding="async" />}
+        <h2>{note.title}</h2>
+        <p>{note.answer}</p>
+      </a>)}
+    </div>
+  </main>
+</Base>

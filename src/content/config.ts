@@ -34,6 +34,7 @@ export const fieldNoteSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/), game: z.string().regex(/^[a-z0-9-]+$/), title: text, answer: text,
   sections: z.array(z.object({ heading: text, text }).strict()).min(1),
   links: z.array(z.object({ label: text, url: path }).strict()).min(1),
+  sources: z.array(z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict()).min(1).optional(),
 }).strict();
 export const archivePostSchema = z.object({
   id: text, wpId: z.number().int().positive(), slug: z.string().regex(/^[a-z0-9-]+$/),

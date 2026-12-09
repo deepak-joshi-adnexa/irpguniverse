@@ -1,17 +1,244 @@
 [
   {
+    "id": "stardew-valley-community-center-spring",
+    "game": "stardew-valley",
+    "title": "How to start the Community Center in Stardew Valley",
+    "answer": "Enter Pelican Town from the Bus Stop between 8 a.m. and 1 p.m. on a dry day from Spring 5 onward. After the cutscene, read the scroll in the lower-left room and follow the Wizard’s invitation.",
+    "sections": [
+      {
+        "heading": "Trigger the opening scene",
+        "text": "Walk into town from the farm-side Bus Stop instead of entering from the forest or beach. If it is raining or you have already missed the window, go back on the next dry morning. In multiplayer, have the host enter first."
+      },
+      {
+        "heading": "Turn the scroll into a shopping list",
+        "text": "Once you can read the bundles, keep a separate chest for things you plan to donate. In a standard save, set aside one parsnip, green bean, cauliflower, and potato for Spring Crops. For remixed bundles, read the actual requirements in your save before buying any seeds."
+      },
+      {
+        "heading": "Plan for the end of the season",
+        "text": "Check how long a crop takes to mature before planting it late in spring. Work back from Spring 28 and leave space in the plan for missed watering. A green bean grows on a trellis, so put it somewhere you can reach without walking through the plant."
+      },
+      {
+        "heading": "Decide which route you want",
+        "text": "Buying a Joja membership switches the save to the Joja development route. If your goal is to finish bundles, keep collecting and donating items at the Community Center. Missing a spring item does not end the run. Revisit it when the season comes around."
+      }
+    ],
+    "links": [
+      {
+        "label": "Game guide",
+        "url": "/games/stardew-valley/"
+      },
+      {
+        "label": "Builds and gameplay systems",
+        "url": "/games/stardew-valley/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Community Center unlock requirements",
+        "url": "https://stardewvalleywiki.com/Community_Center"
+      },
+      {
+        "label": "Bundle requirements",
+        "url": "https://stardewvalleywiki.com/Bundles"
+      }
+    ]
+  },
+  {
+    "id": "cyberpunk-2077-cyberware-capacity",
+    "game": "cyberpunk-2077",
+    "title": "How to spend Cyberware Capacity in Cyberpunk 2077",
+    "answer": "Treat Cyberware Capacity as a budget. At a ripperdoc, reserve room for the implants that make your regular combat approach work, then compare the remaining options for survivability, mobility, or damage.",
+    "sections": [
+      {
+        "heading": "Start at the ripperdoc",
+        "text": "Check your installed implants and their capacity costs before buying a replacement. Compare the change to your whole loadout, because a single expensive upgrade can prevent you from fitting a second implant you use more often."
+      },
+      {
+        "heading": "Date-check the guide you are following",
+        "text": "Update 2.0 redesigned cyberware and shifted most armor from clothing to implants. If a guide asks you to farm armor from clothing mods or uses a pre-2.0 perk tree, use the in-game readout to confirm whether its advice still applies to your version."
+      },
+      {
+        "heading": "Build around one repeatable opening",
+        "text": "Pick how you normally start an encounter. If you open by hacking from cover, judge upgrades by whether they help you execute that opening reliably. If you close distance first, test how safely you reach melee range and recover from a failed rush."
+      },
+      {
+        "heading": "Compare one change at a time",
+        "text": "Save before spending and try the adjusted setup in an encounter you already know. Note whether the swap changed your damage, defense, or ability to reposition. Check for Attribute Attunement on the implants you compare, as their advertised benefits can scale with different attributes."
+      }
+    ],
+    "links": [
+      {
+        "label": "Game guide",
+        "url": "/games/cyberpunk-2077/"
+      },
+      {
+        "label": "Builds and gameplay systems",
+        "url": "/games/cyberpunk-2077/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CD Projekt Red’s cyberware and perk overhaul",
+        "url": "https://www.cyberpunk.net/en/news/49060/update-2-0"
+      },
+      {
+        "label": "CD Projekt Red’s Build Planner announcement",
+        "url": "https://www.cyberpunk.net/en/news/48958/build-planner-craft-your-cyberpunk-2077-and-phantom-liberty-builds"
+      }
+    ]
+  },
+  {
+    "id": "clair-obscur-expedition-33-pictos-and-luminas",
+    "game": "clair-obscur-expedition-33",
+    "title": "How Pictos and Luminas work in Clair Obscur: Expedition 33",
+    "answer": "Equip a Picto and win four battles with it to unlock its passive as a Lumina. You can then activate that Lumina on a character who has enough Lumina Points, even when they wear a different Picto.",
+    "sections": [
+      {
+        "heading": "Separate the item from its passive",
+        "text": "An equipped Picto gives its wearer stat bonuses and a passive. Learning the passive lets you assign it as a Lumina separately. The Picto’s stat bonuses stay with the equipment, so compare those stats before replacing an item you have already learned."
+      },
+      {
+        "heading": "Learn new passives during ordinary fights",
+        "text": "After acquiring a Picto you want to learn, equip it before taking on encounters you can win consistently. Check its progress after a battle. If you are preparing for a demanding boss, finish learning it first or switch back to gear that supports the fight."
+      },
+      {
+        "heading": "Spend points on effects you trigger often",
+        "text": "Start with a utility or defensive passive you can use reliably. Read each trigger. A reward for successful parries has little value in a fight where you mostly dodge. After a retry, decide whether your limiting factor was a missed defensive cue, damage, or AP."
+      },
+      {
+        "heading": "Make changes you can evaluate",
+        "text": "Move one passive at a time when comparing builds. A passive that helps a character open the fight can be more valuable there than on someone who primarily reacts after the first turn. Look at what actually happens over several fights before assigning more points to the same idea."
+      }
+    ],
+    "links": [
+      {
+        "label": "Game guide",
+        "url": "/games/clair-obscur-expedition-33/"
+      },
+      {
+        "label": "Builds and gameplay systems",
+        "url": "/games/clair-obscur-expedition-33/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vandal’s Pictos and Luminas reference",
+        "url": "https://vandal.elespanol.com/guias-amp/guia-clair-obscur-expedition-33-trucos-consejos-y-secretos/pictos"
+      }
+    ]
+  },
+  {
+    "id": "witcher-3-contract-preparation",
+    "game": "witcher-3",
+    "title": "How to prepare for a Witcher 3 monster contract",
+    "answer": "Investigate the contract until you know the creature, read its Bestiary entry, then prepare the recommended blade oil and any listed Signs or bombs. Carry a silver sword for monsters.",
+    "sections": [
+      {
+        "heading": "Read the contract and follow the evidence",
+        "text": "Check the journal after accepting a job. Talk to the contractor or witnesses when the objective calls for it, then use Witcher Senses at the marked site to inspect tracks and other clues. Read the updated journal when Geralt identifies the target."
+      },
+      {
+        "heading": "Prepare for the creature you found",
+        "text": "Open the Bestiary entry and compare its weaknesses with the items you actually have. Equip the appropriate silver sword and prepare the oil for that monster family if you have it. If the entry calls out a Sign, practice casting it before you close the distance."
+      },
+      {
+        "heading": "Spend the first exchange learning the attack",
+        "text": "Give yourself enough room to see whether the monster finishes after one swing or follows with another. Attack after it commits and recovers. If the fight is going badly, identify whether your first hit comes too early or your follow-up leaves you exposed."
+      },
+      {
+        "heading": "Check the journal once the fight is over",
+        "text": "Search the body for the proof or trophy your objective requires. Read the next objective before riding away. Some jobs still require a conversation to turn in proof and receive the reward."
+      }
+    ],
+    "links": [
+      {
+        "label": "Game guide",
+        "url": "/games/witcher-3/"
+      },
+      {
+        "label": "Builds and gameplay systems",
+        "url": "/games/witcher-3/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CD Projekt Red’s Witcher 3 combat overview",
+        "url": "https://www.thewitcher.com/_next/witcher3"
+      }
+    ]
+  },
+  {
+    "id": "diablo-iv-read-legendary-loot",
+    "game": "diablo-iv",
+    "title": "How to compare Legendary gear in Diablo IV",
+    "answer": "Check whether the item helps the skill you rely on, whether its power fits the build you are playing, and whether the game marks its Aspect as a Codex upgrade. Compare those benefits before replacing or dismantling your current gear.",
+    "sections": [
+      {
+        "heading": "Start with the build you are using",
+        "text": "Open your current skill loadout and identify the damage skill you use most often. Compare a drop against that skill and the problems you are experiencing. An impressive bonus to an ability on someone else’s guide has little immediate value if you have no plan to equip it."
+      },
+      {
+        "heading": "Read the Codex upgrade indicator",
+        "text": "Look for the game’s Codex upgrade indication on a Legendary. The Codex records eligible Aspect upgrades from salvage. Check the expected gain at the Blacksmith before confirming, and verify that the item is not something you need to wear or keep first."
+      },
+      {
+        "heading": "Use the Occultist to compare powers",
+        "text": "When imprinting a reusable Aspect, compare the tooltip against what you already have equipped and check which slot the game accepts. Keep an item that fills an important defensive role until you know how the replacement handles a comparable encounter."
+      },
+      {
+        "heading": "Separate long-term gear from leveling gear",
+        "text": "Keep a promising item if it supports the build you are working toward. For the gear you are wearing now, test a single swap in familiar content. Watch whether you are surviving, running out of resources, or taking longer to clear packs before replacing other slots."
+      }
+    ],
+    "links": [
+      {
+        "label": "Game guide",
+        "url": "/games/diablo-iv/"
+      },
+      {
+        "label": "Builds and gameplay systems",
+        "url": "/games/diablo-iv/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Blizzard’s itemization and Codex update",
+        "url": "https://news.blizzard.com/en-us/article/24077223/galvanize-your-legend-in-season-4-loot-reborn"
+      },
+      {
+        "label": "Blizzard’s more recent Codex upgrade indicators",
+        "url": "https://news.blizzard.com/en-us/article/24267729/prepare-for-the-reckoning-lord-of-hatred-draws-near"
+      }
+    ]
+  },
+  {
     "id": "elden-ring-first-hour",
     "game": "elden-ring",
     "title": "What to do in your first hour of Elden Ring",
     "answer": "Start with the Church of Elleh and the Gatefront area. Use nearby Sites of Grace as checkpoints, and leave the fight with the mounted Tree Sentinel for later if it stops you from exploring.",
     "sections": [
-      {"heading":"Give yourself a short route","text":"From The First Step, set your sights on the Church of Elleh. The goal is to learn the terrain and establish a route you can repeat. You can come back to anything that feels like a wall. Leaving a fight for later is part of exploring the Lands Between."},
-      {"heading":"Use Gatefront as a practice area","text":"Approach a small group from the edge and try to separate one enemy. Pay attention to how much time your attacks leave you to recover. If you change weapons, repeat the same approach so you can tell what the new moveset changes."},
-      {"heading":"Pick one thing to improve","text":"Choose a clear objective before leaving a Site of Grace. You might explore one nearby landmark, practice a counterattack, or try a second route into an encounter. Give yourself a chance to learn something even when you lose the fight."}
+      {
+        "heading": "Give yourself a short route",
+        "text": "From The First Step, set your sights on the Church of Elleh. The goal is to learn the terrain and establish a route you can repeat. You can come back to anything that feels like a wall. Leaving a fight for later is part of exploring the Lands Between."
+      },
+      {
+        "heading": "Use Gatefront as a practice area",
+        "text": "Approach a small group from the edge and try to separate one enemy. Pay attention to how much time your attacks leave you to recover. If you change weapons, repeat the same approach so you can tell what the new moveset changes."
+      },
+      {
+        "heading": "Pick one thing to improve",
+        "text": "Choose a clear objective before leaving a Site of Grace. You might explore one nearby landmark, practice a counterattack, or try a second route into an encounter. Give yourself a chance to learn something even when you lose the fight."
+      }
     ],
-    "links":[
-      {"label":"Limgrave walkthrough","url":"/games/elden-ring/stage/3/"},
-      {"label":"Elden Ring boss strategies","url":"/games/elden-ring/boss/"}
+    "links": [
+      {
+        "label": "Limgrave walkthrough",
+        "url": "/games/elden-ring/stage/3/"
+      },
+      {
+        "label": "Elden Ring boss strategies",
+        "url": "/games/elden-ring/boss/"
+      }
     ]
   },
   {
@@ -20,13 +247,28 @@
     "title": "How to choose your first party in Baldur’s Gate 3",
     "answer": "Start by giving your party a front-line option, a ranged option, and ways to handle conversations and exploration. A character can cover several roles, so choose around what you enjoy and what your current party struggles to do.",
     "sections": [
-      {"heading":"Build around jobs you actually need","text":"Look at your current companions and ask who can hold a doorway, act from a safe distance, and help outside combat. If two characters do the same job, keep both when the overlap serves your plan. Otherwise, try someone who covers a gap."},
-      {"heading":"Try one combination at a time","text":"Swap a single party member when you want to understand what a different companion adds. Try that group through a conversation, a stretch of exploration, and a combat encounter before deciding whether it works for you."},
-      {"heading":"Check the route before committing to the next area","text":"Use the Act 1 walkthrough to see which areas and companions you want to explore. If you want to keep future story details hidden, stop at the section covering your current location."}
+      {
+        "heading": "Build around jobs you actually need",
+        "text": "Look at your current companions and ask who can hold a doorway, act from a safe distance, and help outside combat. If two characters do the same job, keep both when the overlap serves your plan. Otherwise, try someone who covers a gap."
+      },
+      {
+        "heading": "Try one combination at a time",
+        "text": "Swap a single party member when you want to understand what a different companion adds. Try that group through a conversation, a stretch of exploration, and a combat encounter before deciding whether it works for you."
+      },
+      {
+        "heading": "Check the route before committing to the next area",
+        "text": "Use the Act 1 walkthrough to see which areas and companions you want to explore. If you want to keep future story details hidden, stop at the section covering your current location."
+      }
     ],
-    "links":[
-      {"label":"Act 1 walkthrough","url":"/games/baldurs-gate-3/stage/2/"},
-      {"label":"Baldur’s Gate 3 builds","url":"/games/baldurs-gate-3/build/"}
+    "links": [
+      {
+        "label": "Act 1 walkthrough",
+        "url": "/games/baldurs-gate-3/stage/2/"
+      },
+      {
+        "label": "Baldur’s Gate 3 builds",
+        "url": "/games/baldurs-gate-3/build/"
+      }
     ]
   },
   {
@@ -35,13 +277,104 @@
     "title": "How to get more from a Hades II practice run",
     "answer": "Pick one weapon, one attack pattern, and one encounter to practice. Keep the first two familiar while you learn the encounter so you can tell whether your timing is improving from run to run.",
     "sections": [
-      {"heading":"Set a target before you leave","text":"Try to reach a familiar room with more health, recognize a particular attack, or stay in position long enough to punish a recovery window. A narrow goal gives you something to take back from a run that ends earlier than you hoped."},
-      {"heading":"Change your build with a reason","text":"When a run feels slow or unsafe, identify the problem first. If you rarely get close enough to land an attack, extra damage will only help when you can stay in range. Try a more comfortable attack pattern before judging the build."},
-      {"heading":"Use the route guide when you get stuck","text":"Open the walkthrough for the path you are currently playing. If one boss ends several runs in a row, read that boss entry and practice a single response until it feels familiar."}
+      {
+        "heading": "Set a target before you leave",
+        "text": "Try to reach a familiar room with more health, recognize a particular attack, or stay in position long enough to punish a recovery window. A narrow goal gives you something to take back from a run that ends earlier than you hoped."
+      },
+      {
+        "heading": "Change your build with a reason",
+        "text": "When a run feels slow or unsafe, identify the problem first. If you rarely get close enough to land an attack, extra damage will only help when you can stay in range. Try a more comfortable attack pattern before judging the build."
+      },
+      {
+        "heading": "Use the route guide when you get stuck",
+        "text": "Open the walkthrough for the path you are currently playing. If one boss ends several runs in a row, read that boss entry and practice a single response until it feels familiar."
+      }
     ],
-    "links":[
-      {"label":"Hades II route guide","url":"/games/hades-ii/"},
-      {"label":"Hades II boss strategies","url":"/games/hades-ii/boss/"}
+    "links": [
+      {
+        "label": "Hades II route guide",
+        "url": "/games/hades-ii/"
+      },
+      {
+        "label": "Hades II boss strategies",
+        "url": "/games/hades-ii/boss/"
+      }
+    ]
+  },
+  {
+    "id": "monster-hunter-wilds-focus-mode",
+    "game": "monster-hunter-wilds",
+    "title": "How to land Focus Strikes in Monster Hunter Wilds",
+    "answer": "Keep attacking a reachable body part to create a wound. Enter Focus Mode to highlight it, line up your weapon, and use the Focus Strike command listed for your control scheme when the monster gives you an opening.",
+    "sections": [
+      {
+        "heading": "Create a wound on a part you can reach",
+        "text": "Pick a part that your regular attacks can reach from a position you can defend. Attacks outside Focus Mode can still create wounds. On a moving target, learn where your short combo ends before committing to a longer sequence."
+      },
+      {
+        "heading": "Use the highlight to line up your attack",
+        "text": "Focus Mode shows wounds on the monster and lets you aim more precisely. Reposition if the highlighted part turns away or moves out of your weapon’s reach. A wound on the far side of the monster is a reason to circle, especially if you keep hitting another part by accident."
+      },
+      {
+        "heading": "Read the monster before committing",
+        "text": "Wait for a recovery you recognize, then use your weapon’s Focus Strike. On the default PlayStation layout, hold L2 for Focus Mode and press R1 for the strike. On a different platform or layout, use the controls shown by the game."
+      },
+      {
+        "heading": "Use the opening after the hit",
+        "text": "A successful strike can destroy the wound and interrupt the monster. Use the opening to land attacks you know will finish on time, or heal or sharpen if your situation calls for it. During the next hunt, compare the openings you get from targeting a leg with those you get from chasing the head."
+      }
+    ],
+    "links": [
+      {
+        "label": "Monster Hunter Wilds game guide",
+        "url": "/games/monster-hunter-wilds/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PlayStation’s Monster Hunter Wilds starter guide",
+        "url": "https://www.playstation.com/en-us/games/monster-hunter-wilds/monster-hunter-wilds-starters-guide/"
+      },
+      {
+        "label": "Interview with Capcom’s Monster Hunter Wilds team",
+        "url": "https://blog.playstation.com/2024/06/13/monster-hunter-wilds-interview-how-capcom-is-evolving-its-apex-franchise/"
+      }
+    ]
+  },
+  {
+    "id": "ffxiv-duty-support",
+    "game": "ffxiv",
+    "title": "How to run a Final Fantasy XIV dungeon with Duty Support",
+    "answer": "Open Duty Support from the main menu or at the entrance to a supported duty. Select the unlocked dungeon, register with the available NPC party, and choose Commence when prompted.",
+    "sections": [
+      {
+        "heading": "Check that the dungeon supports NPCs",
+        "text": "Look for the Duty Support option at the entrance or find the duty in the main menu list. If you cannot find it, check that you have unlocked the duty on this character and that Square Enix lists the exact duty as supported. A similar name can refer to another version."
+      },
+      {
+        "heading": "Register with the available party",
+        "text": "Choose the duty and look at the NPC party shown on the registration screen. Some duties let you change the lineup. In A Realm Reborn dungeons the Duty Support party is preset. Once registration is ready, use Commence before the prompt expires."
+      },
+      {
+        "heading": "Use the first run to read the mechanics",
+        "text": "Leave enough space to see the ground markers and cast bars. Check where the NPCs move when you see a mechanic you do not recognize, then look for the cue that explains that movement. Some mechanics target your character directly, so keep watching your own markers."
+      },
+      {
+        "heading": "Choose the queue that serves your goal",
+        "text": "Use Duty Support when you want to explore a supported dungeon at your own pace. Use the normal player queue or form a party when you want to run it with other people. If you are working through the main scenario, confirm that the journal is asking for the version you selected."
+      }
+    ],
+    "links": [
+      {
+        "label": "Final Fantasy XIV game guide",
+        "url": "/games/ffxiv/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Square Enix’s Duty Support manual and supported duty list",
+        "url": "https://na.finalfantasyxiv.com/game_manual/dutysupport/"
+      }
     ]
   }
 ]

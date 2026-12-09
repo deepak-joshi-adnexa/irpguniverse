@@ -92,9 +92,9 @@ export function publisherLayout(route: string, body: string) {
     $('.hero').after(shelf);
     $('#lib').insertAfter(shelf);
     const notes = $('<section id="field-notes" class="wrap publisher-shelf"></section>');
-    notes.append('<div class="publisher-notes-title"><h2>Field notes</h2><p>Quick reads for your next session.</p></div>');
+    notes.append('<div class="row"><h2>Field notes</h2><a class="chip" href="/guides/">All field notes →</a></div>');
     const noteCards = $('<div class="publisher-shelf-grid publisher-note-grid"></div>').appendTo(notes);
-    for (const article of fieldNotes) {
+    for (const article of fieldNotes.slice(0, 3)) {
       const card = $('<a class="card publisher-pick"></a>').attr('href', '/guides/' + article.id + '/');
       const art = $('<div class="publisher-pick-art"></div>').appendTo(card);
       addImage(art, article.game);

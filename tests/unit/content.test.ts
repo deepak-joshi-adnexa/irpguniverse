@@ -57,5 +57,9 @@ describe('API input', () => {
     expect(matches.length).toBeGreaterThan(0);
     expect(matches.every(match => allowed.some(section => section.url === match.url))).toBe(true);
     expect(guideMatches('zzzinventedqueryzz')).toEqual([]);
+    expect(guideMatches('How do Luminas work?', 'clair-obscur-expedition-33'))
+      .toContainEqual(expect.objectContaining({ url: '/guides/clair-obscur-expedition-33-pictos-and-luminas/' }));
+    expect(selectSections('How do Luminas work?', 'clair-obscur-expedition-33', 0)
+      .every(section => !section.url.startsWith('/guides/'))).toBe(true);
   });
 });
