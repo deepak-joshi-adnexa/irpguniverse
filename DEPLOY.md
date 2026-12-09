@@ -6,6 +6,8 @@ The production deployment can use a ZIP of the committed Git tree. Build with np
 
 The archive records its commit SHA automatically. Keep GitHub as the source backup and push the commit for each change. The archive excludes local tooling, build output, environment files, and credentials. Advertising remains disabled and ads.txt declares that there are no authorized sellers.
 
+Hostinger provisioned a dedicated MySQL database for the live Node.js app on December 9, 2026. After the automatic restart, the homepage and `/api/health` returned HTTP 200, and health reported `db: up`. The earlier database remains assigned to the domain.
+
 ## Hostinger
 
 In hPanel, use Websites → Add Website → Node.js web app → GitHub. Connect this repository through the Hostinger GitHub App and select production. Use Astro, Node 22, root /, build command npm ci && npm run build && npm run db:migrate, and start command npm run start. Set the values from .env.example in hPanel. Use a separate staging hostname until CI and smoke succeed, then switch the production domain.
@@ -22,9 +24,9 @@ Review application logs in the Node.js web app’s hPanel dashboard. To roll bac
 
 - Complete the GitHub-to-Hostinger deployment checks before cutover. Use a Node 22 patch release meeting the package engine range.
 
-- Make the intended GitHub repository available to this checkout with push access. The current workspace has a local main branch and no configured remote or usable GitHub credential.
+- Authenticate Git for the configured `deepak-joshi-adnexa/irpguniverse` remote and push the local `main` branch.
 - Connect the GitHub repository to Hostinger and authorize Hostinger’s GitHub App on it. Let green CI create production before attaching that branch.
-- Create or select the production MySQL database and sender mailbox. Enter SMTP, database, rate-limit and Anthropic credentials in hPanel. Verify version propagation from Hostinger.
+- Configure an authorized SMTP sender and enter the SMTP credentials, `ANTHROPIC_API_KEY`, and `RATE_LIMIT_SECRET` in hPanel. Add these to the existing environment and preserve the database variables Hostinger generated. Verify contact, newsletter confirmation, and Ask the Codex after the restart.
 - Confirm DNS and SSL configuration before cutover. Configure GA4 only if approved.
 - Supply the named Grievance Officer and postal address, and arrange review of the supplied legal wording before launch.
 - If newsletter forwarding is desired, set NEWSLETTER_API_KEY to an authorized Brevo API key and NEWSLETTER_LIST_ID to its numeric list ID. Forwarding runs only after the subscriber follows the confirmation link.
