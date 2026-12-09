@@ -17,7 +17,7 @@ jobs:
         ports: ['3306:3306']
         options: --health-cmd="mysqladmin ping" --health-interval=5s --health-retries=20
     env:
-      DATABASE_URL: mysql://root:ephemeral-root@127.0.0.1:3306/irpg
+      DATABASE_URL: mysql://root:ephemeral-root@127.0.0.1:3306/irpg?ssl=%7B%7D
       RATE_LIMIT_SECRET: ephemeral-ci-only
       SMTP_HOST: 127.0.0.1
       SMTP_PORT: 1025
@@ -43,6 +43,13 @@ jobs:
       - run: npm test
       - run: npm run import:mockup && git diff --exit-code -- src/content public
       - run: npm run build
+      - name: Trust the CI MySQL service certificate
+        env:
+          MYSQL_SERVICE_CONTAINER: ${{ job.services.mysql.id }}
+        run: |
+          ca="$RUNNER_TEMP/irpg-mysql-ca.pem"
+          docker cp "$MYSQL_SERVICE_CONTAINER:/var/lib/mysql/ca.pem" "$ca"
+          printf 'NODE_EXTRA_CA_CERTS=%s\n' "$ca" >> "$GITHUB_ENV"
       - run: npm run db:migrate
       - run: npm run db:migrate
       - run: npx playwright install --with-deps chromium
