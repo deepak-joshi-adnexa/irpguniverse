@@ -1,0 +1,30 @@
+
+.bh{padding:40px 0 30px}
+.bh h1{font-size:clamp(38px,5.6vw,66px);margin:6px 0 12px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.dots{letter-spacing:3px;color:var(--gold)}
+.grid2{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:30px}
+.panel{padding:26px}
+.lv{display:inline-flex;gap:4px;background:var(--s2);border-radius:999px;padding:4px;margin-bottom:20px}
+.lv button{border:0;background:none;color:var(--muted);padding:7px 14px;border-radius:999px;font:500 14px Inter;cursor:pointer}
+.lv button.on{background:var(--gold);color:#16130c}
+.st{display:grid;grid-template-columns:110px 1fr 40px;gap:10px 14px;align-items:center;font-size:14px}
+.st .bar{height:10px;background:var(--s2);border-radius:9px;overflow:hidden}
+.st .bar b{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#f0d49a);border-radius:9px;transition:width .6s ease-out}
+.st .v{font:600 14px "JetBrains Mono";text-align:right}
+.gear{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gear .card{padding:16px}.gear small{color:var(--muted);display:block;font-size:13px}
+.gear .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+section.s{margin-top:56px}
+.time{position:relative;padding-left:28px;display:flex;flex-direction:column;gap:22px}
+.time:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.time div{position:relative}
+.time div:before{content:"";position:absolute;left:-26px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
+.time b.mono{color:var(--gold)}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pc .card{padding:22px}.pc li{margin:6px 0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:500;font-size:13px}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--ok);color:#0e0f13;padding:10px 18px;border-radius:999px;font-weight:600;transition:.3s}
+.toast.on{transform:translateX(-50%)}
+@media(max-width:900px){.grid2,.pc,.gear{grid-template-columns:1fr}}

@@ -1,11 +1,15 @@
 ---
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+import { readFileSync } from 'node:fs';
 interface Props { title: string; description: string; styles?: string[]; scripts?: string[]; schema?: object[]; chrome?: boolean }
 const { title, description, styles = [], scripts = [], schema = [], chrome = true } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const previewId = Astro.url.pathname.split('/').filter(Boolean).join('--') || 'home';
 const image = new URL('/og/' + previewId + '.png', Astro.site);
+const stylesheets = ['/fonts/type.css', ...styles, '/runtime.css'];
+const css = stylesheets.map(file => readFileSync('public' + file, 'utf8')
+  .replace(/@import\s+url\(["']?https:\/\/fonts\.googleapis\.com[^)]*\)\s*;/g, '')).join('\n');
 ---
 <!doctype html>
 <html lang="en">
@@ -20,8 +24,7 @@ const image = new URL('/og/' + previewId + '.png', Astro.site);
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={image} />
   <link rel="icon" href="/og.svg" type="image/svg+xml" />
-  {styles.map(href => <link rel="stylesheet" href={href} />)}
-  <link rel="stylesheet" href="/runtime.css" />
+  <style is:inline set:html={css}></style>
   {schema.map(item => <script type="application/ld+json" set:html={JSON.stringify(item).replaceAll('<', '\\u003c')} />)}
 </head>
 <body data-ga={process.env.GA4_ID} data-ads={process.env.ADSENSE_CLIENT}>

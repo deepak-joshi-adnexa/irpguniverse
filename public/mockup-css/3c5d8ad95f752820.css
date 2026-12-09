@@ -1,0 +1,22 @@
+
+.nhero{padding:52px 0 26px}.nhero h1{font-size:clamp(40px,6vw,70px);margin:6px 0 10px}
+.ntop{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;margin-top:10px}
+.lead{padding:30px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.lead h2{font-size:32px}.lead .cd{display:flex;gap:14px;margin:6px 0}.lead .cd div{font:600 34px "JetBrains Mono",monospace}.lead .cd small{display:block;font:12px Inter;color:var(--muted)}
+.upc{padding:24px}.upc ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:12px;margin-top:10px}.upc li{display:grid;grid-template-columns:100px 1fr;gap:12px;font-size:14px}.upc .mono{color:var(--gold)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:40px 0 18px;position:sticky;top:64px;z-index:5;padding:12px 0;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px)}
+.bar select{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--text);font:14px Inter}
+.chip{cursor:pointer}.chip.on{color:var(--text);border-color:var(--gold)}
+.feed{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:32px}
+.list{display:flex;flex-direction:column;gap:16px;position:relative}
+.nitem{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:22px}
+.ndate{display:flex;flex-direction:column;gap:8px}.ndate .mono{color:var(--gold)}
+.soon{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--arcane);border:1px solid color-mix(in srgb,var(--arcane) 40%,transparent);border-radius:999px;padding:2px 8px;width:max-content}
+.ntags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.tag{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:2px 9px;border-radius:999px}.tag.t{color:var(--gold)}
+.nitem h3{font-size:22px;margin-bottom:10px}
+.what{background:var(--s2);border-radius:12px;padding:12px 16px;font-size:14px}.what ul{margin:6px 0 0 18px}
+.nfoot{display:flex;justify-content:space-between;margin-top:12px;font-size:13px}.nfoot a{color:var(--gold)}
+.side{position:sticky;top:130px;align-self:start;display:flex;flex-direction:column;gap:16px}
+.sub{padding:20px}.sub input{width:100%;margin:10px 0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text)}
+.empty{display:none;padding:30px;text-align:center}
+@media(max-width:900px){.ntop,.feed{grid-template-columns:1fr}.nitem{grid-template-columns:1fr}.side{position:static}}

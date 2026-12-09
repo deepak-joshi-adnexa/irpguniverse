@@ -44,12 +44,18 @@ for (const file of files.filter(path => path.endsWith('.html'))) {
     const raw = item.attr(key);
     if (raw) item.attr(key, rewrite(file, raw));
   });
-  const styles = $('head link[rel="stylesheet"]').map((_, node) => $(node).attr('href') || '').get();
-  const inlineCss = $('style').map((_, node) => $(node).text()).get().join('\n');
-  if (inlineCss) {
-    const css = '/mockup-css/' + createHash('sha256').update(inlineCss).digest('hex').slice(0, 16) + '.css';
-    await write('public' + css, inlineCss);
-    styles.push(css);
+  const styles: string[] = [];
+  for (const node of $('link[rel="stylesheet"],style').toArray()) {
+    if ($(node).is('link')) {
+      const href = $(node).attr('href');
+      if (href?.startsWith('/')) styles.push(href);
+      continue;
+    }
+    const css = $(node).text();
+    if (!css.trim()) continue;
+    const path = '/mockup-css/' + createHash('sha256').update(css).digest('hex').slice(0, 16) + '.css';
+    await write('public' + path, css);
+    styles.push(path);
   }
   const inlineJs = $('script:not([src])').map((_, node) => $(node).text()).get().join('\n');
   const scripts = $('script[src]').map((_, node) => $(node).attr('src') || '').get();
@@ -66,6 +72,25 @@ for (const file of files.filter(path => path.endsWith('.html'))) {
     item.attr('href', /cookie/.test(label) ? '/legal/cookies/' : /search|guide/.test(label) ? '/search/' : '/games/');
   });
   $('a').filter((_, node) => $(node).text().trim() === 'Search').attr('href', '/search/');
+  const aliases: Record<string, string> = {
+    Nightreign: 'elden-ring-nightreign', 'Divinity: OS 2': 'divinity-original-sin-2',
+    'Pillars II: Deadfire': 'pillars-of-eternity-2', 'MH Wilds': 'monster-hunter-wilds',
+    'FF7 Rebirth': 'ff7-rebirth', Metaphor: 'metaphor-refantazio', 'Expedition 33': 'clair-obscur-expedition-33',
+    FFXIV: 'ffxiv', 'Fire Emblem: 3H': 'fire-emblem-three-houses',
+    'Nightreign Dreglord': 'elden-ring-nightreign', 'P5R deadlines': 'persona-5-royal',
+  };
+  $('a:not([href])').each((_, node) => {
+    const anchor = $(node);
+    if (anchor.closest('.socials, .fsocial').length || ['X','YouTube','Discord','Reddit'].includes(anchor.attr('aria-label') || '')) {
+      anchor.remove();
+      return;
+    }
+    const label = anchor.text().trim();
+    const game = aliases[label] || sourceData.games.find(item => item.name === label || label.startsWith(item.name + '\n'))?.slug;
+    if (game) anchor.attr('href', '/games/' + game + '/');
+    else if (anchor.hasClass('realm')) anchor.attr('href', '/games/');
+    else anchor.replaceWith($('<span></span>').attr('class', anchor.attr('class') || '').html(anchor.html() || ''));
+  });
   $('*').each((_, node) => {
     if ('attribs' in node) for (const key of Object.keys(node.attribs)) {
       if (/^on/i.test(key)) $(node).removeAttr(key);

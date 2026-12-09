@@ -17,4 +17,4 @@ Review application logs in the Node.js web app’s hPanel dashboard. To roll bac
 - Create or select the production MySQL database and sender mailbox. Enter SMTP, database, rate-limit and Anthropic credentials in hPanel. Verify version propagation from Hostinger.
 - Confirm DNS and SSL configuration before cutover. Enable GA4 and AdSense only after approval and set the applicable IDs.
 - Supply the named Grievance Officer and postal address, and arrange review of the supplied legal wording before launch.
-- Confirm a production newsletter provider if forwarding is required. Provider-specific forwarding is pending.
+- If newsletter forwarding is desired, set NEWSLETTER_API_KEY to an authorized Brevo API key and NEWSLETTER_LIST_ID to its numeric list ID. Forwarding runs only after the subscriber follows the confirmation link.

@@ -7,6 +7,7 @@ import { database } from '../../lib/db';
 import { newsletterSignups } from '../../lib/db-schema';
 import { sendMail } from '../../lib/mail';
 import { withinLimit } from '../../lib/ratelimit';
+import { forwardConfirmedSubscriber } from '../../lib/newsletter-provider';
 export const prerender = false;
 const hash = (token: string) => createHash('sha256').update(token).digest('hex');
 
@@ -34,7 +35,12 @@ export const GET: APIRoute = async ({ url }) => {
   const token = url.searchParams.get('token') || '';
   if (!/^[a-f0-9]{64}$/.test(token)) return response({ ok: false, error: 'Invalid confirmation link.' }, 400);
   try {
-    const updated = await database().orm.update(newsletterSignups).set({ confirmed: new Date() })
+    const { orm } = database();
+    const [subscriber] = await orm.select({ email: newsletterSignups.email }).from(newsletterSignups)
+      .where(and(eq(newsletterSignups.token, hash(token)), isNull(newsletterSignups.confirmed))).limit(1);
+    if (!subscriber) return response({ ok: false, error: 'This confirmation link has expired or was already used.' }, 404);
+    await forwardConfirmedSubscriber(subscriber.email);
+    const updated = await orm.update(newsletterSignups).set({ confirmed: new Date() })
       .where(and(eq(newsletterSignups.token, hash(token)), isNull(newsletterSignups.confirmed)));
     if (!updated[0].affectedRows) return response({ ok: false, error: 'This confirmation link has expired or was already used.' }, 404);
     return response({ ok: true, message: 'Subscription confirmed.' });
