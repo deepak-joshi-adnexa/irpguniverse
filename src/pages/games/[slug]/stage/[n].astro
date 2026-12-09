@@ -8,16 +8,13 @@ export async function getStaticPaths() {
   const names = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data.name]));
   return (await getCollection('games')).flatMap(({ data }) => data.sections.map(section => ({
     params: { slug: data.slug, n: String(section.number) },
-    props: { game: data.slug, title: names.get(data.slug) ?? data.title, section, stages: data.sections.filter(item => item.number > 0).map(({ title, number, sources }) => ({ title, number, sourced: Boolean(sources) })), notes: fieldNotes.filter(note => note.game === data.slug), previous: data.sections.find(item => item.number === section.number - 1),
+    props: { game: data.slug, title: names.get(data.slug) ?? data.title, section, stages: data.sections.filter(item => item.number > 0).map(({ title, number }) => ({ title, number })), notes: fieldNotes.filter(note => note.game === data.slug), previous: data.sections.find(item => item.number === section.number - 1),
       next: data.sections.find(item => item.number === section.number + 1) },
   })));
 }
 const { game, title, section, stages, notes, previous, next } = Astro.props;
 const hub = '/games/' + game + '/';
-const checkedStart = stages.find(stage => stage.sourced);
-const excerpt = section.sources ? section.text.split('\n\n')[1]?.trim() : undefined;
-const description = excerpt || (section.number ? `Follow ${section.title.toLowerCase()} in the ${title} walkthrough. See the route and any unverified details marked in the guide.`
-  : `Browse the draft walkthrough overview for ${title}.`);
+const description = section.text.split('\n\n')[1]?.trim() || 'Browse the walkthrough for ' + title + '.';
 const body = section.number > 0 ? section.html.replace(/^<h2>.*?<\/h2>\s*/s, '') : section.html;
 const art = gameArt(game).image;
 const trail = [['Home', '/'], ['Walkthroughs', '/walkthroughs/'], [title, hub], [section.title, Astro.url.pathname]];
@@ -41,10 +38,12 @@ const schema = {
     <article class:list={[section.sources && 'publisher-walkthrough-content']}>
       {section.number > 0 && <p class="eyebrow">Section {section.number} of {stages.length}</p>}
       {section.number > 0 && <h1>{section.title}</h1>}
-      {section.sources ? <p class="muted">Route checked against the references below. Story details for this section follow.</p> : <p>Draft walkthrough. Entries marked ⚠ are unverified.</p>}
-      {!section.sources && section.number > 0 && checkedStart &&
-        <p class="publisher-stage-update">Looking for the detailed route? Start at <a href={hub + 'stage/' + checkedStart.number + '/'}>{checkedStart.title}</a>.</p>}
+      {section.number > 0 && <p class="muted">Contains story details for this section. References follow the route.</p>}
       <Fragment set:html={section.sources ? body.replaceAll(/<(\/?)h3>/g, '<$1h2>') : body} />
+      {section.number === 0 && <nav aria-label="Walkthrough sections">
+        <h2>Choose a section</h2>
+        <ol>{stages.map(stage => <li><a href={hub + 'stage/' + stage.number + '/'}>{stage.title}</a></li>)}</ol>
+      </nav>}
     </article>
     {section.number > 0 && <aside class="publisher-stage-index">
       <details>

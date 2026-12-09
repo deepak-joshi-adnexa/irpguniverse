@@ -18,7 +18,8 @@ const canonical = new URL(path, Astro.site).href;
 const art = gameArt(slug);
 const stages = sections.filter(section => section.number > 0);
 const intro = starts[slug as keyof typeof starts];
-const startingStage = stages.find(stage => stage.sources) ?? stages[0];
+const firstStage = 'firstStage' in intro ? intro.firstStage : 1;
+const startingStage = stages.find(stage => stage.number === firstStage) ?? stages[0];
 const related = entry ? (await getCollection('codex')).map(({ data }) => data)
   .filter(game => game.slug !== slug && game.genre === entry.genre).slice(0, 3) : [];
 const description = intro.intro;
@@ -39,7 +40,7 @@ const breadcrumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',it
       <div><h2 id="game-start">Start here</h2><p>{intro.tip}</p></div>
       <a class="btn ghost" href={path + 'stage/' + startingStage.number + '/'}>Open {startingStage.title}</a>
     </section>
-    {stages.some(stage => stage.sources) ? <p class="muted">{stages.length} walkthrough sections with route references. Entries marked ⚠ elsewhere in the guide are unverified.</p> : <p class="muted">Guide in review. Entries marked ⚠ are unverified.</p>}
+    <p class="muted">{stages.length} walkthrough sections. Each includes links to its route references.</p>
     <nav class="publisher-guide-links" aria-label="Guide sections">
       <a class="card" href={path + 'boss/'}><b>Boss strategies</b><span>Weaknesses and fight tactics →</span></a>
       <a class="card" href={path + 'build/'}><b>Character builds</b><span>Gear and progression →</span></a>

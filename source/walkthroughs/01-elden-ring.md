@@ -1,326 +1,283 @@
-# Elden Ring (+ Shadow of the Erdtree): stage-by-stage walkthrough (text draft)
+# Elden Ring walkthrough overview
 
-> **Status: DRAFT, verify in-game.** Written 9 Dec 2026 against version 1.16.1. Every stage page needs an editor to play through it, confirm each step, add screenshots and sign the "Tested on" badge before publishing. Lines marked ⚠ are the ones most likely to need correction.
->
-> **Copyright:** all text here is original. Use the map links in the last section for reference only; never copy their images or tables onto IRPGUniverse.
+The Lands Between reward detours. Set a route through Limgrave, then use a boss guide when a fight starts dictating your whole session.
 
-## How each stage page is laid out
+Leave a difficult field boss on the map, establish a Site of Grace route, and come back with a weapon you know.
 
-Every region section below has the same parts, which map one-to-one onto the page template:
+## How to use the Elden Ring walkthrough
 
-- **At a glance:** recommended level, the order to do it in, and what you can miss
-- **Sites of Grace:** the main ones, in route order
-- **Route:** numbered steps
-- **Bosses:** required vs optional
-- **Key items:** the ones worth the detour
-- **NPC quest steps:** what happens in this region
-- **Missables:** things you can lose for good
+Start with Limgrave, choose which Great Runes to collect, and make optional trips when you need weapon upgrades, flasks or breathing room.
 
-**Recommended level** assumes a balanced build with weapons upgraded on schedule. Add 10–15 levels for a first blind playthrough.
+### Step-by-step route
 
----
+1. Learn movement in the Stranded Graveyard, then unlock Torrent and leveling at an early Site of Grace before committing to a legacy dungeon.
+2. Clear Stormveil and Raya Lucaria for a straightforward pair of Great Runes. Other eligible shardbearers can supply those runes and Liurnia is reachable without clearing Stormveil.
+3. Meet the Two Fingers at Roundtable Hold and follow a route to Altus. Use the capital as your reference point for the next major stretch of the story.
+4. Complete side quests and collect anything you want in the original capital before defeating Maliketh. His defeat changes the capital and cuts off access to parts of the earlier area.
+5. Use the optional areas and DLC sections when you want a branch from the main route. Check entry gates before riding across a region for a door you cannot yet open.
+
+### Sources
+
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Stage 0: Prologue, Stranded Graveyard & Chapel of Anticipation
 
-**At a glance:** Level 1–10 · 15 min · Missable: nothing permanent.
+Leave the Chapel of Anticipation, decide whether to take the tutorial, and emerge in Limgrave with a Site of Grace for your return.
 
-**Route:**
-1. Pick your class and Keepsake. The Golden Seed (one extra flask use) is the safest Keepsake.
-2. In the Chapel of Anticipation, fight the Grafted Scion. You're meant to lose; dying sends you on.
-3. You wake in the Stranded Graveyard. Follow the path to the Cave of Knowledge grace for the tutorial (optional; it teaches guarding, jumping and Spirit Ashes).
-4. Cross the main room and take the lift up to the Church of Elleh in Limgrave.
+### Step-by-step route
 
-**Bosses:** Grafted Scion (scripted loss), Soldier of Godrick (tutorial, optional).
+1. Create your character and select a keepsake. Choose a starting class for its equipment and initial stats; later level-ups are yours to allocate.
+2. Leave the chapel and cross the bridge to the Grafted Scion arena. Losing here still advances the prologue.
+3. When you awaken in the Stranded Graveyard, drop into the Cave of Knowledge for the optional tutorial. Try a guard counter against the Soldier of Godrick after blocking a hit.
+4. Return to the main cavern. The imp seal leads to an optional dungeon, so pass it and use the lift if you are heading into Limgrave.
+5. Open the outer door and activate The First Step. The mounted Tree Sentinel in the field is optional. Give it space and take the path toward the Church of Elleh.
 
-**Tip for the page:** say clearly that losing to the Grafted Scion is intended. First-time players often assume they've failed.
+### Sources
 
----
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Stage 1: Limgrave
 
-**At a glance:** Level 1–30 · 4–8 h · Grace hubs: The First Step, Church of Elleh, Gatefront, Agheel Lake North, Murkwater Cave.
+Unlock Torrent and Ashes of War in western Limgrave, then prepare for Stormveil or take the road south for more upgrades.
 
-**Route:**
-1. **The First Step:** meet White Mask Varré. Go to the Church of Elleh, then rest: Melina appears after your third Site of Grace and gives you Torrent (the spirit steed) and the ability to level up.
-2. **Church of Elleh:** buy the Crafting Kit and a Torch from Merchant Kalé. At night, Renna (Ranni) gives you the Spirit Calling Bell at the church. Spirit Ashes need this bell.
-3. **Gatefront Ruins:** clear the camp. The Map: Limgrave, West sits on the stele beside the Gatefront grace. The Flail and the Whetstone Knife (Ashes of War) are in the camp cellar.
-4. **Agheel Lake:** a Flying Dragon Agheel fight (optional, easier on Torrent).
-5. **Murkwater Cave:** an early dungeon with Patches. Spare him for a merchant.
-6. **Stormhill:** take the Stormhill Shack grace, then follow the path to Margit (Stage 2).
-7. **East Limgrave:** Mistwood (Blaidd's howl quest begins), Fort Haight (Dectus Medallion, Left half), Third Church of Marika (a Flask of Wondrous Physick).
+### Step-by-step route
 
-**Bosses (optional unless marked):**
-- Margit, the Fell Omen: required, at the Stormveil gate.
-- Tree Sentinel (near the Church of Elleh): come back at level 20+.
-- Field bosses: Night's Cavalry, Bloodhound Knight Darriwil (Forlorn Hound Evergaol), Erdtree Avatar (Minor Erdtree).
-- Dungeon bosses: Stranded Graveyard catacombs (Fringefolk Hero's Grave, Ulcerated Tree Spirit), Coastal Cave (Demi-Human Chiefs), Groveside Cave (Beastman), Murkwater Cave (Patches).
+1. Start at The First Step and ride or walk around the Tree Sentinel to the Church of Elleh. Find Kalé and the smithing table. Buy a torch if you plan to explore caves.
+2. Approach Gatefront from outside the camp and rest at the Site of Grace. Accept Melina's offer when she appears. The map fragment is at the road's stele and the Whetstone Knife is downstairs inside the ruins.
+3. After receiving Torrent, return to the Church of Elleh at night for the Spirit Calling Bell encounter. If you miss it, check the Twin Maiden Husks at Roundtable Hold later.
+4. Follow the east road to Mistwood and the Third Church of Marika for the Flask of Wondrous Physick. If you want the Dectus Lift route later, put Fort Haight on your map for the left medallion half.
+5. Before Stormveil, follow the road up through Stormhill Shack. Test Margit's delayed swings by watching his weapon instead of rolling at the start of the windup. If you need upgrades, turn south for Weeping Peninsula rather than spending every attempt here.
 
-**Key items:**
-- Flask of Wondrous Physick (Third Church of Marika)
-- Golden Seeds at the Minor Erdtrees and Stormhill
-- Lordsworn's Greatsword (Gatefront)
-- Dectus Medallion (Left) at Fort Haight
+### Sources
 
-**NPCs:** White Mask Varré · Merchant Kalé · Roderika (Stormhill Shack, gives a Spirit Jellyfish ash) · Blaidd (the "half-wolf" quest starts at Mistwood) · Alexander (stuck in the ground on the cliff south-east of the Saintsbridge grace, near Agheel Lake North ✅; hit him from behind until he pops out).
-
-**Missables:** Roderika's later questline. Talk to her at Stormhill before you clear Stormveil, so she moves to the Roundtable Hold.
-
----
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Stage 2: Stormveil Castle (legacy dungeon)
 
-**At a glance:** Level 25–40 · 2–3 h · Grace: Castleward Tunnel, Margit's gate, Gateside Chamber, Stormveil Cliffside, Rampart Tower, Liftside Chamber, Secluded Cell.
+Take Stormveil’s cliff route, open its checkpoints and reach Godrick without charging the defended main gate.
 
-**Route:**
-1. **Margit, the Fell Omen:** at the gate. Summon the Spirit Ashes, and use Margit's Shackle from Patches or the Murkwater Cave merchant to stun him twice.
-2. **Two ways in:** the front gate (dangerous ballistas) or Gostoc's side path (the recommended route, through the Gateside Chamber).
-3. **Climb the cliffside path** to the Rampart Tower and Liftside Chamber.
-4. **Rooftops** to the Secluded Cell, where Nepheli Loux is (later questline).
-5. **Godrick the Grafted:** at the Godrick grace. He has a dragon-arm second phase. Summon Nepheli if she's available.
+### Step-by-step route
 
-**Bosses:** Margit (required), Godrick (required for the main path), Ulcerated Tree Spirit (the castle basement, optional), Lion Guardian (optional), the Crucible Knight in the Stormhill Evergaol (optional, outside).
+1. Beat Margit and rest inside the gatehouse area. Speak to Gatekeeper Gostoc and take the opening in the wall for the cliff route. The front gate is a faster alternative once you can handle the volleys.
+2. Follow the ledges into the interior and activate Stormveil Cliffside. Ascend the rooms, deal with the Banished Knight near the Rusty Key, then use the key to open the locked climb.
+3. From Rampart Tower, cross the rooftops and upper passages. Clear the warhawks one at a time if you need a safe approach. Drop toward the courtyard only after identifying where to shelter from the soldiers.
+4. Secure the Liftside Chamber and Secluded Cell Sites of Grace as you work toward Godrick. Look for Nepheli Loux in the side room by the courtyard before the boss if you want her summon.
+5. Fight Godrick from Secluded Cell. Reset your distance during his wide wind attacks and watch his arm after the transition so you can move before the fire sweeps across the arena.
+6. After the fight, open the throne room route into Liurnia. Visit the Divine Tower of Limgrave separately if you want to activate Godrick's Great Rune for use with Rune Arcs.
 
-**Key items:** Godrick's Great Rune ✅: activate it at the Divine Tower of Limgrave, which unlocks after Godrick. Either take the waygate at Stormveil (touch the portal at the top) or cross Limgrave Tower Bridge from the castle's main entrance, ride the lift and use the rune between the two giant fingers. Also: Golden Seed, Hookclaws.
+### Sources
 
-**Missables:** Gostoc steals runes if you rest at the Gateside Chamber. Watch your rune count.
-
----
+- [PowerPyx Stormveil Castle walkthrough](https://www.powerpyx.com/elden-ring-stormveil-castle-walkthrough/)
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Stage 3: Weeping Peninsula (optional region)
 
-**At a glance:** Level 20–35 · 3–5 h.
+Make a southern detour for flask upgrades and finish the Castle Morne route before returning to the main story.
 
-**Route:**
-1. From Limgrave, cross the Bridge of Sacrifice south.
-2. **Castle Morne:** Edgar's questline (Irina's letter starts at the bridge). Boss: Leonine Misbegotten.
-3. **Ailing Village and the Minor Erdtree:** Erdtree Avatar.
-4. **Tombsward Catacombs** and the Impaler's Catacombs ⚠ confirm both in-game.
-5. **Castle Morne Rampart:** the Map: Weeping Peninsula stele is on the road just south of the Castle Morne Rampart grace ✅.
+### Step-by-step route
 
-**Bosses:** Leonine Misbegotten (Castle Morne), Erdtree Avatar, Ancient Hero of Zamor (Weeping Evergaol), Night's Cavalry (Castle Morne Rampart, night), Cemetery Shade (Tombsward Catacombs).
+1. Take the road south from Limgrave and cross the Bridge of Sacrifice. Sprint through the ballista lane or use cover to approach it. Activate the first grace beyond the bridge.
+2. Speak to Irina near the road and accept her letter if you want the Morne quest. Follow the southern road past Castle Morne Rampart to the castle lift.
+3. Pick up the peninsula map fragment by the main road. Detour to churches for Sacred Tears while you are nearby. The Church of Pilgrimage is in the northern part of the peninsula.
+4. From Castle Morne's courtyard, move around the pile of enemies and climb to the ramparts. Find Edgar on a tower along those walls and deliver the letter if you picked it up.
+5. Open checkpoints on the descent behind the castle and take the cliffs down to the beach. Defeat Leonine Misbegotten for the Grafted Blade Greatsword and speak to Edgar again if you are following Irina's story.
 
-**Key items:** Grafted Blade Greatsword (Castle Morne), Golden Seed.
+### Sources
 
-**NPCs:** Irina and Edgar (starts at the Bridge of Sacrifice). Irina's quest ends badly if you go to Castle Morne before talking to her father.
-
----
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Stage 4: Liurnia of the Lakes
 
-**At a glance:** Level 35–60 · 8–12 h · Big, open lake region. Reached from Stormveil's back exit (Lake-Facing Cliffs grace).
+Reach the lake, pick up a Glintstone Key, and choose between the academy, Caria Manor and your climb to Altus.
 
-**Route:**
-1. **Lake-Facing Cliffs:** you arrive here from Stormveil's back exit. Sorcerer Rogier is in Stormveil Castle, then moves to the Roundtable Hold's east balcony after Godrick ✅. Sorceress Sellen is in Waypoint Ruins (Limgrave).
-2. **Liurnia Lake Shore:** Map: Liurnia, East is the first fragment you reach in Liurnia, guarded by a few enemies ✅.
-3. **Glintstone Key** ✅: on a small island west of the academy, reached on horseback west from the South Raya Lucaria Gate through the shallow lake. It's on a corpse against the rock behind Glintstone Dragon Smarag. You can sneak in and out without fighting it. Map: Liurnia, North is at the edge of Academy Gate Town ✅.
-4. **Raya Lucaria Academy (Stage 5).**
-5. **Northern Liurnia:** Caria Manor and Three Sisters (Ranni's Rise: Ranni's quest begins).
-6. **Bellum Highway** east to the Grand Lift of Dectus and Altus (needs both Dectus Medallion halves); alternative: Ruin-Strewn Precipice (north) to Altus.
+### Step-by-step route
 
-**Bosses:**
-- Required for progress: Rennala (Stage 5). Magma Wyrm Makar blocks the end of the Ruin-Strewn Precipice, the optional route to Altus that skips the Grand Lift of Dectus ✅.
-- Optional: Royal Knight Loretta (Caria Manor), Glintstone Dragon Smarag, Red Wolf of Radagon (academy), Royal Revenant (Kingsrealm Ruins), Adan (Malefactor's Evergaol), Bols (Cuckoo's Evergaol), Alecto (Ringleader's Evergaol), Tibia Mariner, Night's Cavalry and others.
+1. Leave Stormveil through the throne room or use the cliff path east of the castle. Rest at Lake-Facing Cliffs and follow the road below to the shore.
+2. Pick up the fragment by Liurnia Lake Shore, then use the road and visible islands to avoid fighting through every flooded ruin. The academy gate is to the north.
+3. From the sealed South Raya Lucaria Gate, check the meeting-place map. The Academy Glintstone Key lies west of the academy behind Glintstone Dragon Smarag. Ride in for the item and leave if you are skipping the fight.
+4. Return to the south gate with the key and take the seal to Main Academy Gate. Rest before taking the lift if Raya Lucaria is your next objective.
+5. To visit Caria Manor, follow the northwest shore past Kingsrealm Ruins. Defeat Royal Knight Loretta to reach Three Sisters and start Ranni's quest if it suits your route.
+6. To reach Altus, head north through the ravine to the Ruin-Strewn Precipice or collect both Dectus halves for the lift. The academy does not need to be finished before you can explore those approaches.
 
-**Key items:** Carian Regal Scepter (Rennala), Cerulean Amber Medallion, Golden Seeds, Glintstone Key (Academy).
+### Sources
 
-**NPCs:** Ranni (Three Sisters), Blaidd, Iji, Seluvis (Ranni's Rise), Sellen (moves to the academy), Thops (Church of Irith), Rya (Boilprawn Shack, starts Volcano Manor), Hyetta (the Lake-Facing Cliffs, Fia's / Frenzied Flame route).
-
-**Missables:** Rya's necklace ✅: buy it from Blackguard Big Boggart at the Boilprawn Shack for 1,000 runes (or kill him), then return it to Rya for the Volcano Manor invitation. Thops' quest needs the Academy Glintstone Key (the second one, which drops in the Church of the Cuckoo rafters after Red Wolf).
-
----
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Stage 5: Academy of Raya Lucaria (legacy dungeon)
 
-**At a glance:** Level 40–60 · 2–3 h.
+Open Raya Lucaria with the Glintstone Key and reach Rennala through two boss rooms and a rolling-ball corridor.
 
-**Route:**
-Order confirmed against guides ✅:
-1. **Main Academy Gate:** use the Glintstone Key.
-2. **Church of the Cuckoo.**
-3. **Schoolhouse Classroom**, then the Schoolhouse Library.
-4. **Red Wolf of Radagon** (required): its arena holds the Debate Parlor grace. Drops a Memory Stone.
-5. **Debate Parlor** → the rooftops.
-6. **Rennala, Queen of the Full Moon**, in the Raya Lucaria Grand Library at the academy's north end. In phase 1, hit the students glowing yellow to break her shield.
+### Step-by-step route
 
-**Rewards:** Great Rune of the Unborn, the Remembrance of the Full Moon Queen, Carian Regal Scepter. Rennala then lets you respec (needs Larval Tears).
+1. Use the seal at South Raya Lucaria Gate, rest at Main Academy Gate and take the lift. Enter the church and activate Church of the Cuckoo.
+2. Follow the graveyard path to the large turning lift. Ride it up and step off at the cliff landing to reach Schoolhouse Classroom.
+3. Advance past the sorcerers to the Red Wolf of Radagon. Wait out its sword sequence rather than chasing every leap, then rest at Debate Parlor.
+4. Cross the courtyard to the broken stairs and time your ascent against the rolling sphere. Defeat or bypass Moongrum as you make for the lift to Rennala.
+5. In phase one, strike the singing students with glowing barriers until Rennala falls, then hit her while the shield is down. In phase two, move during her opening beam and close in between spell casts. After the fight, she can respec your character with a Larval Tear.
 
----
+### Sources
+
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Stage 6: Caelid & Dragonbarrow
 
-**At a glance:** Level 50–70 (Dragonbarrow 70–90) · 6–10 h · Scarlet Rot everywhere: carry Preserving Boluses.
+Treat southern Caelid and Dragonbarrow as separate trips. You can collect the Dectus half without clearing Redmane Castle.
 
-**Route:**
-1. Ride east out of East Limgrave into Caelid; the Smoldering Church sits at Caelid's western edge ⚠ confirm the entry road.
-2. **Map: Caelid** ✅: at the fork in the road east of Rotview Balcony (Caelid Highway South).
-3. **Sellia, Town of Sorcery:** light the 3 braziers to break the blue barrier over the town ✅; the Sellia Backstreets grace is behind it.
-4. **Redmane Castle:** the Radahn Festival starts ✅ when you rest at a Site of Grace on the Altus Plateau (not Volcano Manor), or by progressing Ranni's questline. While it's active, some NPCs and doors are blocked until Radahn falls. Talk to Jerren at Redmane Castle.
-5. **Radahn, Starscourge:** in Wailing Dunes. Summon all NPCs (Alexander, Blaidd and others).
-6. **Dragonbarrow:** Bestial Sanctum (Gurranq, Deathroot quest), Lenne's Rise, and the Divine Tower of Caelid.
+### Step-by-step route
 
-**Bosses:** Starscourge Radahn (required later for the Nokron path), Commander O'Neil (Swamp of Aeonia), Decaying Ekzykes (dragon), Magma Wyrm (Gael Tunnel), Night's Cavalry, Putrid Avatar, Elder Dragon Greyoll (Dragonbarrow).
+1. Enter from eastern Limgrave and use the highway around the Swamp of Aeonia. Activate graces on the perimeter before taking paths deep into Scarlet Rot terrain.
+2. Follow the southern highway toward the Impassable Greatbridge for Redmane Castle. Check whether the festival is active. The approach and who you fight in the castle change with that state.
+3. If the festival is active, speak to Jerren and use the lift and portal to reach Radahn. Close the opening distance using cover and the summon signs if you want allies during the fight.
+4. After Radahn, look for the impact site south of Mistwood for the descent to Nokron, especially if you are doing Ranni's route.
+5. For the Dectus route, make a separate ride to Fort Faroth in Dragonbarrow. Take the ladder from the opening room to reach the chest with the right half, then retreat if the local enemies are too strong.
 
-**Key items:** Meteorite Staff (Street of Sages Ruins), Rock Sling sorcery, the Moonveil katana (Gael Tunnel), Golden Seeds, Somber Smithing Stones.
+### Sources
 
-**Missables:** Radahn's festival removes the arena for good once won. Kill him before the Mountaintops if you want Jerren's summon.
-
----
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Stage 7: Altus Plateau & Mt. Gelmir
 
-**At a glance:** Level 60–80 · 8–12 h · Reach it via the Grand Lift of Dectus (both medallion halves) or the Ruin-Strewn Precipice (Liurnia north).
+Reach Altus by medallion or ravine, then split your route between the capital entrance and Volcano Manor.
 
-**Route:**
-1. **Altus Plateau:** the Abandoned Coffin, Windmill Village, Shaded Castle (Elemer of the Briar).
-2. **Mt. Gelmir:** Volcano Manor (Rya's quest leads here; Tanith's assassination contracts).
-3. **Toward the capital:** the Sealed Tunnel is a minor dungeon near Windmill Village on the Altus Plateau ✅, not in Leyndell. The Map: Altus Plateau is near the Altus Highway Junction / Outer Wall area (guides disagree on which ⚠).
-4. **Draconic Tree Sentinel** guards the capital gate.
+### Step-by-step route
 
-**Bosses:**
-- Volcano Manor: Godskin Noble (optional) and Rykard, Lord of Blasphemy, a remembrance boss. Use the Serpent-Hunter spear, which is in the boss arena.
-- Others: Magma Wyrm Makar (Precipice), Godefroy the Grafted (Golden Lineage Evergaol), Ancient Dragon Lansseax, Elemer of the Briar (Shaded Castle), Draconic Tree Sentinel (capital gate), Full-Grown Fallingstar Beast.
+1. Take the Grand Lift of Dectus with the left half from Fort Haight and the right half from Fort Faroth, or follow northern Liurnia's ravine through the Ruin-Strewn Precipice and Magma Wyrm Makar.
+2. Activate a grace on the plateau and pick up the map at the roadside stele. Use the main road east for the capital outskirts and the approach to the Draconic Tree Sentinel.
+3. If your goal is the capital, check your Great Runes and complete the Roundtable audience first. Rest near the entrance before iterating on the sentinel fight.
+4. For Mt. Gelmir, use the road west beyond the plateau's Wyndham area and follow the ladder route up the mountain. Consider Rya's invitation route if you are already following her quest.
+5. At Volcano Manor, read the first request if you want the contract line. Finish the contracts and manor NPC steps you care about before killing Rykard, since that fight ends the manor's assassination quest progression.
 
-**Key items:** Great Rune of Rykard, Golden Seeds, Somber Smithing Stones.
+### Sources
 
-**NPCs:** Rya / Tanith / Bernahl (Volcano Manor contracts), Corhyn and Goldmask (Altus, Goldmask quest), Diallos, the Mausoleum Knight.
-
----
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Stage 8: Leyndell, Royal Capital (legacy dungeon)
 
-**At a glance:** Level 80–100 · 3–5 h · Needs **two Great Runes** to enter.
+Open capital checkpoints early and clear the two bosses needed to reach the path to the Mountaintops.
 
-**Route:**
-1. **Outer Wall:** Draconic Tree Sentinel, then the Outer Wall Phantom Tree grace.
-2. **Map: Leyndell, Royal Capital** ✅: next to the Outer Wall Phantom Tree grace, east of the two Tree Sentinels.
-3. **The sewers** (Subterranean Shunning-Grounds): optional, leads to Mohg, the Omen.
-4. **Erdtree Sanctuary:** route over the roofs.
-5. **Elden Throne:** Godfrey, First Elden Lord (golden shade), then Morgott, the Omen King. Morgott is required.
+### Step-by-step route
 
-**Bosses:** Morgott (required), Godfrey (shade, required), Mohg, the Omen (sewers, optional). Crucible Knight & Crucible Knight Ordovis are in Auriza Hero's Grave, outside the capital ✅.
+1. On the usual approach, defeat the Draconic Tree Sentinel outside the capital. Cross the bridge and activate East Capital Rampart.
+2. Follow the ramparts down into the city, navigating toward Avenue Balcony. From that grace, climb the dragon wing and use West Capital Rampart as the next anchor for the upper route.
+3. Climb the giant roots to the Erdtree Sanctuary and defeat Godfrey's golden shade. Activate the grace so a failed attempt higher up does not mean repeating the climb.
+4. Follow the upper route to Queen's Bedchamber, then climb the steps to Morgott. After defeating him, approach the thorns and rest as prompted to receive the Rold Medallion.
+5. Use the eastern gate and the Forbidden Lands for the Grand Lift of Rold. Before defeating Maliketh later, return for capital pickups you want, including the Bolt of Gransax on the giant spear.
 
-**Key items:** the Remembrance of the Omen King, Morgott's Great Rune.
+### Sources
 
-**NPCs:** Melina leads you to the Forge of the Giants after Morgott. Goldmask questline continues.
-
----
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Stage 9: Mountaintops of the Giants & Consecrated Snowfield
 
-**At a glance:** Level 100–120 · 5–8 h · Reached via the Forbidden Lands and the Grand Lift of Rold (needs the Rold Medallion from Melina).
+Follow the main route to the Fire Giant and unlock the separate Snowfield path only if you want the Haligtree or Mohgwyn detours.
 
-**Route:**
-1. **Forbidden Lands:** Black Blade Kindred.
-2. **Grand Lift of Rold** to the Mountaintops.
-3. **Castle Sol:** Commander Niall (optional; gives the Haligtree Secret Medallion, Right half).
-4. **Fire Giant** at the Forge approach (required).
-5. **Forge of the Giants:** Melina leaves you here. The Lord of Frenzied Flame ending ✅ comes from the Three Fingers at the bottom of the Subterranean Shunning-Grounds (Leyndell sewers). You must be fully unequipped to pass the Frenzied Flame Proscription door. Meeting them before the Forge adds an extra Melina scene; meeting them after means Melina leaves you for good.
-6. **Consecrated Snowfield** (optional; needs both Haligtree Secret Medallion halves, the left from Albus in Liurnia's Village of the Albinaurics).
+### Step-by-step route
 
-**Bosses:** Fire Giant (required), Commander Niall, Borealis, the Freezing Fog (dragon), Death Rite Bird, Great Wyrm Theodorix.
+1. Cross the Forbidden Lands from Leyndell and use the Rold Medallion at the lift. Collect the first Mountaintops map fragment and work toward Zamor Ruins as a checkpoint.
+2. Follow the mountain road and narrow bridge toward Ancient Snow Valley Ruins. Cross the frozen lake area and reach the Church of Repose side of the mountains, then secure Foot of the Forge.
+3. Enter the Fire Giant arena. Target the injured ankle in phase one and keep enough stamina to dodge as he rolls away. After the transition, avoid standing where the flame patches are about to erupt.
+4. At Forge of the Giants, follow the rim to the grace rather than dropping into the bowl. Resolve the dialogue at the grace when you are ready to advance the story to Farum Azula.
+5. For Consecrated Snowfield, collect Albus's right Secret Medallion half in the Village of the Albinaurics and the left half beyond Commander Niall in Castle Sol. Switch the action at the Rold lift to hoist the secret medallion.
 
-**Missables:** the Forge burns the Erdtree, and Leyndell changes into Ashen Capital. Finish Leyndell side content (Goldmask, Seluvis) before burning.
+### Sources
 
----
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Stage 10: Crumbling Farum Azula (legacy dungeon)
 
-**At a glance:** Level 110–130 · 3–4 h.
+Use the Farum Azula graces to shorten both boss runs, and return to collect any remaining Leyndell items before Maliketh.
 
-**Route:** Godskin Duo (required) → Beside the Great Bridge → Maliketh, the Black Blade (required; destroys the Rune of Death).
+### Step-by-step route
 
-**Bosses:** Godskin Duo, Dragonlord Placidusax (optional ✅: from the Beside the Great Bridge grace, go back and take the lift all the way down, head west down the steps, through a building to an outside area, and you're transported to his arena), Maliketh.
+1. From the arrival point, use the broken structures to descend onto the main route. Activate Crumbling Beast Grave and follow the passages down to Dragon Temple.
+2. Reach the Godskin Duo. Both share a boss health pool and may reappear if the shared bar is still active. Use pillars to separate their attacks and consider sleep to control one at a time.
+3. After the Duo, activate Dragon Temple Altar and follow the exterior ruins and rooftops toward Beside the Great Bridge. Pick off ranged enemies before crossing narrow gaps with no cover.
+4. Optional: go down from the bridge approach toward the floating platforms for Dragonlord Placidusax. That detour is separate from the main exit.
+5. Take the bridge up to Maliketh when you are ready. Stay mobile during his second phase and let him finish the aerial sequence before committing to a long attack. Winning sends you to the Ashen Capital.
 
----
+### Sources
 
-## Stage 11: Leyndell, Ashen Capital → Elden Throne (final)
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
-**Route:** Sir Gideon Ofnir (required) → Godfrey, First Elden Lord / Hoarah Loux (required) → Radagon of the Golden Order + the Elden Beast (final).
+## Leyndell, Ashen Capital and the Elden Throne
 
-**Ending choice:** decided at the Elden Throne after Radagon and the Elden Beast. See the Endings page for the six endings and their quest requirements.
+Finish the Ashen Capital route and check which ending interactions you have unlocked before using the final prompt.
 
----
+### Step-by-step route
+
+1. Rest at the Ashen Capital grace and go through the new approach to the Erdtree Sanctuary. Defeat Sir Gideon Ofnir there and activate the sanctuary grace.
+2. Retrace the upper route to Queen's Bedchamber and climb to the Elden Throne. Against Godfrey, jump or dodge the shockwaves based on your positioning rather than trying to run away from every stomp.
+3. Treat Hoarah Loux's open-arm approaches as potential grabs. Keep movement available instead of spending all your stamina attacking after one dodge.
+4. Enter the Erdtree for Radagon and the Elden Beast. Conserve healing in the first battle, and prioritize a clean approach when the second boss retreats instead of swinging at empty ground.
+5. Read the final interactions carefully before choosing one. Ranni's summon sign is separate from the interaction at Marika. The Frenzied Flame can restrict other choices unless you have reversed it by the relevant quest route.
+
+### Sources
+
+- [Ashen Capital walkthrough](https://www.powerpyx.com/elden-ring-leyndell-ashen-capital-walkthrough/)
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Optional legacy areas
 
-### Miquella's Haligtree & Elphael (Level 120–150)
-- **Route:** Consecrated Snowfield → Ordina, Liturgical Town (Evergaol puzzle) → Haligtree branches → Elphael, Brace of the Haligtree.
-- **Bosses:** Loretta, Knight of the Haligtree; Malenia, Blade of Miquella. Malenia is the hardest base-game boss: summon the Mimic Tear.
+Choose your underground or legacy detour by its entry gate rather than assuming each optional area follows the previous one.
 
-### Caria Manor & Ranni's questline
-- Covered as quest steps in Stage 4. The full questline runs through Nokron, Ainsel River, Lake of Rot, Moonlight Altar and Cathedral of Manus Celes.
+### Step-by-step route
 
-### Underground: Siofra River, Ainsel River, Nokron, Deeproot Depths, Lake of Rot
-- **Siofra River** ✅: the Siofra River Well lift in Mistwood, just north of the Minor Erdtree. Ancestor Spirit boss; Dragonkin Soldier.
-- **Nokron, Eternal City:** opens after Radahn's star falls. Mimic Tear and Regal Ancestor Spirit; Fingerslayer Blade (Ranni's quest).
-- **Ainsel River** ✅: the Ainsel River Well lift in eastern Liurnia (Ainsel River Well Depths grace at the bottom). Dragonkin Soldier of Nokstella; leads to the Lake of Rot and Astel, Naturalborn of the Void.
-- **Deeproot Depths:** Fia's Champions, Lichdragon Fortissax (Fia's quest), and Crucible Knight Siluria (near The Nameless Eternal City grace; drops Siluria's Tree) ✅.
-- **Mohgwyn Palace:** via the White Mask Varré quest (bloody finger) or the Consecrated Snowfield waygate. Mohg, Lord of Blood. The bird rune farm sits on the stairs here.
+1. Take the Siofra River Well in Mistwood to enter lower Siofra. For Nokron itself, defeat Radahn and use the new crater near Mistwood.
+2. For Nokstella, follow Ranni's quest after retrieving the Fingerslayer Blade. The Renna's Rise portal takes you to Ainsel River Main for the rest of the underground route.
+3. For the Haligtree, reach Consecrated Snowfield with the secret medallion and go to Ordina. Light all four figures inside its evergaol to open the teleporter beyond the seal.
+4. For Mohgwyn Palace, advance Varré's quest and use the Pureblood Knight's Medal, or find the gateway on the west side of Consecrated Snowfield.
+5. For the Subterranean Shunning-Grounds, use the capital well and activate Underground Roadside. Separate its sewer and Frenzied Flame branches in your notes so you know which ending-related interactions you have taken.
 
----
+### Sources
+
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
 ## Shadow of the Erdtree DLC (Land of Shadow)
 
-**Requirements:** defeat Starscourge Radahn and Mohg, Lord of Blood, then touch the withered arm in Mohgwyn Palace.
+Enter the Land of Shadow, build up your Scadutree Blessing, and check NPC quests before the DLC's late transition.
 
-**Progression note:** the Scadutree Fragment level matters more than rune level. Aim for **Blessing 10+ before Messmer and 15–20 for the final boss**.
+### Step-by-step route
 
-| Stage | Main route | Key bosses |
-|---|---|---|
-| Gravesite Plain | Arrival, Belurat Tower Settlement | Divine Beast Dancing Lion (required) |
-| Castle Ensis | Cross to Scadu Altus | Rellana, Twin Moon Knight (required) |
-| Scadu Altus | Moorth Ruins, Bonny Village, Ruined Forge areas | Commander Gaius (optional), Golden Hippopotamus (Shadow Keep) |
-| Shadow Keep | Main Plaza → Church District → Specimen Storehouse (lift) ✅ | Messmer the Impaler (required; his flame burns the seal) |
-| Rauh Base / Ancient Ruins of Rauh | Church of the Bud | Romina, Saint of the Bud (required) |
-| Abyssal Woods / Midra's Manse | Optional | Midra, Lord of Frenzied Flame |
-| Cerulean Coast / Finger Ruins | Optional | Putrescent Knight, Metyr |
-| Jagged Peak | Optional (dragon area) | Bayle the Dread |
-| Enir-Ilim | Final | Promised Consort Radahn (final) |
+1. Defeat Starscourge Radahn and Mohg, Lord of Blood. Touch the withered arm at Mohg's cocoon to enter the expansion and activate the first grace.
+2. Follow Gravesite Plain to Three-Path Cross, then approach Belurat or Castle Ensis. Collect Scadutree Fragments along the route and apply them when you rest instead of leaving them unused.
+3. Clear Castle Ensis for the usual route to Scadu Altus. Explore nearby crosses, roads and fragments to prepare for Shadow Keep.
+4. In Shadow Keep, open the Storehouse checkpoints and reach Messmer for his Kindling. Talk to DLC characters again after major changes in the region, as their dialogue and locations can change.
+5. Reach Rauh and defeat Romina when you are ready for the endgame. Finish the NPC objectives you still want before using Messmer's Kindling on the sealing tree, then continue into Enir-Ilim.
 
-**Scadutree Fragments:** 50 in total. Crosses of Miquella mark many fragments.
-**Revered Spirit Ash:** 25 in total, found in the Land of Shadow.
+### Sources
 
----
+- [PC Gamer Shadow of the Erdtree route and quest guides](https://www.pcgamer.com/games/rpg/elden-ring-shadow-of-the-erdtree-guide/)
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)
 
-## Map data
+## Map fragments, markers and route checkpoints
 
-### In-game map fragments (base game)
+Use map fragments to reveal terrain, Sites of Grace to secure progress and markers to keep each optional objective separate.
 
-Each region's map is a "Map Fragment" collected from a stele (pillar), except the underground maps, which are found on corpses. Most guides list **19 base-game fragments**. The DLC has its own set, which reveal the Land of Shadow.
+### Step-by-step route
 
-| Region | Fragment | Where (summary) |
-|---|---|---|
-| Limgrave | West | Stele beside the Gatefront grace |
-| Limgrave | East | Mistwood area, east of the first Limgrave fragment ⚠ confirm exact stele |
-| Weeping Peninsula | — | Road just south of Castle Morne Rampart grace ✅ |
-| Liurnia | East / North / West | East: first one on entering Liurnia, near Liurnia Lake Shore ✅ · North: edge of Academy Gate Town ✅ · West: ⚠ confirm |
-| Caelid | — | Road fork east of Rotview Balcony (Caelid Highway South) ✅ |
-| Dragonbarrow | — | Along the road east of the Dragonbarrow West grace, south of the Divine Tower of Caelid ✅ |
-| Altus Plateau | — | Guides disagree: Altus Highway Junction or Outer Wall Phantom Tree area ⚠ |
-| Mt. Gelmir | — | Down the slope from the peak, guarded by a giant severed hand ✅ |
-| Leyndell | — | Beside the Outer Wall Phantom Tree grace, east of the two Tree Sentinels ✅ |
-| Mountaintops of the Giants | West / East | East: near Giant's Gravepost grace, across the chain south of the fortress ✅ · West: ⚠ confirm |
-| Consecrated Snowfield | — | Short ride north across the river from the Inner Consecrated Snowfield grace ✅ |
-| Siofra River | — | Corpse on the right of the stairs approaching the grace ✅ |
-| Ainsel River | — | Corpse in a columned structure in the south-west ✅ |
-| Deeproot Depths | — | Corpse in a gazebo in the middle of the city area ✅ |
-| Mohgwyn Palace (Dynasty Mausoleum) | — | Stone ruin just before the Mohgwyn Dynasty Mausoleum grace ✅ |
-| Lake of Rot | — | Corpse at the lake's edge, entering from Nokstella ✅ |
+1. Find the stele symbol in unrevealed terrain. Ride to that roadside monument for the fragment, then open your map to plan the next stretch around cliffs and lakes.
+2. Set a beacon on a single destination you are actively traveling to. Remove it on arrival so it does not pull you back to a completed location later.
+3. Use different map markers for a locked door, difficult boss and unfinished quest. Place a marker at an entrance even if the dungeon extends far from the door underground.
+4. Switch map layers when tracking the underground wells or following the Siofra and Ainsel routes. Read the nearest named grace rather than trying to infer which path connects from its screen position.
+5. Track geographical gates in a short list: the Dectus Lift, the Rold Lift, the secret medallion exit and the DLC cocoon. Which medallion or story check you need depends on the gate, not the marker.
 
-Several locations above are summaries from memory: confirm each with your own play.
+### Sources
 
-### Reference maps to link (do not copy)
-
-- **PC Gamer:** [All Elden Ring map fragment locations](https://www.pcgamer.com/elden-ring-map/)
-- **GamesRadar:** [All map fragment locations](https://www.gamesradar.com/elden-ring-map-fragments) · [Shadow of the Erdtree fragments](https://gamesradar.com/games/action-rpg/shadow-of-the-erdtree-map-fragments)
-- **Windows Central:** [All Map Fragment locations](https://www.windowscentral.com/elden-ring-all-map-fragment-locations)
-- **TechRadar:** [Complete list of map fragment locations](https://techradar.com/how-to/elden-ring-map-where-to-find-all-of-the-map-fragments)
-
-Interactive community maps (Fextralife, MapGenie) can be linked from "Further reading". Don't embed or copy their maps.
-
-### Making IRPGUniverse's own maps
-
-For each stage page:
-1. Take an in-game map screenshot after collecting the fragment (your own screenshot of the game's map is fine as commentary).
-2. Overlay numbered markers matching the walkthrough steps: grace (◆), boss (☠), key item (★), NPC (●).
-3. Export as WebP with alt text "Elden Ring [region] map with numbered walkthrough points".
+- [Eldenpedia maps reference](https://eldenring.wiki.gg/wiki/Maps)
+- [PowerPyx regional walkthroughs](https://www.powerpyx.com/elden-ring-walkthrough-all-areas/)
+- [Eldenpedia progression guide](https://eldenring.wiki.gg/wiki/Game_Progress_Route)

@@ -25,21 +25,23 @@ describe('source parity', () => {
       }
     }
   });
-  it('has sourced walkthrough routes for every formerly overview-only game', () => {
-    const withReferences = games.filter(game => game.sections.some(section => section.sources));
-    expect(withReferences).toHaveLength(25);
+  it('publishes a sourced, ordered walkthrough for every game', () => {
     expect(Object.keys(starts).sort()).toEqual(games.map(game => game.slug).sort());
     for (const game of games) {
-      expect(game.sections.length).toBeGreaterThan(1);
       const stages = game.sections.slice(1);
-      stages.forEach((stage, index) => expect(stage.number).toBe(index + 1));
-      if (!withReferences.includes(game)) continue;
-      const sourced = stages.filter(stage => stage.sources);
-      expect(sourced.length).toBeGreaterThanOrEqual(3);
-      for (const stage of sourced) {
-        expect(stage.sources?.every(url => url.startsWith('https://'))).toBe(true);
-        expect(stage.text.match(/^\d+\. /gm)?.length ?? 0).toBeGreaterThanOrEqual(3);
-      }
+      expect(stages.length, game.slug).toBeGreaterThanOrEqual(3);
+      const start = starts[game.slug as keyof typeof starts];
+      const firstStage = 'firstStage' in start ? start.firstStage : 1;
+      expect(stages.some(stage => stage.number === firstStage)).toBe(true);
+      expect(game.sections[0].title).not.toMatch(/draft/i);
+      stages.forEach((stage, index) => {
+        const label = game.slug + '/' + stage.number;
+        expect(stage.number, label).toBe(index + 1);
+        expect(stage.sources?.length ?? 0, label).toBeGreaterThanOrEqual(1);
+        expect(stage.sources?.every(url => url.startsWith('https://')), label).toBe(true);
+        expect(stage.text.match(/^\d+\. /gm)?.length ?? 0, label).toBeGreaterThanOrEqual(3);
+        expect(stage.text.split('### Sources')[0].trim().split(/\s+/).length, label).toBeGreaterThanOrEqual(125);
+      });
     }
   });
   it('preserves the news inventory and public company contacts', () => {

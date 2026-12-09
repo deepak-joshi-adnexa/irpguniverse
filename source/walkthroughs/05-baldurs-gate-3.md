@@ -1,49 +1,110 @@
-# Baldur's Gate 3: act-by-act walkthrough (text draft)
+# Baldur's Gate 3 walkthrough overview
 
-> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet; tested version should be Patch 8 + Hotfix #36. ⚠ = check first.
+Follow the broad act route while choosing your own alliances and party. Keep an eye out for map warnings before leaving regions behind.
+
+Bring at least one way to control a doorway or high ground. Save before a travel warning if you still have unfinished companion leads.
 
 ## Prologue: Nautiloid
-1. Character creation (origin or custom; the Dark Urge is a special origin).
-2. Free Shadowheart from the pod; recruit Lae'zel.
-3. Fight through to the helm; the ship crashes on the Sword Coast.
-4. **Missable:** Us, the intellect devourer (free it from the pod), and the Nautiloid's loot.
+
+Reach the transponder before the battle on the bridge consumes your turns. Shadowheart is an optional rescue you can do on the way.
+
+### Step-by-step route
+
+1. Leave the starting pod room and cross the damaged ship. In the upper room, interact with Myrnath if you want the temporary companion Us.
+2. Continue along the exterior route until Lae’zel joins you. Deal with the smaller enemies as you move toward the room with the trapped cleric.
+3. To rescue Shadowheart, pick up the Eldritch Rune from the adjacent room and use the pod console. Some classes can solve the pod another way, so read the interaction options before leaving.
+4. In the helm, move toward the far transponder while the illithid and Commander Zhalk fight. Use Dash when a character has no useful action, and clear enemies that block the path.
+5. Interact with the transponder as soon as someone reaches it. Killing Zhalk is optional and adds risk if you only need to finish the prologue.
+
+### Sources
+
+- [Escape the Nautiloid quest walkthrough](https://bg3.wiki/wiki/Escape_the_Nautiloid)
+- [BG3 Wiki quest reference](https://bg3.wiki/wiki/Quests)
 
 ## Act 1: Wilderness, Grove, Underdark, Mountain Pass
 
-| Area | Main goals | Key fights | Missables |
-|---|---|---|---|
-| Crash site / Roadside Cliffs | Recruit Astarion, Gale | Intellect devourers | — |
-| Emerald Grove | Tiefling vs druid conflict; Wyll | Goblin raid at the gate | Arabella's fate |
-| Blighted Village | Owlbear cave, Auntie Ethel trail | Gnolls ⚠ | — |
-| Riverside Teahouse / Sunlit Wetlands | Auntie Ethel (Hag) | Auntie Ethel | Mayrina's husband |
-| Goblin Camp (Shattered Sanctum) | The three goblin leaders: Dror Ragzlin, Priestess Gut, Minthara | All three | Minthara recruit (Durge/evil route), Halsin rescue |
-| Underdark | Myconid Colony, Grymforge | Spectator ⚠, Nere | Duergar quests |
-| Grymforge | Adamantine Forge | Grym (Adamantine Forge) | Adamantine gear |
-| Mountain Pass / Rosymorn | Githyanki crèche | Inquisitor W'wargaz | Lae'zel's quest step |
+Recruit a workable party, resolve the Emerald Grove conflict and choose your approach to the Shadow-Cursed Lands.
 
-**Act 1 ending:** reach Act 2 by the Mountain Pass (crèche) or the Underdark (Grymforge → Shadow-Cursed Lands).
+### Step-by-step route
+
+1. Explore the crash area thoroughly enough to find early companions. Bring melee protection and a character who can handle traps or locks before pushing into ruins.
+2. Go to the Emerald Grove and learn what the refugees and druids need. Update your journal before traveling to the goblin leaders so you know which outcomes you are pursuing.
+3. Complete the Grove outcome and quest steps you care about before accepting the Mountain Pass warning. That transition can settle open Act 1 situations even if you can still walk back.
+4. For the Underdark, use an entrance such as the Defiled Temple route, visit the Myconid Colony to orient yourself, then cross to Grymforge and locate the lift.
+5. For the Mountain Pass, visit Rosymorn and the crèche if you want Lae’zel's story, then take the path onward. The two branches are compatible before Act 2's harder point of no return.
+
+### Sources
+
+- [BG3 Wiki time-sensitive activities](https://bg3.wiki/wiki/Time_sensitive_activities)
+- [BG3 Wiki quest reference](https://bg3.wiki/wiki/Quests)
 
 ## Act 2: Shadow-Cursed Lands
 
-1. **Last Light Inn:** Jaheira, Isobel. Protect the inn from the attack; you lose companions here if Isobel is taken.
-2. **Moonrise Towers:** Ketheric Thorm's base. First visit is safe; rescue the prisoners from below.
-3. **Gauntlet of Shar:** Shadowheart's trials; Balthazar; Nightsong.
-4. **House of Healing:** Malus Thorm; Halsin's portal quest (Thaniel).
-5. **Final:** assault on Moonrise Towers → Ketheric Thorm (two phases) → Apostle of Myrkul.
+Get reliable protection from the curse, visit Moonrise before the assault and finish prison rescues before entering the Shadowfell.
 
-**Missables:** Dame Aylin (Nightsong) vs letting Shadowheart kill her; Isobel; the Last Light Inn attack.
+### Step-by-step route
 
-## Act 3: Rivington, Wyrm's Crossing, Lower City, Upper City
+1. Keep your party grouped around a light source in the weaker curse. Seek Last Light Inn for a safe operating base and learn where a functioning Moonlantern can be obtained.
+2. Acquire a way through the stronger curse from the convoy or another available Moonlantern source. Verify protection on the full party before moving into deeper terrain.
+3. Infiltrate Moonrise while it is still friendly to visitors. Visit its prison and resolve the captives you intend to save before the tower becomes the assault objective.
+4. Work through the Grand Mausoleum and the Gauntlet of Shar. At the Shadowfell entrance prompt, finish Moonrise and Last Light objectives first if they are still in your journal.
+5. After resolving the Nightsong choice, return to Moonrise and push to the rooftop. Follow Ketheric into the colony to finish his encounter, then use the route to Baldur's Gate.
 
-- **Rivington:** the circus, the Open Hand Temple murders, and Wyrm's Rock Fortress.
-- **Lower City:** the Iron Throne (timed rescue), Bhaal temple (Orin), Guildhall, Sorcerous Sundries, Karlach's Infernal Engine.
-- **House of Hope:** Raphael's heist; recovering Karlach's heart / the Orphic Hammer.
-- **Elder brain finale:** Gortash (Wyrmway / Steel Watch Foundry), Orin, then the Netherbrain.
+### Sources
 
-**Endings:** decided by who controls the Netherbrain, the Emperor vs Orpheus choice, Karlach's fate and the Dark Urge choice.
+- [The Chosen of Shar route](https://bg3.wiki/wiki/The_Chosen_of_Shar)
+- [Shadowfell point of no return](https://bg3.wiki/wiki/Time_sensitive_activities)
+- [BG3 Wiki quest reference](https://bg3.wiki/wiki/Quests)
 
-## Companion quest pages
-Astarion · Gale · Karlach · Lae'zel · Shadowheart · Wyll · Halsin · Jaheira · Minsc · Minthara · Dark Urge. One page each with act-by-act steps.
+## Act 3: Rivington, the Lower City and the finale
 
-## Map data
-In-game map with fast travel (waypoints). **Make your own:** annotated screenshots per region with waypoints numbered.
+Enter through Rivington, keep Gortash's coronation available, and finish rescue and companion quests before the final crossing.
+
+### Step-by-step route
+
+1. Explore Rivington and take an entry route through the crossing into Wyrm's Rock. Attend the coronation if you want to keep its dialogue and connected quests available.
+2. Secure Lower City waypoints and sort your journal into companion, rescue and Netherstone objectives. Prioritize the Iron Throne before actions that destroy that rescue opportunity.
+3. For Gortash, decide how you want to handle his offer. If you are dismantling his defenses, resolve the Iron Throne first and then investigate the Steel Watch Foundry.
+4. For Orin, follow the murder investigation toward the tribunal and the Temple of Bhaal. Take the route that fits your rescue priority rather than assuming an ally's outcome is automatic.
+5. Gather the needed stones and finish remaining quests before taking the Morphic Pool route. Read the final transition prompt, since the city is no longer a base once you advance through it.
+
+### Sources
+
+- [Steel Watch and Iron Throne dependencies](https://bg3.wiki/wiki/Disable_the_Steel_Watch)
+- [Gortash Netherstone route](https://bg3.wiki/wiki/Get_Gortash%27s_Netherstone)
+- [BG3 Wiki quest reference](https://bg3.wiki/wiki/Quests)
+
+## Companion quests from recruitment to the city
+
+Keep the companion whose quest you are pursuing in the active party when visiting the relevant site and check their journal after major story scenes.
+
+### Step-by-step route
+
+1. In Act 1, recruit early companions around the crash, Roadside Cliffs and Grove. Talk to each at camp to start tracking their quest.
+2. Take Lae’zel on the Mountain Pass and crèche detour if you want that story. Track Karlach's infernal iron and Dammon before advancing major Grove decisions.
+3. Bring Shadowheart to the Gauntlet of Shar and read the point-of-no-return warning before entering the Shadowfell. This part of her quest cannot be deferred to the city.
+4. In Act 3, match the destination to the companion: Cazador's Palace for Astarion, House of Grief for Shadowheart and the Iron Throne route for Wyll's father where available.
+5. Long rest when it is safe and talk to companions after their big scenes. Check the time-sensitive list first if the game has just presented an immediate rescue or turn-based emergency.
+
+### Sources
+
+- [BG3 Wiki companions and recruitment](https://bg3.wiki/wiki/Party)
+- [Time-sensitive companion events](https://bg3.wiki/wiki/Time_sensitive_activities)
+- [BG3 Wiki quest reference](https://bg3.wiki/wiki/Quests)
+
+## Waypoint and journal route planning
+
+Use waypoint names and journal warnings to track act transitions. Returning to a marker does not reverse a story outcome.
+
+### Step-by-step route
+
+1. In Act 1, mark the Emerald Grove, Goblin Camp and your chosen entry to the Underdark or Mountain Pass before moving across the region boundary.
+2. In Act 2, establish Last Light and Moonrise as separate travel anchors. Keep a reliable curse-protection plan for the space between them.
+3. In Act 3, group objectives by Rivington, Wyrm's Rock and Lower City. Open local waypoints before following basements or sewers into side quests.
+4. When an NPC gives a quest, inspect the journal and select the matching marker. If the entry has a visible emergency, resolve it before long resting or ignoring it.
+5. Treat the Shadowfell entrance and Morphic Pool as explicit final checks for their parts of the map. Save before crossing if you want to compare consequences.
+
+### Sources
+
+- [BG3 Wiki transition warnings and time-sensitive quests](https://bg3.wiki/wiki/Time_sensitive_activities)
+- [BG3 Wiki quest reference](https://bg3.wiki/wiki/Quests)
