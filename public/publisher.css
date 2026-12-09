@@ -34,7 +34,15 @@
   z-index: -1;
   pointer-events: none;
 }
-.publisher-hero-field > .publisher-backdrop { object-position: 68% center; }
+.publisher-hero-field picture > .publisher-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 68% center;
+}
 .publisher-hero-field::after {
   background: linear-gradient(90deg, #101019 5%, #101019f0 34%, #10101962 75%),
     linear-gradient(0deg, #101019, transparent 36%);

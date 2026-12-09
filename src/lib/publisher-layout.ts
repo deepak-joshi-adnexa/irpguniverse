@@ -52,7 +52,9 @@ export function publisherLayout(route: string, body: string) {
     $('.hero').append($('<div>').addClass('publisher-hero-field').attr('aria-hidden', 'true'));
     addImage($('.publisher-hero-field'), 'elden-ring', true);
     $('.publisher-hero-field .publisher-wordmark').remove();
-    addImage($('.ncart'), 'elden-ring', true);
+    $('.publisher-hero-field .publisher-backdrop').attr('decoding', 'sync').wrap('<picture></picture>')
+      .before('<source media="(max-width: 640px)" srcset="/game-art/elden-ring-mobile.webp">');
+    addImage($('.ncart'), 'elden-ring');
     addImage($('.feat > .img'), 'elden-ring');
     $('#lib h2').text('Browse the RPG library');
     $('#lib .row').append('<a class="chip" href="/games/">Open the game directory →</a>');
