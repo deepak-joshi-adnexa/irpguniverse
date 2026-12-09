@@ -2,6 +2,18 @@ const jsonOptions = (data: object) => ({
   method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data),
 });
 
+const publisherMenu = document.querySelector<HTMLDetailsElement>('[data-publisher-menu]');
+if (publisherMenu) {
+  document.addEventListener('click', event => {
+    if (publisherMenu.open && event.target instanceof Node && !publisherMenu.contains(event.target)) publisherMenu.open = false;
+  });
+  publisherMenu.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !publisherMenu.open) return;
+    publisherMenu.open = false;
+    publisherMenu.querySelector('summary')?.focus();
+  });
+}
+
 for (const form of document.querySelectorAll<HTMLFormElement>('form[data-contact], form[data-newsletter]')) {
   const renderedAt = Date.now();
   form.addEventListener('submit', async event => {

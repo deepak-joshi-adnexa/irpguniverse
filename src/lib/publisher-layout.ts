@@ -2,6 +2,7 @@ import { load } from 'cheerio';
 import { gameArt } from './game-art';
 import fieldNotes from '../content/field-notes.json';
 import archivePosts from '../content/wordpress-posts.json';
+import publisherMenu from '../components/publisher-menu.html?raw';
 
 const archiveSpotlights = ['cutting-edge-gaming-gadgets', 'the-evolution-of-headphones', 'the-latest-breakthroughs-in-ai-technology'];
 const dispatchSection = '<section class="wrap publisher-shelf" aria-labelledby="dispatch-heading"><div class="row"><h2 id="dispatch-heading">Studio dispatches</h2><a class="chip" href="/news/dispatch/">All dispatches →</a></div><div class="publisher-shelf-grid publisher-note-grid" data-newsroom></div></section>';
@@ -17,6 +18,8 @@ export function publisherLayout(route: string, body: string) {
   const slug = route.startsWith('/games/') ? route.split('/')[2]
     : ['/game/', '/boss/', '/build/', '/endings/'].includes(route) ? 'elden-ring' : '';
   const $ = load(body, undefined, false);
+  const topbar = $('header .hr').first();
+  (topbar.length ? topbar : $('header > .wrap').first()).append(publisherMenu);
   $('header .logo .mark, .site-footer .logo .mark').replaceWith(
     '<img class="publisher-brand-mark" src="/brand/mark.png" width="28" height="28" alt="">',
   );

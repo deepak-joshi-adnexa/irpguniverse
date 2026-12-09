@@ -139,6 +139,47 @@ body:has(.publisher-home) header {
 .ntop .publisher-art { color: #fff; --muted: #e3dfea; }
 .publisher-nav > .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .publisher-nav nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.publisher-menu { position: relative; flex: none; z-index: 4; }
+.publisher-menu > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 5px 12px;
+  border: 1px solid #856b42;
+  border-radius: 999px;
+  background: #211b23;
+  color: #f3dfb5;
+  font: 600 .83rem/1.2 system-ui, sans-serif;
+  cursor: pointer;
+}
+.publisher-menu > summary::-webkit-details-marker { display: none; }
+.publisher-menu-mark { color: #eac783; }
+.publisher-menu-chevron { width: 6px; height: 6px; border-right: 1px solid; border-bottom: 1px solid; transform: rotate(45deg); margin-block-start: -3px; }
+.publisher-menu[open] > summary .publisher-menu-chevron { transform: rotate(225deg); margin-block-start: 3px; }
+.publisher-menu-panel {
+  position: absolute;
+  inset-block-start: calc(100% + 8px);
+  inset-inline-end: 0;
+  width: min(235px, calc(100vw - 36px));
+  list-style: none;
+  margin: 0;
+  padding: 7px;
+  border: 1px solid #856b42;
+  border-radius: 13px;
+  background: #211b23;
+  box-shadow: 0 12px 32px #0007;
+  font: 500 .9rem/1.35 system-ui, sans-serif;
+}
+.publisher-menu:not([open]) .publisher-menu-panel { display: none; }
+.publisher-menu-panel a { display: flex; justify-content: space-between; align-items: center; min-height: 42px; gap: 12px; padding: 8px 10px; border-radius: 8px; color: #fff6e6; text-decoration: none; }
+.publisher-menu-panel a:is(:hover, :focus-visible) { background: #392c35; color: #fff6e6; }
+.publisher-menu-panel a > span:last-child { color: #eac783; }
+@media (max-width: 650px) {
+  .publisher-menu > summary { padding-inline: 8px; }
+  .publisher-menu-mark { display: none; }
+}
 .publisher-guide-links {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(185px, 100%), 1fr));

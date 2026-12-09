@@ -161,3 +161,30 @@ test('the newsroom story links to a full dispatch with the official source', asy
   await expect(page.locator('a[href^="https://steamcommunity.com/ogg/"]')).toBeVisible();
 });
 
+test('Publisher navbar opens on mobile and by keyboard across site layouts', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":false}'));
+  await page.setViewportSize({ width: 360, height: 800 });
+  for (const route of ['/', '/games/elden-ring/', '/news/', '/legal/privacy/']) {
+    await page.goto(route);
+    const menu = page.locator('header [data-publisher-menu]');
+    const trigger = menu.locator('summary');
+    await expect(trigger).toBeVisible();
+    await trigger.press('Enter');
+    await expect(menu.getByRole('link', { name: 'Contact' })).toHaveAttribute('href', '/legal/contact/');
+    await expect(menu.getByRole('link', { name: 'Privacy Policy' })).toHaveAttribute('href', '/legal/privacy/');
+    await expect(menu.getByRole('link', { name: 'Terms & Conditions' })).toHaveAttribute('href', '/legal/terms/');
+    expect(await menu.locator('ul').evaluate(el => {
+      const rect = el.getBoundingClientRect();
+      return rect.left >= 0 && rect.right <= innerWidth;
+    }), route).toBe(true);
+    await menu.getByRole('link', { name: 'Contact' }).press('Escape');
+    await expect(trigger).toBeFocused();
+    await expect(menu.getByRole('link', { name: 'Contact' })).toBeHidden();
+  }
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/');
+  await page.locator('header [data-publisher-menu] summary').click();
+  await page.locator('header [data-publisher-menu]').getByRole('link', { name: 'Terms & Conditions' }).click();
+  await expect(page).toHaveURL(/\/legal\/terms\/$/);
+});
+
