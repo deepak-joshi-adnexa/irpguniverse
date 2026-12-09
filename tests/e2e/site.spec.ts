@@ -112,6 +112,25 @@ test('ads remain disabled with a stale opt-in and after accepting cookies', asyn
     .toEqual(['placeholder.example.com, placeholder, DIRECT, placeholder']);
 });
 
+test('homepage reading routes and newsroom are available before JavaScript', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 844 } });
+  try {
+    const page = await context.newPage();
+    await page.goto('/');
+    const routes = page.locator('#reading-routes');
+    await expect(routes.locator('article')).toHaveCount(3);
+    await expect(routes.locator('ol a')).toHaveCount(9);
+    await expect(page.locator('[data-newsroom] a').first()).toBeVisible();
+    expect(await page.locator('main.publisher-home > section').evaluateAll(sections =>
+      sections.every(section => getComputedStyle(section).opacity === '1'))).toBe(true);
+    await expect(page.locator('main.publisher-home .ad')).toHaveCount(0);
+    await routes.getByRole('link', { name: 'Open the Community Center' }).click();
+    await expect(page.getByRole('heading', { name: /How to start the Community Center/ })).toBeVisible();
+  } finally {
+    await context.close();
+  }
+});
+
 test('homepage supports a narrow screen and routes the hero Ask mode to the Codex', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 900 });
   await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":false}'));
@@ -214,6 +233,8 @@ test('guide tools link to the game and keep progress in the browser', async ({ p
   await page.getByRole('link', { name: 'Resume last section' }).click();
   await expect(page).toHaveURL(/\/stage\/2\/$/);
   await expect(page.getByRole('checkbox', { name: 'Mark this section complete' })).toBeChecked();
+  await page.goto('/');
+  await expect(page.getByRole('link', { name: /^Resume:/ })).toHaveAttribute('href', '/games/elden-ring/stage/2/');
 });
 
 test('walkthrough directory opens a referenced route and advances to the next stage', async ({ page }) => {

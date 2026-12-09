@@ -36,8 +36,21 @@ const breadcrumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',it
       <a class="card" href={path + 'build/'}><b>Character builds</b><span>Gear and progression →</span></a>
       <a class="card" href={path + 'endings/'}><b>Ending routes</b><span>Requirements and choices →</span></a>
     </nav>
-    {notes.length > 0 && <section aria-label="Field notes"><h2>Field notes</h2><ul class="publisher-stage-list">{notes.map(note => <li><a href={"/guides/" + note.id + "/"}>{note.title}</a></li>)}</ul></section>}
-    <div class="publisher-walkthrough-heading" id="walkthrough"><h2>Walkthrough</h2>{stages[0] && <a class="btn ghost" data-resume-guide={slug} href={path + "stage/" + stages[0].number + "/"}>Start walkthrough</a>}</div>
-    <ol class="publisher-stage-list">{(stages.length ? stages : sections).map(section => <li><a href={path + 'stage/' + section.number + '/'}>{section.title}</a></li>)}</ol>
+    <section class="publisher-hub-walkthrough" aria-labelledby="walkthrough">
+      <div class="publisher-walkthrough-heading"><h2 id="walkthrough">Walkthrough</h2>{stages[0] && <a class="btn ghost" data-resume-guide={slug} href={path + "stage/" + stages[0].number + "/"}>Start walkthrough</a>}</div>
+      <ol class="publisher-stage-list">{stages.map(section => <li>
+        <a class="publisher-chapter-link" href={path + 'stage/' + section.number + '/'}>
+          <strong>{section.title}</strong>
+          {section.sources && <span>{section.text.split('\n\n')[1]?.trim()}</span>}
+          <span class="publisher-chapter-arrow" aria-hidden="true">→</span>
+        </a>
+      </li>)}</ol>
+    </section>
+    {notes.length > 0 && <section class="publisher-hub-notes" aria-labelledby="hub-notes">
+      <h2 id="hub-notes">Field notes for {name}</h2>
+      <div class="publisher-shelf-grid publisher-note-grid">{notes.map(note => <a class="card publisher-pick" href={"/guides/" + note.id + "/"}>
+        <h3>{note.title}</h3><p>{note.answer}</p>
+      </a>)}</div>
+    </section>}
   </main>
 </Base>

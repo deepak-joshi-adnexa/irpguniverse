@@ -1,5 +1,181 @@
 [
   {
+    "id": "persona-5-royal-palace-calendar",
+    "game": "persona-5-royal",
+    "title": "How to plan a Palace around Persona 5 Royal’s calendar",
+    "answer": "Read the deadline when the Palace opens, then set aside time for an initial visit, possible real-world detours, and the calling card sequence. Sae’s Casino is a good reason to start early because the story can force you to leave before you secure the route.",
+    "sections": [
+      {
+        "heading": "Plan backward from the deadline",
+        "text": "Put the game’s deadline at the end of your plan and work backward through the story requirements. Give the Palace a first visit early in its window. Keep a spare afternoon for a blocked route or a second visit before committing your remaining time to Confidants."
+      },
+      {
+        "heading": "Use the first visit to identify the real obstacle",
+        "text": "Push to a safe room and check the route before spending the rest of your SP. If the story says you must solve a real-world problem, leave when prompted and complete it on the calendar. Trying to extend an infiltration cannot remove a story lock."
+      },
+      {
+        "heading": "Treat Sae’s Palace as a November scheduling problem",
+        "text": "Leave room to return after the casino’s interruption. If you want Royal’s later semester, also budget time to reach Maruki’s Councillor rank 9 before his November 17 departure. Save to a separate slot before the pressure builds, especially when comparing approaches."
+      },
+      {
+        "heading": "Spend free days once the route is secure",
+        "text": "Decide what the next visit needs. Stock SP recovery for a longer run or recruit a Persona that covers a missing element. After securing the route and finishing its mandatory steps, spend any days still available on your preferred social or side activities."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/persona-5-royal/stage/4/"
+      },
+      {
+        "label": "Browse this game",
+        "url": "/games/persona-5-royal/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Neoseeker’s November calendar and Palace notes",
+        "url": "https://www.neoseeker.com/persona-5-royal/November"
+      },
+      {
+        "label": "Palace progression reference",
+        "url": "https://ntgame.com/en/persona5royal/palaces/"
+      }
+    ]
+  },
+  {
+    "id": "ff7-rebirth-chapter-select-checklist",
+    "game": "ff7-rebirth",
+    "title": "What to do first with Chapter Select in Final Fantasy VII Rebirth",
+    "answer": "Finish Chapter 14 and save your clear data to unlock Chapter Select. Use a chapter that gives you access to the region or activity you want, then read the quest-progress options carefully before confirming.",
+    "sections": [
+      {
+        "heading": "Keep one clear-data save",
+        "text": "Leave a completed story save in its own slot. Use another slot for replays so you can test a quest-progress choice or revisit a boss and still have a known point to return to."
+      },
+      {
+        "heading": "Choose the chapter for the job",
+        "text": "For missed regional odd jobs, Chapter 13 is a practical starting point before continuing into the Temple. For a specific scene or boss, pick its chapter directly. Check the in-game map and quest log before travelling across the world."
+      },
+      {
+        "heading": "Read the quest-progress prompt",
+        "text": "Chapter Select offers choices about retaining or resetting quest progress. Read the choice shown on your current save, especially if you want to replay a particular quest instead of preserving its completion state. Make the selection before spending time travelling."
+      },
+      {
+        "heading": "Separate cleanup from a Hard run",
+        "text": "You can use chapter replay for cleanup without committing to Hard. If you choose Hard, expect restrictions on items and MP recovery. Set up healing materia, check the party split in the next chapter, and keep a plan for managing MP between major encounters."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/ff7-rebirth/stage/6/"
+      },
+      {
+        "label": "Browse this game",
+        "url": "/games/ff7-rebirth/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Chapter Select and Hard mode unlock reference",
+        "url": "https://www.powerpyx.com/final-fantasy-7-vii-rebirth-how-to-unlock-hard-difficulty-chapter-select/"
+      },
+      {
+        "label": "Main chapters and odd jobs reference",
+        "url": "https://www.powerpyx.com/final-fantasy-7-vii-rebirth-walkthrough-all-chapters-side-quests/"
+      }
+    ]
+  },
+  {
+    "id": "disco-elysium-failed-white-check",
+    "game": "disco-elysium",
+    "title": "What to do after failing a white check in Disco Elysium",
+    "answer": "Switch to another lead before spending a skill point. A failed white check can reopen after raising its skill within the learning cap or finding a relevant clue. Read the listed modifiers to decide whether to return now or keep investigating.",
+    "sections": [
+      {
+        "heading": "Read the check before taking another roll",
+        "text": "Note the skill, current chance and any modifiers the game displays. Record the location in your journal or mental route. A difficult check in an early conversation can be a reason to seek evidence instead of committing immediately."
+      },
+      {
+        "heading": "Follow a lead that changes the situation",
+        "text": "Speak to another witness, inspect the scene again, or check nearby evidence before returning. New information can alter a check’s modifiers. For the early investigation, Kim, Cuno and the scene behind the hostel are useful threads to follow when one task stalls."
+      },
+      {
+        "heading": "Spend a point when the check is worth it",
+        "text": "Raising the relevant skill can reopen a white check if you have room under the learning cap. Make the choice deliberately. If you have only one point, consider which blocked task is holding up the investigation and which ones are optional."
+      },
+      {
+        "heading": "Treat red checks as commitment points",
+        "text": "Red checks generally offer one attempt in the course of a playthrough. If success matters to the direction you want, review the situation before rolling. Some failures still lead to worthwhile scenes, so use the result to decide which lead to pursue next."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/disco-elysium/stage/1/"
+      },
+      {
+        "label": "Browse this game",
+        "url": "/games/disco-elysium/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Disco Elysium Wiki guide to checks",
+        "url": "https://discoelysium.wiki.gg/wiki/Checks"
+      },
+      {
+        "label": "Murder investigation and branching tasks",
+        "url": "https://slashkeys.com/guides/disco-elysium/walkthrough"
+      }
+    ]
+  },
+  {
+    "id": "monster-hunter-wilds-high-rank-first-loadout",
+    "game": "monster-hunter-wilds",
+    "title": "How to build your first High Rank loadout in Monster Hunter Wilds",
+    "answer": "Take one weapon you already know into High Rank and replace the Low Rank armour pieces that leave you vulnerable. Choose early hunts that advance Hunter Rank and supply materials for a specific upgrade.",
+    "sections": [
+      {
+        "heading": "Read the next objective before queuing",
+        "text": "Check whether the main assignment is available or your next chapter is gated by Hunter Rank. When you need rank, choose a hunt that also pays toward a clear smithy goal instead of farming blindly."
+      },
+      {
+        "heading": "Build a mixed set around a problem you can identify",
+        "text": "Preview individual pieces at the smithy. If you are getting knocked out before you can learn a monster, prioritize defence and a helpful skill. If you consistently run out of time, investigate weapon upgrades and whether your attacks reach the parts you are targeting."
+      },
+      {
+        "heading": "Test the new set on a hunt you recognize",
+        "text": "Carry healing, sharpening supplies where appropriate, and a plan for disengaging. Watch for whether the new kit changes the thing you intended: survival, uptime, or damage. Use wounds to create a recovery window, then decide whether to heal or press the attack."
+      },
+      {
+        "heading": "Upgrade when it helps your next assignment",
+        "text": "Keep useful parts from investigations and check the next weapon branch before spending uncommon materials. Your first High Rank set is a bridge to the next story hunts, so compare a targeted upgrade with building a full set you may soon replace."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/monster-hunter-wilds/stage/4/"
+      },
+      {
+        "label": "Browse this game",
+        "url": "/games/monster-hunter-wilds/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PlayStation’s High Rank and endgame guide",
+        "url": "https://www.playstation.com/en-gb/games/monster-hunter-wilds/monster-hunter-wilds-endgame-guide/"
+      },
+      {
+        "label": "Hunter Rank progression reference",
+        "url": "https://www.powerpyx.com/monster-hunter-wilds-how-to-increase-hunter-rank/"
+      }
+    ]
+  },
+{
     "id": "stardew-valley-community-center-spring",
     "game": "stardew-valley",
     "title": "How to start the Community Center in Stardew Valley",

@@ -1,3 +1,5 @@
+import type { NewsroomPreview } from './newsroom-preview';
+
 const jsonOptions = (data: object) => ({
   method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data),
 });
@@ -17,6 +19,17 @@ const currentStage = document.querySelector<HTMLElement>('[data-current-stage]')
 try {
   if (currentStage) {
     localStorage.setItem('irpg-last:' + currentStage.dataset.currentStage, location.pathname);
+    const label = currentStage.querySelector('h1')?.textContent?.trim();
+    if (label) localStorage.setItem('irpg-recent-stage', JSON.stringify({ href: location.pathname, label }));
+  }
+  const homeResume = document.querySelector<HTMLAnchorElement>('[data-resume-home]');
+  if (homeResume) {
+    const recent = JSON.parse(localStorage.getItem('irpg-recent-stage') ?? 'null');
+    if (typeof recent?.href === 'string' && /^\/games\/[a-z0-9-]+\/stage\/\d+\/$/.test(recent.href)
+      && typeof recent.label === 'string' && recent.label.trim()) {
+      homeResume.href = recent.href;
+      homeResume.textContent = 'Resume: ' + recent.label;
+    }
   }
   for (const link of document.querySelectorAll<HTMLAnchorElement>('a[data-resume-guide]')) {
     const path = localStorage.getItem('irpg-last:' + link.dataset.resumeGuide);
@@ -260,30 +273,57 @@ if (!document.querySelector('script[src="/pages.js"]')) {
 }
 const newsroom = document.querySelector<HTMLElement>('[data-newsroom]');
 if (newsroom) {
-  const observer = new IntersectionObserver(entries => {
-    if (!entries.some(entry => entry.isIntersecting)) return;
-    observer.disconnect();
-    void fetch('/api/newsroom/').then(async response => {
+  const refreshNewsroom = async () => {
+    try {
+      const response = await fetch('/api/newsroom/');
       if (!response.ok) return;
-      const stories = await response.json() as { href: string; title: string; game: string; image: string; announced: string }[];
+      const stories = await response.json() as NewsroomPreview[];
+      const cards = document.createDocumentFragment();
       for (const story of stories) {
+        if (!/^\/news\/dispatch\/\d+\/$/.test(story.href) || !/^\/game-art\/[a-z0-9-]+\.webp$/.test(story.image)) continue;
         const card = document.createElement('a');
-        card.className = 'card publisher-pick';
+        card.className = 'card publisher-dispatch-card';
         card.href = story.href;
         const image = document.createElement('img');
-        image.className = 'publisher-archive-thumb';
+        image.className = 'publisher-dispatch-image';
         image.alt = '';
         image.loading = 'lazy';
         image.decoding = 'async';
         image.src = story.image;
+        const copy = document.createElement('div');
+        copy.className = 'publisher-dispatch-copy';
         const title = document.createElement('h3');
         title.textContent = story.title;
-        const details = document.createElement('p');
-        details.textContent = story.game + ' · ' + story.announced.slice(0, 10);
-        card.append(image, title, details);
-        newsroom.append(card);
+        const details = document.createElement('small');
+        const published = document.createElement('time');
+        published.dateTime = story.published;
+        published.textContent = story.published.slice(0, 10);
+        details.append(story.game + ' · ' + story.kind + ' · ', published);
+        const summary = document.createElement('p');
+        summary.textContent = story.summary;
+        const action = document.createElement('span');
+        action.textContent = 'Read the dispatch →';
+        action.setAttribute('aria-hidden', 'true');
+        copy.append(details, title, summary, action);
+        card.append(image, copy);
+        cards.append(card);
       }
-    }).catch(() => undefined);
-  }, { rootMargin: '280px' });
-  observer.observe(newsroom);
+      const seen = [...newsroom.querySelectorAll('a')];
+      const next = [...cards.querySelectorAll('a')];
+      if (next.length && (next.length !== seen.length
+        || next.some((card, index) => card.href !== seen[index].href || card.textContent !== seen[index].textContent))) {
+        newsroom.replaceChildren(cards);
+      }
+    } catch { /* Keep the published edition visible. */ }
+  };
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      observer.disconnect();
+      void refreshNewsroom();
+    }, { rootMargin: '400px' });
+    observer.observe(newsroom);
+  } else {
+    void refreshNewsroom();
+  }
 }

@@ -7,11 +7,11 @@ export async function getStaticPaths() {
   const names = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data.name]));
   return (await getCollection('games')).flatMap(({ data }) => data.sections.map(section => ({
     params: { slug: data.slug, n: String(section.number) },
-    props: { game: data.slug, title: names.get(data.slug) ?? data.title, section, total: data.sections.length - 1, previous: data.sections.find(item => item.number === section.number - 1),
+    props: { game: data.slug, title: names.get(data.slug) ?? data.title, section, stages: data.sections.filter(item => item.number > 0).map(({ title, number }) => ({ title, number })), previous: data.sections.find(item => item.number === section.number - 1),
       next: data.sections.find(item => item.number === section.number + 1) },
   })));
 }
-const { game, title, section, total, previous, next } = Astro.props;
+const { game, title, section, stages, previous, next } = Astro.props;
 const hub = '/games/' + game + '/';
 const excerpt = section.sources ? section.text.split('\n\n')[1]?.trim() : undefined;
 const description = excerpt || (section.number ? `Follow ${section.title.toLowerCase()} in the ${title} walkthrough. See the route and any unverified details marked in the guide.`
@@ -35,12 +35,24 @@ const schema = {
   <main class="wrap runtime-section" data-current-stage={section.number > 0 ? game : undefined}>
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/walkthroughs/">Walkthroughs</a> › <a href={hub}>{title}</a></nav>
     <GameBanner slug={game} {title} />
+    <div class="publisher-reading-layout">
     <article class:list={[section.sources && 'publisher-walkthrough-content']}>
-      {section.number > 0 && <p class="eyebrow">Section {section.number} of {total}</p>}
+      {section.number > 0 && <p class="eyebrow">Section {section.number} of {stages.length}</p>}
       {section.number > 0 && <h1>{section.title}</h1>}
       {section.sources ? <p class="muted">Route checked against the references below. Story details for this section follow.</p> : <p>Draft walkthrough. Entries marked ⚠ are unverified.</p>}
       <Fragment set:html={section.sources ? body.replaceAll(/<(\/?)h3>/g, '<$1h2>') : body} />
     </article>
+    {section.number > 0 && <aside class="publisher-stage-index">
+      <details>
+        <summary>All {stages.length} sections</summary>
+        <ol>{stages.map(stage => <li><a aria-current={stage.number === section.number ? 'page' : undefined} href={hub + 'stage/' + stage.number + '/'}>{stage.title}</a></li>)}</ol>
+      </details>
+      <nav aria-label="More for this game">
+        <a href={hub + 'boss/'}>Boss strategies</a>
+        <a href={hub + 'build/'}>Character builds</a>
+      </nav>
+    </aside>}
+    </div>
     {section.number > 0 && <label class="publisher-tool-step publisher-stage-complete"><input type="checkbox" data-guide-progress={game + ":" + section.number} /><span>Mark this section complete</span></label>}
     <nav class="publisher-guide-links" aria-label="Walkthrough progression">
       {previous && <a class="card" href={hub + 'stage/' + previous.number + '/'}><b>Previous section</b><span>{previous.title}</span></a>}
