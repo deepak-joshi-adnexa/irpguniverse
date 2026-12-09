@@ -1,0 +1,122 @@
+{
+  "elden-ring": {
+    "intro": "The Lands Between reward detours. Set a route through Limgrave, then use a boss guide when a fight starts dictating your whole session.",
+    "tip": "Leave a difficult field boss on the map, establish a Site of Grace route, and come back with a weapon you know."
+  },
+  "elden-ring-nightreign": {
+    "intro": "Plan around a run through Limveld. Build power during the day, regroup before the night closes in, and arrive at the Nightlord with a plan.",
+    "tip": "Agree on the next destination as a team before anyone rides ahead. Separate routes only when everyone has a way to meet up."
+  },
+  "dark-souls-iii": {
+    "intro": "Work outward from Firelink Shrine through the roads to Lothric. Use the early bonfires to learn a weapon’s reach before tackling longer runs.",
+    "tip": "Spend a first attempt learning where an enemy’s attack chain ends. Keep enough stamina to dodge after your own swing."
+  },
+  "lies-of-p": {
+    "intro": "Krat’s shortcuts make each new district easier to learn. Build a route between Stargazers, then spend time on the puppet or boss blocking the next one.",
+    "tip": "Try a regular guard against a new attack chain while you learn the timing. Practice Perfect Guards on a cue you recognize."
+  },
+  "baldurs-gate-3": {
+    "intro": "Follow the broad act route while choosing your own alliances and party. Keep an eye out for map warnings before leaving regions behind.",
+    "tip": "Bring at least one way to control a doorway or high ground. Save before a travel warning if you still have unfinished companion leads."
+  },
+  "divinity-original-sin-2": {
+    "intro": "Escape Fort Joy with a party that can work together, then follow the search for Source from Reaper’s Coast to Arx.",
+    "tip": "Focus your physical damage on a target whose physical armour you can break. Send your magic attackers after a target with weaker magic armour."
+  },
+  "pillars-of-eternity-2": {
+    "intro": "Start by getting back to sea. In Neketaka, compare the factions’ requests before committing to a route through the archipelago.",
+    "tip": "Buy food and drink before a longer voyage. Keep a separate save before agreeing to a late faction demand."
+  },
+  "disco-elysium": {
+    "intro": "The murder investigation is a network of leads. Work the scene, interview people in Martinaise, and return when you have new information.",
+    "tip": "If a white check locks, follow a different lead before spending a skill point. Read its modifiers again when you return."
+  },
+  "witcher-3": {
+    "intro": "Learn the investigation loop in White Orchard, then follow Ciri’s trail through Velen, Novigrad, and Skellige.",
+    "tip": "When a contract reveals the creature, check the Bestiary before the next fight. Prepare the sword, oil and Signs available in your game."
+  },
+  "cyberpunk-2077": {
+    "intro": "Start in Watson, then use Night City’s branching main jobs and gigs to test how you like to play V.",
+    "tip": "Pick a repeatable opening for a fight before paying for upgrades. Keep enough Cyberware Capacity for the implants you rely on most."
+  },
+  "diablo-iv": {
+    "intro": "Follow the base campaign through Sanctuary or jump into the class guides to plan the build you want to level.",
+    "tip": "Keep track of the skill you use to clear most fights. Compare new gear against that skill and check whether a Legendary improves your Codex."
+  },
+  "path-of-exile-2": {
+    "intro": "Use the campaign route as a checklist for quest gates, bosses, and permanent rewards. Match the route to the version shown in your client.",
+    "tip": "When an act boss stops your build, check weapon damage and resistances before investing more points in a single damage bonus."
+  },
+  "monster-hunter-wilds": {
+    "intro": "Learn one weapon through the main assignments, then start replacing Low Rank gear when High Rank opens.",
+    "tip": "Pick a hunt that earns both Hunter Rank and materials for the next upgrade you actually intend to craft."
+  },
+  "ff7-rebirth": {
+    "intro": "Follow the chapter route through the regions while leaving space for odd jobs and party experiments.",
+    "tip": "Check who is playable after each party split. Move essential healing and elemental materia before starting the next encounter."
+  },
+  "ff16": {
+    "intro": "Follow Clive’s main quests through the Mothercrystal operations. Spend Ability Points on a setup you can use across a whole encounter.",
+    "tip": "Bring one ability you can use between staggers. Save long-cooldown attacks for a window where the enemy cannot move away."
+  },
+  "persona-5-royal": {
+    "intro": "Manage your calendar alongside the Palace routes. An early infiltration leaves room for a mandatory real-world detour.",
+    "tip": "Check the deadline as soon as the game shows it. Set aside a second visit before filling the rest of your afternoons."
+  },
+  "persona-3-reload": {
+    "intro": "Balance school days with Tartarus nights. Treat party availability, social links, and story deadlines as parts of the same schedule.",
+    "tip": "Check the next deadline and the highest available Tartarus floor before spending evenings on optional activities."
+  },
+  "metaphor-refantazio": {
+    "intro": "Each destination gives you an investigation, a deadline and a dungeon. Plan the trip with enough days to recover from a long detour.",
+    "tip": "Build an Archetype lineup that covers several damage types. Use weaknesses to protect your Press Turns during a constrained fight."
+  },
+  "dragon-quest-xi-s": {
+    "intro": "Follow the Luminary’s story through Erdrea, with a separate route for the story after the first credits.",
+    "tip": "Keep a separate clear-data save. When the party changes, check equipment and group healing before continuing into the next region."
+  },
+  "clair-obscur-expedition-33": {
+    "intro": "Follow the expedition across the Continent. Use ordinary encounters to teach your party the passives you want for a harder fight.",
+    "tip": "Equip a new Picto while fighting enemies you can beat consistently. After learning it, check the Lumina cost before rebuilding the party."
+  },
+  "ffxiv": {
+    "intro": "Follow the Main Scenario banner through each expansion. Use the duty and job guides when gear, a prerequisite, or a queue interrupts the story.",
+    "tip": "When progression stalls, check the exact duty and quest name. Duty Support covers listed duties, and your journal separates required quests from optional unlocks."
+  },
+  "genshin-impact": {
+    "intro": "Follow the Archon Quest through each region. Treat travel access, exploration quests, and the main story as separate progress tracks.",
+    "tip": "Pin the Archon Quest in the journal before entering a new district. When an act is unavailable, check the listed prerequisite in your installed version."
+  },
+  "honkai-star-rail": {
+    "intro": "Follow the Astral Express’s Trailblaze Missions in release order or return to unfinished chapters from the journal.",
+    "tip": "Keep one character ready to recover the team and read the turn order before spending your remaining skill points."
+  },
+  "elder-scrolls-online": {
+    "intro": "Separate the Planemeld main story from alliance zones and chapter arcs. The Zone Guide helps you find your place when quests overlap.",
+    "tip": "Pin the quest you are playing before entering a new zone, especially if several quest givers compete for your attention."
+  },
+  "fire-emblem-three-houses": {
+    "intro": "Choose a house and use monastery time to prepare for the next deployment. A focused roster is easier to teach than a plan that changes every week.",
+    "tip": "Check the next class’s certification requirements before assigning training. Use a separate save before a route decision."
+  },
+  "triangle-strategy": {
+    "intro": "Every vote changes the road ahead. Gather information in exploration scenes and build a roster that can handle changing battle objectives.",
+    "tip": "Read the victory condition before the first move. Capture or defend the objective instead of assuming you must defeat every enemy."
+  },
+  "unicorn-overlord": {
+    "intro": "Liberate regions one campaign at a time. Use battle forecasts to find the matchup that fits rather than fielding the same squad everywhere.",
+    "tip": "Keep a mobile reserve and check town guards and restoration materials when returning through a liberated area."
+  },
+  "stardew-valley": {
+    "intro": "Plan around a season at a time. Balance farm income with donations, mining, and trips that advance the project you care about.",
+    "tip": "Check growing time before buying late-season seeds. Save the items listed in your own bundle set before shipping the rest."
+  },
+  "undertale": {
+    "intro": "Start in the Ruins and follow each region at your own pace. Decide how you want to handle encounters before you worry about the ending.",
+    "tip": "If you intend to keep a no-kill run, use ACT, SPARE, or escape as the encounter permits. Check your EXP if you’re unsure about an earlier fight."
+  },
+  "hades-ii": {
+    "intro": "Learn the Underworld route before treating the surface as the same kind of run. Use the Crossroads to prepare for the next region you want to practice.",
+    "tip": "Pick one weapon and learn the timing of its basic attacks and Omega moves. Take enough recovery to see a regional boss more than once."
+  }
+}

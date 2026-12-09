@@ -1,0 +1,84 @@
+[
+  {
+    "id": "path-of-exile-2-1-0-before-launch",
+    "game": "path-of-exile-2",
+    "title": "Path of Exile 2 1.0: what to check before the new campaign opens",
+    "answer": "Grinding Gear Games has scheduled 1.0 for December 11. It adds the final two campaign acts. If you are still playing early access, use the current Act 4 and interlude route until the new build is available in your client.",
+    "date": "2026-12-09",
+    "sections": [
+      {
+        "heading": "Finish the step you’re on",
+        "text": "If you are in the middle of a campaign, note your current act, last waypoint, and any permanent quest rewards you skipped. This gives you a clear starting point when you next open the game. Avoid treating pre-release video routes as instructions for the build you are still running."
+      },
+      {
+        "heading": "Check the launch FAQ before starting a character",
+        "text": "Read Grinding Gear Games’ FAQ for access, timing and how the transition affects your account. When the update is available, confirm the version displayed by your client before following a guide to the new campaign acts."
+      },
+      {
+        "heading": "Prepare one build you understand",
+        "text": "Write down your current weapon, main skill and defensive choices before the update. After patching, read the notes for those systems first and test a familiar fight before committing your resources to a new build."
+      }
+    ],
+    "links": [
+      {
+        "label": "Open the Path of Exile 2 hub",
+        "url": "/games/path-of-exile-2/"
+      },
+      {
+        "label": "Read the early-access Act 4 route",
+        "url": "/games/path-of-exile-2/stage/4/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Grinding Gear Games’ 1.0 launch FAQ",
+        "url": "https://store.steampowered.com/news/app/2694490/view/698783137904199598"
+      },
+      {
+        "label": "Launch coverage and campaign changes",
+        "url": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-patch-notes-are-over-35-000-words-long-introducing-the-last-2-acts-in-the-story-couch-co-op-and-more-for-the-action-rpg/"
+      }
+    ]
+  },
+  {
+    "id": "genshin-impact-7-3-story-preparation",
+    "game": "genshin-impact",
+    "title": "Genshin Impact 7.3: how to get ready for the next Snezhnaya chapter",
+    "answer": "HoYoverse has announced December 16 for version 7.3, The World She Loves. If you plan to follow the Archon Quest at release, check your active Snezhnaya quest before preparing for banners or events.",
+    "date": "2026-12-09",
+    "sections": [
+      {
+        "heading": "Find your place in the story",
+        "text": "Open the Archon Quest journal and read which Chapter VII act your account has reached. Separate exploration unlocks from story progress. Being able to reach a region on the map does not establish that you finished its earlier dialogue and quest steps."
+      },
+      {
+        "heading": "Work from current information",
+        "text": "Use HoYoverse’s announcement for planned story and event details, then compare those plans with the quest and event screens once the update is installed. Dates and requirements can differ between the main chapter and time-limited activities."
+      },
+      {
+        "heading": "Keep one team ready to explore",
+        "text": "Bring a party you already know and review its healing, mobility and elemental coverage. If a quest fight takes your normal lineup away or introduces a new mechanic, read the encounter tutorial before assuming it uses your usual combat rules."
+      }
+    ],
+    "links": [
+      {
+        "label": "Read the Genshin Impact story route",
+        "url": "/games/genshin-impact/stage/6/"
+      },
+      {
+        "label": "Browse the Genshin Impact hub",
+        "url": "/games/genshin-impact/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "HoYoverse’s version 7.3 release announcement",
+        "url": "https://www.gamespress.com/Genshin-Impact-Version-73-No-Turning-Back-as-Teyvats-Final-Battle-Begi"
+      },
+      {
+        "label": "Genshin Impact official site",
+        "url": "https://genshin.hoyoverse.com/"
+      }
+    ]
+  }
+]

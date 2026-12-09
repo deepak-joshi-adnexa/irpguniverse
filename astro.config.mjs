@@ -7,7 +7,7 @@ import { legacyDemoPaths } from './src/lib/crawl-paths.mjs';
 const site = new URL(process.env.SITE_URL || 'https://irpguniverse.com');
 const readContent = name => JSON.parse(readFileSync(new URL('./src/content/' + name + '.json', import.meta.url), 'utf8'));
 const archive = readContent('wordpress-posts');
-const notes = new Map(readContent('field-notes').map(note => [note.id, note.game]));
+const notes = new Map([...readContent('field-notes'), ...readContent('news-briefings')].map(note => [note.id, note.game]));
 const archiveImages = new Map(archive.map(post => [post.slug, post.image]));
 const excluded = new Set([
   '/search/',
@@ -31,7 +31,7 @@ export default defineConfig({
     namespaces: { image: true, news: false, video: false, xhtml: false },
     serialize(item) {
       const [section, slug] = new URL(item.url).pathname.split('/').filter(Boolean);
-      const game = section === 'games' ? slug : section === 'guides' ? notes.get(slug) : undefined;
+      const game = section === 'games' ? slug : section === 'guides' ? notes.get(slug) : section === 'news' && slug === 'briefings' ? notes.get(new URL(item.url).pathname.split('/')[3]) : undefined;
       const image = game ? '/game-art/' + game + '.webp' : archiveImages.get(section);
       return image && existsSync(new URL('./public' + image, import.meta.url))
         ? { ...item, img: [new URL(image, site).href] } : item;

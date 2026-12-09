@@ -46,6 +46,16 @@ if (toolFilter) {
   const search = toolFilter.querySelector('input')!;
   const results = toolFilter.querySelector('[data-tool-results]')!;
   const cards = document.querySelectorAll<HTMLDetailsElement>('[data-tool-game]');
+  const updateCompletion = (card: HTMLDetailsElement) => {
+    const all = card.querySelectorAll('input[data-guide-progress]');
+    const checked = card.querySelectorAll('input[data-guide-progress]:checked');
+    const status = card.querySelector('[data-completion]');
+    if (status) status.textContent = checked.length + ' of ' + all.length + ' sections complete';
+  };
+  for (const card of cards) {
+    updateCompletion(card);
+    card.addEventListener('change', () => updateCompletion(card));
+  }
   toolFilter.hidden = false;
   search.addEventListener('input', () => {
     const query = search.value.trim().toLowerCase();
@@ -55,6 +65,40 @@ if (toolFilter) {
       if (!card.hidden) count++;
     }
     results.textContent = count ? count + (count === 1 ? ' game found' : ' games found') : 'No games match this search.';
+  });
+}
+
+const bossFinder = document.querySelector<HTMLElement>('[data-boss-search]');
+const bossCatalog = document.querySelector('[data-boss-catalog]');
+if (bossFinder && bossCatalog) {
+  const entries = JSON.parse(bossCatalog.textContent || '[]') as {
+    boss: string; encounter: string; weakness: string; game: string; url: string;
+  }[];
+  const field = bossFinder.querySelector('input')!;
+  const status = bossFinder.querySelector('[data-boss-status]')!;
+  const results = bossFinder.querySelector('[data-boss-results]')!;
+  bossFinder.hidden = false;
+  field.addEventListener('input', () => {
+    const query = field.value.trim().toLowerCase();
+    results.replaceChildren();
+    if (query.length < 2) {
+      status.textContent = query ? 'Enter at least two characters.' : '';
+      return;
+    }
+    const matches = entries.filter(entry => (entry.boss + ' ' + entry.game).toLowerCase().includes(query));
+    status.textContent = matches.length ? 'Showing ' + Math.min(matches.length, 8) + ' of ' + matches.length + ' matching bosses.' : 'No bosses match this search.';
+    for (const entry of matches.slice(0, 8)) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = entry.url;
+      link.textContent = entry.boss + ' · ' + entry.game;
+      const location = document.createElement('span');
+      location.textContent = entry.encounter;
+      const weakness = document.createElement('span');
+      weakness.textContent = 'Weakness notes: ' + entry.weakness;
+      row.append(link, location, weakness);
+      results.append(row);
+    }
   });
 }
 

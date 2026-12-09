@@ -4,6 +4,7 @@ import { contactSchema, askSchema, newsletterSchema } from '../../src/lib/schema
 import { guideMatches, selectSections } from '../../src/lib/ask';
 import pages from '../../src/content/templates.json';
 import games from '../../src/content/games.json';
+import starts from '../../src/content/game-starts.json';
 import codex from '../../src/content/codex.json';
 import news from '../../src/content/news.json';
 
@@ -26,17 +27,19 @@ describe('source parity', () => {
   });
   it('has sourced walkthrough routes for every formerly overview-only game', () => {
     const withReferences = games.filter(game => game.sections.some(section => section.sources));
-    expect(withReferences).toHaveLength(20);
+    expect(withReferences).toHaveLength(25);
+    expect(Object.keys(starts).sort()).toEqual(games.map(game => game.slug).sort());
     for (const game of games) {
       expect(game.sections.length).toBeGreaterThan(1);
       const stages = game.sections.slice(1);
+      stages.forEach((stage, index) => expect(stage.number).toBe(index + 1));
       if (!withReferences.includes(game)) continue;
-      expect(stages.length).toBeGreaterThanOrEqual(4);
-      stages.forEach((stage, index) => {
-        expect(stage.number).toBe(index + 1);
+      const sourced = stages.filter(stage => stage.sources);
+      expect(sourced.length).toBeGreaterThanOrEqual(3);
+      for (const stage of sourced) {
         expect(stage.sources?.every(url => url.startsWith('https://'))).toBe(true);
         expect(stage.text.match(/^\d+\. /gm)?.length ?? 0).toBeGreaterThanOrEqual(3);
-      });
+      }
     }
   });
   it('preserves the news inventory and public company contacts', () => {

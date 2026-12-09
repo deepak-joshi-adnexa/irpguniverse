@@ -1,19 +1,25 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { readNewsroom } from '../../../../scripts/newsroom-store.mjs';
 export const prerender = false;
 const stories = await readNewsroom().catch(() => []);
+const briefings = await getCollection('briefings');
 ---
 <Base title="Studio Dispatches" description="Player briefings based on official RPG studio announcements, patches, and releases." styles={['/pages.css','/polish.css']} ogPath="/og/news.png">
   <main class="wrap runtime-section">
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/news/">News</a></nav>
     <h1>Studio dispatches</h1>
-    <p>Player briefings based on official studio announcements.</p>
+    <p class="publisher-page-lead">What changed in your games, which parts affect your next session, and where to read the official notes.</p>
     {stories.length ? <div class="publisher-shelf-grid publisher-note-grid">
       {stories.map(story => <a class="card publisher-pick" href={'/news/dispatch/' + story.id + '/'}>
         <img class="publisher-archive-thumb" src={'/game-art/' + story.game + '.webp'} alt="" loading="lazy" decoding="async" />
-        <h2>{story.title}</h2><p>{story.name} · {story.announced.slice(0, 10)}</p>
+        <h2>{story.title}</h2><p>{story.name} · <time datetime={story.published}>{story.published.slice(0, 10)}</time></p><p>{story.editorial?.answer ?? story.sourceTitle}</p>
       </a>)}
     </div> : <p>No studio dispatches have been published yet.</p>}
+    <section class="publisher-hub-notes" aria-labelledby="dispatch-briefings">
+      <h2 id="dispatch-briefings">Release briefings</h2>
+      <ul class="publisher-stage-list">{briefings.map(({ data }) => <li><a href={'/news/briefings/' + data.id + '/'}>{data.title}</a></li>)}</ul>
+    </section>
   </main>
 </Base>

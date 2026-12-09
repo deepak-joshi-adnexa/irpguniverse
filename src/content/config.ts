@@ -36,6 +36,7 @@ export const fieldNoteSchema = z.object({
   links: z.array(z.object({ label: text, url: path }).strict()).min(1),
   sources: z.array(z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict()).min(1).optional(),
 }).strict();
+export const newsBriefingSchema = fieldNoteSchema.extend({ date: z.iso.date(), sources: z.array(z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict()).min(1) });
 export const archivePostSchema = z.object({
   id: text, wpId: z.number().int().positive(), slug: z.string().regex(/^[a-z0-9-]+$/),
   topic: text, title: text, answer: text, html: text, date: z.iso.datetime({ offset: true }),

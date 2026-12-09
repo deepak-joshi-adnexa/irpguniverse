@@ -1,6 +1,7 @@
 import { load } from 'cheerio';
 import { gameArt } from './game-art';
 import fieldNotes from '../content/field-notes.json';
+import newsBriefings from '../content/news-briefings.json';
 import archivePosts from '../content/wordpress-posts.json';
 import newsroomSeed from '../content/newsroom-seed.json';
 import { newsroomIndex } from '../../scripts/newsroom-store.mjs';
@@ -204,7 +205,23 @@ export function publisherLayout(route: string, body: string) {
       if (slug) addImage($(el).find('.cv'), slug);
     });
   } else if (route === '/news/') {
-    $('.nhero').after(studioDispatches());
+    const newsDesk = $('<section class="publisher-briefing-shelf" aria-labelledby="briefing-title"><div class="row"><h2 id="briefing-title">Patch &amp; release briefings</h2></div><div class="publisher-briefing-grid"></div></section>');
+    for (const story of newsBriefings) {
+      const card = $('<a class="card publisher-pick"></a>').attr('href', '/news/briefings/' + story.id + '/');
+      const art = $('<div class="publisher-pick-art"></div>').appendTo(card);
+      addImage(art, story.game);
+      card.append($('<h3>').text(story.title), $('<p>').text(story.answer));
+      newsDesk.find('.publisher-briefing-grid').append(card);
+    }
+    $('.nhero').after(newsDesk);
+    newsDesk.after(studioDispatches());
+    $('.ntop .lead ul').html('<li>Grinding Gear Games has announced two new campaign acts.</li><li>Check the version in your client before using a campaign route.</li>');
+    $('.ntop .lead .btn').attr('href', '/news/briefings/path-of-exile-2-1-0-before-launch/').text('Read our launch briefing');
+    $('.ntop .upc .eyebrow').text('Two releases to watch');
+    $('.ntop .upc ul').html('<li><span class="mono">11 Dec 2026</span><a href="/news/briefings/path-of-exile-2-1-0-before-launch/">Path of Exile 2 version 1.0</a></li><li><span class="mono">16 Dec 2026</span><a href="/news/briefings/genshin-impact-7-3-story-preparation/">Genshin Impact version 7.3</a></li>');
+    $('#list article[data-g="IRPGUniverse"] h3').text('Walkthrough coverage expanded');
+    $('#list article[data-g="IRPGUniverse"] .badge').remove();
+    $('#list article[data-g="IRPGUniverse"] .what ul').html('<li>All 30 game hubs have chapter routes.</li><li>Newly sourced sections have linked references. Draft notes are marked on their pages.</li>');
     addImage($('.ntop .lead'), 'path-of-exile-2');
     $('article').each((_, el) => {
       const slug = $(el).find('a[href^="/games/"]').first().attr('href')?.split('/')[2];

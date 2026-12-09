@@ -1,30 +1,58 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-const names = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data.name]));
-const games = (await getCollection('games')).map(({ data }) => data)
-  .sort((a, b) => (names.get(a.slug) ?? a.title).localeCompare(names.get(b.slug) ?? b.title));
+import { gameArt } from '../lib/game-art';
+const codex = (await getCollection('codex')).map(({ data }) => data);
+const names = new Map(codex.map(game => [game.slug, game.name]));
+const games = (await getCollection('games')).map(({ data }) => ({
+  slug: data.slug, name: names.get(data.slug) ?? data.title, image: gameArt(data.slug).image,
+  stages: data.sections.filter(part => part.number > 0),
+})).sort((a, b) => a.name.localeCompare(b.name));
+const bosses = codex.flatMap(game => game.bosses.map(([boss, encounter, weakness]) => ({
+  boss, encounter, weakness, game: game.name, url: '/games/' + game.slug + '/boss/',
+})));
 ---
-<Base title="RPG Guide Tools and Progress Tracker" description="Open a game’s builds, bosses, and endings and track walkthrough progress on this device." styles={['/pages.css','/polish.css']}>
-  <main class="wrap runtime-section">
+<Base title="RPG Tools, Boss Finder and Progress Tracker" description="Find an RPG boss, jump to a fight guide, or track your walkthrough progress on this device." styles={['/pages.css','/polish.css']}>
+  <main class="wrap runtime-section publisher-tools-page">
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › Tools</nav>
     <h1>RPG tools</h1>
-    <p>Jump to a boss, build, or ending guide. Open a game to track your walkthrough progress in this browser.</p>
-    <div class="publisher-tool-filter" hidden data-tool-filter><label for="tool-game">Find a game</label><input type="search" id="tool-game" autocomplete="off" /><p role="status" data-tool-results></p></div>
-    <div class="publisher-tool-grid">
-      {games.map(game => <details class="card publisher-tool-card" data-tool-game={names.get(game.slug) ?? game.title}>
-        <summary>{names.get(game.slug) ?? game.title}</summary>
-        <nav class="runtime-nav" aria-label={'Guides for ' + (names.get(game.slug) ?? game.title)}>
-          <a href={'/games/' + game.slug + '/'}>Walkthrough</a>
-          <a href={'/games/' + game.slug + '/boss/'}>Bosses</a>
-          <a href={'/games/' + game.slug + '/build/'}>Builds</a>
-          <a href={'/games/' + game.slug + '/endings/'}>Endings</a>
-        </nav>
-        {game.sections.filter(part => part.number > 0).map(part => <div class="publisher-tool-step"><label>
-          <input type="checkbox" data-guide-progress={game.slug + ':' + part.number} />
-          <span class="publisher-sr-only">Mark {part.title} complete</span>
-        </label><a href={'/games/' + game.slug + '/stage/' + part.number + '/'}>{part.title}</a></div>)}
-      </details>)}
-    </div>
+    <p class="publisher-page-lead">Find a fight guide before your next attempt, or mark the chapters you’ve finished and come back to them later.</p>
+    <nav class="runtime-nav" aria-label="Tools on this page"><a href="#boss-finder">Boss finder</a><a href="#walkthrough-progress">Walkthrough progress</a></nav>
+
+    <section class="publisher-start-panel publisher-boss-finder" id="boss-finder" aria-labelledby="boss-heading">
+      <div><h2 id="boss-heading">Boss finder</h2><p>Search for a boss or a game. Open its guide for tactics and check any detail marked ⚠.</p></div>
+      <div hidden data-boss-search>
+        <label for="tool-boss">Find a boss</label>
+        <input type="search" id="tool-boss" autocomplete="off" placeholder="Try Margit or Lies of P" />
+        <p role="status" data-boss-status></p>
+        <ul data-boss-results></ul>
+      </div>
+      <noscript><p><a href="/games/">Browse the game library for boss guides.</a></p></noscript>
+      <script type="application/json" data-boss-catalog set:html={JSON.stringify(bosses).replaceAll('<', '\\u003c')} />
+    </section>
+
+    <section aria-labelledby="walkthrough-progress">
+      <h2 id="walkthrough-progress">Walkthrough progress</h2>
+      <p>Open a game to find its chapters. Progress is stored in this browser.</p>
+      <div class="publisher-tool-filter" hidden data-tool-filter><label for="tool-game">Find a game</label><input type="search" id="tool-game" autocomplete="off" /><p role="status" data-tool-results></p></div>
+      <div class="publisher-tool-grid">
+        {games.map(game => <details class="card publisher-tool-card" data-tool-game={game.name}>
+          <summary>
+            {game.image && <img src={game.image} alt="" width="48" height="48" loading="lazy" decoding="async" />}
+            <span><strong>{game.name}</strong><small data-completion>{game.stages.length} {game.stages.length === 1 ? 'section' : 'sections'}</small></span>
+          </summary>
+          <nav class="runtime-nav" aria-label={'Guides for ' + game.name}>
+            <a href={'/games/' + game.slug + '/'}>Walkthrough</a>
+            <a href={'/games/' + game.slug + '/boss/'}>Bosses</a>
+            <a href={'/games/' + game.slug + '/build/'}>Builds</a>
+            <a href={'/games/' + game.slug + '/endings/'}>Endings</a>
+          </nav>
+          {game.stages.map(part => <div class="publisher-tool-step"><label>
+            <input type="checkbox" data-guide-progress={game.slug + ':' + part.number} />
+            <span class="publisher-sr-only">Mark {part.title} complete</span>
+          </label><a href={'/games/' + game.slug + '/stage/' + part.number + '/'}>{part.title}</a></div>)}
+        </details>)}
+      </div>
+    </section>
   </main>
 </Base>

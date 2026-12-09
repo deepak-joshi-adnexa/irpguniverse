@@ -250,6 +250,29 @@ test('walkthrough directory opens a referenced route and advances to the next st
   await expect(page.getByRole('heading', { name: /Year 1 Summer/ })).toBeVisible();
 });
 
+test('game hubs, release briefings and tools link to useful playing routes', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
+  await page.goto('/games/undertale/');
+  await page.getByRole('link', { name: /Open Ruins and Toriel/ }).click();
+  await expect(page.getByRole('heading', { name: 'Ruins and Toriel' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Sources' })).toBeVisible();
+  await page.getByRole('link', { name: /Next section/ }).click();
+  await expect(page.getByRole('heading', { name: 'Snowdin and Papyrus' })).toBeVisible();
+  await page.goto('/news/');
+  const briefs = page.getByRole('region', { name: 'Patch & release briefings' });
+  await briefs.getByRole('link', { name: /Genshin Impact 7.3/ }).click();
+  await expect(page.getByRole('link', { name: /HoYoverse’s version 7.3 release announcement/ })).toBeVisible();
+  await page.goto('/tools/');
+  await page.getByRole('searchbox', { name: 'Find a boss' }).fill('Margit');
+  const result = page.getByRole('link', { name: /Margit.*Elden Ring/ }).first();
+  await expect(result).toHaveAttribute('href', '/games/elden-ring/boss/');
+  await page.getByRole('searchbox', { name: 'Find a game' }).fill('Undertale');
+  const game = page.locator('[data-tool-game="Undertale"]');
+  await game.locator('summary').click();
+  await game.getByRole('checkbox').first().check();
+  await expect(game.locator('[data-completion]')).toHaveText('1 of 6 sections complete');
+});
+
 test('homepage supports compressed responses and safe identity requests', async ({ request }) => {
   const compressed = await request.get('/', { headers: { 'Accept-Encoding': 'br, gzip' } });
   expect(compressed.ok()).toBe(true);

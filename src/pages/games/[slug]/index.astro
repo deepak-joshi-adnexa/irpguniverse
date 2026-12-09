@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import GameBanner from '../../../components/GameBanner.astro';
 import { gameArt } from '../../../lib/game-art';
+import starts from '../../../content/game-starts.json';
 export async function getStaticPaths() {
   const notes = (await getCollection('fieldNotes')).map(({ data }) => data);
   const codex = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data]));
@@ -16,7 +17,11 @@ const path = '/games/' + slug + '/';
 const canonical = new URL(path, Astro.site).href;
 const art = gameArt(slug);
 const stages = sections.filter(section => section.number > 0);
-const description = `${name} guide with a walkthrough, boss strategies, character builds, and ending requirements. Follow the route from the stage you’re playing.`;
+const intro = starts[slug as keyof typeof starts];
+const startingStage = stages.find(stage => stage.sources) ?? stages[0];
+const related = entry ? (await getCollection('codex')).map(({ data }) => data)
+  .filter(game => game.slug !== slug && game.genre === entry.genre).slice(0, 3) : [];
+const description = intro.intro;
 const game = {'@context':'https://schema.org','@type':'VideoGame','@id':canonical+'#game',name,url:canonical,genre:entry?.genre,image:art.image && new URL(art.image, Astro.site).href};
 const breadcrumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
   {'@type':'ListItem',position:1,name:'Home',item:new URL('/', Astro.site).href},
@@ -29,7 +34,11 @@ const breadcrumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',it
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/games/">Games</a></nav>
     <GameBanner {slug} title={name} />
     <h1>{name}</h1>
-    <p>{description}</p>
+    <p class="publisher-page-lead">{description}</p>
+    <section class="publisher-start-panel" aria-labelledby="game-start">
+      <div><h2 id="game-start">Start here</h2><p>{intro.tip}</p></div>
+      <a class="btn ghost" href={path + 'stage/' + startingStage.number + '/'}>Open {startingStage.title}</a>
+    </section>
     {stages.some(stage => stage.sources) ? <p class="muted">{stages.length} walkthrough sections with route references. Entries marked ⚠ elsewhere in the guide are unverified.</p> : <p class="muted">Guide in review. Entries marked ⚠ are unverified.</p>}
     <nav class="publisher-guide-links" aria-label="Guide sections">
       <a class="card" href={path + 'boss/'}><b>Boss strategies</b><span>Weaknesses and fight tactics →</span></a>
@@ -37,7 +46,7 @@ const breadcrumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',it
       <a class="card" href={path + 'endings/'}><b>Ending routes</b><span>Requirements and choices →</span></a>
     </nav>
     <section class="publisher-hub-walkthrough" aria-labelledby="walkthrough">
-      <div class="publisher-walkthrough-heading"><h2 id="walkthrough">Walkthrough</h2>{stages[0] && <a class="btn ghost" data-resume-guide={slug} href={path + "stage/" + stages[0].number + "/"}>Start walkthrough</a>}</div>
+      <div class="publisher-walkthrough-heading"><h2 id="walkthrough">Walkthrough</h2>{stages[0] && <a class="btn ghost" data-resume-guide={slug} href={path + "stage/" + startingStage.number + "/"}>Start walkthrough</a>}</div>
       <ol class="publisher-stage-list">{stages.map(section => <li>
         <a class="publisher-chapter-link" href={path + 'stage/' + section.number + '/'}>
           <strong>{section.title}</strong>
@@ -50,6 +59,13 @@ const breadcrumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',it
       <h2 id="hub-notes">Field notes for {name}</h2>
       <div class="publisher-shelf-grid publisher-note-grid">{notes.map(note => <a class="card publisher-pick" href={"/guides/" + note.id + "/"}>
         <h3>{note.title}</h3><p>{note.answer}</p>
+      </a>)}</div>
+    </section>}
+    {related.length > 0 && <section class="publisher-hub-notes" aria-labelledby="related-worlds">
+      <h2 id="related-worlds">More {entry?.genre} guides</h2>
+      <div class="publisher-shelf-grid publisher-note-grid">{related.map(game => <a class="card publisher-pick" href={'/games/' + game.slug + '/'}>
+        {gameArt(game.slug).image && <img class="publisher-archive-thumb" src={gameArt(game.slug).image} alt="" loading="lazy" decoding="async" />}
+        <h3>{game.name}</h3><p>{starts[game.slug as keyof typeof starts].intro}</p>
       </a>)}</div>
     </section>}
   </main>

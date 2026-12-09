@@ -4,15 +4,17 @@ import Base from '../../../../layouts/Base.astro';
 import GameBanner from '../../../../components/GameBanner.astro';
 import { gameArt } from '../../../../lib/game-art';
 export async function getStaticPaths() {
+  const fieldNotes = (await getCollection('fieldNotes')).map(({ data }) => data);
   const names = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data.name]));
   return (await getCollection('games')).flatMap(({ data }) => data.sections.map(section => ({
     params: { slug: data.slug, n: String(section.number) },
-    props: { game: data.slug, title: names.get(data.slug) ?? data.title, section, stages: data.sections.filter(item => item.number > 0).map(({ title, number }) => ({ title, number })), previous: data.sections.find(item => item.number === section.number - 1),
+    props: { game: data.slug, title: names.get(data.slug) ?? data.title, section, stages: data.sections.filter(item => item.number > 0).map(({ title, number, sources }) => ({ title, number, sourced: Boolean(sources) })), notes: fieldNotes.filter(note => note.game === data.slug), previous: data.sections.find(item => item.number === section.number - 1),
       next: data.sections.find(item => item.number === section.number + 1) },
   })));
 }
-const { game, title, section, stages, previous, next } = Astro.props;
+const { game, title, section, stages, notes, previous, next } = Astro.props;
 const hub = '/games/' + game + '/';
+const checkedStart = stages.find(stage => stage.sourced);
 const excerpt = section.sources ? section.text.split('\n\n')[1]?.trim() : undefined;
 const description = excerpt || (section.number ? `Follow ${section.title.toLowerCase()} in the ${title} walkthrough. See the route and any unverified details marked in the guide.`
   : `Browse the draft walkthrough overview for ${title}.`);
@@ -40,6 +42,8 @@ const schema = {
       {section.number > 0 && <p class="eyebrow">Section {section.number} of {stages.length}</p>}
       {section.number > 0 && <h1>{section.title}</h1>}
       {section.sources ? <p class="muted">Route checked against the references below. Story details for this section follow.</p> : <p>Draft walkthrough. Entries marked ⚠ are unverified.</p>}
+      {!section.sources && section.number > 0 && checkedStart &&
+        <p class="publisher-stage-update">Looking for the detailed route? Start at <a href={hub + 'stage/' + checkedStart.number + '/'}>{checkedStart.title}</a>.</p>}
       <Fragment set:html={section.sources ? body.replaceAll(/<(\/?)h3>/g, '<$1h2>') : body} />
     </article>
     {section.number > 0 && <aside class="publisher-stage-index">
@@ -58,7 +62,11 @@ const schema = {
       {previous && <a class="card" href={hub + 'stage/' + previous.number + '/'}><b>Previous section</b><span>{previous.title}</span></a>}
       {next && <a class="card" href={hub + 'stage/' + next.number + '/'}><b>Next section</b><span>{next.title}</span></a>}
     </nav>
-    <nav class="runtime-nav" aria-label="Guide sections"><a href={hub+'boss/'}>Bosses</a><a href={hub+'build/'}>Build</a><a href={hub+'endings/'}>Endings</a></nav>
+    {notes.length > 0 && <section class="publisher-stage-notes" aria-labelledby="stage-field-notes">
+      <h2 id="stage-field-notes">Field notes for {title}</h2>
+      <ul>{notes.map(note => <li><a href={'/guides/' + note.id + '/'}>{note.title}</a></li>)}</ul>
+    </section>}
+    <nav class="runtime-nav" aria-label="Guide sections"><a href={hub+'endings/'}>Ending routes</a><a href={hub + '#walkthrough'}>Full walkthrough</a></nav>
     <form data-ask data-game={game} data-stage={section.number}><label for="stage-question">Ask the Codex</label><input id="stage-question" name="question" minlength="3" maxlength="500" required><button class="btn">Ask</button><div role="status"></div></form>
   </main>
 </Base>

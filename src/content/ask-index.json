@@ -1012,8 +1012,40 @@
     "url": "/games/lies-of-p/stage/5/",
     "title": "Map data",
     "game": "lies-of-p",
-    "text": "## Map data\nNo full in-game map. Make your own stargazer-to-stargazer route diagrams per chapter.\n",
+    "text": "## Map data\nNo full in-game map. Make your own stargazer-to-stargazer route diagrams per chapter.\n\n",
     "stage": 5
+  },
+  {
+    "id": "lies-of-p-6",
+    "url": "/games/lies-of-p/stage/6/",
+    "title": "Chapters 1–3: station, Hotel Krat and Venigni Works",
+    "game": "lies-of-p",
+    "text": "## Chapters 1–3: station, Hotel Krat and Venigni Works\n\nOpen Hotel Krat and push through the factory with a weapon you can maintain.\n\n### Walkthrough\n\n1. Follow the station route through Parade Master and establish Hotel Krat as your base. Bring Ergo to Sophia and visit Eugénie if the weapon you are using falls behind.\n2. Work through Elysion Boulevard and the Scrapped Watchman route. Activate each Stargazer as it appears and look for shortcuts before attempting a boss.\n3. Move through the factory toward King’s Flame Fuoco. Watch both the boss and the arena hazards, and use safe breaks to restore weapon durability.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/lies-of-p-wiki-strategy-guide/)\n\n",
+    "stage": 6
+  },
+  {
+    "id": "lies-of-p-7",
+    "url": "/games/lies-of-p/stage/7/",
+    "title": "Chapters 4–6: Cathedral, Malum and the Opera House",
+    "game": "lies-of-p",
+    "text": "## Chapters 4–6: Cathedral, Malum and the Opera House\n\nNavigate the cathedral platforms, the district, and the King of Puppets encounter.\n\n### Walkthrough\n\n1. Use short, controlled movement through the cathedral rafters. Open the local shortcut before extended attempts at the archbishop so the run back stays manageable.\n2. Carry recovery into Malum District. During the Brotherhood fight, watch the other pursuers rather than fixing the camera on the eldest all the time.\n3. At Estella Opera House, unlock nearby doors before approaching the boss. In the second phase, respond to Romeo’s movement before committing to a long weapon animation.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/lies-of-p-wiki-strategy-guide/)\n\n",
+    "stage": 7
+  },
+  {
+    "id": "lies-of-p-8",
+    "url": "/games/lies-of-p/stage/8/",
+    "title": "Chapters 7–9: Exhibition, Swamp and the return to Krat",
+    "game": "lies-of-p",
+    "text": "## Chapters 7–9: Exhibition, Swamp and the return to Krat\n\nComplete the Exhibition and Barren Swamp before revisiting the station.\n\n### Walkthrough\n\n1. Open the Exhibition routes and deal with Champion Victor. Learn one of his attack chains and punish its end, instead of trading heavy attacks mid-combo.\n2. Bring tools for the swamp’s ranged pressure and keep space around environmental hazards. Save a recovery option for the Green Monster’s faster second phase.\n3. After the swamp, follow the return through Krat Central Station. Check your equipment and visit the hotel before proceeding toward the relic.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/lies-of-p-wiki-strategy-guide/)\n\n",
+    "stage": 8
+  },
+  {
+    "id": "lies-of-p-9",
+    "url": "/games/lies-of-p/stage/9/",
+    "title": "Chapters 10–11: the Relic and Arche Abbey",
+    "game": "lies-of-p",
+    "text": "## Chapters 10–11: the Relic and Arche Abbey\n\nFinish the Brotherhood rematch and climb through Arche Abbey.\n\n### Walkthrough\n\n1. Prepare for a multi-opponent encounter at the Relic of Trismegistus. Use positioning to keep attackers visible and exploit openings without losing track of the others.\n2. Climb the Abbey and activate its Stargazers before taking on each major encounter. Keep separate practice attempts for Laxasia’s faster patterns rather than trying to learn them while spending every resource.\n3. After Simon Manus, read the final dialogue carefully. If you are pursuing a particular ending, check its requirements before choosing whether to hand over the heart.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/lies-of-p-wiki-strategy-guide/)\n",
+    "stage": 9
   },
   {
     "id": "baldurs-gate-3-0",
@@ -1340,8 +1372,40 @@
     "url": "/games/diablo-iv/stage/4/",
     "title": "Endgame",
     "game": "diablo-iv",
-    "text": "## Endgame\nHelltides, Nightmare Dungeons, the Pit, Infernal Hordes, Paragon boards. Season pages update each season.\n\n**Map data:** in-game map with waypoints, altars of Lilith (stat bonuses). Make your own altar maps per region.\n",
+    "text": "## Endgame\nHelltides, Nightmare Dungeons, the Pit, Infernal Hordes, Paragon boards. Season pages update each season.\n\n**Map data:** in-game map with waypoints, altars of Lilith (stat bonuses). Make your own altar maps per region.\n\n",
     "stage": 4
+  },
+  {
+    "id": "diablo-iv-5",
+    "url": "/games/diablo-iv/stage/5/",
+    "title": "Prologue: Nevesk to Kyovashad",
+    "game": "diablo-iv",
+    "text": "## Prologue: Nevesk to Kyovashad\n\nFinish the opening story and make Kyovashad the base for your campaign.\n\n### Walkthrough\n\n1. Investigate Nevesk and complete the opening dungeon sequence the quest assigns. Compare early weapon drops while the skill bar is still small.\n2. Follow Lorath to Kyovashad and complete the city entry objective. Activate the waypoint and look for useful healing or equipment upgrades before travelling back out.\n3. Choose the original campaign when the game presents story options if this is the route you want. Keep the main campaign quest pinned once regional side quests begin appearing.\n\n### Sources\n\n- [Quest and progression reference](https://www.wowhead.com/diablo-4/guide/zones/campaign-overview-walkthroughs)\n\n",
+    "stage": 5
+  },
+  {
+    "id": "diablo-iv-6",
+    "url": "/games/diablo-iv/stage/6/",
+    "title": "Acts I–III: Fractured Peaks, Scosglen and Dry Steppes",
+    "game": "diablo-iv",
+    "text": "## Acts I–III: Fractured Peaks, Scosglen and Dry Steppes\n\nComplete all three early stories before following the later campaign gate.\n\n### Walkthrough\n\n1. Use the Fractured Peaks route for the early leads that introduce Neyrelle. Check the map for the next yellow campaign marker when a step ends in town.\n2. Follow the Scosglen and Dry Steppes storylines as they become available. The early branches can be tackled in different orders, so use the journal to see which remain unfinished.\n3. Replace a weapon that lags behind your level and preserve a defensive skill for boss encounters. Complete the required regional threads before moving on to Act IV.\n\n### Sources\n\n- [Quest and progression reference](https://www.wowhead.com/diablo-4/guide/zones/campaign-overview-walkthroughs)\n\n",
+    "stage": 6
+  },
+  {
+    "id": "diablo-iv-7",
+    "url": "/games/diablo-iv/stage/7/",
+    "title": "Acts IV–V: Kehjistan and Hawezar",
+    "game": "diablo-iv",
+    "text": "## Acts IV–V: Kehjistan and Hawezar\n\nFollow the later main quests and prepare for longer fights.\n\n### Walkthrough\n\n1. When Act IV opens, follow the main objective through Kehjistan. Keep story markers active to distinguish required errands from local world events.\n2. In Act V, use the waypoint network to shorten trips in and out of Hawezar. Upgrade what you use before heading into an extended dungeon or boss sequence.\n3. If a fight stalls, note whether you are losing to a mechanic, running out of resources, or taking too long to deal damage. Change one thing before repeating it.\n\n### Sources\n\n- [Quest and progression reference](https://www.wowhead.com/diablo-4/guide/zones/campaign-overview-walkthroughs)\n\n",
+    "stage": 7
+  },
+  {
+    "id": "diablo-iv-8",
+    "url": "/games/diablo-iv/stage/8/",
+    "title": "Act VI and epilogue",
+    "game": "diablo-iv",
+    "text": "## Act VI and epilogue\n\nFinish the confrontation in Hell and turn in the epilogue on the same character.\n\n### Walkthrough\n\n1. Follow the Act VI campaign route after the regional story objectives converge. Prepare group-clearing damage and a movement or defensive skill before entering.\n2. During the final campaign fights, prioritize avoiding telegraphed hazards and wait for a safe damage window. Check your gear before making repeated attempts at a phase that overwhelms you.\n3. Complete the epilogue after the final fight. Use the map and quest log to decide whether to follow an owned expansion or switch to the activities available on your current realm.\n\n### Sources\n\n- [Quest and progression reference](https://www.wowhead.com/diablo-4/guide/zones/campaign-overview-walkthroughs)\n",
+    "stage": 8
   },
   {
     "id": "path-of-exile-2-0",
@@ -1628,8 +1692,32 @@
     "url": "/games/persona-3-reload/stage/3/",
     "title": "Episode Aigis – The Answer (DLC)",
     "game": "persona-3-reload",
-    "text": "## Episode Aigis – The Answer (DLC)\nPost-game story; the Abyss of Time.\n\n**Social Links:** a page for each, with answers. **Map data:** Tatsumi Port Island districts. Make your own maps.\n",
+    "text": "## Episode Aigis – The Answer (DLC)\nPost-game story; the Abyss of Time.\n\n**Social Links:** a page for each, with answers. **Map data:** Tatsumi Port Island districts. Make your own maps.\n\n",
     "stage": 3
+  },
+  {
+    "id": "persona-3-reload-4",
+    "url": "/games/persona-3-reload/stage/4/",
+    "title": "April and May: Thebel and the first operation",
+    "game": "persona-3-reload",
+    "text": "## April and May: Thebel and the first operation\n\nPrepare for the first full moon while learning how evenings work.\n\n### Walkthrough\n\n1. Use early school days for introductions and leave one evening to reach the current Tartarus barrier. Thebel ends at floor 22, and the story controls when Arqa becomes accessible.\n2. Use total SP and the skills your party can cover to decide whether to stop a climb. Extract before exhausting your only healer if the next fight could end the attempt.\n3. Before the May operation, buy a small stock of healing and check your Personas. After Priestess, return to Tartarus when the story unlocks the next block.\n\n### Sources\n\n- [Quest and progression reference](https://www.apocanow.com/walkthroughs/multi/30838/persona-3-reload)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "persona-3-reload-5",
+    "url": "/games/persona-3-reload/stage/5/",
+    "title": "Summer and autumn: Arqa through Tziah",
+    "game": "persona-3-reload",
+    "text": "## Summer and autumn: Arqa through Tziah\n\nClimb each available block and keep track of rescues and scheduled fights.\n\n### Walkthrough\n\n1. Inspect the calendar when exams or story events reduce your free days. Use that information to plan Tartarus nights, especially if a missing-person request has a deadline.\n2. Move through Arqa and Yabbashah with a party that can cover different weaknesses. Save at transfer points when you find them and return from the entrance if your resources are too low for the next Guardian.\n3. As Tziah opens, review available Personas and the party’s Theurgy tools. Use a safe encounter to learn a new setup before relying on it in a scheduled operation.\n\n### Sources\n\n- [Quest and progression reference](https://www.apocanow.com/walkthroughs/multi/30838/persona-3-reload)\n\n",
+    "stage": 5
+  },
+  {
+    "id": "persona-3-reload-6",
+    "url": "/games/persona-3-reload/stage/6/",
+    "title": "Winter: Harabah, Adamah and the summit",
+    "game": "persona-3-reload",
+    "text": "## Winter: Harabah, Adamah and the summit\n\nClear the late-block route and set aside a save before the final day.\n\n### Walkthrough\n\n1. Use the last open Harabah floors to test equipment and healing coverage. If you are finishing requests or social activities, check the listed deadlines before spending another evening climbing.\n2. After the story opens Adamah, work toward the final barrier and keep the protagonist able to adapt to several damage types. Maintain a way to recover from status effects without relying on a single turn.\n3. Keep a separate save before January 31. On the final climb, watch changes in affinities and reserve healing for the consecutive summit battles.\n\n### Sources\n\n- [Quest and progression reference](https://www.apocanow.com/walkthroughs/multi/30838/persona-3-reload)\n",
+    "stage": 6
   },
   {
     "id": "metaphor-refantazio-0",
@@ -2156,8 +2244,48 @@
     "url": "/games/undertale/stage/1/",
     "title": "Routes",
     "game": "undertale",
-    "text": "## Routes\n- **Neutral:** any mix of spares and kills.\n- **True Pacifist:** finish a Neutral run without killing anyone, then befriend Papyrus, Undyne and Alphys, and go through the True Lab.\n- **Genocide:** kill every possible enemy in each area until \"But nobody came\".\n\n**Map data:** linear areas. Make your own simple area flowcharts.\n",
+    "text": "## Routes\n- **Neutral:** any mix of spares and kills.\n- **True Pacifist:** finish a Neutral run without killing anyone, then befriend Papyrus, Undyne and Alphys, and go through the True Lab.\n- **Genocide:** kill every possible enemy in each area until \"But nobody came\".\n\n**Map data:** linear areas. Make your own simple area flowcharts.\n\n",
     "stage": 1
+  },
+  {
+    "id": "undertale-2",
+    "url": "/games/undertale/stage/2/",
+    "title": "Ruins and Toriel",
+    "game": "undertale",
+    "text": "## Ruins and Toriel\n\nExplore the Ruins, learn the encounter menus, and reach the exit with the run you want intact.\n\n### Walkthrough\n\n1. Follow Toriel through the switches and practice on the Dummy. In ordinary encounters, try ACT to understand the enemy before choosing a response. Keep healing items for boss patterns.\n2. Use the SAVE points along the route. When you reach Toriel’s house, finish the conversation and follow her downstairs when she leaves.\n3. If you want to spare Toriel, keep choosing SPARE and focus on surviving. Her name does not need to turn yellow before that route can work.\n\n### Sources\n\n- [Quest and progression reference](https://gemelog.jp/en/games/undertale/walkthrough/)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "undertale-3",
+    "url": "/games/undertale/stage/3/",
+    "title": "Snowdin and Papyrus",
+    "game": "undertale",
+    "text": "## Snowdin and Papyrus\n\nSolve the snow puzzles, pass through town, and work through Papyrus’s battle.\n\n### Walkthrough\n\n1. Follow the forest route and use the clues the brothers give you. Save in Snowdin and buy healing there if the Ruins drained your supplies.\n2. In Papyrus’s fight, the blue SOUL has gravity. Use short or tall jumps based on bone height, and return to the floor before the next pattern when possible.\n3. After the fight, use the available invitation at Papyrus’s house if you want his friendship for a later route.\n\n### Sources\n\n- [Quest and progression reference](https://gemelog.jp/en/games/undertale/walkthrough/)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "undertale-4",
+    "url": "/games/undertale/stage/4/",
+    "title": "Waterfall and Undyne",
+    "game": "undertale",
+    "text": "## Waterfall and Undyne\n\nUse the bridge-seed and echo-flower areas to reach Undyne, then survive the chase.\n\n### Walkthrough\n\n1. Read signs before placing bridge seeds and check the edge of the room for exits. During chase rooms, prioritize reaching the next passage over optional detours.\n2. When your SOUL is green, face the shield toward incoming spears. Some arrows change direction before they arrive. Wait until you can move freely before trying to escape again.\n3. If you are pursuing a no-kill route and reach Hotland with Undyne collapsed, take water from the cooler and give it to her before leaving.\n\n### Sources\n\n- [Quest and progression reference](https://gemelog.jp/en/games/undertale/walkthrough/)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "undertale-5",
+    "url": "/games/undertale/stage/5/",
+    "title": "Hotland and the CORE",
+    "game": "undertale",
+    "text": "## Hotland and the CORE\n\nFollow Alphys’s directions through Hotland and finish the encounter at the CORE.\n\n### Walkthrough\n\n1. Check doors and switch states before starting each puzzle. Save at the resort before heading into the CORE if you need to reorganize healing items.\n2. During Mettaton EX, plan actions around the ratings and practice the yellow SOUL’s shots. Use safe turns to raise ratings, and react to hazards before choosing a risky action.\n3. After the CORE, continue to New Home. This is a good moment to check your EXP and compare your earlier choices with the route you intended.\n\n### Sources\n\n- [Quest and progression reference](https://gemelog.jp/en/games/undertale/walkthrough/)\n\n",
+    "stage": 5
+  },
+  {
+    "id": "undertale-6",
+    "url": "/games/undertale/stage/6/",
+    "title": "New Home and the ending branches",
+    "game": "undertale",
+    "text": "## New Home and the ending branches\n\nComplete the first ending and use your saved game to follow any available next branch.\n\n### Walkthrough\n\n1. Use the final SAVE and walk through New Home’s story scenes before entering the throne-room route. Carry healing into the last fight and keep track of the current battle rules.\n2. Finish the first Neutral ending when the story calls for it. If your run has no kills, reload the save afterward and check the remaining friendship events.\n3. A True Pacifist run involves Papyrus, Undyne and Alphys, followed by the True Lab. Work through the available friendship calls before trying to force the last door open.\n\n### Sources\n\n- [Quest and progression reference](https://gemelog.jp/en/games/undertale/walkthrough/)\n",
+    "stage": 6
   },
   {
     "id": "hades-ii-0",
@@ -2180,7 +2308,39 @@
     "url": "/games/hades-ii/stage/2/",
     "title": "Surface route (to Olympus)",
     "game": "hades-ii",
-    "text": "## Surface route (to Olympus)\n\n| Biome | Region | Boss |\n|---|---|---|\n| 1 | Ephyra | Polyphemus |\n| 2 | Rift of Thessaly | Eris |\n| 3 | Mount Olympus | Prometheus |\n| 4 | Summit | Typhon ✅ (four phases, hidden health bar; the final kill drops the Entropy reagent for the true ending) |\n\n**Hub:** the Crossroads. Upgrade with the Arcana cards, Incantations at the Cauldron, and Nocturnal Arms aspects.\n\n**God Mode:** an official option in Settings. Damage resistance grows with each death.\n\n**Map data:** rooms are randomised. Publish biome route tips instead of fixed maps.\n",
+    "text": "## Surface route (to Olympus)\n\n| Biome | Region | Boss |\n|---|---|---|\n| 1 | Ephyra | Polyphemus |\n| 2 | Rift of Thessaly | Eris |\n| 3 | Mount Olympus | Prometheus |\n| 4 | Summit | Typhon ✅ (four phases, hidden health bar; the final kill drops the Entropy reagent for the true ending) |\n\n**Hub:** the Crossroads. Upgrade with the Arcana cards, Incantations at the Cauldron, and Nocturnal Arms aspects.\n\n**God Mode:** an official option in Settings. Damage resistance grows with each death.\n\n**Map data:** rooms are randomised. Publish biome route tips instead of fixed maps.\n\n",
     "stage": 2
+  },
+  {
+    "id": "hades-ii-3",
+    "url": "/games/hades-ii/stage/3/",
+    "title": "Underworld: Erebus and Oceanus",
+    "game": "hades-ii",
+    "text": "## Underworld: Erebus and Oceanus\n\nLearn the early room patterns and reach the end of Oceanus.\n\n### Walkthrough\n\n1. Start in Erebus with a weapon whose recovery you understand. Pick boons to support whichever move you use most, and use rooms before Hecate to practice that move without committing to a long charge.\n2. After Hecate, adjust to Oceanus’s narrower paths and obstacles. Keep an exit lane when a room fills with enemies and use longer wind-ups only when you have space.\n3. At Scylla’s encounter, learn which performer is creating the hazard you keep taking. Reduce incoming pressure before standing still to deal damage.\n\n### Sources\n\n- [Quest and progression reference](https://hades.wiki.gg/wiki/Hades_2%3ARegions)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "hades-ii-4",
+    "url": "/games/hades-ii/stage/4/",
+    "title": "Underworld: Fields of Mourning and Tartarus",
+    "game": "hades-ii",
+    "text": "## Underworld: Fields of Mourning and Tartarus\n\nManage longer fights in the Fields and prepare for the final Underworld sequence.\n\n### Walkthrough\n\n1. In the open Fields, finish nearby threats before chasing the next target across a wide arena. Follow the room and reward indicators rather than circling the entire area after every fight.\n2. At the Fields guardian, move clear before beginning an Omega move. Preserve healing or extra lives for Tartarus if you can survive the earlier rooms with ordinary attacks.\n3. When Tartarus gives a choice between route progress and optional rewards, pick the rooms that address a real weakness in the run. Enter the final fight with a plan for telegraphed arena hazards.\n\n### Sources\n\n- [Quest and progression reference](https://hades.wiki.gg/wiki/Hades_2%3ARegions)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "hades-ii-5",
+    "url": "/games/hades-ii/stage/5/",
+    "title": "Surface: Ephyra and the Rift of Thessaly",
+    "game": "hades-ii",
+    "text": "## Surface: Ephyra and the Rift of Thessaly\n\nPrepare the surface route at the Crossroads and work through the city and ships.\n\n### Walkthrough\n\n1. Use the Crossroads incantations required to make sustained surface runs possible. On early attempts, focus on learning the route and gathering what your next incantation needs.\n2. In Ephyra, use the square as the checkpoint for regional objectives. Choose encounter doors by the reward you want and return to the main route once the gate opens.\n3. In the Rift of Thessaly, pay attention to narrow decks and limited retreat space. Leave room around ranged enemies and arrive at the guardian with recovery available.\n\n### Sources\n\n- [Quest and progression reference](https://hades.wiki.gg/wiki/Hades_2%3ARegions)\n\n",
+    "stage": 5
+  },
+  {
+    "id": "hades-ii-6",
+    "url": "/games/hades-ii/stage/6/",
+    "title": "Surface: Olympus and the Summit",
+    "game": "hades-ii",
+    "text": "## Surface: Olympus and the Summit\n\nLearn the upper surface encounters and finish the route beyond Olympus.\n\n### Walkthrough\n\n1. On Olympus, keep moving enough to see where new attacks will land. Use encounters to check whether your build handles enemies that are difficult to pin in place.\n2. Once the Summit opens, continue paying attention to health and survivability even if the prior guardian fell quickly. Different patterns can expose a weakness in the same build.\n3. At the route’s later fights, learn defensive timing before committing to expensive Omega casts. After the run, keep one change in mind for your next attempt at the Crossroads.\n\n### Sources\n\n- [Quest and progression reference](https://hades.wiki.gg/wiki/Hades_2%3ARegions)\n",
+    "stage": 6
   }
 ]
