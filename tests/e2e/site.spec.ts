@@ -191,6 +191,8 @@ test('Publisher navbar opens on mobile and by keyboard across site layouts', asy
 test('guide tools link to the game and keep progress in the browser', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
   await page.goto('/tools/');
+  await page.getByRole('searchbox', { name: 'Find a game' }).fill('Elden Ring');
+  await expect(page.getByRole('status').filter({ hasText: /games? found/ })).toBeVisible();
   const game = page.locator('.publisher-tool-card').filter({ has: page.getByText('Elden Ring', { exact: true }) }).first();
   await game.locator('summary').click();
   await expect(game.getByRole('link', { name: 'Bosses' })).toHaveAttribute('href', '/games/elden-ring/boss/');
@@ -200,6 +202,12 @@ test('guide tools link to the game and keep progress in the browser', async ({ p
   if (!(await progress.isVisible())) await game.locator('summary').click();
   await expect(progress).toBeChecked();
   await progress.uncheck();
+  await page.goto('/games/elden-ring/stage/2/');
+  await page.getByRole('checkbox', { name: 'Mark this section complete' }).check();
+  await page.goto('/games/elden-ring/');
+  await page.getByRole('link', { name: 'Resume last section' }).click();
+  await expect(page).toHaveURL(/\/stage\/2\/$/);
+  await expect(page.getByRole('checkbox', { name: 'Mark this section complete' })).toBeChecked();
 });
 
 test('homepage supports compressed responses and safe identity requests', async ({ request }) => {

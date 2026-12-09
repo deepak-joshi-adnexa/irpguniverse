@@ -35,7 +35,7 @@ const breadcrumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',it
       <a class="card" href={path + 'build/'}><b>Character builds</b><span>Gear and progression →</span></a>
       <a class="card" href={path + 'endings/'}><b>Ending routes</b><span>Requirements and choices →</span></a>
     </nav>
-    <h2>Walkthrough</h2>
+    <div class="publisher-walkthrough-heading"><h2>Walkthrough</h2>{stages[0] && <a class="btn ghost" data-resume-guide={slug} href={path + "stage/" + stages[0].number + "/"}>Start walkthrough</a>}</div>
     <ol class="publisher-stage-list">{(stages.length ? stages : sections).map(section => <li><a href={path + 'stage/' + section.number + '/'}>{section.title}</a></li>)}</ol>
   </main>
 </Base>

@@ -23,12 +23,13 @@ const schema = {
 };
 ---
 <Base title={section.number ? title + ' Walkthrough: ' + section.title : title + ' Walkthrough Overview'} {description} article schema={[schema]} styles={['/pages.css','/polish.css']}>
-  <main class="wrap runtime-section">
+  <main class="wrap runtime-section" data-current-stage={section.number > 0 ? game : undefined}>
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/games/">Games</a> › <a href={hub}>Game hub</a></nav>
     <GameBanner slug={game} {title} />
     <p>Draft walkthrough. Entries marked ⚠ are unverified.</p>
     {section.number > 0 && <h1>{section.title}</h1>}
     <Fragment set:html={section.number > 0 ? section.html.replace(/^<h2>.*?<\/h2>\s*/s, '') : section.html} />
+    {section.number > 0 && <label class="publisher-tool-step publisher-stage-complete"><input type="checkbox" data-guide-progress={game + ":" + section.number} /><span>Mark this section complete</span></label>}
     <nav class="publisher-guide-links" aria-label="Walkthrough progression">
       {previous && <a class="card" href={hub + 'stage/' + previous.number + '/'}><b>Previous section</b><span>{previous.title}</span></a>}
       {next && <a class="card" href={hub + 'stage/' + next.number + '/'}><b>Next section</b><span>{next.title}</span></a>}

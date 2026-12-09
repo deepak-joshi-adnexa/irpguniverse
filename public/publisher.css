@@ -211,3 +211,13 @@ body:has(.publisher-home) header {
   .publisher-pick-art { padding: 8px; }
   .publisher-hero-field::after { background: linear-gradient(90deg, #101019f5, #101019a3); }
 }
+
+.publisher-walkthrough-heading { display: flex; align-items: center; gap: 12px 22px; flex-wrap: wrap; }
+.publisher-stage-complete { margin-block: 24px; }
+.publisher-tool-filter { margin-block: 22px 10px; }
+.publisher-tool-filter label { display: block; margin-bottom: 5px; }
+.publisher-tool-filter input { width: min(100%, 360px); }
+.publisher-tool-filter p { min-height: 1.5em; color: var(--muted); }
+.publisher-tool-card[hidden] { display: none; }
+.publisher-tool-step a:hover { text-decoration: underline; }
+.publisher-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

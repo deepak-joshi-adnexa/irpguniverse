@@ -13,6 +13,38 @@ for (const checkbox of document.querySelectorAll<HTMLInputElement>('input[data-g
   });
 }
 
+const currentStage = document.querySelector<HTMLElement>('[data-current-stage]');
+try {
+  if (currentStage) {
+    localStorage.setItem('irpg-last:' + currentStage.dataset.currentStage, location.pathname);
+  }
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('a[data-resume-guide]')) {
+    const path = localStorage.getItem('irpg-last:' + link.dataset.resumeGuide);
+    const route = '/games/' + link.dataset.resumeGuide + '/stage/';
+    if (path?.startsWith(route) && /^[0-9]+\/$/.test(path.slice(route.length))) {
+      link.href = path;
+      link.textContent = 'Resume last section';
+    }
+  }
+} catch { /* storage blocked */ }
+
+const toolFilter = document.querySelector<HTMLElement>('[data-tool-filter]');
+if (toolFilter) {
+  const search = toolFilter.querySelector('input')!;
+  const results = toolFilter.querySelector('[data-tool-results]')!;
+  const cards = document.querySelectorAll<HTMLDetailsElement>('[data-tool-game]');
+  toolFilter.hidden = false;
+  search.addEventListener('input', () => {
+    const query = search.value.trim().toLowerCase();
+    let count = 0;
+    for (const card of cards) {
+      card.hidden = !card.dataset.toolGame?.toLowerCase().includes(query);
+      if (!card.hidden) count++;
+    }
+    results.textContent = count ? count + (count === 1 ? ' game found' : ' games found') : 'No games match this search.';
+  });
+}
+
 const publisherMenu = document.querySelector<HTMLDetailsElement>('[data-publisher-menu]');
 if (publisherMenu) {
   document.addEventListener('click', event => {

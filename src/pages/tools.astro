@@ -10,8 +10,9 @@ const games = (await getCollection('games')).map(({ data }) => data)
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › Tools</nav>
     <h1>RPG tools</h1>
     <p>Jump to a boss, build, or ending guide. Open a game to track your walkthrough progress in this browser.</p>
+    <div class="publisher-tool-filter" hidden data-tool-filter><label for="tool-game">Find a game</label><input type="search" id="tool-game" autocomplete="off" /><p role="status" data-tool-results></p></div>
     <div class="publisher-tool-grid">
-      {games.map(game => <details class="card publisher-tool-card">
+      {games.map(game => <details class="card publisher-tool-card" data-tool-game={names.get(game.slug) ?? game.title}>
         <summary>{names.get(game.slug) ?? game.title}</summary>
         <nav class="runtime-nav" aria-label={'Guides for ' + (names.get(game.slug) ?? game.title)}>
           <a href={'/games/' + game.slug + '/'}>Walkthrough</a>
@@ -19,10 +20,10 @@ const games = (await getCollection('games')).map(({ data }) => data)
           <a href={'/games/' + game.slug + '/build/'}>Builds</a>
           <a href={'/games/' + game.slug + '/endings/'}>Endings</a>
         </nav>
-        {game.sections.filter(part => part.number > 0).map(part => <label class="publisher-tool-step">
+        {game.sections.filter(part => part.number > 0).map(part => <div class="publisher-tool-step"><label>
           <input type="checkbox" data-guide-progress={game.slug + ':' + part.number} />
-          <span>{part.title}</span>
-        </label>)}
+          <span class="publisher-sr-only">Mark {part.title} complete</span>
+        </label><a href={'/games/' + game.slug + '/stage/' + part.number + '/'}>{part.title}</a></div>)}
       </details>)}
     </div>
   </main>
