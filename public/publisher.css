@@ -140,6 +140,7 @@ body:has(.publisher-home) header {
 .publisher-nav > .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .publisher-nav nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 .publisher-menu { position: relative; flex: none; z-index: 4; }
+.publisher-nav > .wrap > .publisher-menu { margin-inline-start: auto; }
 .publisher-menu > summary {
   list-style: none;
   display: flex;
