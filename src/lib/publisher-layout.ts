@@ -10,7 +10,7 @@ import publisherMenu from '../components/publisher-menu.html?raw';
 const archiveSpotlights = ['ai-innovations-unveiled-what-you-should-know-about-the-latest-tech', 'extreme-weather-surge-what-you-need-to-know-about-climate-change', 'global-economic-shifts-what-current-trends-mean-for-the-future'];
 const readingRoutes = [
   {
-    game: 'monster-hunter-wilds', title: 'The hunt after the credits',
+    game: 'monster-hunter-wilds', name: 'Monster Hunter Wilds', title: 'The hunt after the credits',
     description: 'Go from your first wound break to a High Rank kit you can take into the next assignment.',
     stops: [
       ['Land your first Focus Strike', '/guides/monster-hunter-wilds-focus-mode/'],
@@ -19,7 +19,7 @@ const readingRoutes = [
     ],
   },
   {
-    game: 'disco-elysium', title: 'Work the case, one lead at a time',
+    game: 'disco-elysium', name: 'Disco Elysium', title: 'Work the case, one lead at a time',
     description: 'Leave the hostel, learn what a failed roll can tell you, and take the investigation down to the harbour.',
     stops: [
       ['Start at the Whirling-in-Rags', '/games/disco-elysium/stage/1/'],
@@ -28,7 +28,7 @@ const readingRoutes = [
     ],
   },
   {
-    game: 'stardew-valley', title: 'Make the most of your first spring',
+    game: 'stardew-valley', name: 'Stardew Valley', title: 'Make the most of your first spring',
     description: 'Plan a farm you can manage, start the Community Center, then prepare for the first season change.',
     stops: [
       ['Set up the farm in Spring, Year 1', '/games/stardew-valley/stage/1/'],
@@ -152,7 +152,7 @@ export function publisherLayout(route: string, body: string) {
       const art = $('<div class="publisher-pick-art"></div>').appendTo(card);
       addImage(art, route.game);
       const copy = $('<div class="publisher-reading-copy"></div>').appendTo(card);
-      copy.append($('<h3>').text(route.title), $('<p>').text(route.description));
+      copy.append($('<small>').text(route.name), $('<h3>').text(route.title), $('<p>').text(route.description));
       const list = $('<ol></ol>').appendTo(copy);
       for (const [label, href] of route.stops) list.append($('<li>').append($('<a>').attr('href', href).text(label)));
     }

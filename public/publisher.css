@@ -356,3 +356,15 @@ body:has(.publisher-home) header {
   body:has(.publisher-home) { padding-bottom: calc(65px + env(safe-area-inset-bottom, 0px)); }
   .tabbar a { min-width: 55px; min-height: 42px; justify-content: center; }
 }
+.publisher-reading-copy small { display: block; color: var(--muted); font-size: .8rem; font-weight: 650; margin-bottom: 6px; }
+@media (min-width: 621px) and (max-width: 950px) {
+  .publisher-reading-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .publisher-reading-card:last-child:nth-child(odd) .publisher-pick-art { aspect-ratio: auto; }
+}
+@media (min-width: 740px) and (max-width: 950px) {
+  .publisher-home .publisher-note-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
