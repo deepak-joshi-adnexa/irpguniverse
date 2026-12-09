@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Search the Codex" description="Find role-playing game guides, walkthroughs, boss tips and news." styles={['/pages.css']}>
+<main class="wrap runtime-section"><a href="/">IRPGUniverse</a><h1>Search the Codex</h1><div id="search"></div></main>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+<script is:inline src="/pagefind/pagefind-ui.js" defer></script>
+<script src="../lib/search.ts"></script>
+</Base>

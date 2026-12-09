@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moonlight Sorcerer build · Elden Ring · IRPGUniverse mockup</title>
+<link rel="stylesheet" href="pages.css">
+<style>
+.bh{padding:40px 0 30px}
+.bh h1{font-size:clamp(38px,5.6vw,66px);margin:6px 0 12px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.dots{letter-spacing:3px;color:var(--gold)}
+.grid2{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:30px}
+.panel{padding:26px}
+.lv{display:inline-flex;gap:4px;background:var(--s2);border-radius:999px;padding:4px;margin-bottom:20px}
+.lv button{border:0;background:none;color:var(--muted);padding:7px 14px;border-radius:999px;font:500 14px Inter;cursor:pointer}
+.lv button.on{background:var(--gold);color:#16130c}
+.st{display:grid;grid-template-columns:110px 1fr 40px;gap:10px 14px;align-items:center;font-size:14px}
+.st .bar{height:10px;background:var(--s2);border-radius:9px;overflow:hidden}
+.st .bar b{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#f0d49a);border-radius:9px;transition:width .6s ease-out}
+.st .v{font:600 14px "JetBrains Mono";text-align:right}
+.gear{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gear .card{padding:16px}.gear small{color:var(--muted);display:block;font-size:13px}
+.gear .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+section.s{margin-top:56px}
+.time{position:relative;padding-left:28px;display:flex;flex-direction:column;gap:22px}
+.time:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.time div{position:relative}
+.time div:before{content:"";position:absolute;left:-26px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
+.time b.mono{color:var(--gold)}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pc .card{padding:22px}.pc li{margin:6px 0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:500;font-size:13px}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--ok);color:#0e0f13;padding:10px 18px;border-radius:999px;font-weight:600;transition:.3s}
+.toast.on{transform:translateX(-50%)}
+@media(max-width:900px){.grid2,.pc,.gear{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="polish.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="index.html">◈ IRPG<b>Universe</b></a>
+  <nav><a href="index.html#lib">Games</a><a href="stage.html">Walkthroughs</a><a href="boss.html">Bosses</a><a href="build.html" style="color:var(--text)">Builds</a><a href="endings.html">Endings</a></nav>
+  <div class="hr"><a class="btn ai" href="index.html#ask" style="padding:7px 14px;font-size:14px">✦ Ask</a><button class="icon" id="theme" aria-label="Toggle theme">☾</button></div>
+</div></header>
+
+<div class="wrap">
+<div class="crumb"><a href="index.html">Home</a> › <a href="game.html">Elden Ring</a> › Builds › Moonlight Sorcerer</div>
+<section class="bh">
+  <div class="eyebrow">Elden Ring build · Intelligence</div>
+  <h1>Moonlight Sorcerer</h1>
+  <p class="muted" style="max-width:620px;font-size:18px">Hit hard from range with sorceries, then finish up close with a magic greatsword. Forgiving for new players.</p>
+  <div class="tags" style="margin-top:16px">
+    <span class="chip">Ranged + melee</span><span class="chip">Beginner friendly</span><span class="chip">Difficulty <span class="dots">●●○○○</span></span><span class="badge warn">◐ Numbers being checked on 1.16.1</span>
+    <button class="btn" id="copy" style="padding:7px 16px;font-size:14px">⧉ Copy build</button>
+  </div>
+</section>
+
+<div class="grid2">
+  <div class="card panel">
+    <div class="eyebrow">Stats</div>
+    <div class="lv" role="tablist"><button class="on" data-l="0">Early · 30</button><button data-l="1">Mid · 80</button><button data-l="2">End · 150</button></div>
+    <div class="st" id="st"></div>
+    <p class="muted" style="font-size:13px;margin-top:14px">Start as an Astrologer. Put most points in Intelligence and Vigor.</p>
+  </div>
+  <div>
+    <div class="eyebrow">Gear</div>
+    <div class="gear">
+      <div class="card"><span class="k">Weapon</span><b>Dark Moon Greatsword</b><small>End of Ranni's quest</small></div>
+      <div class="card"><span class="k">Staff</span><b>Meteorite Staff → Lusat's Staff</b><small>Caelid early; Sellia later</small></div>
+      <div class="card"><span class="k">Spells</span><b>Rock Sling · Comet Azur · Carian Slicer</b><small>Caelid · Hermit Village · Academy</small></div>
+      <div class="card"><span class="k">Talismans</span><b>Graven-Mass · Magic Scorpion Charm</b><small>Plus Godfrey Icon, Radagon's Soreseal</small></div>
+    </div>
+  </div>
+</div>
+
+<section class="s">
+  <div class="eyebrow">Levelling</div><h2>Your path, level by level</h2>
+  <div class="time">
+    <div><b class="mono">Lv 1–20</b> · Limgrave: Glintstone Pebble, then the Carian Slicer from the Academy shop later.</div>
+    <div><b class="mono">Lv 20–30</b> · Ride to Caelid's Street of Sages Ruins for the <b>Meteorite Staff</b> and <b>Rock Sling</b>.</div>
+    <div><b class="mono">Lv 30–60</b> · Liurnia and the Academy. Beat Rennala (see the boss guide).</div>
+    <div><b class="mono">Lv 60–100</b> · Finish Ranni's quest for the <b>Dark Moon Greatsword</b>.</div>
+    <div><b class="mono">Lv 100+</b> · Comet Azur with Terra Magica and the Cerulean Hidden Tear for burst damage.</div>
+  </div>
+</section>
+
+<div class="ad wide" style="margin-top:44px">Advertisement</div>
+
+<section class="s">
+  <div class="eyebrow">Honest take</div><h2>Why it works, and where it struggles</h2>
+  <div class="pc">
+    <div class="card"><b class="ok">✓ Strengths</b><ul style="padding:0"><li>Most bosses die before reaching you.</li><li>Rock Sling hits bosses that resist magic.</li><li>The greatsword covers close fights.</li></ul></div>
+    <div class="card"><b style="color:var(--danger)">✕ Weaknesses</b><ul style="padding:0"><li>Low health early: you'll die to big hits.</li><li>Uses lots of FP; carry blue flasks.</li><li>Magic-resistant bosses (Rennala) need a backup.</li></ul></div>
+  </div>
+</section>
+
+<section class="s">
+  <div class="eyebrow">Swaps</div><h2>Missing an item?</h2>
+  <table><tr><th>Missing</th><th>Use instead</th></tr>
+    <tr><td>Dark Moon Greatsword</td><td>Moonveil (Gael Tunnel)</td></tr>
+    <tr><td>Lusat's Staff</td><td>Meteorite Staff (no upgrades needed)</td></tr>
+    <tr><td>Comet Azur</td><td>Comet</td></tr></table>
+</section>
+</div>
+<div class="toast" id="toast">✓ Build copied</div>
+<footer class="site-footer"><div class="wrap">
+  <div class="fgrid">
+    <div class="fbrand">
+      <a class="logo" href="index.html"><span class="mark">◈</span>IRPG<b>Universe</b></a>
+      <p>Clear, checked guides for 30 of the best RPGs. Your RPG comfort space.</p>
+      <form class="fnews" onsubmit="event.preventDefault();this.innerHTML='<b class=ok>✓ Subscribed. See you Friday.</b>'">
+        <input type="email" required placeholder="Your email" aria-label="Email for the weekly newsletter"><button class="btn">Join</button>
+      </form>
+      <div class="social"><a aria-label="X">𝕏</a><a aria-label="YouTube">▶</a><a aria-label="Discord">◎</a><a aria-label="Reddit">●</a></div>
+    </div>
+    <div><h4>Games</h4><a href="games/index.html">Soulslike</a><a href="games/index.html">CRPG</a><a href="games/index.html">Action RPG</a><a href="games/index.html">JRPG</a><a href="games/index.html">MMO &amp; Live</a><a href="games/index.html">Tactics &amp; Cozy</a><a href="games/index.html">All 30 games</a></div>
+    <div><h4>Guides</h4><a href="stage.html">Walkthroughs</a><a href="games/index.html">Bosses</a><a href="games/index.html">Builds</a><a href="games/index.html">Endings</a><a href="index.html#tools">Missables</a><a href="news.html">News</a></div>
+    <div><h4>Company</h4><a href="legal/about.html">About</a><a href="legal/how-we-verify.html">How we verify</a><a href="legal/editorial-policy.html">Editorial policy</a><a href="legal/contact.html">Contact</a><a href="legal/advertise.html">Advertise</a></div>
+    <div><h4>Legal</h4><a href="legal/privacy.html">Privacy policy</a><a href="legal/terms.html">Terms of use</a><a href="legal/cookies.html">Cookie policy</a><a href="legal/disclaimer.html">Disclaimer</a><a href="legal/copyright.html">Copyright &amp; takedown</a><a href="legal/accessibility.html">Accessibility</a></div>
+  </div>
+  <div class="fbar">
+    <span>© 2026 AdNexa Tech</span><a href="mailto:support@adnexatech.in">support@adnexatech.in</a><a href="tel:+917409932257">+91 74099 32257</a>
+    <button class="linkbtn" onclick="document.getElementById('ck').classList.add('on')">Cookie settings</button>
+    <a href="#">ads.txt</a><a href="#">Sitemap</a>
+    <span class="fnote">Guides are written and checked by people; AI helps search them. Not affiliated with any game publisher.</span>
+  </div>
+</div>
+<div class="ck" id="ck" role="dialog" aria-label="Cookie settings">
+  <b>Cookie settings</b>
+  <label><input type="checkbox" checked disabled> Essential (always on)</label>
+  <label><input type="checkbox" data-c="analytics"> Analytics</label>
+  <label><input type="checkbox" data-c="ads"> Advertising</label>
+  <div style="display:flex;gap:8px;margin-top:10px"><button class="btn" onclick="document.getElementById('ck').classList.remove('on')">Save</button><a class="btn ghost" href="legal/cookies.html">Learn more</a></div>
+</div>
+</footer>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<script src="pages.js"></script>
+<script>
+const S=['Vigor','Mind','Endurance','Strength','Dexterity','Intelligence'],L=[[20,14,10,12,10,30],[45,22,16,16,12,60],[60,30,25,20,14,80]];
+const st=document.getElementById('st');st.innerHTML=S.map(n=>`<span>${n}</span><div class="bar"><b style="width:0"></b></div><span class="v">0</span>`).join('');
+function show(l){const bars=st.querySelectorAll('b'),vs=st.querySelectorAll('.v');L[l].forEach((v,i)=>{bars[i].style.width=(v/99*100)+'%';vs[i].textContent=v})}
+setTimeout(()=>show(0),100);
+document.querySelectorAll('.lv button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.lv button').forEach(x=>x.classList.toggle('on',x===b));show(+b.dataset.l)});
+document.getElementById('copy').onclick=()=>{const l=[...document.querySelectorAll('.lv button')].findIndex(b=>b.classList.contains('on'));const txt='Moonlight Sorcerer (Elden Ring)\n'+S.map((n,i)=>n+': '+L[l][i]).join('\n')+'\nDark Moon Greatsword, Lusat\'s Staff, Rock Sling, Comet Azur, Carian Slicer';navigator.clipboard&&navigator.clipboard.writeText(txt).catch(()=>{});const t=document.getElementById('toast');t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+</script>
+</body>
+</html>

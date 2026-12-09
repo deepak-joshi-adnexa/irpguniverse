@@ -1,0 +1,54 @@
+name: Promote
+on:
+  workflow_run:
+    workflows: [CI]
+    branches: [main]
+    types: [completed]
+permissions:
+  contents: write
+concurrency:
+  group: irpguniverse-production
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'
+    runs-on: ubuntu-latest
+    env:
+      SITE_URL: ${{ secrets.SITE_URL }}
+      RELEASE_SHA: ${{ github.event.workflow_run.head_sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Fast-forward production
+        id: publish
+        run: |
+          previous=$(git ls-remote origin refs/heads/production | cut -f1)
+          echo "previous=$previous" >> "$GITHUB_OUTPUT"
+          git push origin "$RELEASE_SHA:refs/heads/production"
+      - name: Wait for deployment
+        if: env.SITE_URL != ''
+        run: |
+          for attempt in $(seq 1 60); do
+            if curl -fsS "$SITE_URL/api/health" | jq -e --arg sha "$RELEASE_SHA" '.ok and .version == $sha' >/dev/null; then exit 0; fi
+            sleep 10
+          done
+          exit 1
+      - name: Live smoke
+        if: env.SITE_URL != ''
+        env:
+          LIVE_SITE_URL: ${{ secrets.SITE_URL }}
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+          npx playwright test --grep @smoke
+      - name: Roll back failed release
+        if: failure() && steps.publish.outcome == 'success' && steps.publish.outputs.previous != ''
+        env:
+          PREVIOUS_SHA: ${{ steps.publish.outputs.previous }}
+        run: git push --force-with-lease=refs/heads/production:"$RELEASE_SHA" origin "$PREVIOUS_SHA:refs/heads/production"

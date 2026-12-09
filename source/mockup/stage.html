@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liurnia of the Lakes walkthrough · Elden Ring · IRPGUniverse mockup</title>
+<link rel="stylesheet" href="pages.css">
+<style>
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr) 260px;gap:40px;align-items:start}
+.rail{position:sticky;top:84px;font-size:14px}
+.rail ol{list-style:none;padding:0;display:flex;flex-direction:column;gap:2px}
+.rail li a{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;color:var(--muted)}
+.rail li a:hover{background:var(--surface);color:var(--text)}
+.rail li.on a{background:var(--surface);color:var(--text);box-shadow:inset 2px 0 0 var(--gold)}
+.rail .tick{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:11px;flex:none}
+.rail .done .tick{background:var(--gold);border-color:var(--gold);color:#16130c}
+article{max-width:720px}
+article h1{font-size:clamp(34px,4.6vw,52px);margin:6px 0 14px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+.markbtn.on{background:var(--ok);color:#0e0f13}
+.tldr{padding:24px;border-left:3px solid var(--gold);display:grid;grid-template-columns:1fr 1fr;gap:16px 28px;margin-bottom:28px}
+.tldr div span{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tldr .miss{grid-column:1/-1;color:var(--danger)}
+.banner{aspect-ratio:21/9;border-radius:16px;margin-bottom:36px}
+article section{margin-top:48px}
+.steps{counter-reset:s;list-style:none;padding:0;display:flex;flex-direction:column;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:14px}
+.steps li:before{content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--s2);color:var(--gold);display:grid;place-items:center;font:600 13px "JetBrains Mono"}
+.boss{padding:22px;margin-top:14px}
+.boss .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.boss details{margin-top:14px}.boss summary{cursor:pointer;color:var(--gold);font-weight:600}
+.boss ol{margin-top:10px;padding-left:20px}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.items .card{padding:16px;display:flex;gap:12px;align-items:center}
+.items i{width:42px;height:42px;border-radius:10px;flex:none;background:var(--s2);display:grid;place-items:center;font-style:normal}
+.missable{padding:18px;border:1px solid color-mix(in srgb,var(--danger) 40%,transparent);background:color-mix(in srgb,var(--danger) 8%,transparent);border-radius:14px}
+.map{position:relative;aspect-ratio:16/10;border-radius:16px;overflow:hidden}
+.pin{position:absolute;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#16130c;display:grid;place-items:center;font:600 13px "JetBrains Mono";transform:translate(-50%,-50%);box-shadow:0 0 0 6px color-mix(in srgb,var(--gold) 25%,transparent);cursor:pointer}
+.pin:hover:after{content:attr(data-t);position:absolute;bottom:38px;white-space:nowrap;background:var(--surface);color:var(--text);padding:6px 10px;border-radius:8px;font:500 13px Inter;border:1px solid var(--line)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:56px}
+.pn a{padding:20px}.pn a:last-child{text-align:right}
+.toc{position:sticky;top:84px;display:flex;flex-direction:column;gap:18px}
+.toc ul{list-style:none;padding:0;font-size:14px;display:flex;flex-direction:column;gap:8px;border-left:1px solid var(--line)}
+.toc ul a{padding-left:14px;color:var(--muted);display:block;margin-left:-1px;border-left:2px solid transparent}
+.toc ul a.on{color:var(--text);border-color:var(--gold)}
+.askbox{padding:18px;border:1px solid color-mix(in srgb,var(--arcane) 35%,transparent);background:color-mix(in srgb,var(--arcane) 8%,var(--surface))}
+.askbox input{width:100%;margin-top:10px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter}
+.drawer{display:none}
+@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr)}.rail,.toc{display:none}.drawer{display:block;margin-bottom:18px}}
+@media(max-width:600px){.tldr,.items,.pn{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="polish.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="index.html">◈ IRPG<b>Universe</b></a>
+  <nav><a href="index.html#lib">Games</a><a href="stage.html">Walkthroughs</a><a href="boss.html">Bosses</a><a href="build.html">Builds</a><a href="endings.html">Endings</a></nav>
+  <div class="hr"><a class="btn ai" href="index.html#ask" style="padding:7px 14px;font-size:14px">✦ Ask the Codex</a><button class="icon" id="theme" aria-label="Toggle theme">☾</button></div>
+</div></header>
+
+<div class="wrap">
+<div class="crumb"><a href="index.html">Home</a> › <a href="game.html">Elden Ring</a> › <a href="game.html#walk">Walkthrough</a> › Liurnia of the Lakes</div>
+<div class="layout">
+
+<aside class="rail" aria-label="Stages">
+  <div class="eyebrow">Elden Ring · 11 stages</div>
+  <ol>
+    <li class="done"><a href="#"><span class="tick">✓</span>1 · Limgrave</a></li>
+    <li class="done"><a href="#"><span class="tick">✓</span>2 · Stormveil Castle</a></li>
+    <li class="on"><a href="#"><span class="tick">3</span>3 · Liurnia of the Lakes</a></li>
+    <li><a href="#"><span class="tick">4</span>4 · Caelid (optional)</a></li>
+    <li><a href="#"><span class="tick">5</span>5 · Altus Plateau</a></li>
+    <li><a href="#"><span class="tick">6</span>6 · Leyndell</a></li>
+    <li><a href="#"><span class="tick">7</span>7 · Mountaintops</a></li>
+    <li><a href="#"><span class="tick">8</span>8 · Crumbling Farum Azula</a></li>
+    <li><a href="#"><span class="tick">9</span>9 · Ashen Capital</a></li>
+  </ol>
+</aside>
+
+<article>
+  <details class="drawer card" style="padding:14px 18px"><summary><b>Stages</b> · 3 of 11</summary><p class="muted" style="margin-top:8px">Limgrave ✓ · Stormveil ✓ · <b style="color:var(--text)">Liurnia</b> · Caelid · Altus · …</p></details>
+  <div class="eyebrow">Stage 3 of 11</div>
+  <h1>Liurnia of the Lakes</h1>
+  <div class="meta">
+    <span class="badge">✓ Checked on patch 1.16.1 · 9 Dec 2026</span>
+    <span class="chip">⏱ 12 min read</span>
+    <button class="btn ghost markbtn" id="mark" style="padding:6px 14px;font-size:13px">Mark stage done</button>
+  </div>
+
+  <div class="tldr card" role="note" aria-label="Summary">
+    <div><span>Where to go</span>North from Stormveil to the Academy of Raya Lucaria</div>
+    <div><span>Main boss</span>Rennala, Queen of the Full Moon</div>
+    <div><span>Recommended level</span><b class="mono" style="font-size:16px">40–60</b></div>
+    <div><span>You need</span>Academy Glintstone Key</div>
+    <div class="miss"><span style="color:var(--danger)">Don't miss</span>Thops's quest ends if you leave the Academy key behind.</div>
+  </div>
+
+  <div class="banner a2" role="img" aria-label="Key art placeholder: misty lakes with the Academy in the distance"></div>
+
+  <section id="route">
+    <h2>Route</h2>
+    <ol class="steps">
+      <li><div><b>Lake-Facing Cliffs.</b> Rest at the grace after the castle and take the ramp down to the lake shore.</div></li>
+      <li><div><b>Waypoint Ruins and the Lakeside Crystal Cave.</b> Pick up the cave's sorcery gear, then head north.</div></li>
+      <li><div><b>Glintstone Dragon Smarag.</b> Beat it for the <b>Academy Glintstone Key</b>.</div></li>
+      <li><div><b>Academy Gate Town.</b> Cross the town to the main gate and use the key.</div></li>
+    </ol>
+  </section>
+
+  <section id="bosses">
+    <h2>Bosses</h2>
+    <div class="card boss">
+      <div class="top"><h3>Red Wolf of Radagon</h3><span class="mono muted">Raya Lucaria · mid-point</span></div>
+      <div style="display:flex;gap:6px;margin-top:10px;flex-wrap:wrap"><span class="w fire">Fire</span><span class="w res">Resists magic</span></div>
+      <details><summary>How to beat it</summary><ol><li>Dodge sideways through its magic swords.</li><li>Punish after its leap lands.</li><li>Summon Spirit Ashes if you have them.</li></ol></details>
+    </div>
+    <div class="card boss">
+      <div class="top"><h3>Rennala, Queen of the Full Moon</h3><span class="mono muted">Grand Library · stage boss</span></div>
+      <div style="display:flex;gap:6px;margin-top:10px;flex-wrap:wrap"><span class="w light">Strike</span><span class="w res">Resists magic</span></div>
+      <details open><summary>How to beat it</summary><ol><li><b>Phase 1:</b> hit the students glowing gold to break her shield.</li><li>Attack her fast while she's on the ground.</li><li><b>Phase 2:</b> stay close and dodge late through her full-moon spell.</li></ol></details>
+    </div>
+  </section>
+
+  <div class="ad wide" style="margin-top:40px">Advertisement</div>
+
+  <section id="items">
+    <h2>Key items</h2>
+    <div class="items">
+      <div class="card"><i>🗝</i><div><b>Academy Glintstone Key</b><div class="muted" style="font-size:14px">From Smarag</div></div></div>
+      <div class="card"><i>🗺</i><div><b>Map: Liurnia, East</b><div class="muted" style="font-size:14px">Near the Liurnia Highway</div></div></div>
+      <div class="card"><i>✦</i><div><b>Great Rune of the Unborn</b><div class="muted" style="font-size:14px">Rennala's drop</div></div></div>
+      <div class="card"><i>⚔</i><div><b>Carian Knight's Sword</b><div class="muted" style="font-size:14px">Along the route</div></div></div>
+    </div>
+  </section>
+
+  <section id="miss">
+    <h2>Missables</h2>
+    <div class="missable"><b>Thops (NPC)</b><p class="muted" style="margin-top:6px">Give him the spare Academy key at the church before you leave the region, or his quest ends.</p></div>
+  </section>
+
+  <section id="map">
+    <h2>Map</h2>
+    <p class="muted" style="margin-bottom:14px">Pins match the route steps. Hover a pin for its name.</p>
+    <div class="map a2" role="img" aria-label="Annotated map placeholder for Liurnia with four numbered pins">
+      <span class="pin" style="left:28%;top:78%" data-t="1 · Lake-Facing Cliffs">1</span>
+      <span class="pin" style="left:42%;top:58%" data-t="2 · Lakeside Crystal Cave">2</span>
+      <span class="pin" style="left:46%;top:32%" data-t="3 · Smarag">3</span>
+      <span class="pin" style="left:60%;top:22%" data-t="4 · Academy Gate">4</span>
+    </div>
+    <p class="muted" style="font-size:13px;margin-top:8px">Your own screenshot goes here; the gradient is a stand-in.</p>
+  </section>
+
+  <nav class="pn" aria-label="Stage navigation">
+    <a class="card" href="#"><span class="muted">← Previous</span><h3>Stormveil Castle</h3></a>
+    <a class="card" href="#"><span class="muted">Next →</span><h3>Caelid (optional)</h3></a>
+  </nav>
+</article>
+
+<aside class="toc">
+  <div><div class="eyebrow">On this page</div>
+    <ul id="toc"><li><a href="#route" class="on">Route</a></li><li><a href="#bosses">Bosses</a></li><li><a href="#items">Key items</a></li><li><a href="#miss">Missables</a></li><li><a href="#map">Map</a></li></ul>
+  </div>
+  <div class="card askbox"><b style="color:var(--arcane)">✦ Ask about this stage</b><input placeholder="e.g. Where is the second key?" aria-label="Ask about this stage"></div>
+  <div class="ad">Advertisement</div>
+</aside>
+
+</div></div>
+
+<footer class="site-footer"><div class="wrap">
+  <div class="fgrid">
+    <div class="fbrand">
+      <a class="logo" href="index.html"><span class="mark">◈</span>IRPG<b>Universe</b></a>
+      <p>Clear, checked guides for 30 of the best RPGs. Your RPG comfort space.</p>
+      <form class="fnews" onsubmit="event.preventDefault();this.innerHTML='<b class=ok>✓ Subscribed. See you Friday.</b>'">
+        <input type="email" required placeholder="Your email" aria-label="Email for the weekly newsletter"><button class="btn">Join</button>
+      </form>
+      <div class="social"><a aria-label="X">𝕏</a><a aria-label="YouTube">▶</a><a aria-label="Discord">◎</a><a aria-label="Reddit">●</a></div>
+    </div>
+    <div><h4>Games</h4><a href="games/index.html">Soulslike</a><a href="games/index.html">CRPG</a><a href="games/index.html">Action RPG</a><a href="games/index.html">JRPG</a><a href="games/index.html">MMO &amp; Live</a><a href="games/index.html">Tactics &amp; Cozy</a><a href="games/index.html">All 30 games</a></div>
+    <div><h4>Guides</h4><a href="stage.html">Walkthroughs</a><a href="games/index.html">Bosses</a><a href="games/index.html">Builds</a><a href="games/index.html">Endings</a><a href="index.html#tools">Missables</a><a href="news.html">News</a></div>
+    <div><h4>Company</h4><a href="legal/about.html">About</a><a href="legal/how-we-verify.html">How we verify</a><a href="legal/editorial-policy.html">Editorial policy</a><a href="legal/contact.html">Contact</a><a href="legal/advertise.html">Advertise</a></div>
+    <div><h4>Legal</h4><a href="legal/privacy.html">Privacy policy</a><a href="legal/terms.html">Terms of use</a><a href="legal/cookies.html">Cookie policy</a><a href="legal/disclaimer.html">Disclaimer</a><a href="legal/copyright.html">Copyright &amp; takedown</a><a href="legal/accessibility.html">Accessibility</a></div>
+  </div>
+  <div class="fbar">
+    <span>© 2026 AdNexa Tech</span><a href="mailto:support@adnexatech.in">support@adnexatech.in</a><a href="tel:+917409932257">+91 74099 32257</a>
+    <button class="linkbtn" onclick="document.getElementById('ck').classList.add('on')">Cookie settings</button>
+    <a href="#">ads.txt</a><a href="#">Sitemap</a>
+    <span class="fnote">Guides are written and checked by people; AI helps search them. Not affiliated with any game publisher.</span>
+  </div>
+</div>
+<div class="ck" id="ck" role="dialog" aria-label="Cookie settings">
+  <b>Cookie settings</b>
+  <label><input type="checkbox" checked disabled> Essential (always on)</label>
+  <label><input type="checkbox" data-c="analytics"> Analytics</label>
+  <label><input type="checkbox" data-c="ads"> Advertising</label>
+  <div style="display:flex;gap:8px;margin-top:10px"><button class="btn" onclick="document.getElementById('ck').classList.remove('on')">Save</button><a class="btn ghost" href="legal/cookies.html">Learn more</a></div>
+</div>
+</footer>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<script src="pages.js"></script>
+<script>
+const mk=document.getElementById('mark');
+mk.onclick=()=>{const on=mk.classList.toggle('on');mk.textContent=on?'✓ Stage done':'Mark stage done';try{localStorage.setItem('er-liurnia',on?'1':'')}catch(e){}};
+try{if(localStorage.getItem('er-liurnia')){mk.classList.add('on');mk.textContent='✓ Stage done'}}catch(e){}
+const links=[...document.querySelectorAll('#toc a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('article section[id]').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>

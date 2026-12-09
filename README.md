@@ -1,0 +1,15 @@
+# IRPGUniverse
+
+RPG guides, walkthroughs, game news, and publisher pages for AdNexa Tech.
+
+## Local development
+
+Use Node.js 22 and npm. Run npm ci, then npm run dev. The content snapshot is already generated. Copy .env.example to .env for Astro development. For production commands, export the values in the environment or use the hosting app’s environment settings.
+
+Build with npm run build and start with npm run start. Pagefind indexes the generated HTML. Run npm run db:migrate with DATABASE_URL set. Run npm run check, npm run lint, and npm test for local validation. See DEPLOY.md for CI and hosting.
+
+## Editing content
+
+The delivered package is kept under source. Edit the matching walkthrough, mockup or generator data and run npm run import:mockup with Python 3 installed. Set PYTHON to the interpreter path if it is named differently. The importer reads Python literal data without running the source generators. Update the corresponding mockup when a data edit changes display content, then commit the generated collection files and public assets. Review the clean URLs before publishing.
+
+For a new game, add its metadata, walkthrough and corresponding mockup pages. Keep slug names consistent. For a news item, update the source news list and news mockup. Do not remove the unverified markers until a source check supports the change.

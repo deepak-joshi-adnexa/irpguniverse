@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IRPGUniverse: homepage mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E0F13;--surface:#16181F;--s2:#1E212A;--text:#ECE8E1;--muted:#9A968E;--gold:#D4AF6A;--arcane:#8A7CF0;--ok:#5FBF8F;--warn:#E0A458;--danger:#E06A6A;--line:rgba(255,255,255,.07)}
+[data-theme=light]{--bg:#F7F5F0;--surface:#fff;--s2:#EFECE4;--text:#1A1A1F;--muted:#5E5B55;--gold:#9A7428;--arcane:#5B4BD1;--ok:#2E8A5D;--warn:#A86A1C;--danger:#B23A3A;--line:rgba(0,0,0,.08)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:650;letter-spacing:-.01em;line-height:1.15}
+h2{font-size:clamp(26px,3.2vw,36px)}
+.mono{font-family:"JetBrains Mono",monospace;font-size:13px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:80px 0}
+.eyebrow{color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.lead{color:var(--muted);max-width:640px;margin-top:10px}
+.row{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--gold) 45%,transparent);box-shadow:0 10px 40px -18px var(--gold)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:13px;color:var(--muted);cursor:pointer}
+.chip.on,.chip:hover{color:var(--text);border-color:var(--gold)}
+.btn{display:inline-flex;gap:8px;align-items:center;padding:11px 20px;border-radius:999px;background:var(--gold);color:#16130c;font-weight:600;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.ok{color:var(--ok)}.warn{color:var(--warn)}
+/* header */
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.logo{font-family:Fraunces,serif;font-size:21px;font-weight:650}.logo b{color:var(--gold)}
+nav{display:flex;gap:22px;color:var(--muted);font-size:15px}nav a:hover{color:var(--text)}
+.hr{margin-left:auto;display:flex;gap:10px;align-items:center}
+.ask{background:color-mix(in srgb,var(--arcane) 18%,transparent);color:var(--arcane);border:1px solid color-mix(in srgb,var(--arcane) 40%,transparent);padding:7px 14px;border-radius:999px;font-weight:600;font-size:14px}
+.icon{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;background:var(--surface);cursor:pointer;color:var(--text)}
+kbd{font:12px "JetBrains Mono";border:1px solid var(--line);border-radius:6px;padding:2px 6px;color:var(--muted)}
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:end;padding:0 0 90px;overflow:hidden}
+.art{position:absolute;inset:0;opacity:0;transition:opacity 1.6s}
+.art.on{opacity:1}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,15,19,.2),rgba(14,15,19,.55) 50%,var(--bg) 97%)}
+[data-theme=light] .hero:after{background:linear-gradient(180deg,rgba(247,245,240,.1),rgba(247,245,240,.6) 55%,var(--bg) 97%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(40px,6.4vw,76px);max-width:820px}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p.sub{font-size:19px;color:var(--muted);margin:16px 0 30px;max-width:560px}
+.search{display:flex;align-items:center;gap:12px;max-width:680px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:8px 8px 8px 20px;box-shadow:0 20px 60px -25px #000}
+.search input{flex:1;background:none;border:0;color:var(--text);font:17px Inter;outline:none;padding:10px 0}
+.hero .chips{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.now{position:absolute;right:24px;bottom:96px;z-index:2;text-align:right;color:var(--muted);font-size:13px}
+.now b{display:block;color:var(--text);font-family:Fraunces;font-size:18px}
+/* realms */
+.realms{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.realm{padding:22px 18px;display:flex;flex-direction:column;gap:14px;min-height:190px}
+.realm .ic{font-size:26px}
+.realm h3{font-size:19px}
+.realm small{color:var(--muted)}
+.thumbs{display:flex;margin-top:auto}.thumbs i{width:34px;height:34px;border-radius:8px;border:2px solid var(--surface);margin-right:-8px}
+/* continue */
+.hscroll{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,1fr);gap:16px;overflow-x:auto;padding-bottom:6px}
+.cont{padding:18px;display:flex;gap:14px;align-items:center}
+.cont i{width:64px;height:64px;border-radius:10px;flex:none}
+.bar{height:5px;background:var(--s2);border-radius:9px;margin-top:10px;overflow:hidden}.bar b{display:block;height:100%;background:var(--gold)}
+/* featured */
+.feat{display:grid;grid-template-columns:1.25fr 1fr;overflow:hidden}
+.feat .img{min-height:380px}
+.feat .txt{padding:44px;display:flex;flex-direction:column;gap:16px;justify-content:center}
+.badge{display:inline-flex;gap:6px;align-items:center;font-size:13px;padding:5px 11px;border-radius:999px;background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok);width:max-content}
+.path{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:14px}
+.path span{padding:6px 12px;border-radius:999px;background:var(--s2)}.path em{color:var(--muted);font-style:normal}
+/* ad */
+.ad{height:120px;border:1px dashed var(--line);border-radius:14px;display:grid;place-items:center;color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:var(--surface)}
+/* timeline */
+.tl{display:grid;grid-template-columns:1fr 320px;gap:28px}
+.tli{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.tli .d{color:var(--gold)}
+.tag{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:2px 8px;border-radius:999px;margin-right:6px}
+.count{padding:28px;text-align:center;align-self:start;position:sticky;top:90px}
+.count .n{display:flex;justify-content:center;gap:14px;margin:18px 0}
+.count .n div{font:600 34px "JetBrains Mono"}.count .n small{display:block;font:12px Inter;color:var(--muted)}
+/* library */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.game{overflow:hidden}
+.game .cv{aspect-ratio:3/4;position:relative}
+.game .cv .ring{position:absolute;right:10px;top:10px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:600 11px "JetBrains Mono";color:#fff;background:conic-gradient(var(--gold) calc(var(--p)*1%),rgba(0,0,0,.45) 0)}
+.game .cv .ring:before{content:"";position:absolute;inset:4px;border-radius:50%;background:rgba(14,15,19,.85)}.game .cv .ring span{position:relative}
+.game .cv h4{position:absolute;left:14px;bottom:12px;right:14px;font-family:Fraunces;font-size:19px;color:#fff;line-height:1.15;text-shadow:0 2px 12px #000}
+.game .meta{padding:12px 14px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between}
+/* ask */
+.askp{border-radius:22px;padding:48px;background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--arcane) 22%,transparent),transparent 55%),var(--surface);border:1px solid color-mix(in srgb,var(--arcane) 35%,transparent);display:grid;grid-template-columns:1fr 1.2fr;gap:40px}
+.askp .eyebrow{color:var(--arcane)}
+.chat{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px;min-height:300px}
+.msg{padding:12px 14px;border-radius:12px;max-width:88%;font-size:15px}
+.me{align-self:end;background:var(--s2)}
+.ai{background:color-mix(in srgb,var(--arcane) 12%,transparent);border:1px solid color-mix(in srgb,var(--arcane) 25%,transparent)}
+.ai .src{display:block;margin-top:8px;font-size:12px;color:var(--arcane)}
+.chat form{display:flex;gap:8px;margin-top:auto}
+.chat input{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;color:var(--text);font:15px Inter;outline:none}
+.chat button{background:var(--arcane);color:#fff;border:0;border-radius:999px;padding:0 18px;font-weight:600;cursor:pointer}
+.ex{display:flex;flex-direction:column;gap:8px;margin-top:22px}
+.ex .chip{justify-content:flex-start;width:max-content}
+/* tools, reads */
+.cols4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tool{padding:26px}.tool .ic{font-size:28px;margin-bottom:14px}.tool p{color:var(--muted);font-size:14px;margin-top:6px}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.read{overflow:hidden}.read .img{aspect-ratio:16/10}.read div.t{padding:20px}.read h3{font-size:22px;margin:8px 0}.read small{color:var(--muted)}
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{padding:26px}.step .num{font:600 13px "JetBrains Mono";color:var(--gold)}
+.news{margin-top:40px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.news form{display:flex;gap:8px}.news input{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:11px 18px;color:var(--text);font:15px Inter;min-width:260px}
+footer{border-top:1px solid var(--line);padding:48px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer .links{display:flex;gap:18px;flex-wrap:wrap}
+/* reveal */
+.rv{opacity:0;transform:translateY(8px);transition:opacity .5s ease-out,transform .5s ease-out}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+/* mobile */
+.tabbar{display:none}
+@media(max-width:900px){nav,.ask,.hr kbd{display:none}.realms{grid-template-columns:repeat(2,1fr)}.feat,.tl,.askp{grid-template-columns:1fr}.cols4{grid-template-columns:1fr 1fr}.cols3,.trust{grid-template-columns:1fr}.now{display:none}section{padding:56px 0}.askp{padding:26px}.feat .txt{padding:26px}
+.tabbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;background:var(--surface);border-top:1px solid var(--line);justify-content:space-around;padding:8px 0 12px;font-size:11px;color:var(--muted)}.tabbar a{display:flex;flex-direction:column;align-items:center}.tabbar a.on{color:var(--gold)}body{padding-bottom:64px}}
+/* art gradients (stand-ins for real key art) */
+.a1{background:radial-gradient(60% 70% at 70% 30%,#d9a75b55,transparent),radial-gradient(80% 60% at 20% 80%,#3b2a5c,transparent),linear-gradient(160deg,#2a2218,#0e0f13)}
+.a2{background:radial-gradient(60% 70% at 30% 30%,#6fb7c955,transparent),radial-gradient(80% 60% at 80% 80%,#1d3b45,transparent),linear-gradient(160deg,#12222a,#0e0f13)}
+.a3{background:radial-gradient(60% 70% at 60% 40%,#c9566055,transparent),radial-gradient(80% 60% at 20% 70%,#3d1620,transparent),linear-gradient(160deg,#2a1418,#0e0f13)}
+.a4{background:radial-gradient(60% 70% at 40% 30%,#8fc96f55,transparent),radial-gradient(70% 60% at 80% 80%,#24402a,transparent),linear-gradient(160deg,#16241a,#0e0f13)}
+/* ---- v2: ticker, mega nav, hero ---- */
+.ticker{background:var(--surface);border-bottom:1px solid var(--line);overflow:hidden;font-size:13px;color:var(--muted);height:34px;display:flex;align-items:center}
+.tk{display:flex;gap:40px;white-space:nowrap;animation:tk 40s linear infinite;padding-left:24px}
+.tk b{color:var(--gold);font-weight:600;margin-right:6px}
+.ticker:hover .tk{animation-play-state:paused}
+@keyframes tk{to{transform:translateX(-50%)}}
+.logo{display:flex;align-items:center;gap:8px}.logo .mark{color:var(--gold);font-size:22px}
+nav.main{display:flex;gap:6px;align-items:center;font-size:15px;color:var(--muted)}
+nav.main>a,.dd>button{padding:8px 12px;border-radius:999px;background:none;border:0;color:inherit;font:inherit;cursor:pointer}
+nav.main>a:hover,.dd>button:hover,.dd:focus-within>button{color:var(--text);background:var(--surface)}
+.dd{position:relative}
+.mega{position:absolute;top:calc(100% + 10px);left:-20px;display:grid;grid-template-columns:repeat(6,150px);gap:20px;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -30px #000;opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+.dd:hover .mega,.dd:focus-within .mega{opacity:1;visibility:visible;transform:none}
+.mega h5{font:600 12px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.mega div a{display:block;padding:4px 0;color:var(--muted);font-size:14px;cursor:pointer}.mega a:hover{color:var(--text)}
+.mega .all{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;color:var(--gold)!important}
+.mega.small{grid-template-columns:repeat(2,230px)}
+.mega.small a{display:flex;flex-direction:column;padding:10px 12px;border-radius:12px}.mega.small a:hover{background:var(--s2)}
+.mega.small small{color:var(--muted);font-size:13px}
+.sbtn{display:flex;gap:18px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 8px 7px 14px;color:var(--muted);font:14px Inter;cursor:pointer}
+.hero{min-height:calc(100vh - 98px);align-items:center;flex-direction:column;justify-content:center;padding:60px 0 40px}
+.hgrid{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center}
+.mode{display:inline-flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px;margin-bottom:12px}
+.mode button{border:0;background:none;color:var(--muted);padding:7px 14px;border-radius:999px;font:500 14px Inter;cursor:pointer}
+.mode button.on{background:var(--s2);color:var(--text)}
+.mode button[data-m=ask].on{color:var(--arcane)}
+.search[data-m=ask]{border-color:color-mix(in srgb,var(--arcane) 50%,transparent)}
+.trend{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:16px;font-size:14px}
+.nowcard{overflow:hidden;backdrop-filter:blur(8px);background:color-mix(in srgb,var(--surface) 85%,transparent)}
+.ncart{aspect-ratio:16/9;padding:14px;transition:background 1s}
+.nowcard h3{font-size:28px}
+.stats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px;border-top:1px solid var(--line);padding-top:24px}
+.stats b{display:block;font:600 28px Fraunces,serif;color:var(--text)}.stats span{color:var(--muted);font-size:14px}
+.scrollcue{position:relative;z-index:2;margin-top:20px;color:var(--muted);font-size:24px;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+.realm p{color:var(--muted);font-size:13px;line-height:1.5}
+@media(max-width:1100px){nav.main .dd{display:none}.sbtn span{display:none}}
+@media(max-width:900px){.hgrid{grid-template-columns:1fr}.nowcard{display:none}.stats{grid-template-columns:1fr 1fr}.sbtn{display:none}}
+@media (prefers-reduced-motion:reduce){.tk,.scrollcue{animation:none}}
+</style>
+<link rel="stylesheet" href="polish.css">
+</head>
+<body>
+
+<div class="ticker" role="region" aria-label="Upcoming dates">
+  <div class="tk"><span><b>2 days</b> Path of Exile 2 · 1.0 launch</span><span><b>16 Dec</b> Genshin Impact 7.3</span><span><b>22 Dec</b> Honkai: Star Rail 4.8</span><span><b>23 Feb</b> FFXIV Evercold</span><span><b>New</b> Nightreign DLC guide: Balancers &amp; Dreglord</span><span><b>2 days</b> Path of Exile 2 · 1.0 launch</span><span><b>16 Dec</b> Genshin Impact 7.3</span><span><b>22 Dec</b> Honkai: Star Rail 4.8</span><span><b>23 Feb</b> FFXIV Evercold</span><span><b>New</b> Nightreign DLC guide: Balancers &amp; Dreglord</span></div>
+</div>
+<header><div class="wrap">
+  <a class="logo" href="index.html" aria-label="IRPGUniverse home"><span class="mark">◈</span>IRPG<b>Universe</b></a>
+  <nav class="main" aria-label="Main">
+    <div class="dd"><button>Games ▾</button>
+      <div class="mega">
+        <div><h5>⚔ Soulslike</h5><a href="game.html">Elden Ring</a><a>Nightreign</a><a>Dark Souls III</a><a>Lies of P</a></div>
+        <div><h5>📜 CRPG</h5><a>Baldur's Gate 3</a><a>Divinity: OS 2</a><a>Pillars II: Deadfire</a><a>Disco Elysium</a></div>
+        <div><h5>🔥 Action RPG</h5><a>The Witcher 3</a><a>Cyberpunk 2077</a><a>Diablo IV</a><a>Path of Exile 2</a><a>MH Wilds</a></div>
+        <div><h5>💎 JRPG</h5><a>FF7 Rebirth</a><a>Final Fantasy XVI</a><a>Persona 5 Royal</a><a>Persona 3 Reload</a><a>Metaphor</a><a>Dragon Quest XI S</a><a>Expedition 33</a></div>
+        <div><h5>🌐 MMO &amp; Live</h5><a>FFXIV</a><a>Genshin Impact</a><a>Honkai: Star Rail</a><a>Elder Scrolls Online</a></div>
+        <div><h5>👑 Tactics &amp; Cozy</h5><a>Fire Emblem: 3H</a><a>Triangle Strategy</a><a>Unicorn Overlord</a><a>Stardew Valley</a><a>Undertale</a><a>Hades II</a></div>
+        <a class="all" href="games/index.html">Bosses, builds &amp; endings for all 30 games →</a>
+      </div>
+    </div>
+    <div class="dd"><button>Guides ▾</button>
+      <div class="mega small">
+        <a href="stage.html"><b>🧭 Walkthroughs</b><small>Every stage, in order</small></a>
+        <a href="games/index.html"><b>🎯 Bosses</b><small>Weaknesses and tactics</small></a>
+        <a href="games/index.html"><b>🛡 Builds</b><small>Level-by-level plans</small></a>
+        <a href="games/index.html"><b>🌙 Endings</b><small>Every ending, spoiler-safe</small></a>
+        <a><b>☑ Missables</b><small>Never lose a quest</small></a>
+        <a><b>⚙ Settings &amp; cheats</b><small>Single-player only</small></a>
+      </div>
+    </div>
+    <a href="#tools">Tools</a>
+    <a href="news.html">News</a>
+    <a href="#reads">Lore</a>
+  </nav>
+  <div class="hr">
+    <button class="sbtn" onclick="document.getElementById('q').focus()" aria-label="Search or ask"><span>⌕ Search or ask…</span><kbd>Ctrl K</kbd></button>
+    <a class="ask" href="#ask">✦ Ask</a>
+    <a class="icon" href="#continue" aria-label="Saved guides">♡</a>
+    <button class="icon" id="theme" aria-label="Toggle light or dark theme">☾</button>
+  </div>
+</div></header>
+
+<!-- 1 HERO -->
+<section class="hero" aria-label="Welcome">
+  <div class="art a1 on"></div><div class="art a2"></div><div class="art a3"></div><div class="art a4"></div>
+  <div class="wrap hgrid">
+    <div>
+      <div class="eyebrow">Your RPG comfort space</div>
+      <h1>Every road, every boss, <em>every ending.</em></h1>
+      <p class="sub">Clear, verified guides for 30 of the best RPGs. Search like you talk; we'll take you to the exact page.</p>
+      <div class="mode" role="tablist"><button class="on" data-m="search" role="tab">⌕ Search guides</button><button data-m="ask" role="tab">✦ Ask the Codex</button></div>
+      <form class="search" id="hs" onsubmit="event.preventDefault();location.hash=this.dataset.m==='ask'?'ask':'lib'" data-m="search">
+        <span aria-hidden="true">⌕</span>
+        <input id="q" aria-label="Search guides or ask a question" placeholder="How do I get the Usurpation of Fire ending?">
+        <button class="btn">Go</button>
+      </form>
+      <div class="trend"><span class="muted">Trending:</span><a class="chip" href="boss.html">Rennala tips</a><a class="chip" href="endings.html">Elden Ring endings</a><a class="chip">Nightreign Dreglord</a><a class="chip">P5R deadlines</a></div>
+    </div>
+    <aside class="nowcard card" aria-label="Featured game">
+      <div class="ncart a1" id="ncart"><span class="badge" style="background:rgba(14,15,19,.7)">✓ Checked 9 Dec 2026</span></div>
+      <div style="padding:20px">
+        <small class="muted">Featured now</small>
+        <h3 id="artname">Elden Ring</h3>
+        <p class="muted" style="font-size:14px;margin:6px 0 14px">11 stages · 6 endings · patch 1.16.1</p>
+        <div class="path"><span>Limgrave</span><em>→</em><span>Stormveil</span><em>→</em><span>Liurnia</span></div>
+        <div style="display:flex;gap:8px;margin-top:16px"><a class="btn" href="game.html">Open guide</a><a class="btn ghost" href="boss.html">Bosses</a></div>
+      </div>
+    </aside>
+  </div>
+  <div class="wrap stats">
+    <div><b>30</b><span>games covered</span></div>
+    <div><b>300+</b><span>stages mapped</span></div>
+    <div><b>Weekly</b><span>patch checks</span></div>
+    <div><b>0</b><span>spoilers by default</span></div>
+  </div>
+  <a class="scrollcue" href="#realms" aria-label="Scroll to genres">⌄</a>
+</section>
+
+
+<!-- 2 REALMS -->
+<section id="realms" class="rv"><div class="wrap">
+  <div class="row"><div><div class="eyebrow">Choose your realm</div><h2>Six worlds of RPGs</h2></div></div>
+  <div class="realms">
+    <a class="card realm"><span class="ic">⚔</span><h3>Soulslike</h3><p>Hard, fair fights and hidden paths.</p><small>4 games</small><div class="thumbs"><i class="a1"></i><i class="a3"></i><i class="a2"></i></div></a>
+    <a class="card realm"><span class="ic">📜</span><h3>CRPG</h3><p>Big choices, deep parties, real consequences.</p><small>4 games</small><div class="thumbs"><i class="a2"></i><i class="a1"></i><i class="a4"></i></div></a>
+    <a class="card realm"><span class="ic">🔥</span><h3>Action RPG</h3><p>Loot, builds and open worlds.</p><small>5 games</small><div class="thumbs"><i class="a3"></i><i class="a1"></i><i class="a2"></i></div></a>
+    <a class="card realm"><span class="ic">💎</span><h3>JRPG</h3><p>Stories, calendars and turn-based depth.</p><small>7 games</small><div class="thumbs"><i class="a2"></i><i class="a4"></i><i class="a3"></i></div></a>
+    <a class="card realm"><span class="ic">🌐</span><h3>MMO &amp; Live</h3><p>Patches, seasons and endgame.</p><small>4 games</small><div class="thumbs"><i class="a4"></i><i class="a2"></i><i class="a1"></i></div></a>
+    <a class="card realm"><span class="ic">👑</span><h3>Tactics &amp; Cozy</h3><p>Grids, farms and small great games.</p><small>6 games</small><div class="thumbs"><i class="a4"></i><i class="a3"></i><i class="a1"></i></div></a>
+  </div>
+</div></section>
+
+<!-- 3 CONTINUE -->
+<section id="continue" class="rv" style="padding-top:0"><div class="wrap">
+  <div class="row"><div><div class="eyebrow">Continue your journey</div><h2>Pick up where you left off</h2></div><small class="mono" style="color:var(--muted)">Saved in this browser only</small></div>
+  <div class="hscroll">
+    <a class="card cont" href="stage.html"><i class="a1"></i><div style="flex:1"><small style="color:var(--muted)">Elden Ring</small><div><b>Liurnia of the Lakes</b></div><div class="bar"><b style="width:60%"></b></div></div></a>
+    <a class="card cont"><i class="a2"></i><div style="flex:1"><small style="color:var(--muted)">Baldur's Gate 3</small><div><b>Act 2: Moonrise Towers</b></div><div class="bar"><b style="width:35%"></b></div></div></a>
+    <a class="card cont"><i class="a3"></i><div style="flex:1"><small style="color:var(--muted)">Persona 5 Royal</small><div><b>Palace 4: Pyramid of Wrath</b></div><div class="bar"><b style="width:80%"></b></div></div></a>
+    <a class="card cont"><i class="a4"></i><div style="flex:1"><small style="color:var(--muted)">Stardew Valley</small><div><b>Summer, Year 1</b></div><div class="bar"><b style="width:20%"></b></div></div></a>
+  </div>
+</div></section>
+
+<!-- 4 FEATURED -->
+<section id="feat" class="rv" style="padding-top:0"><div class="wrap">
+  <div class="card feat">
+    <div class="img a1"></div>
+    <div class="txt">
+      <div class="eyebrow">Walkthrough of the week</div>
+      <h2>Elden Ring, region by region</h2>
+      <p style="color:var(--muted)">Every main area in order, with the bosses, the key items and the things you can miss forever.</p>
+      <span class="badge">✓ Checked on patch 1.16.1 · 9 Dec 2026</span>
+      <div class="path"><span>Limgrave</span><em>→</em><span>Stormveil</span><em>→</em><span>Liurnia</span><em>→</em><span style="color:var(--muted)">+8</span></div>
+      <div><a class="btn" href="stage.html">Open walkthrough →</a></div>
+    </div>
+  </div>
+  <div class="ad" style="margin-top:40px">Advertisement</div>
+</div></section>
+
+<!-- 5 TIMELINE -->
+<section id="news" class="rv" style="padding-top:0"><div class="wrap">
+  <div class="row"><div><div class="eyebrow">What's new in your games</div><h2>Patches, DLC and seasons</h2></div><a class="chip" href="news.html">All news →</a></div>
+  <div class="tl">
+    <div>
+      <div class="tli"><span class="mono d">11 Dec 2026</span><div><span class="tag">Path of Exile 2</span><b>Version 1.0 launches with Acts 5 and 6</b><p style="color:var(--muted);font-size:14px">The campaign is complete; the interludes are removed.</p></div></div>
+      <div class="tli"><span class="mono d">16 Dec 2026</span><div><span class="tag">Genshin Impact</span><b>Version 7.3 arrives</b><p style="color:var(--muted);font-size:14px">What changes for current teams, in three bullets.</p></div></div>
+      <div class="tli"><span class="mono d">22 Dec 2026</span><div><span class="tag">Honkai: Star Rail</span><b>Version 4.8 goes live</b><p style="color:var(--muted);font-size:14px">New story, new banners.</p></div></div>
+      <div class="tli"><span class="mono d">23 Feb 2027</span><div><span class="tag">FFXIV</span><b>Evercold (8.0) expansion</b><p style="color:var(--muted);font-size:14px">How to be ready before launch.</p></div></div>
+    </div>
+    <div class="card count">
+      <div class="eyebrow">Next big date</div>
+      <h3>Path of Exile 2 · 1.0</h3>
+      <div class="n" id="cd"><div>0<small>days</small></div><div>0<small>hrs</small></div><div>0<small>min</small></div></div>
+      <a class="btn ghost" href="#">Get ready guide</a>
+    </div>
+  </div>
+</div></section>
+
+<!-- 6 LIBRARY -->
+<section id="lib" class="rv" style="padding-top:0"><div class="wrap">
+  <div class="row"><div><div class="eyebrow">The library</div><h2>All 30 games</h2></div></div>
+  <div class="filters" id="filters">
+    <button class="chip on" data-f="all">All</button><button class="chip" data-f="soul">Soulslike</button><button class="chip" data-f="crpg">CRPG</button><button class="chip" data-f="arpg">Action RPG</button><button class="chip" data-f="jrpg">JRPG</button><button class="chip" data-f="mmo">MMO &amp; Live</button><button class="chip" data-f="cozy">Tactics &amp; Cozy</button>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="ad" style="margin-top:40px">Advertisement</div>
+</div></section>
+
+<!-- 7 ASK -->
+<section id="ask" class="rv" style="padding-top:0"><div class="wrap">
+  <div class="askp">
+    <div>
+      <div class="eyebrow">✦ Ask the Codex · AI</div>
+      <h2>Ask anything. Get the exact page.</h2>
+      <p class="lead">Answers come only from our checked guides, and every answer links to the section it used. If it isn't sure, it says so.</p>
+      <div class="ex">
+        <button class="chip" data-q="What is Gladius weak to in Nightreign?">What is Gladius weak to in Nightreign?</button>
+        <button class="chip" data-q="How many chapters does Lies of P have?">How many chapters does Lies of P have?</button>
+        <button class="chip" data-q="Where does Ashes of Ariandel start?">Where does Ashes of Ariandel start?</button>
+      </div>
+    </div>
+    <div class="chat" id="chat" aria-live="polite">
+      <div class="msg me">Where does Ashes of Ariandel start?</div>
+      <div class="msg ai">At the Cleansing Chapel bonfire in the Cathedral of the Deep, once you own the DLC.<span class="src">From: Dark Souls III › DLC</span></div>
+      <form id="askf"><input id="askin" aria-label="Ask a question" placeholder="Ask about any of the 30 games…"><button>Ask</button></form>
+    </div>
+  </div>
+  <p style="color:var(--muted);font-size:12px;margin-top:10px">AI answers can be wrong; the linked guide is the source.</p>
+</div></section>
+
+<!-- 8 TOOLS -->
+<section id="tools" class="rv" style="padding-top:0"><div class="wrap">
+  <div class="row"><div><div class="eyebrow">Tools</div><h2>Small helpers, big saves</h2></div></div>
+  <div class="cols4">
+    <a class="card tool"><div class="ic">🛡</div><b>Build planner</b><p>Plan stats and gear by level.</p></a>
+    <a class="card tool"><div class="ic">🎯</div><b>Boss weakness finder</b><p>Pick a boss, see what hurts it.</p></a>
+    <a class="card tool"><div class="ic">☑</div><b>Missables checklist</b><p>Never lose a quest again.</p></a>
+    <a class="card tool"><div class="ic">✧</div><b>Which RPG next?</b><p>Six questions, three picks.</p></a>
+  </div>
+</div></section>
+
+<!-- 9 READS -->
+<section id="reads" class="rv" style="padding-top:0"><div class="wrap">
+  <div class="row"><div><div class="eyebrow">Long reads</div><h2>Story, lore and endings</h2></div></div>
+  <div class="cols3">
+    <a class="card read"><div class="img a1"></div><div class="t"><small>Lore · 10 min</small><h3>The Lands Between, explained</h3><small>Spoiler-safe until the last section</small></div></a>
+    <a class="card read"><div class="img a3"></div><div class="t"><small>Endings · 7 min</small><h3>Every Dark Souls III ending, and how to reach it</h3><small>Spoilers hidden until you tap</small></div></a>
+    <a class="card read"><div class="img a2"></div><div class="t"><small>Guide · 6 min</small><h3>Your first week in Baldur's Gate 3</h3><small>No spoilers</small></div></a>
+  </div>
+</div></section>
+
+<!-- 10 TRUST -->
+<section class="rv" style="padding-top:0"><div class="wrap">
+  <div class="row"><div><div class="eyebrow">How we verify</div><h2>Written by players. Checked twice.</h2></div></div>
+  <div class="trust">
+    <div class="card step"><span class="num">01</span><h3 style="margin:8px 0">Play</h3><p style="color:var(--muted)">Every stage is played on the current patch.</p></div>
+    <div class="card step"><span class="num">02</span><h3 style="margin:8px 0">Check</h3><p style="color:var(--muted)">Facts are compared with official notes and trusted sources.</p></div>
+    <div class="card step"><span class="num">03</span><h3 style="margin:8px 0">Mark</h3><p style="color:var(--muted)"><span class="ok">✓ Checked</span> or <span class="warn">◐ Being checked</span>, shown on every page.</p></div>
+  </div>
+  <div class="card news">
+    <div><h3>One email a week</h3><p style="color:var(--muted)">Patches and new guides for your games. No spam.</p></div>
+    <form onsubmit="event.preventDefault();this.innerHTML='<b class=ok>✓ You are in. See you Friday.</b>'"><input type="email" required aria-label="Email address" placeholder="you@example.com"><button class="btn">Subscribe</button></form>
+  </div>
+</div></section>
+
+<footer class="site-footer"><div class="wrap">
+  <div class="fgrid">
+    <div class="fbrand">
+      <a class="logo" href="index.html"><span class="mark">◈</span>IRPG<b>Universe</b></a>
+      <p>Clear, checked guides for 30 of the best RPGs. Your RPG comfort space.</p>
+      <form class="fnews" onsubmit="event.preventDefault();this.innerHTML='<b class=ok>✓ Subscribed. See you Friday.</b>'">
+        <input type="email" required placeholder="Your email" aria-label="Email for the weekly newsletter"><button class="btn">Join</button>
+      </form>
+      <div class="social"><a aria-label="X">𝕏</a><a aria-label="YouTube">▶</a><a aria-label="Discord">◎</a><a aria-label="Reddit">●</a></div>
+    </div>
+    <div><h4>Games</h4><a href="games/index.html">Soulslike</a><a href="games/index.html">CRPG</a><a href="games/index.html">Action RPG</a><a href="games/index.html">JRPG</a><a href="games/index.html">MMO &amp; Live</a><a href="games/index.html">Tactics &amp; Cozy</a><a href="games/index.html">All 30 games</a></div>
+    <div><h4>Guides</h4><a href="stage.html">Walkthroughs</a><a href="games/index.html">Bosses</a><a href="games/index.html">Builds</a><a href="games/index.html">Endings</a><a href="index.html#tools">Missables</a><a href="news.html">News</a></div>
+    <div><h4>Company</h4><a href="legal/about.html">About</a><a href="legal/how-we-verify.html">How we verify</a><a href="legal/editorial-policy.html">Editorial policy</a><a href="legal/contact.html">Contact</a><a href="legal/advertise.html">Advertise</a></div>
+    <div><h4>Legal</h4><a href="legal/privacy.html">Privacy policy</a><a href="legal/terms.html">Terms of use</a><a href="legal/cookies.html">Cookie policy</a><a href="legal/disclaimer.html">Disclaimer</a><a href="legal/copyright.html">Copyright &amp; takedown</a><a href="legal/accessibility.html">Accessibility</a></div>
+  </div>
+  <div class="fbar">
+    <span>© 2026 AdNexa Tech</span><a href="mailto:support@adnexatech.in">support@adnexatech.in</a><a href="tel:+917409932257">+91 74099 32257</a>
+    <button class="linkbtn" onclick="document.getElementById('ck').classList.add('on')">Cookie settings</button>
+    <a href="#">ads.txt</a><a href="#">Sitemap</a>
+    <span class="fnote">Guides are written and checked by people; AI helps search them. Not affiliated with any game publisher.</span>
+  </div>
+</div>
+<div class="ck" id="ck" role="dialog" aria-label="Cookie settings">
+  <b>Cookie settings</b>
+  <label><input type="checkbox" checked disabled> Essential (always on)</label>
+  <label><input type="checkbox" data-c="analytics"> Analytics</label>
+  <label><input type="checkbox" data-c="ads"> Advertising</label>
+  <div style="display:flex;gap:8px;margin-top:10px"><button class="btn" onclick="document.getElementById('ck').classList.remove('on')">Save</button><a class="btn ghost" href="legal/cookies.html">Learn more</a></div>
+</div>
+</footer>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+
+<nav class="tabbar" aria-label="Mobile"><a class="on" href="#">⌂<span>Home</span></a><a href="#lib">▦<span>Games</span></a><a href="#ask">✦<span>Ask</span></a><a href="#continue">♡<span>Saved</span></a></nav>
+
+<script>
+// theme
+const t=document.getElementById('theme');t.onclick=()=>{const l=document.documentElement.dataset.theme==='light';document.documentElement.dataset.theme=l?'':'light';t.textContent=l?'☾':'☀'};
+// hero rotation
+const arts=[...document.querySelectorAll('.art')],names=['Elden Ring','Baldur\'s Gate 3','Persona 5 Royal','Stardew Valley'];let i=0;
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{arts[i].classList.remove('on');i=(i+1)%arts.length;arts[i].classList.add('on');document.getElementById('artname').textContent=names[i]},6000);
+// rotating placeholder
+const ph=['How do I get the Usurpation of Fire ending?','What is Gladius weak to?','Best Spring crops in Stardew Valley?','Persona 5 Royal palace deadlines'];let p=0;setInterval(()=>{q.placeholder=ph[p=(p+1)%ph.length]},3500);
+// search / ask mode
+document.querySelectorAll('.mode button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.mode button').forEach(x=>x.classList.toggle('on',x===b));hs.dataset.m=b.dataset.m;q.placeholder=b.dataset.m==='ask'?'Ask: which Nightlord is weak to fire?':'Search 30 games, bosses, builds…';q.focus()});
+// featured card follows hero art
+const ncart=document.getElementById('ncart');setInterval(()=>{const a=document.querySelector('.art.on');if(a)ncart.className='ncart '+[...a.classList].find(c=>/^a\d$/.test(c))},1000);
+// Ctrl K
+addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='k'){e.preventDefault();q.focus()}});
+// games
+const SL={"Elden Ring":"elden-ring","Elden Ring Nightreign":"elden-ring-nightreign","Dark Souls III":"dark-souls-iii","Lies of P":"lies-of-p","Baldur's Gate 3":"baldurs-gate-3","Divinity: Original Sin 2":"divinity-original-sin-2","Pillars of Eternity II":"pillars-of-eternity-2","Disco Elysium":"disco-elysium","The Witcher 3":"witcher-3","Cyberpunk 2077":"cyberpunk-2077","Diablo IV":"diablo-iv","Path of Exile 2":"path-of-exile-2","Monster Hunter Wilds":"monster-hunter-wilds","FF7 Rebirth":"ff7-rebirth","Final Fantasy XVI":"ff16","Persona 5 Royal":"persona-5-royal","Persona 3 Reload":"persona-3-reload","Metaphor: ReFantazio":"metaphor-refantazio","Dragon Quest XI S":"dragon-quest-xi-s","Clair Obscur: Expedition 33":"clair-obscur-expedition-33","Final Fantasy XIV":"ffxiv","Genshin Impact":"genshin-impact","Honkai: Star Rail":"honkai-star-rail","Elder Scrolls Online":"elder-scrolls-online","Fire Emblem: Three Houses":"fire-emblem-three-houses","Triangle Strategy":"triangle-strategy","Unicorn Overlord":"unicorn-overlord","Stardew Valley":"stardew-valley","Undertale":"undertale","Hades II":"hades-ii"};const slug=n=>SL[n];
+const G=[['Elden Ring','soul',95,'a1'],['Elden Ring Nightreign','soul',80,'a3'],['Dark Souls III','soul',85,'a3'],['Lies of P','soul',75,'a2'],['Baldur\'s Gate 3','crpg',70,'a2'],['Divinity: Original Sin 2','crpg',55,'a4'],['Pillars of Eternity II','crpg',60,'a2'],['Disco Elysium','crpg',65,'a1'],['The Witcher 3','arpg',70,'a4'],['Cyberpunk 2077','arpg',65,'a3'],['Diablo IV','arpg',60,'a3'],['Path of Exile 2','arpg',55,'a1'],['Monster Hunter Wilds','arpg',60,'a4'],['FF7 Rebirth','jrpg',50,'a2'],['Final Fantasy XVI','jrpg',60,'a3'],['Persona 5 Royal','jrpg',75,'a3'],['Persona 3 Reload','jrpg',70,'a2'],['Metaphor: ReFantazio','jrpg',45,'a1'],['Dragon Quest XI S','jrpg',60,'a4'],['Clair Obscur: Expedition 33','jrpg',55,'a1'],['Final Fantasy XIV','mmo',65,'a2'],['Genshin Impact','mmo',65,'a4'],['Honkai: Star Rail','mmo',60,'a2'],['Elder Scrolls Online','mmo',60,'a1'],['Fire Emblem: Three Houses','cozy',60,'a3'],['Triangle Strategy','cozy',65,'a2'],['Unicorn Overlord','cozy',55,'a1'],['Stardew Valley','cozy',90,'a4'],['Undertale','cozy',90,'a3'],['Hades II','cozy',85,'a1']];
+const lab={soul:'Soulslike',crpg:'CRPG',arpg:'Action RPG',jrpg:'JRPG',mmo:'MMO & Live',cozy:'Tactics & Cozy'};
+function draw(f){grid.innerHTML=G.filter(g=>f==='all'||g[1]===f).map(g=>`<a class="card game" href="${g[0]==='Elden Ring'?'game.html':'#'}"><div class="cv ${g[3]}"><div class="ring" style="--p:${g[2]}" title="Guide ${g[2]}% complete"><span>${g[2]}%</span></div><h4>${g[0]}</h4></div><div class="meta"><span>${lab[g[1]]}</span><span onclick="event.preventDefault();location.href='games/${slug(g[0])}/boss.html'">Bosses →</span></div></a>`).join('')}
+draw('all');filters.onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;filters.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));draw(b.dataset.f)};
+// countdown
+function cd(){const ms=new Date('2026-12-11T00:00:00')-new Date(),d=Math.max(0,ms);const v=[d/864e5|0,d/36e5%24|0,d/6e4%60|0];document.getElementById('cd').querySelectorAll('div').forEach((e,k)=>e.firstChild.nodeValue=v[k])}cd();setInterval(cd,30000);
+// ask demo
+const A={'gladius':['Holy (some guides say Madness).','Nightreign › Nightlords'],'lies of p':['11 chapters.','Lies of P › Chapters'],'ariandel':['The Cleansing Chapel bonfire in the Cathedral of the Deep.','Dark Souls III › DLC']};
+function ask(qs){const c=document.getElementById('askf');c.insertAdjacentHTML('beforebegin',`<div class="msg me">${qs.replace(/</g,'&lt;')}</div>`);const k=Object.keys(A).find(k=>qs.toLowerCase().includes(k));const r=k?A[k]:['I\'m not sure yet. Here is the closest guide.','Search results'];setTimeout(()=>c.insertAdjacentHTML('beforebegin',`<div class="msg ai">${r[0]}<span class="src">From: ${r[1]}</span></div>`),450)}
+askf.onsubmit=e=>{e.preventDefault();if(askin.value.trim()){ask(askin.value);askin.value=''}};
+document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>ask(b.dataset.q));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.08});document.querySelectorAll('.rv').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>

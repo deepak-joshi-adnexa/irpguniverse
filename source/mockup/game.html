@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elden Ring guide hub · IRPGUniverse mockup</title>
+<link rel="stylesheet" href="pages.css">
+<style>
+.ghero{position:relative;min-height:62vh;display:flex;align-items:end;padding-bottom:48px}
+.ghero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 20%,var(--bg) 96%)}
+.ghero .wrap{position:relative;z-index:2;width:100%}
+.ghero h1{font-size:clamp(44px,7vw,84px)}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 24px}
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-10px}
+.glance .card{padding:20px}.glance b{display:block;font:600 22px Fraunces,serif;margin-top:4px}
+.tabs{position:sticky;top:64px;z-index:15;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);margin-top:40px}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto}
+.tabs a{padding:14px 14px;font-size:15px;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a.on{color:var(--text);border-color:var(--gold)}
+.sec{padding:64px 0 0}
+.two{display:grid;grid-template-columns:1fr 300px;gap:40px}
+/* stage path */
+.route{display:flex;flex-wrap:wrap;gap:0;align-items:center;margin-top:8px}
+.node{display:flex;flex-direction:column;align-items:center;gap:8px;width:120px;text-align:center;font-size:14px;cursor:pointer}
+.node i{width:46px;height:46px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:600 14px "JetBrains Mono";background:var(--surface);font-style:normal;transition:transform .2s}
+.node:hover i{transform:scale(1.1)}
+.node.done i{background:var(--gold);color:#16130c}
+.node.opt i{border-style:dashed;border-color:var(--muted);color:var(--muted)}
+.link{flex:1;min-width:20px;height:2px;background:var(--line);margin-bottom:30px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:500;font-size:13px}
+.ends{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ends .card{padding:20px}
+.locked{padding:22px;display:flex;gap:14px;align-items:center}
+.related{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.related a{border-radius:14px;aspect-ratio:4/3;display:flex;align-items:end;padding:14px;font:600 18px Fraunces,serif;color:#fff}
+@media(max-width:900px){.glance,.related{grid-template-columns:1fr 1fr}.two,.ends{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="polish.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="index.html">◈ IRPG<b>Universe</b></a>
+  <nav><a href="index.html#lib">Games</a><a href="stage.html">Walkthroughs</a><a href="boss.html">Bosses</a><a href="build.html">Builds</a><a href="endings.html">Endings</a></nav>
+  <div class="hr"><a class="btn ai" href="index.html#ask" style="padding:7px 14px;font-size:14px">✦ Ask the Codex</a><button class="icon" id="theme" aria-label="Toggle theme">☾</button></div>
+</div></header>
+
+<section class="ghero a1">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> › <a href="index.html#lib">Games</a> › Soulslike</div>
+    <div class="eyebrow">Soulslike · FromSoftware · 2022</div>
+    <h1>Elden Ring</h1>
+    <div class="facts">
+      <span class="chip">PS5 · PS4 · Xbox · PC · Switch 2</span>
+      <span class="chip mono">Patch 1.16.1</span>
+      <span class="badge">✓ Guide checked 9 Dec 2026</span>
+    </div>
+    <p class="muted" style="max-width:600px;font-size:19px">An open-world dark fantasy where you rise to become Elden Lord, one boss at a time.</p>
+    <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap">
+      <a class="btn" href="stage.html">Start the walkthrough →</a>
+      <a class="btn ai" href="index.html#ask">✦ Ask about this game</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap glance">
+  <div class="card"><span class="muted">Length</span><b>55–130 h</b></div>
+  <div class="card"><span class="muted">Difficulty</span><b>Hard, fair</b></div>
+  <div class="card"><span class="muted">Best for</span><b>Explorers</b></div>
+  <div class="card"><span class="muted">Guide progress</span><b>95%</b></div>
+</div>
+
+<nav class="tabs" aria-label="Sections"><div class="wrap">
+  <a class="on" href="#over">Overview</a><a href="#walk">Walkthrough</a><a href="#bosses">Bosses</a><a href="#ed">Editions</a><a href="#set">Settings</a><a href="#end">Endings</a><a href="#cheats">Cheats &amp; mods</a><a href="#new">What changed</a>
+</div></nav>
+
+<div class="wrap">
+<div class="two">
+<main>
+  <section id="over" class="sec">
+    <div class="eyebrow">Overview</div>
+    <h2>The story, without spoilers</h2>
+    <p>The Elden Ring has shattered, and its demigod heirs have gone to war over the pieces. You are one of the Tarnished, called back to the Lands Between to claim them.</p>
+    <div class="spoil card" style="margin-top:18px">
+      <div class="inner" style="padding:22px"><p>Full story summary goes here: Marika, the Shattering, the Golden Order and what each ending means for it.</p></div>
+      <button class="btn ghost">Show full story (spoilers)</button>
+    </div>
+  </section>
+
+  <section id="walk" class="sec">
+    <div class="eyebrow">Walkthrough</div>
+    <h2>Your route through the Lands Between</h2>
+    <p class="muted">Tap a stage. Gold = done. Dashed = optional.</p>
+    <div class="route" style="margin-top:24px">
+      <a class="node done" href="stage.html"><i>1</i>Limgrave</a><span class="link"></span>
+      <a class="node done" href="stage.html"><i>2</i>Stormveil</a><span class="link"></span>
+      <a class="node" href="stage.html"><i>3</i>Liurnia</a><span class="link"></span>
+      <a class="node opt" href="stage.html"><i>+</i>Caelid</a><span class="link"></span>
+      <a class="node" href="stage.html"><i>4</i>Altus</a><span class="link"></span>
+      <a class="node" href="stage.html"><i>5</i>Leyndell</a>
+    </div>
+    <p style="margin-top:12px"><a href="stage.html" style="color:var(--gold)">See all 11 stages →</a></p>
+  </section>
+
+  <section id="bosses" class="sec">
+    <div class="eyebrow">Bosses</div>
+    <h2>Main bosses</h2>
+    <table>
+      <tr><th>Boss</th><th>Where</th><th>Weak to</th><th>Level</th></tr>
+      <tr><td><b>Margit</b></td><td>Stormhill</td><td><span class="w holy">Holy</span></td><td class="mono">20–25</td></tr>
+      <tr><td><b>Godrick</b></td><td>Stormveil Castle</td><td><span class="w fire">Bleed</span></td><td class="mono">30–40</td></tr>
+      <tr><td><b><a href="boss.html" style="color:var(--gold)">Rennala</a></b></td><td>Raya Lucaria</td><td><span class="w light">Strike</span></td><td class="mono">50–60</td></tr>
+      <tr><td><b>Radahn</b></td><td>Caelid</td><td><span class="w res">Scarlet rot</span></td><td class="mono">60–80</td></tr>
+    </table>
+    <div class="ad wide" style="margin-top:28px">Advertisement</div>
+  </section>
+
+  <section id="ed" class="sec">
+    <div class="eyebrow">Versions &amp; editions</div>
+    <h2>What to buy</h2>
+    <table>
+      <tr><th>Edition</th><th>Includes</th><th>Released</th></tr>
+      <tr><td>Standard</td><td>Base game</td><td class="mono">25 Feb 2022</td></tr>
+      <tr><td>Shadow of the Erdtree</td><td>DLC</td><td class="mono">21 Jun 2024</td></tr>
+      <tr><td>Tarnished Edition</td><td>Switch 2, base game + DLC</td><td class="mono">28 Aug 2026</td></tr>
+    </table>
+  </section>
+
+  <section id="set" class="sec">
+    <div class="eyebrow">Settings</div>
+    <h2>Best settings by platform</h2>
+    <table>
+      <tr><th>Platform</th><th>Mode</th><th>Why</th></tr>
+      <tr><td>PS5 / Xbox Series X</td><td>Performance</td><td>Steadier frame rate for dodging</td></tr>
+      <tr><td>PC (mid-range)</td><td>High, ray tracing off</td><td>Smooth with little visual loss</td></tr>
+      <tr><td>Switch 2</td><td>Default</td><td>Check after each patch</td></tr>
+    </table>
+  </section>
+
+  <section id="end" class="sec">
+    <div class="eyebrow">Endings</div>
+    <h2>Six endings</h2>
+    <div class="ends">
+      <div class="spoil card"><div class="inner" style="padding:20px"><h3>Age of Fracture</h3><p class="muted">Default ending.</p></div><button class="btn ghost">Reveal</button></div>
+      <div class="spoil card"><div class="inner" style="padding:20px"><h3>Age of the Stars</h3><p class="muted">Finish Ranni's quest.</p></div><button class="btn ghost">Reveal</button></div>
+      <div class="spoil card"><div class="inner" style="padding:20px"><h3>Lord of Frenzied Flame</h3><p class="muted">Three Fingers.</p></div><button class="btn ghost">Reveal</button></div>
+    </div>
+    <p style="margin-top:12px"><a href="endings.html" style="color:var(--gold)">All six endings and how to reach each →</a></p>
+  </section>
+
+  <section id="cheats" class="sec">
+    <div class="eyebrow">Cheats &amp; mods</div>
+    <h2>Single-player only</h2>
+    <div class="card locked"><span style="font-size:26px">🔒</span><div><b>No online cheats, ever.</b><p class="muted">We list official settings and offline mods only, played with Easy Anti-Cheat turned off, so no one's online game is spoiled.</p></div></div>
+  </section>
+
+  <section id="new" class="sec">
+    <div class="eyebrow">What changed</div>
+    <h2>Patch history</h2>
+    <table>
+      <tr><td class="mono" style="color:var(--gold);width:130px">1.16.1</td><td>Latest patch; guide re-checked 9 Dec 2026.</td></tr>
+      <tr><td class="mono" style="color:var(--gold)">28 Aug 2026</td><td>Tarnished Edition launches on Switch 2.</td></tr>
+    </table>
+  </section>
+</main>
+
+<aside style="padding-top:64px">
+  <div style="position:sticky;top:140px;display:flex;flex-direction:column;gap:16px">
+    <div class="card" style="padding:20px"><div class="eyebrow">Your progress</div><b>Stage 3 of 11</b><div style="height:6px;background:var(--s2);border-radius:9px;margin-top:10px"><div style="width:27%;height:100%;background:var(--gold);border-radius:9px"></div></div><a class="btn" style="margin-top:16px;width:100%;justify-content:center" href="stage.html">Continue: Liurnia</a></div>
+    <div class="ad">Advertisement</div>
+  </div>
+</aside>
+</div>
+
+<section class="sec">
+  <div class="eyebrow">If you liked this</div>
+  <h2>Try these next</h2>
+  <div class="related">
+    <a class="a3" href="#">Dark Souls III</a><a class="a2" href="#">Lies of P</a><a class="a3" href="#">Nightreign</a><a class="a1" href="#">Hades II</a>
+  </div>
+</section>
+</div>
+
+<footer class="site-footer"><div class="wrap">
+  <div class="fgrid">
+    <div class="fbrand">
+      <a class="logo" href="index.html"><span class="mark">◈</span>IRPG<b>Universe</b></a>
+      <p>Clear, checked guides for 30 of the best RPGs. Your RPG comfort space.</p>
+      <form class="fnews" onsubmit="event.preventDefault();this.innerHTML='<b class=ok>✓ Subscribed. See you Friday.</b>'">
+        <input type="email" required placeholder="Your email" aria-label="Email for the weekly newsletter"><button class="btn">Join</button>
+      </form>
+      <div class="social"><a aria-label="X">𝕏</a><a aria-label="YouTube">▶</a><a aria-label="Discord">◎</a><a aria-label="Reddit">●</a></div>
+    </div>
+    <div><h4>Games</h4><a href="games/index.html">Soulslike</a><a href="games/index.html">CRPG</a><a href="games/index.html">Action RPG</a><a href="games/index.html">JRPG</a><a href="games/index.html">MMO &amp; Live</a><a href="games/index.html">Tactics &amp; Cozy</a><a href="games/index.html">All 30 games</a></div>
+    <div><h4>Guides</h4><a href="stage.html">Walkthroughs</a><a href="games/index.html">Bosses</a><a href="games/index.html">Builds</a><a href="games/index.html">Endings</a><a href="index.html#tools">Missables</a><a href="news.html">News</a></div>
+    <div><h4>Company</h4><a href="legal/about.html">About</a><a href="legal/how-we-verify.html">How we verify</a><a href="legal/editorial-policy.html">Editorial policy</a><a href="legal/contact.html">Contact</a><a href="legal/advertise.html">Advertise</a></div>
+    <div><h4>Legal</h4><a href="legal/privacy.html">Privacy policy</a><a href="legal/terms.html">Terms of use</a><a href="legal/cookies.html">Cookie policy</a><a href="legal/disclaimer.html">Disclaimer</a><a href="legal/copyright.html">Copyright &amp; takedown</a><a href="legal/accessibility.html">Accessibility</a></div>
+  </div>
+  <div class="fbar">
+    <span>© 2026 AdNexa Tech</span><a href="mailto:support@adnexatech.in">support@adnexatech.in</a><a href="tel:+917409932257">+91 74099 32257</a>
+    <button class="linkbtn" onclick="document.getElementById('ck').classList.add('on')">Cookie settings</button>
+    <a href="#">ads.txt</a><a href="#">Sitemap</a>
+    <span class="fnote">Guides are written and checked by people; AI helps search them. Not affiliated with any game publisher.</span>
+  </div>
+</div>
+<div class="ck" id="ck" role="dialog" aria-label="Cookie settings">
+  <b>Cookie settings</b>
+  <label><input type="checkbox" checked disabled> Essential (always on)</label>
+  <label><input type="checkbox" data-c="analytics"> Analytics</label>
+  <label><input type="checkbox" data-c="ads"> Advertising</label>
+  <div style="display:flex;gap:8px;margin-top:10px"><button class="btn" onclick="document.getElementById('ck').classList.remove('on')">Save</button><a class="btn ghost" href="legal/cookies.html">Learn more</a></div>
+</div>
+</footer>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<script src="pages.js"></script>
+<script>
+// highlight the active tab while scrolling
+const tabs=[...document.querySelectorAll('.tabs a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)tabs.forEach(t=>t.classList.toggle('on',t.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main section[id]').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>

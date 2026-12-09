@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rennala, Queen of the Full Moon: boss guide · IRPGUniverse mockup</title>
+<link rel="stylesheet" href="pages.css">
+<style>
+.bhero{position:relative;padding:40px 0 56px}
+.bhero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,var(--bg) 95%);z-index:0}
+.bhero .wrap{position:relative;z-index:1}
+.bhero h1{font-size:clamp(40px,6vw,72px)}
+.bhero .title{font-family:Fraunces,serif;font-style:italic;color:var(--gold);font-size:22px}
+.stats4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.stats4 .card{padding:18px}.stats4 b{display:block;font:600 22px Fraunces,serif}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:40px;margin-top:20px}
+section.s{margin-top:52px}
+.dmg{display:grid;grid-template-columns:110px 1fr 70px;gap:10px 14px;align-items:center;font-size:14px}
+.dmg .bar{height:10px;background:var(--s2);border-radius:9px;overflow:hidden}
+.dmg .bar b{display:block;height:100%;border-radius:9px;width:0;transition:width 1s ease-out}
+.tabs{display:flex;gap:6px;margin-bottom:16px}
+.tabs button{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font:500 14px Inter;cursor:pointer}
+.tabs button.on{color:#16130c;background:var(--gold);border-color:var(--gold)}
+.phase{display:none}.phase.on{display:block}
+.steps{counter-reset:s;list-style:none;padding:0;display:flex;flex-direction:column;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:12px}
+.steps li:before{content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--s2);color:var(--gold);display:grid;place-items:center;font:600 13px "JetBrains Mono"}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:18px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:500;font-size:13px}
+.rewards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rewards .card{padding:16px}
+.mist{padding:20px;border:1px solid color-mix(in srgb,var(--danger) 40%,transparent);background:color-mix(in srgb,var(--danger) 8%,transparent);border-radius:14px}
+.mist li{margin:6px 0 0 18px}
+.side{position:sticky;top:84px;display:flex;flex-direction:column;gap:16px;align-self:start}
+.toc a{display:block;padding:5px 0 5px 14px;border-left:2px solid var(--line);color:var(--muted);font-size:14px}.toc a:hover{color:var(--text);border-color:var(--gold)}
+.askbox{padding:18px;border:1px solid color-mix(in srgb,var(--arcane) 35%,transparent);background:color-mix(in srgb,var(--arcane) 8%,var(--surface))}
+.askbox input{width:100%;margin-top:10px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter}
+@media(max-width:900px){.stats4{grid-template-columns:1fr 1fr}.layout{grid-template-columns:1fr}.side{position:static}.rewards{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="polish.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="index.html">◈ IRPG<b>Universe</b></a>
+  <nav><a href="index.html#lib">Games</a><a href="stage.html">Walkthroughs</a><a href="boss.html" style="color:var(--text)">Bosses</a><a href="build.html">Builds</a><a href="endings.html">Endings</a></nav>
+  <div class="hr"><a class="btn ai" href="index.html#ask" style="padding:7px 14px;font-size:14px">✦ Ask</a><button class="icon" id="theme" aria-label="Toggle theme">☾</button></div>
+</div></header>
+
+<section class="bhero a2"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a> › <a href="game.html">Elden Ring</a> › <a href="game.html#bosses">Bosses</a> › Rennala</div>
+  <div class="eyebrow">Elden Ring · Stage 3 boss · Shardbearer</div>
+  <h1>Rennala</h1>
+  <div class="title">Queen of the Full Moon</div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+    <span class="chip">📍 Raya Lucaria Grand Library</span><span class="chip">Required for the main story</span><span class="badge">✓ Checked on patch 1.16.1</span>
+  </div>
+  <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap"><a class="btn" href="#tactics">Jump to tactics ↓</a><a class="btn ai" href="index.html#ask">✦ Ask about this boss</a></div>
+  <div class="stats4">
+    <div class="card"><span class="muted">Recommended level</span><b class="mono" style="font-size:22px">50–60</b></div>
+    <div class="card"><span class="muted">Phases</span><b>2</b></div>
+    <div class="card"><span class="muted">Spirit Ashes</span><b>Phase 2 only</b></div>
+    <div class="card"><span class="muted">Difficulty</span><b>●●●○○</b></div>
+  </div>
+</div></section>
+
+<div class="wrap layout">
+<main>
+  <section class="s" id="damage" style="margin-top:0">
+    <div class="eyebrow">Damage</div><h2>What hurts her</h2>
+    <div class="dmg" id="dmg">
+      <span>Physical</span><div class="bar"><b data-w="75" style="background:var(--ok)"></b></div><span class="mono ok">Good</span>
+      <span>Fire</span><div class="bar"><b data-w="65" style="background:var(--ok)"></b></div><span class="mono ok">Good</span>
+      <span>Holy</span><div class="bar"><b data-w="55" style="background:var(--warn)"></b></div><span class="mono warn">Fair</span>
+      <span>Magic</span><div class="bar"><b data-w="20" style="background:var(--danger)"></b></div><span class="mono" style="color:var(--danger)">Resists</span>
+      <span>Bleed</span><div class="bar"><b data-w="60" style="background:var(--warn)"></b></div><span class="mono warn">Fair</span>
+    </div>
+    <p class="muted" style="font-size:13px;margin-top:10px">⚠ Bar values are illustrative until measured in-game.</p>
+  </section>
+
+  <section class="s" id="tactics">
+    <div class="eyebrow">Tactics</div><h2>Phase by phase</h2>
+    <div class="tabs" role="tablist"><button class="on" data-p="1" role="tab">Phase 1 · The students</button><button data-p="2" role="tab">Phase 2 · The Queen</button></div>
+    <div class="phase on" id="p1">
+      <ol class="steps">
+        <li><div>Find the students who <b>glow gold</b> while singing; hit each one to break her bubble.</div></li>
+        <li><div>When the bubble breaks she falls: rush in and attack until she rises.</div></li>
+        <li><div>Watch for the flying books and her homing magic between rounds; keep moving.</div></li>
+      </ol>
+      <table><tr><th>Attack</th><th>Tell</th><th>How to avoid</th></tr>
+        <tr><td>Book barrage</td><td>Books lift from the shelves</td><td>Sprint sideways</td></tr>
+        <tr><td>Glintstone bolts</td><td>Students raise their hands</td><td>Roll toward them</td></tr></table>
+    </div>
+    <div class="phase" id="p2">
+      <ol class="steps">
+        <li><div>Summon Spirit Ashes now; this is the only phase that allows them.</div></li>
+        <li><div>Stay close: her <b>full-moon</b> spell is slow and easiest to dodge late, toward her.</div></li>
+        <li><div>When she summons creatures, kill small ones fast or keep hitting her to cancel them.</div></li>
+      </ol>
+      <table><tr><th>Attack</th><th>Tell</th><th>How to avoid</th></tr>
+        <tr><td>Full Moon</td><td>She raises the staff, a moon forms</td><td>Roll through as it reaches you</td></tr>
+        <tr><td>Comet</td><td>Staff points straight at you</td><td>Strafe, don't roll early</td></tr>
+        <tr><td>Rebirth summon</td><td>Sparkles around her</td><td>Pressure her or kill the summon</td></tr></table>
+    </div>
+  </section>
+
+  <div class="ad wide" style="margin-top:40px">Advertisement</div>
+
+  <section class="s" id="rewards">
+    <div class="eyebrow">Rewards</div><h2>What you get</h2>
+    <div class="rewards">
+      <div class="card"><b>✦ Great Rune of the Unborn</b><p class="muted" style="font-size:14px">Counts toward the main story's Great Runes.</p></div>
+      <div class="card"><b>◈ Remembrance of the Full Moon Queen</b><p class="muted" style="font-size:14px">Trade for a staff or spell at the Roundtable Hold.</p></div>
+      <div class="card"><b>↺ Rebirth (respec)</b><p class="muted" style="font-size:14px">Talk to her afterwards to reset your stats with a Larval Tear.</p></div>
+      <div class="card"><b>⬆ Runes</b><p class="muted" style="font-size:14px">A large rune drop; level up before Altus.</p></div>
+    </div>
+  </section>
+
+  <section class="s" id="mistakes">
+    <div class="eyebrow">Avoid</div><h2>Common mistakes</h2>
+    <div class="mist"><ul style="padding:0">
+      <li>Fighting with pure Magic damage: she resists it.</li>
+      <li>Rolling early through the Full Moon.</li>
+      <li>Forgetting Spirit Ashes in phase 2.</li>
+    </ul></div>
+  </section>
+
+  <section class="s" id="builds">
+    <div class="eyebrow">Builds</div><h2>Good builds for this fight</h2>
+    <a class="card" href="build.html" style="display:flex;justify-content:space-between;padding:18px;align-items:center"><div><b>Moonlight Sorcerer</b><p class="muted" style="font-size:14px">Switch to a strength weapon or Rock Sling here.</p></div><span style="color:var(--gold)">Open build →</span></a>
+  </section>
+</main>
+
+<aside class="side">
+  <div class="toc"><div class="eyebrow">On this page</div><a href="#damage">Damage</a><a href="#tactics">Tactics</a><a href="#rewards">Rewards</a><a href="#mistakes">Mistakes</a><a href="#builds">Builds</a></div>
+  <div class="card askbox"><b style="color:var(--arcane)">✦ Ask about Rennala</b><input placeholder="e.g. Can I summon in phase 1?" aria-label="Ask about this boss"></div>
+  <div class="ad">Advertisement</div>
+</aside>
+</div>
+
+<footer class="site-footer"><div class="wrap">
+  <div class="fgrid">
+    <div class="fbrand">
+      <a class="logo" href="index.html"><span class="mark">◈</span>IRPG<b>Universe</b></a>
+      <p>Clear, checked guides for 30 of the best RPGs. Your RPG comfort space.</p>
+      <form class="fnews" onsubmit="event.preventDefault();this.innerHTML='<b class=ok>✓ Subscribed. See you Friday.</b>'">
+        <input type="email" required placeholder="Your email" aria-label="Email for the weekly newsletter"><button class="btn">Join</button>
+      </form>
+      <div class="social"><a aria-label="X">𝕏</a><a aria-label="YouTube">▶</a><a aria-label="Discord">◎</a><a aria-label="Reddit">●</a></div>
+    </div>
+    <div><h4>Games</h4><a href="games/index.html">Soulslike</a><a href="games/index.html">CRPG</a><a href="games/index.html">Action RPG</a><a href="games/index.html">JRPG</a><a href="games/index.html">MMO &amp; Live</a><a href="games/index.html">Tactics &amp; Cozy</a><a href="games/index.html">All 30 games</a></div>
+    <div><h4>Guides</h4><a href="stage.html">Walkthroughs</a><a href="games/index.html">Bosses</a><a href="games/index.html">Builds</a><a href="games/index.html">Endings</a><a href="index.html#tools">Missables</a><a href="news.html">News</a></div>
+    <div><h4>Company</h4><a href="legal/about.html">About</a><a href="legal/how-we-verify.html">How we verify</a><a href="legal/editorial-policy.html">Editorial policy</a><a href="legal/contact.html">Contact</a><a href="legal/advertise.html">Advertise</a></div>
+    <div><h4>Legal</h4><a href="legal/privacy.html">Privacy policy</a><a href="legal/terms.html">Terms of use</a><a href="legal/cookies.html">Cookie policy</a><a href="legal/disclaimer.html">Disclaimer</a><a href="legal/copyright.html">Copyright &amp; takedown</a><a href="legal/accessibility.html">Accessibility</a></div>
+  </div>
+  <div class="fbar">
+    <span>© 2026 AdNexa Tech</span><a href="mailto:support@adnexatech.in">support@adnexatech.in</a><a href="tel:+917409932257">+91 74099 32257</a>
+    <button class="linkbtn" onclick="document.getElementById('ck').classList.add('on')">Cookie settings</button>
+    <a href="#">ads.txt</a><a href="#">Sitemap</a>
+    <span class="fnote">Guides are written and checked by people; AI helps search them. Not affiliated with any game publisher.</span>
+  </div>
+</div>
+<div class="ck" id="ck" role="dialog" aria-label="Cookie settings">
+  <b>Cookie settings</b>
+  <label><input type="checkbox" checked disabled> Essential (always on)</label>
+  <label><input type="checkbox" data-c="analytics"> Analytics</label>
+  <label><input type="checkbox" data-c="ads"> Advertising</label>
+  <div style="display:flex;gap:8px;margin-top:10px"><button class="btn" onclick="document.getElementById('ck').classList.remove('on')">Save</button><a class="btn ghost" href="legal/cookies.html">Learn more</a></div>
+</div>
+</footer>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<script src="pages.js"></script>
+<script>
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.phase').forEach(p=>p.classList.toggle('on',p.id==='p'+b.dataset.p))});
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');o.disconnect()}})).observe(document.getElementById('dmg'));
+</script>
+</body>
+</html>

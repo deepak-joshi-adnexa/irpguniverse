@@ -1,0 +1,159 @@
+[
+  {
+    "id": "1",
+    "date": "2027-02-23",
+    "game": "Final Fantasy XIV",
+    "slug": "ffxiv",
+    "type": "Expansion",
+    "title": "Evercold (8.0) expansion launches",
+    "notes": [
+      "New story after Dawntrail.",
+      "Finish the 7.x patch quests before launch.",
+      "Job guides get re-checked at launch."
+    ],
+    "source": "Square Enix",
+    "checked": true
+  },
+  {
+    "id": "2",
+    "date": "2026-12-22",
+    "game": "Honkai: Star Rail",
+    "slug": "honkai-star-rail",
+    "type": "Version",
+    "title": "Version 4.8 goes live",
+    "notes": [
+      "New story chapter and banners.",
+      "Endgame modes reset with the new cycle."
+    ],
+    "source": "HoYoverse",
+    "checked": true
+  },
+  {
+    "id": "3",
+    "date": "2026-12-16",
+    "game": "Genshin Impact",
+    "slug": "genshin-impact",
+    "type": "Version",
+    "title": "Version 7.3 arrives",
+    "notes": [
+      "New events and banners.",
+      "Check team guides after the update."
+    ],
+    "source": "HoYoverse",
+    "checked": true
+  },
+  {
+    "id": "4",
+    "date": "2026-12-11",
+    "game": "Path of Exile 2",
+    "slug": "path-of-exile-2",
+    "type": "Launch",
+    "title": "Version 1.0 launches with Acts 5 and 6",
+    "notes": [
+      "The campaign is complete: Oriath, 24 new areas, 18 bosses.",
+      "Interludes are removed.",
+      "Our walkthrough is rewritten for 1.0."
+    ],
+    "source": "Grinding Gear Games",
+    "checked": true
+  },
+  {
+    "id": "5",
+    "date": "2026-12-09",
+    "game": "IRPGUniverse",
+    "slug": "",
+    "type": "Guide update",
+    "title": "All 30 walkthroughs fact-checked",
+    "notes": [
+      "208 open checks cut to 139.",
+      "Fixes to Lies of P, Dark Souls III and Persona 3 Reload guides."
+    ],
+    "source": "IRPGUniverse",
+    "checked": true
+  },
+  {
+    "id": "6",
+    "date": "2026-08-28",
+    "game": "Elden Ring",
+    "slug": "elden-ring",
+    "type": "Port",
+    "title": "Tarnished Edition launches on Switch 2",
+    "notes": [
+      "Base game plus Shadow of the Erdtree.",
+      "Our settings guide covers Switch 2."
+    ],
+    "source": "Bandai Namco",
+    "checked": true
+  },
+  {
+    "id": "7",
+    "date": "2026-04-28",
+    "game": "Diablo IV",
+    "slug": "diablo-iv",
+    "type": "Expansion",
+    "title": "Lord of Hatred expansion released",
+    "notes": [
+      "Mephisto campaign.",
+      "New classes: Paladin and Warlock."
+    ],
+    "source": "Blizzard",
+    "checked": true
+  },
+  {
+    "id": "8",
+    "date": "2026-04-14",
+    "game": "Hades II",
+    "slug": "hades-ii",
+    "type": "Port",
+    "title": "Hades II arrives on PS5 and Xbox",
+    "notes": [
+      "Same content as PC and Switch.",
+      "Our biome guide applies to every platform."
+    ],
+    "source": "Supergiant Games",
+    "checked": true
+  },
+  {
+    "id": "9",
+    "date": "2026-04-02",
+    "game": "The Elder Scrolls Online",
+    "slug": "elder-scrolls-online",
+    "type": "Season",
+    "title": "ESO moves to seasons",
+    "notes": [
+      "Season Zero: Dawn and Dusk.",
+      "Story content now arrives through the year."
+    ],
+    "source": "ZeniMax Online",
+    "checked": true
+  },
+  {
+    "id": "10",
+    "date": "2026-02-13",
+    "game": "Honkai: Star Rail",
+    "slug": "honkai-star-rail",
+    "type": "Version",
+    "title": "4.0 \"No Aha at Full Moon\" opens Planarcadia",
+    "notes": [
+      "New world: Planarcadia.",
+      "A collectible card game mode arrives."
+    ],
+    "source": "HoYoverse",
+    "checked": true
+  },
+  {
+    "id": "11",
+    "date": "2025-12-04",
+    "game": "Elden Ring Nightreign",
+    "slug": "elden-ring-nightreign",
+    "type": "DLC",
+    "title": "The Forsaken Hollows DLC released",
+    "notes": [
+      "New Nightfarers: Scholar and Undertaker.",
+      "New Nightlords: the Balancers and the Dreglord.",
+      "8 new Night Bosses, including Knight Artorias."
+    ],
+    "source": "Bandai Namco",
+    "checked": true
+  }
+]

@@ -1,0 +1,174 @@
+const jsonOptions = (data: object) => ({
+  method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data),
+});
+
+for (const form of document.querySelectorAll<HTMLFormElement>('form[data-contact], form[data-newsletter]')) {
+  const renderedAt = Date.now();
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const fields = Object.fromEntries(new FormData(form));
+    const contact = form.hasAttribute('data-contact');
+    const data = contact ? { ...fields, consent: fields.consent === 'on', renderedAt }
+      : { email: fields.email, consent: fields.consent === 'on' };
+    const status = form.querySelector<HTMLElement>('[role=status]');
+    if (!status) return;
+    status.textContent = 'Sending…';
+    try {
+      const response = await fetch(contact ? '/api/contact' : '/api/newsletter', jsonOptions(data));
+      const result = await response.json();
+      status.textContent = !response.ok ? result.error : contact ? 'Message received.' : 'Check your inbox to confirm your subscription.';
+      if (response.ok) form.reset();
+    } catch { status.textContent = 'The service is temporarily unavailable.'; }
+  });
+}
+
+for (const form of document.querySelectorAll<HTMLFormElement>('form[data-ask]')) {
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const status = form.querySelector<HTMLElement>('[role=status]');
+    if (!status) return;
+    status.textContent = '';
+    const question = String(new FormData(form).get('question') || '');
+    try {
+      const response = await fetch('/api/ask', jsonOptions({
+        question, game: form.dataset.game, stage: form.dataset.stage === undefined ? undefined : Number(form.dataset.stage),
+      }));
+      if (!response.ok || !response.body) {
+        status.textContent = 'The Codex is temporarily unavailable.';
+        return;
+      }
+      const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+      let buffer = '';
+      for (;;) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buffer += value;
+        const chunks = buffer.split('\n\n');
+        buffer = chunks.pop() || '';
+        for (const chunk of chunks) {
+          const [type, data] = chunk.split('\n');
+          if (!data?.startsWith('data: ')) continue;
+          const value = JSON.parse(data.slice(6));
+          if (type === 'event: text') status.append(document.createTextNode(String(value)));
+          if (type === 'event: fallback') status.textContent = String(value);
+          if (type === 'event: citations' && Array.isArray(value)) {
+            const list = document.createElement('ul');
+            for (const item of value) {
+              if (typeof item.url !== 'string' || !item.url.startsWith('/') || item.url.startsWith('//')) continue;
+              const link = document.createElement('a');
+              link.href = item.url;
+              link.textContent = item.title;
+              const row = document.createElement('li');
+              row.append(link);
+              list.append(row);
+            }
+            if (list.childElementCount) status.append(list);
+          }
+        }
+      }
+    } catch { status.textContent = 'The Codex is temporarily unavailable.'; }
+  });
+}
+
+const dialog = document.createElement('dialog');
+dialog.className = 'consent-dialog';
+dialog.innerHTML = '<form method="dialog"><h2>Cookie settings</h2><p>Essential storage is always on. Choose whether to allow analytics and advertising.</p><label><input name="analytics" type="checkbox"> Analytics</label><label><input name="ads" type="checkbox"> Advertising</label><div><button value="reject">Reject optional</button> <button value="save">Save choices</button> <button value="accept">Accept all</button></div></form>';
+document.body.append(dialog);
+const gpc = (navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl === true;
+const consentForm = dialog.querySelector('form')!;
+const boxes = [...dialog.querySelectorAll<HTMLInputElement>('input')];
+let saved: { analytics: boolean; ads: boolean } | undefined;
+try { saved = JSON.parse(localStorage.getItem('irpg-consent') || 'null') || undefined; } catch { /* storage blocked */ }
+let activeAnalytics = false;
+let activeAds = false;
+const tracking = window as Window & { dataLayer?: unknown[] };
+tracking.dataLayer ??= [];
+function tagCommand(...args: unknown[]) {
+  tracking.dataLayer?.push(args);
+}
+tagCommand('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+function loadScript(src: string) {
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = src;
+  document.head.append(script);
+}
+function applyConsent(analyticsAllowed: boolean, adsAllowed: boolean) {
+  const analytics = analyticsAllowed && !gpc;
+  const ads = adsAllowed && !gpc;
+  const ga = document.body.dataset.ga;
+  const ad = document.body.dataset.ads;
+  tagCommand('consent', 'update', { analytics_storage: analytics ? 'granted' : 'denied',
+    ad_storage: ads ? 'granted' : 'denied', ad_user_data: ads ? 'granted' : 'denied', ad_personalization: ads ? 'granted' : 'denied' });
+  if (analytics && !activeAnalytics && ga && /^G-[A-Z0-9]+$/.test(ga)) {
+    activeAnalytics = true;
+    tagCommand('js', new Date());
+    tagCommand('config', ga);
+    loadScript('https://www.googletagmanager.com/gtag/js?id=' + ga);
+  }
+  if (ads && !activeAds && ad && /^ca-pub-\d+$/.test(ad)) {
+    activeAds = true;
+    loadScript('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ad);
+  }
+}
+if (saved) applyConsent(saved.analytics, saved.ads);
+const settings = [...document.querySelectorAll<HTMLElement>('[data-cookie-settings]')];
+for (const button of settings) button.addEventListener('click', event => {
+  event.preventDefault();
+  boxes[0].checked = Boolean(saved?.analytics) && !gpc;
+  boxes[1].checked = Boolean(saved?.ads) && !gpc;
+  for (const box of boxes) box.disabled = gpc;
+  dialog.showModal();
+});
+if (!saved && !gpc) dialog.showModal();
+consentForm.addEventListener('submit', event => {
+  const value = (event.submitter as HTMLButtonElement | null)?.value;
+  const next = { analytics: !gpc && (value === 'accept' || (value === 'save' && boxes[0].checked)),
+    ads: !gpc && (value === 'accept' || (value === 'save' && boxes[1].checked)) };
+  try { localStorage.setItem('irpg-consent', JSON.stringify(next)); } catch { /* storage blocked */ }
+  saved = next;
+  if ((activeAnalytics && !next.analytics) || (activeAds && !next.ads)) location.reload();
+  else applyConsent(next.analytics, next.ads);
+});
+
+const filterGroup = document.querySelector('#filters');
+const groupByGenre: Record<string, string> = {
+  Soulslike:'soul', CRPG:'crpg', ARPG:'arpg', JRPG:'jrpg', MMO:'mmo',
+  Tactics:'cozy', Sim:'cozy', Roguelike:'arpg',
+};
+if (filterGroup) {
+  const buttons = [...filterGroup.querySelectorAll<HTMLButtonElement>('button[data-f]')];
+  const cards = [...document.querySelectorAll<HTMLElement>('#grid [data-genre]')];
+  for (const button of buttons) {
+    button.setAttribute('aria-pressed', String(button.classList.contains('on')));
+    button.addEventListener('click', () => {
+      for (const option of buttons) {
+        option.classList.toggle('on', option === button);
+        option.setAttribute('aria-pressed', String(option === button));
+      }
+      for (const card of cards) {
+        const genre = card.dataset.genre || '';
+        const group = Object.keys(groupByGenre).find(key => genre.toLowerCase().includes(key.toLowerCase()));
+        card.hidden = button.dataset.f !== 'all' && (!group || groupByGenre[group] !== button.dataset.f);
+      }
+    });
+  }
+}
+const homeCountdown = document.querySelector<HTMLElement>('#cd:not([data-d])');
+if (homeCountdown) {
+  const update = () => {
+    const remaining = Math.max(0, Date.parse('2026-12-11T00:00:00Z') - Date.now());
+    const values = [Math.floor(remaining / 86400000), Math.floor(remaining / 3600000) % 24, Math.floor(remaining / 60000) % 60];
+    homeCountdown.querySelectorAll('div').forEach((item, index) => {
+      if (item.firstChild?.nodeType === Node.TEXT_NODE) item.firstChild.nodeValue = String(values[index]);
+    });
+  };
+  update();
+  window.setInterval(update, 30000);
+}
+if (!document.querySelector('script[src="/pages.js"]')) {
+  document.getElementById('theme')?.addEventListener('click', () => {
+    const element = document.documentElement;
+    element.dataset.theme = element.dataset.theme === 'light' ? '' : 'light';
+  });
+}

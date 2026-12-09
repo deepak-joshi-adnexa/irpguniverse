@@ -1,0 +1,51 @@
+{
+  "name": "irpguniverse",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "import:mockup": "tsx scripts/import-mockup.ts",
+    "build": "astro build && pagefind --site dist/client",
+    "start": "node scripts/start.mjs",
+    "check": "astro check",
+    "lint": "eslint .",
+    "format": "prettier --write scripts src tests",
+    "test": "vitest run",
+    "test:e2e": "playwright test --grep-invert @a11y",
+    "test:a11y": "playwright test --grep @a11y",
+    "test:links": "linkinator http://localhost:4321 --recurse --skip '^https?://(?!localhost:4321)'",
+    "test:lighthouse": "lhci autorun",
+    "db:migrate": "tsx scripts/migrate.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.72.0",
+    "@astrojs/node": "^9.5.0",
+    "@astrojs/sitemap": "^3.6.0",
+    "astro": "^5.16.0",
+    "drizzle-orm": "^0.45.0",
+    "mysql2": "^3.15.0",
+    "nodemailer": "^7.0.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.6",
+    "@axe-core/playwright": "^4.10.2",
+    "@lhci/cli": "^0.15.1",
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^22.0.0",
+    "@types/nodemailer": "^7.0.0",
+    "cheerio": "1.1.2",
+    "eslint": "^9.0.0",
+    "linkinator": "^6.1.2",
+    "marked": "^16.0.0",
+    "pagefind": "^1.4.0",
+    "prettier": "^3.6.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^3.2.0"
+  }
+}

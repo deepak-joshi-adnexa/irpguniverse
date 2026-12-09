@@ -1,0 +1,19 @@
+# Deployment
+
+## Hostinger
+
+In hPanel, use Websites → Add Website → Node.js web app → GitHub. Connect this repository through the Hostinger GitHub App and select production. Use Astro, Node 22, root /, build command npm ci && npm run build && npm run db:migrate, and start command npm run start. Set the values from .env.example in hPanel. Use a separate staging hostname until CI and smoke succeed, then switch the production domain.
+
+Set SITE_URL in GitHub Actions secrets for the smoke job. APP_VERSION must receive the deployed Git commit SHA. Confirm Hostinger exposes a suitable commit variable or inject its SHA in the build environment before enabling production smoke verification. Never copy MySQL, SMTP or Anthropic credentials to GitHub. Use a durable random value for RATE_LIMIT_SECRET in hPanel.
+
+For Cloudflare, point the web records to the Hostinger endpoint, preserve existing mail records, and set SSL to Full (strict) after confirming the origin certificate. Cache versioned static assets and keep /api/ uncached. Serve robots.txt and ads.txt directly.
+
+Review application logs in the Node.js web app’s hPanel dashboard. To roll back, update production to a previously verified SHA with force-with-lease, then check health and smoke. The promotion workflow does this after a failed live check when a previous production SHA is available.
+
+## Waiting on owner
+
+- Connect the intended GitHub repository to Hostinger and authorize Hostinger’s GitHub App on it.
+- Create or select the production MySQL database and sender mailbox. Enter SMTP, database, rate-limit and Anthropic credentials in hPanel. Verify version propagation from Hostinger.
+- Confirm DNS and SSL configuration before cutover. Enable GA4 and AdSense only after approval and set the applicable IDs.
+- Supply the named Grievance Officer and postal address, and arrange review of the supplied legal wording before launch.
+- Confirm a production newsletter provider if forwarding is required. Provider-specific forwarding is pending.

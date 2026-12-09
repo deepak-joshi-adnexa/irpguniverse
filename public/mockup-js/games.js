@@ -1,0 +1,1 @@
+f.onclick=ev=>{const b=ev.target.closest('[data-f]');if(!b)return;f.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));d.querySelectorAll('article').forEach(a=>a.style.display=b.dataset.f==='all'||a.dataset.g===b.dataset.f?'':'none')}

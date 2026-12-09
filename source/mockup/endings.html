@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Every Elden Ring ending · IRPGUniverse mockup</title>
+<link rel="stylesheet" href="pages.css">
+<style>
+.eh{padding:44px 0 26px;text-align:center}
+.eh h1{font-size:clamp(40px,6vw,72px);margin:8px 0 12px}
+.level{display:inline-flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px;margin-top:18px}
+.level button{border:0;background:none;color:var(--muted);padding:8px 16px;border-radius:999px;font:500 14px Inter;cursor:pointer}
+.level button.on{background:var(--gold);color:#16130c}
+.pnr{display:flex;gap:14px;align-items:center;padding:18px 22px;border-radius:14px;border:1px solid color-mix(in srgb,var(--danger) 45%,transparent);background:color-mix(in srgb,var(--danger) 9%,transparent);margin:20px auto 40px;max-width:900px}
+.ends{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.end{overflow:hidden;position:relative}
+.end .art{aspect-ratio:16/9}
+.end .body{padding:20px}
+.end h3{font-size:22px;margin-bottom:6px}
+.end .req{list-style:none;padding:0;margin-top:12px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.end .req label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.end .req input{accent-color:var(--gold);margin-top:4px}
+.end .blocks{margin-top:12px;font-size:13px;color:var(--danger)}
+.hide{filter:blur(10px);user-select:none;pointer-events:none}
+body[data-lv="0"] .end .body,body[data-lv="0"] .end .art{filter:blur(12px)}
+body[data-lv="1"] .end .lore{filter:blur(8px)}
+.reveal{position:absolute;inset:0;display:none;align-items:center;justify-content:center;z-index:2}
+body[data-lv="0"] .end:not(.open) .reveal{display:flex}
+body[data-lv="0"] .end.open .body,body[data-lv="0"] .end.open .art{filter:none}
+.flow{display:grid;grid-template-columns:200px 1fr;gap:30px;align-items:center;padding:30px}
+.flow .root{padding:18px;border-radius:14px;background:var(--s2);text-align:center;font-weight:600}
+.flow ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:10px;position:relative}
+.flow li{display:flex;align-items:center;gap:12px;font-size:15px}
+.flow li:before{content:"";width:40px;height:2px;background:var(--gold);flex:none}
+.flow li span{color:var(--muted);font-size:13px}
+section.s{margin-top:60px}
+details.faq{border-bottom:1px solid var(--line);padding:16px 0}details.faq summary{cursor:pointer;font-weight:600}
+@media(max-width:1000px){.ends{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.ends,.flow{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="polish.css">
+</head>
+<body data-lv="0">
+<header><div class="wrap">
+  <a class="logo" href="index.html">◈ IRPG<b>Universe</b></a>
+  <nav><a href="index.html#lib">Games</a><a href="stage.html">Walkthroughs</a><a href="boss.html">Bosses</a><a href="build.html">Builds</a><a href="endings.html" style="color:var(--text)">Endings</a></nav>
+  <div class="hr"><a class="btn ai" href="index.html#ask" style="padding:7px 14px;font-size:14px">✦ Ask</a><button class="icon" id="theme" aria-label="Toggle theme">☾</button></div>
+</div></header>
+
+<div class="wrap">
+<div class="crumb"><a href="index.html">Home</a> › <a href="game.html">Elden Ring</a> › Endings</div>
+<section class="eh">
+  <div class="eyebrow">Elden Ring · Endings guide</div>
+  <h1>Six endings</h1>
+  <p class="muted" style="max-width:600px;margin:0 auto;font-size:18px">Pick how much you want to see. Nothing is shown until you choose.</p>
+  <div class="level" role="tablist" aria-label="Spoiler level"><button class="on" data-l="0">No spoilers</button><button data-l="1">Requirements only</button><button data-l="2">Full</button></div>
+</section>
+
+<div class="pnr" role="note"><span style="font-size:24px">⛔</span><div><b>Point of no return:</b> burning the Erdtree at the Forge of the Giants changes Leyndell for good. Finish quest steps there first. <span class="muted">Your ending is chosen after the final boss.</span></div></div>
+
+<div class="ends" id="ends"></div>
+
+<div class="ad wide" style="margin-top:44px">Advertisement</div>
+
+<section class="s">
+  <div class="eyebrow">Decision map</div><h2>How the ending is decided</h2>
+  <div class="card flow">
+    <div class="root">Beat the final boss<br><small class="muted">then at the Elden Throne…</small></div>
+    <ul>
+      <li>Do nothing special → <b>Age of Fracture</b></li>
+      <li>Ranni's quest done → <b>Age of the Stars</b> <span>summon her sign</span></li>
+      <li>Frenzied Flame accepted → <b>Lord of Frenzied Flame</b> <span>overrides others</span></li>
+      <li>Goldmask's quest done → <b>Age of Order</b> <span>Mending Rune</span></li>
+      <li>Fia's quest done → <b>Age of the Duskborn</b> <span>Mending Rune</span></li>
+      <li>Dung Eater's quest done → <b>Blessing of Despair</b> <span>Mending Rune</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="s">
+  <div class="eyebrow">FAQ</div><h2>Questions players ask</h2>
+  <details class="faq"><summary>Can I see every ending in one playthrough?</summary><p class="muted" style="margin-top:8px">Not in one save. Make a backup before the final boss, or play New Game+.</p></details>
+  <details class="faq"><summary>Can I undo the Frenzied Flame?</summary><p class="muted" style="margin-top:8px">Yes, with an item from Miquella's Haligtree (Millicent's quest helps), or by not accepting it.</p></details>
+  <details class="faq"><summary>Does Shadow of the Erdtree add an ending?</summary><p class="muted" style="margin-top:8px">No. The DLC has its own finale but no new end-of-game ending.</p></details>
+</section>
+</div>
+
+<footer class="site-footer"><div class="wrap">
+  <div class="fgrid">
+    <div class="fbrand">
+      <a class="logo" href="index.html"><span class="mark">◈</span>IRPG<b>Universe</b></a>
+      <p>Clear, checked guides for 30 of the best RPGs. Your RPG comfort space.</p>
+      <form class="fnews" onsubmit="event.preventDefault();this.innerHTML='<b class=ok>✓ Subscribed. See you Friday.</b>'">
+        <input type="email" required placeholder="Your email" aria-label="Email for the weekly newsletter"><button class="btn">Join</button>
+      </form>
+      <div class="social"><a aria-label="X">𝕏</a><a aria-label="YouTube">▶</a><a aria-label="Discord">◎</a><a aria-label="Reddit">●</a></div>
+    </div>
+    <div><h4>Games</h4><a href="games/index.html">Soulslike</a><a href="games/index.html">CRPG</a><a href="games/index.html">Action RPG</a><a href="games/index.html">JRPG</a><a href="games/index.html">MMO &amp; Live</a><a href="games/index.html">Tactics &amp; Cozy</a><a href="games/index.html">All 30 games</a></div>
+    <div><h4>Guides</h4><a href="stage.html">Walkthroughs</a><a href="games/index.html">Bosses</a><a href="games/index.html">Builds</a><a href="games/index.html">Endings</a><a href="index.html#tools">Missables</a><a href="news.html">News</a></div>
+    <div><h4>Company</h4><a href="legal/about.html">About</a><a href="legal/how-we-verify.html">How we verify</a><a href="legal/editorial-policy.html">Editorial policy</a><a href="legal/contact.html">Contact</a><a href="legal/advertise.html">Advertise</a></div>
+    <div><h4>Legal</h4><a href="legal/privacy.html">Privacy policy</a><a href="legal/terms.html">Terms of use</a><a href="legal/cookies.html">Cookie policy</a><a href="legal/disclaimer.html">Disclaimer</a><a href="legal/copyright.html">Copyright &amp; takedown</a><a href="legal/accessibility.html">Accessibility</a></div>
+  </div>
+  <div class="fbar">
+    <span>© 2026 AdNexa Tech</span><a href="mailto:support@adnexatech.in">support@adnexatech.in</a><a href="tel:+917409932257">+91 74099 32257</a>
+    <button class="linkbtn" onclick="document.getElementById('ck').classList.add('on')">Cookie settings</button>
+    <a href="#">ads.txt</a><a href="#">Sitemap</a>
+    <span class="fnote">Guides are written and checked by people; AI helps search them. Not affiliated with any game publisher.</span>
+  </div>
+</div>
+<div class="ck" id="ck" role="dialog" aria-label="Cookie settings">
+  <b>Cookie settings</b>
+  <label><input type="checkbox" checked disabled> Essential (always on)</label>
+  <label><input type="checkbox" data-c="analytics"> Analytics</label>
+  <label><input type="checkbox" data-c="ads"> Advertising</label>
+  <div style="display:flex;gap:8px;margin-top:10px"><button class="btn" onclick="document.getElementById('ck').classList.remove('on')">Save</button><a class="btn ghost" href="legal/cookies.html">Learn more</a></div>
+</div>
+</footer>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<style>
+.ok{color:var(--ok)}.logo .mark{color:var(--gold);margin-right:6px}
+.site-footer{border-top:1px solid var(--line);margin-top:90px;padding:56px 0 28px;color:var(--muted);font-size:14px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fgrid div>a{display:block;padding:4px 0;color:var(--muted)}.fgrid div>a:hover{color:var(--text)}
+.fbrand p{margin:12px 0 16px;max-width:300px}
+.fnews{display:flex;gap:8px;max-width:320px}.fnews input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--text);font:14px Inter,sans-serif}
+.social{display:flex;gap:8px;margin-top:16px}.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);cursor:pointer}.social a:hover{color:var(--gold);border-color:var(--gold)}
+.fbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
+.fnote{margin-left:auto}.linkbtn{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;padding:0}
+.ck{position:fixed;left:20px;bottom:20px;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:none;flex-direction:column;gap:8px;width:280px;box-shadow:0 30px 80px -20px #000;color:var(--text)}
+.ck.on{display:flex}.ck label{display:flex;gap:8px;font-size:14px}.ck input{accent-color:var(--gold)}
+.snav{display:flex;gap:4px;font-size:15px;color:var(--muted)}.snav a{padding:8px 12px;border-radius:999px}.snav a:hover{background:var(--surface);color:var(--text)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.fnote{margin-left:0}.snav{display:none}}
+</style>
+<script src="pages.js"></script>
+<script>
+const E=[
+ ['Age of Fracture','a1','The default ending.',['Beat the final boss','Choose to mend the Ring with no Mending Rune'],'Nothing blocks it.'],
+ ['Age of the Stars','a2','Ranni\'s path.',['Finish Ranni\'s quest (Nokron, Ainsel, Lake of Rot)','Get the Dark Moon Ring and give it to her','Use her summon sign at the Elden Throne'],'Killing Ranni\'s helpers early can stall the quest.'],
+ ['Lord of Frenzied Flame','a3','Embrace the Three Fingers.',['Get naked under Leyndell\'s Subterranean Shunning-Grounds','Reach the Three Fingers and accept the Frenzied Flame'],'Overrides every other ending unless undone.'],
+ ['Age of Order','a4','Goldmask and Corhyn.',['Help Brother Corhyn find Goldmask','Get the Mending Rune of Perfect Order'],'Must be done before burning the Erdtree.'],
+ ['Age of the Duskborn','a3','Fia\'s quest.',['Finish Fia\'s quest through Deeproot Depths','Take the Mending Rune of the Death-Prince'],'Missed if Fia\'s steps are skipped.'],
+ ['Blessing of Despair','a1','The Dung Eater.',['Free the Dung Eater and follow his quest','Get the Mending Rune of the Fell Curse'],'Some steps lock after the Ashen Capital.']];
+const ends=document.getElementById('ends');
+ends.innerHTML=E.map((e,i)=>`<article class="card end"><div class="art ${e[1]}"></div><div class="body"><h3>${e[0]}</h3><p class="muted lore">${e[2]}</p><ul class="req">${e[3].map((r,j)=>`<li><label><input type="checkbox" data-k="er-end-${i}-${j}">${r}</label></li>`).join('')}</ul><div class="blocks">⚠ ${e[4]}</div></div><div class="reveal"><button class="btn ghost">Reveal ending ${i+1}</button></div></article>`).join('');
+ends.querySelectorAll('.reveal button').forEach(b=>b.onclick=()=>b.closest('.end').classList.add('open'));
+ends.querySelectorAll('input').forEach(c=>{try{c.checked=!!localStorage.getItem(c.dataset.k)}catch(e){};c.onchange=()=>{try{localStorage.setItem(c.dataset.k,c.checked?'1':'')}catch(e){}}});
+document.querySelectorAll('.level button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.level button').forEach(x=>x.classList.toggle('on',x===b));document.body.dataset.lv=b.dataset.l});
+</script>
+</body>
+</html>
