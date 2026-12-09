@@ -24,6 +24,10 @@ const hub = '/games/' + slug + '/';
 const heading = specialistTopics[topic];
 const title = name + ' ' + heading;
 const description = guide.intro;
+const citations = [...new Set([
+  ...guide.sources.map(source => source.url),
+  ...guide.entries.flatMap(entry => 'sources' in entry ? entry.sources.map(source => source.url) : []),
+])];
 const art = gameArt(slug).image;
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const trail = [['Home', '/'], ['Games', '/games/'], [name, hub], [heading, Astro.url.pathname]];
@@ -32,7 +36,7 @@ const schema = [
     '@context': 'https://schema.org', '@type': 'Article', headline: title, description,
     mainEntityOfPage: url, image: art && new URL(art, Astro.site).href,
     author: { '@type': 'Organization', name: 'IRPGUniverse' },
-    citation: guide.sources.map(source => source.url),
+    citation: citations,
   },
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -74,13 +78,24 @@ const schema = [
             <section class="publisher-specialist-card" id={entry.id} aria-labelledby={entry.id + '-title'}>
               <h2 id={entry.id + '-title'}>{entry.title}</h2>
               <p>{entry.summary}</p>
+              {'gear' in entry && (
+                <dl class="publisher-build-loadout">
+                  <dt>Gear</dt><dd>{entry.gear}</dd>
+                  <dt>Stats and priorities</dt><dd>{entry.stats}</dd>
+                  <dt>Where to get upgrades</dt><dd>{entry.upgrades}</dd>
+                </dl>
+              )}
+              {topic === 'build' && <h3>How to play</h3>}
               <ol>{entry.steps.map(step => <li>{step}</li>)}</ol>
+              {'sources' in entry && <ul class="publisher-build-references" aria-label={entry.title + ' references'}>
+                {entry.sources.map(source => <li><a href={source.url}>{source.label}</a></li>)}
+              </ul>}
             </section>
           ))}
         </div>
         <aside class="publisher-stage-index">
-          <details>
-            <summary>On this page</summary>
+          <details open={topic === 'build'}>
+            <summary>{topic === 'build' ? 'Jump to a build' : 'On this page'}</summary>
             <ol>{guide.entries.map(entry => <li><a href={'#' + entry.id}>{entry.title}</a></li>)}</ol>
           </details>
           <nav aria-label="Reference navigation"><a href="#sources">Sources</a></nav>

@@ -36,6 +36,21 @@ describe('source parity', () => {
       }
     }
   });
+  it('gives every game actionable builds with per-build references', () => {
+    for (const game of specialist) {
+      expect(game.build.entries.length, game.id).toBeGreaterThanOrEqual(3);
+      for (const build of game.build.entries) {
+        const route = '/games/' + game.id + '/build/#' + build.id;
+        expect(build.gear.trim(), route).not.toBe('');
+        expect(build.stats.trim(), route).not.toBe('');
+        expect(build.upgrades.trim(), route).not.toBe('');
+        expect(build.sources.length, route).toBeGreaterThan(0);
+        expect(build.sources.every(source => new URL(source.url).protocol === 'https:'), route).toBe(true);
+        const answer = askIndex.find(entry => entry.url === route);
+        expect(answer?.text, route).toContain(build.upgrades);
+      }
+    }
+  });
   it('has all 30 games and corresponding boss, build and ending pages', () => {
     expect(games).toHaveLength(30);
     expect(codex).toHaveLength(30);

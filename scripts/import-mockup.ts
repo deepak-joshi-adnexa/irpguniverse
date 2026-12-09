@@ -159,7 +159,11 @@ for (const game of reviewed) {
         id: [game.id, topic, entry.id].join('-'),
         url: topic === 'endings' ? url : url + '#' + entry.id,
         title: entry.title, game: game.id, stage: null,
-        text: [entry.summary, ...entry.steps].join('\n'),
+        text: [
+          entry.summary,
+          ...('gear' in entry ? ['Gear: ' + entry.gear, 'Stats: ' + entry.stats, 'Upgrades: ' + entry.upgrades] : []),
+          ...entry.steps,
+        ].join('\n'),
       });
     }
   }

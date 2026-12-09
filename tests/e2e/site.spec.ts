@@ -292,6 +292,18 @@ test('specialist guides show sources and keep ending details closed by default',
   expect(legacy.headers().location).toBe('/games/elden-ring/boss/');
 });
 
+test('build readers can compare alternatives and find exact upgrade sources', async ({ page }) => {
+  await page.goto('/games/elden-ring/build/');
+  const jump = page.getByRole('complementary').getByRole('link', { name: /Bloodhound/ });
+  await jump.click();
+  await expect(page).toHaveURL(/#bloodhound$/);
+  const build = page.getByRole('region', { name: /Bloodhound/ });
+  await expect(build.getByText('Where to get upgrades')).toBeVisible();
+  await expect(build.getByText(/Darriwil at Forlorn Hound Evergaol/)).toBeVisible();
+  await expect(build.getByText(/18 Strength and 17 Dexterity/)).toBeVisible();
+  await expect(build.getByRole('list', { name: /references/ }).getByRole('link').first()).toHaveAttribute('href', /^https:/);
+});
+
 test('homepage supports compressed responses and safe identity requests', async ({ request }) => {
   const compressed = await request.get('/', { headers: { 'Accept-Encoding': 'br, gzip' } });
   expect(compressed.ok()).toBe(true);

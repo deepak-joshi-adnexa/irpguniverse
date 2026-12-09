@@ -429,3 +429,10 @@ body:has(.publisher-home) header {
 .publisher-specialist-card ol { display: grid; gap: 9px; margin-block: 14px 0; padding-inline-start: 1.35rem; }
 .publisher-specialist-card li { padding-inline-start: .25rem; }
 .publisher-specialist-sources { scroll-margin-top: 100px; }
+
+.publisher-build-loadout { display: grid; gap: 4px; margin-block: 18px; }
+.publisher-build-loadout dt { color: var(--text); font-weight: 700; }
+.publisher-build-loadout dd { margin: 0 0 10px; }
+.publisher-specialist-card h3 { margin: 16px 0 0; font-size: 1rem; }
+.publisher-build-references { display: grid; gap: 5px; padding-inline-start: 1.35rem; margin-block: 18px 0; font-size: .88rem; }
+.publisher-build-references a { color: var(--gold); text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }

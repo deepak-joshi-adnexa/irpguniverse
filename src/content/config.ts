@@ -27,15 +27,24 @@ export const codexSchema = z.object({
 }).strict();
 const guideKey = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 const guideSource = z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict();
+const uniqueEntries = (entries: { id: string }[]) =>
+  new Set(entries.map(entry => entry.id)).size === entries.length;
+const specialistEntry = z.object({
+  id: guideKey, title: text, summary: text, steps: z.array(text).min(3),
+}).strict();
 const specialistGuide = z.object({
   intro: text,
-  entries: z.array(z.object({
-    id: guideKey, title: text, summary: text, steps: z.array(text).min(3),
-  }).strict()).min(1).refine(entries => new Set(entries.map(entry => entry.id)).size === entries.length),
+  entries: z.array(specialistEntry).min(1).refine(uniqueEntries),
   sources: z.array(guideSource).min(1),
 }).strict();
+const buildEntry = specialistEntry.extend({
+  gear: text, stats: text, upgrades: text, sources: z.array(guideSource).min(1),
+});
+const buildGuide = specialistGuide.extend({
+  entries: z.array(buildEntry).min(2).refine(uniqueEntries),
+});
 export const combatGuideSchema = z.object({
-  id: guideKey, boss: specialistGuide, build: specialistGuide, endings: specialistGuide,
+  id: guideKey, boss: specialistGuide, build: buildGuide, endings: specialistGuide,
 }).strict();
 export const newsSchema = z.object({
   id: text, date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), game: text, slug: z.string(),

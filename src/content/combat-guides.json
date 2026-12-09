@@ -67,18 +67,72 @@
       ]
     },
     "build": {
-      "intro": "Progress from low-cost ranged sorcery toward a hybrid weapon. Raise Vigor alongside Intelligence.",
+      "intro": "Choose between ranged sorcery, Dexterity-led melee and Faith support. Stat targets assume you can meet the weapon requirements and are adjustable for your level.",
       "entries": [
         {
           "id": "moonlight",
           "title": "Moonlight Sorcerer",
           "summary": "A ranged Intelligence start with a midgame greatsword upgrade.",
           "steps": [
-            "Start with a staff, cheap spell and usable melee backup. Split your flasks so you can still heal when FP runs low.",
-            "Find Meteorite Staff and Rock Sling in the Street of Sages Ruins in Caelid. Rock Sling's physical damage helps against magic resistance.",
-            "Finish Ranni's quest for the Dark Moon Greatsword. Meet 16 Strength, 11 Dexterity and 38 Intelligence, and reinforce it with Somber Smithing Stones.",
-            "Buff the blade with its skill and use the ranged heavy waves after a long boss recovery. Carry a quicker option for enemies that can close during the windup."
-          ]
+            "Start from range and cast Rock Sling against foes that resist magic.",
+            "Buff the sword with Moonlight Greatsword, then release charged heavy waves during long recoveries.",
+            "Use Pebble or an uncharged attack when the target can close during the windup."
+          ],
+          "sources": [
+            {
+              "label": "Eldenpedia Dark Moon Greatsword requirements",
+              "url": "https://eldenring.wiki.gg/wiki/Moonlight_Greatsword_%28Weapon%29"
+            },
+            {
+              "label": "Eldenpedia regional progression and equipment",
+              "url": "https://eldenring.wiki.gg/wiki/Game_Progress_Route"
+            }
+          ],
+          "gear": "Dark Moon Greatsword, Meteorite Staff early, Academy Glintstone Staff later if its sorcery scaling is higher, Rock Sling and a low-cost Glintstone Pebble.",
+          "stats": "Dark Moon Greatsword requires 16 Strength, 11 Dexterity and 38 Intelligence. Aim for 40 Vigor and 60 Intelligence in the late campaign. Raise Mind toward 25 if running out of FP.",
+          "upgrades": "Recover Meteorite Staff and Rock Sling in the Street of Sages Ruins in Caelid. Rennala lets you respec with a Larval Tear. Complete Ranni’s quest at the Cathedral of Manus Celes for the sword and reinforce it at Hewg with Somber Smithing Stones."
+        },
+        {
+          "id": "bloodhound",
+          "title": "Bloodhound’s Fang Dexterity bruiser",
+          "summary": "Early melee with reach, bleed and a retreating weapon skill.",
+          "steps": [
+            "Use single running or jumping attacks to check reach, then disengage while the boss starts another combo.",
+            "Use Bloodhound’s Finesse for its backward cut. Follow with heavy attack only if there is time for the second hit.",
+            "Keep charged heavies for the longest recovery. Against enemies that cannot bleed, depend on upgraded physical damage and stance pressure."
+          ],
+          "sources": [
+            {
+              "label": "Eldenpedia Bloodhound’s Fang location and skill",
+              "url": "https://eldenring.wiki.gg/wiki/Bloodhound%27s_Fang"
+            }
+          ],
+          "gear": "Bloodhound’s Fang, Green Turtle Talisman and a light shield if your equipment stays at medium load.",
+          "stats": "Weapon requires 18 Strength and 17 Dexterity one-handed. After that, aim for 40 Vigor and 40 Dexterity, then invest in further Dexterity or Endurance as needed.",
+          "upgrades": "Beat Darriwil at Forlorn Hound Evergaol in southern Limgrave for the weapon. Find Green Turtle Talisman behind the imp seal at Summonwater Village. Improve the Fang with Somber Stones. Smithing Master Iji sells the early grades on the road to Caria Manor."
+        },
+        {
+          "id": "faith",
+          "title": "Faith reaper and Black Flame",
+          "summary": "Carry a ranged incantation and an alternate damage type alongside holy melee.",
+          "steps": [
+            "Bait a swing, take a scythe hit during recovery and preserve stamina to retreat.",
+            "Cast Black Flame on long openings or from safe range when enemies resist holy damage.",
+            "Against a fast target, swap to the Longsword and use shorter openings rather than forcing Angel’s Wings."
+          ],
+          "sources": [
+            {
+              "label": "Eldenpedia Winged Scythe location and requirements",
+              "url": "https://eldenring.wiki.gg/wiki/Winged_Scythe"
+            },
+            {
+              "label": "Eldenpedia Godskin Prayerbook and spells",
+              "url": "https://eldenring.wiki.gg/wiki/Godskin_Prayerbook"
+            }
+          ],
+          "gear": "Winged Scythe, Finger Seal, Black Flame and a standard Longsword with a Flame Art affinity once available.",
+          "stats": "Scythe requires 16 Strength, 16 Dexterity and 24 Faith. Target around 40 Vigor and 40 Faith for the campaign, with Mind around 20 if casting regularly.",
+          "upgrades": "Take Winged Scythe from the underground chest in Tombsward Ruins, Weeping Peninsula. Buy Finger Seal at Roundtable Hold or start as Confessor. Get the Godskin Prayerbook in Stormveil and give it to Miriel or Corhyn. Winged Scythe uses Somber Stones; the Longsword uses regular Stones."
         }
       ],
       "sources": [
@@ -290,27 +344,68 @@
       ]
     },
     "build": {
-      "intro": "Choose a role before choosing your relics. Adapt the loadout to the actual drops you find.",
+      "intro": "Nightfarers have fixed stat growth. Choose a role and starting relics, then build from weapons and upgrades you actually find in Limveld.",
       "entries": [
         {
           "id": "wylder",
           "title": "Wylder greatsword all-rounder",
           "summary": "Mobile melee with a grappling skill and a powerful ultimate.",
           "steps": [
-            "Equip a starting-affinity or survivability relic at Relic Rites.",
-            "Take a familiar greatsword and keep a faster or target-affinity backup if one drops. Level up on day one rather than chasing perfect loot.",
-            "Grapple after the enemy commits, then use Onslaught Stake for a burst or revival window."
-          ]
+            "Pull into range with the Claw Shot after the target commits.",
+            "Take a short greatsword punish and retreat before the next string.",
+            "Use Onslaught Stake to create a burst window or revive alongside the team."
+          ],
+          "sources": [
+            {
+              "label": "Official Nightreign combat and relics",
+              "url": "https://en.bandainamcoent.eu/elden-ring/news/elden-ring-nightreign-gameplay-guide"
+            },
+            {
+              "label": "Night of the Beast effects",
+              "url": "https://eldenring.wiki.gg/wiki/Nightreign%3ANight_of_the_Beast"
+            }
+          ],
+          "gear": "Wylder’s Greatsword. Keep a target-element greatsword or faster sidearm when it turns up. Night of the Beast is an optional relic for stamina on attack and a starting fire affinity.",
+          "stats": "Fixed Nightfarer stats. Prioritize spending runes on levels and get weapon requirements met before committing to a replacement. Go to a nearby church for flask capacity.",
+          "upgrades": "Start as Wylder. Earn Night of the Beast for the first Tricephalos clear. Check mine tunnels for weapon upgrade materials and use an available merchant’s smithing station."
         },
         {
           "id": "ironeye",
           "title": "Ironeye ranged support",
           "summary": "A backup plan for mobile targets and ranged revives.",
           "steps": [
-            "Start with the bow and relic bonuses that actually apply to it.",
-            "Mark a target during a close opening and coordinate attacks to break the mark.",
-            "Maintain a sightline to both the boss and your allies rather than shooting from the furthest possible corner."
-          ]
+            "Shoot continuously from a clear line, close enough to help a teammate if they fall.",
+            "Use Marking during a safe approach, then coordinate hits to break it.",
+            "Save Single Shot for an exposed target or a distant revive where you can line it up."
+          ],
+          "sources": [
+            {
+              "label": "PlayStation Nightfarer classes and Ironeye skills",
+              "url": "https://blog.playstation.com/2025/05/28/find-the-elden-ring-nightreign-class-thats-right-for-you/"
+            }
+          ],
+          "gear": "Ironeye’s Bow, a stronger Longbow-class field drop, and an affinity bow if it suits the expedition profile.",
+          "stats": "Fixed Nightfarer stats. Level early so a stronger bow becomes usable, and compare attack power, affinity and passive effects on each actual drop.",
+          "upgrades": "Select Ironeye at Roundtable Hold. Look for appropriate camp rewards and merchant inventory. Take upgrade materials from a mine and improve the bow at a merchant station when staying with it."
+        },
+        {
+          "id": "raider",
+          "title": "Raider colossal bruiser",
+          "summary": "A heavy frontline alternative that trades speed for poise pressure and team cover.",
+          "steps": [
+            "Trade only when Retaliate can absorb the pressure and you have a safe exit.",
+            "Use ordinary quick strikes against fast targets and heavy attacks when the boss will stay still.",
+            "Place Totem Stela when the team benefits from its safe elevation or buffs. Leave its top when it breaks your angle on the fight."
+          ],
+          "sources": [
+            {
+              "label": "Bandai Namco Raider actions and gear",
+              "url": "https://en.bandainamcoent.eu/elden-ring/elden-ring-nightreign/characters/raider"
+            }
+          ],
+          "gear": "Raider’s Greataxe. Look for a Greataxe or Colossal Weapon with usable requirements, and carry a lighter backup when a long animation would get interrupted.",
+          "stats": "Fixed Nightfarer stats. Buy levels between fights. Select Strength-friendly weapon classes and HP or stamina relic effects you can fit into your starting vessel.",
+          "upgrades": "Choose Raider at Roundtable Hold. Take early camp rewards for alternatives, then mine for an upgrade if your strongest heavy weapon is worth keeping through the second night."
         }
       ],
       "sources": [
@@ -448,18 +543,76 @@
       ]
     },
     "build": {
-      "intro": "Compare weapon infusions against your current stats at Andre. An early damage investment is useful only if you can still survive a missed roll.",
+      "intro": "Compare a versatile greatsword, fast paired blades and a pure Strength weapon. The checkpoints below are campaign build targets.",
       "entries": [
         {
           "id": "quality",
           "title": "Claymore quality knight",
           "summary": "A Strength and Dexterity greatsword build with an early usable weapon.",
           "steps": [
-            "Get the Claymore in the High Wall dragon-fire area. Meet 16 Strength and 13 Dexterity for one-handed use, then work on Vigor and reinforcement.",
-            "Keep equipment load under 70% for the normal roll and raise Endurance if a swing plus escape roll drains you.",
-            "Compare Heavy, Sharp and Refined infusions at your current stats. Grow both offensive stats toward 40 only after taking care of health and stamina.",
-            "Use thrusts in narrow spaces and wide swings in groups. Carry a faster weapon for enemies that reliably evade the Claymore."
-          ]
+            "Thrust in narrow corridors and use wide cuts against crowds.",
+            "Two-hand once you know the attack rhythm and guard only the single hit you need to learn.",
+            "Use a faster backup when a boss rarely allows a full greatsword swing."
+          ],
+          "sources": [
+            {
+              "label": "Claymore requirements and locations",
+              "url": "https://darksouls3.wikidot.com/equipmentgroup%3Aclaymore"
+            },
+            {
+              "label": "Dark Souls III regional equipment checklist",
+              "url": "https://darkw3ll.github.io/Dark-Souls-3-Cheat-Sheet/"
+            }
+          ],
+          "gear": "Claymore, Grass Crest Shield and Chloranthy Ring. Use a Refined infusion later if it wins at your current Strength and Dexterity.",
+          "stats": "Claymore requires 16 Strength and 13 Dexterity one-handed. Target 27 Vigor early, then 30 Endurance and 40 Strength/40 Dexterity if investing in a late quality setup. Stay below 70% load.",
+          "upgrades": "Take Claymore from the High Wall dragon-fire walkway. Find Grass Crest Shield by a tree in the Crucifixion Woods. Bring reinforcement materials to Andre and check his infusion preview before spending a gem."
+        },
+        {
+          "id": "twinblades",
+          "title": "Sharp Sellsword Twinblades",
+          "summary": "A fast Dexterity duelist that wins on short repeated openings.",
+          "steps": [
+            "Use paired attacks after dodging into a long opening.",
+            "Take a single fast strike if the next combo is about to begin.",
+            "Spend any resin before entering the fog and preserve stamina for at least one extra roll."
+          ],
+          "sources": [
+            {
+              "label": "Wikidot paired weapon list and locations",
+              "url": "https://darksouls3.wikidot.com/paired-weapons"
+            },
+            {
+              "label": "Sharp Gem locations",
+              "url": "https://darksouls3.wikidot.com/material%3Asharp-gem"
+            }
+          ],
+          "gear": "Sharp Sellsword Twinblades. Use a resin when compatible and add Chloranthy Ring for stamina recovery.",
+          "stats": "Requires 10 Strength and 16 Dexterity. Aim for 27 Vigor, 25 Endurance and 40 Dexterity before considering further Dexterity investment.",
+          "upgrades": "Start as Mercenary or collect the blades behind the Black Knight on the Road of Sacrifices. Take Farron Coal from the same area and collect a Sharp Gem from the lizard near Dilapidated Bridge in Undead Settlement. Infuse and reinforce with Andre."
+        },
+        {
+          "id": "great-club",
+          "title": "Heavy Great Club Strength",
+          "summary": "A straightforward two-handed stagger build.",
+          "steps": [
+            "Use the two-handed broad swing on staggerable groups or a single running hit while approaching.",
+            "Against bosses, commit after the longest sweep and leave room for a roll.",
+            "Swap to the lighter weapon if the arena makes the club hit walls or the enemy recovers first."
+          ],
+          "sources": [
+            {
+              "label": "Wikidot Watchdog encounter and weapon drop",
+              "url": "https://darksouls3.wikidot.com/npc%3Aunkindled-watchdog"
+            },
+            {
+              "label": "Wikidot Heavy Gem and infusion effects",
+              "url": "https://darksouls3.wikidot.com/material%3Aheavy-gem"
+            }
+          ],
+          "gear": "Heavy Great Club with light armour. Carry a smaller one-handed weapon for tunnels or quick targets.",
+          "stats": "Great Club requires 28 Strength one-handed; 19 is enough to two-hand. Raise Strength toward 40 after 27 Vigor and enough Endurance to swing and roll. Keep load below 70%.",
+          "upgrades": "Defeat the Great Club-wielding Watchdog guarding the ladder to Farron Keep in Crucifixion Woods. Hand Andre Farron Coal and use a Heavy Gem. Use regular Titanite to reinforce."
         }
       ],
       "sources": [
@@ -589,18 +742,68 @@
       ]
     },
     "build": {
-      "intro": "Keep scaling on the handle and choose a blade that works with its attack type.",
+      "intro": "Choose a scaling stat and a compatible blade and handle. Keep enough Capacity for the defensive parts you actually equip.",
       "entries": [
         {
           "id": "motivity",
           "title": "Motivity heavy weapon",
           "summary": "Short, powerful strikes using a compact handle.",
           "steps": [
-            "Start with Path of the Sweeper if you want the Greatsword of Fate. Raise Vitality, Vigor and Capacity so you can sustain guarding and heavier gear.",
-            "Reinforce one blade first. Test the Krat Police Baton Handle with a compatible strike blade such as the Big Pipe Wrench head when you obtain it.",
-            "Use a Motivity Crank when it improves the handle for your stat spread. Swap to lighter parts if equip weight makes recovery awkward.",
-            "Recover Guard Regain with a short counter, then use a charged heavy on the visible stagger opening."
-          ]
+            "Use the baton handle’s short swings to recover Guard Regain.",
+            "Use Strike Chance before a heavy opening rather than during a new enemy string.",
+            "Charge a heavy when the stagger outline appears and use the Fatal Attack marker."
+          ],
+          "sources": [
+            {
+              "label": "PowerPyx weapon locations",
+              "url": "https://www.powerpyx.com/lies-of-p-all-normal-weapon-locations/"
+            },
+            {
+              "label": "Samurai Gamers Motivity progression",
+              "url": "https://samurai-gamers.com/lies-of-p/best-motivity-build/"
+            }
+          ],
+          "gear": "Greatsword of Fate early. Big Pipe Wrench Head on the Krat Police Baton Handle once you have both, with a Motivity Crank.",
+          "stats": "Aim for 25–30 Motivity and 25 Vitality for story progression. Raise Capacity enough to stay below the 60% Slightly Heavy threshold, then add Vigor if a counter leaves no stamina.",
+          "upgrades": "Choose Path of the Sweeper for Greatsword of Fate. Defeat the baton-wielding puppet near Inside the House on Elysion Boulevard for its weapon. Find the Big Pipe Wrench chest in Venigni Works around the Center of Venigni Works route. Upgrade the head, not the handle, with Eugenie."
+        },
+        {
+          "id": "technique",
+          "title": "Booster Glaive Technique skirmisher",
+          "summary": "A mobile setup for closing gaps with a charged heavy.",
+          "steps": [
+            "Begin with quick pokes and punish a complete string at medium range.",
+            "Use the glaive’s advancing charged attack to cover the gap after a long recovery.",
+            "Avoid forcing the charge against short recoveries. Use light swings until the white stagger prompt appears."
+          ],
+          "sources": [
+            {
+              "label": "PowerPyx Workshop Union weapon route",
+              "url": "https://www.powerpyx.com/lies-of-p-workshop-union-entrance-part-2-collectible-locations/"
+            }
+          ],
+          "gear": "Wintry Rapier early. Booster Glaive Handle with its own blade for compatible slash attacks. Use a Technique Crank when the preview increases your damage.",
+          "stats": "Aim for 25–30 Technique, 25 Vitality and enough Capacity to keep below 60% load. Increase Vigor when dashing in leaves you unable to dodge out.",
+          "upgrades": "Pick Path of the Bastard for the Rapier. Get the Booster Glaive from the chest at the Workshop Union Entrance's hazardous trench, past the Puppet of the Future. Improve the blade with Moonstones at Hotel Krat."
+        },
+        {
+          "id": "advance",
+          "title": "Advance elemental switcher",
+          "summary": "Carry two damage types rather than hoping one status works on every enemy.",
+          "steps": [
+            "Select the damage type before the encounter and apply its build-up with safe, repeated swings.",
+            "Use quick dagger counters against fast enemies and the spear against targets you can keep at arm’s length.",
+            "Fall back to a straightforward physical weapon if the target resists your prepared elements or your upgrade is behind."
+          ],
+          "sources": [
+            {
+              "label": "PowerPyx chapter weapon locations",
+              "url": "https://www.powerpyx.com/lies-of-p-all-normal-weapon-locations/"
+            }
+          ],
+          "gear": "Electric Coil Stick for puppets, Salamander Dagger for fire and Acidic Crystal Spear when you need acid and more reach.",
+          "stats": "Target 20–25 Advance after raising Vitality and Capacity. Compare elemental scaling on the handle and use an Advance Crank only when the preview favors it.",
+          "upgrades": "Buy Electric Coil Stick from the Wandering Merchant inside the house at Elysion Boulevard. Find Salamander Dagger at Workshop Union Entrance and Acidic Crystal Spear from the chest on Path of the Pilgrim. Reinforce a main blade before splitting scarce higher-tier materials."
         }
       ],
       "sources": [
@@ -748,18 +951,84 @@
       ]
     },
     "build": {
-      "intro": "A single-class fighter with strong accuracy, armour and a short-rest burst turn.",
+      "intro": "These are single-class builds with clear Act 1 gear and later upgrades. Attribute spreads include character creation bonuses.",
       "entries": [
         {
           "id": "battle-master",
           "title": "Strength Battle Master Fighter",
           "summary": "A frontline controller with a reliable burst turn.",
           "steps": [
-            "Start with Strength and Constitution, then choose Defence or a two-handed Fighting Style. Wear proficiency-matched armour.",
-            "At level 3, take Battle Master. Precision Attack improves a crucial roll, while Trip and Menacing give different control options.",
-            "Increase Strength when accuracy lags. Add Great Weapon Master when you can offset its penalty, and toggle it off against high AC.",
-            "Use Action Surge once an ally has controlled a target or when the round needs a quick kill. Refill superiority dice with a short rest."
-          ]
+            "Choose Precision, Trip and Menacing Attack. Use a manoeuvre to set up allies or remove a dangerous action.",
+            "Use Action Surge when a priority target is open rather than on a distant, hard-to-hit enemy.",
+            "Turn off Great Weapon Master’s All In when the attack percentage is too low to justify it."
+          ],
+          "sources": [
+            {
+              "label": "BG3 Wiki Fighter and feat progression",
+              "url": "https://bg3.wiki/wiki/Fighter"
+            },
+            {
+              "label": "BG3 Wiki equipment locations by act",
+              "url": "https://bg3.wiki/wiki/Guide%3AWhere_To_Find_Equipment"
+            }
+          ],
+          "gear": "Sword of Justice or Everburn Blade early, then a two-handed sword upgrade and Adamantine Splint Armour. Equip a bow for turns when melee is unsafe.",
+          "stats": "Sample start: 17 STR, 14 DEX, 16 CON, 8 INT, 10 WIS, 8 CHA. Take Battle Master at level 3, increase Strength toward 20, then use Great Weapon Master when you can reliably offset its attack penalty.",
+          "upgrades": "Get Sword of Justice from Anders at the Risen Road tollhouse. Everburn Blade is obtainable from Commander Zhalk on the nautiloid. Forge Adamantine Splint Armour at Grymforge using the Splint Mould and Mithral Ore."
+        },
+        {
+          "id": "open-hand",
+          "title": "Tavern Brawler Open Hand Monk",
+          "summary": "An unarmed striker with knockdowns and exceptional bonus actions.",
+          "steps": [
+            "Move in without armour, open with an unarmed strike, then spend Ki on a Flurry that disrupts a dangerous enemy.",
+            "Use Topple when allies can attack the prone target and Push when the terrain is safe for your party.",
+            "At Monk 6, choose an available Manifestation that the target does not resist. Save a Ki point for mobility when another melee round would strand you."
+          ],
+          "sources": [
+            {
+              "label": "BG3 Wiki Open Hand progression",
+              "url": "https://bg3.wiki/wiki/Way_of_the_Open_Hand"
+            },
+            {
+              "label": "Sparkle Hands acquisition",
+              "url": "https://bg3.wiki/wiki/The_Sparkle_Hands"
+            },
+            {
+              "label": "Boots of Uninhibited Kushigo",
+              "url": "https://bg3.wiki/wiki/Boots_of_Uninhibited_Kushigo"
+            }
+          ],
+          "gear": "The Sparkle Hands, unarmoured clothing and Boots of Uninhibited Kushigo later. Those boots add Wisdom-based damage to unarmed strikes.",
+          "stats": "Sample natural-Strength start: 17 STR, 14 DEX, 14 CON, 8 INT, 12 WIS, 10 CHA. Pick Open Hand at level 3 and Tavern Brawler with +1 STR at level 4. Raise Strength toward 20, then improve Wisdom or your weakest defence.",
+          "upgrades": "Get The Sparkle Hands from a chest at the Sunlit Wetlands Decrepit Sanctuary. Loot the Kushigo boots from Prelate Lir'i'c during the Astral Prism fight at the Act 2–3 transition."
+        },
+        {
+          "id": "light-cleric",
+          "title": "Light Cleric radiant controller",
+          "summary": "A shield-bearing support that weakens enemy attacks while clearing groups.",
+          "steps": [
+            "Maintain Bless early. At Cleric 5, use Spirit Guardians when you can walk near several enemies and retain concentration.",
+            "Use Radiance of the Dawn for nearby groups and Healing Word to bring up a fallen ally from range.",
+            "Check for radiant retaliation before committing. Against the wrong target, use control or the necrotic Guardian variant instead."
+          ],
+          "sources": [
+            {
+              "label": "BG3 Wiki Light Domain spell progression",
+              "url": "https://bg3.wiki/wiki/Light_Domain"
+            },
+            {
+              "label": "BG3 Wiki Luminous Armour chest",
+              "url": "https://bg3.wiki/wiki/Luminous_Armour"
+            },
+            {
+              "label": "BG3 Wiki Blood of Lathander route",
+              "url": "https://bg3.wiki/wiki/The_Blood_of_Lathander"
+            }
+          ],
+          "gear": "Luminous Armour, a proficient shield and The Blood of Lathander. Use Guidance, Bless, Healing Word and Spirit Guardians at the relevant levels.",
+          "stats": "Sample start: 8 STR, 14 DEX, 16 CON, 8 INT, 17 WIS, 10 CHA. Raise Wisdom toward 20. War Caster is useful after concentration becomes the limiting factor.",
+          "upgrades": "Find Luminous Armour in an Opulent Chest at the Selûnite Outpost in the Underdark. Follow the monastery and crèche puzzles for The Blood of Lathander and place the Dawnmaster’s Crest in its socket to avoid the trap."
         }
       ],
       "sources": [
@@ -867,17 +1136,76 @@
       ]
     },
     "build": {
-      "intro": "Make the Incarnate the centre of the early build. Add utility only after the summoning breakpoint.",
+      "intro": "Choose whether your party breaks physical or magic armour first. Gear level and role coverage matter more than keeping a low-level set.",
       "entries": [
         {
           "id": "summoner",
           "title": "Summoner with utility",
           "summary": "Summoning scales the Incarnate. Intelligence helps your own spells rather than the summon.",
           "steps": [
-            "Learn Conjure Incarnate and Elemental Totem. Choose blood for physical damage or a matching elemental surface for magic.",
-            "Raise Summoning toward 10 for the stronger Incarnate. Use Power and Farsight Infusions, and check the enemy’s armour before choosing which surface to use.",
-            "Add movement, armour restoration or Polymorph utility only when the summon is established. Keep the caster out of focus and summons in range of relevant targets."
-          ]
+            "Use blood for physical damage or a useful elemental surface for magic.",
+            "Apply both infusions when the Incarnate will survive long enough to use them.",
+            "Use later turns for totems, armour restoration and repositioning rather than duplicating the summon’s job."
+          ],
+          "sources": [
+            {
+              "label": "Divinity Wiki Summoning spells and scaling",
+              "url": "https://divinity.fandom.com/wiki/Summoning_(Original_Sin_2)"
+            },
+            {
+              "label": "Neoseeker party and build planning",
+              "url": "https://www.neoseeker.com/divinity-original-sin-ii/guides/Builds"
+            }
+          ],
+          "gear": "Wand and shield meeting its Constitution requirement. Learn Conjure Incarnate, Elemental Totem, Power Infusion and Farsight Infusion.",
+          "stats": "Raise Summoning to 10 first. Have enough Memory to slot the core kit and the Constitution required by your shield. Add Wits if you need to summon before enemy turns.",
+          "upgrades": "Learn Summoning at creation or buy books from Nebora in Fort Joy. From Act 2, use the Lady Vengeance mirror to change allocation and resupply at the Driftwood market."
+        },
+        {
+          "id": "ranger",
+          "title": "Physical Huntsman ranger",
+          "summary": "Attack from high ground and spend special arrows after armour is gone.",
+          "steps": [
+            "Start elevated or use Tactical Retreat to reach high ground without wasting the whole turn.",
+            "Use long-range Ballistic Shot against a priority target, then concentrate basic shots on its physical armour.",
+            "Fire a Knockdown Arrow only once the armour protecting against it is gone."
+          ],
+          "sources": [
+            {
+              "label": "Huntsman skill and vendor reference",
+              "url": "https://divinity.fandom.com/wiki/Huntsman"
+            },
+            {
+              "label": "PC Gamer ability allocation and archetypes",
+              "url": "https://www.pcgamer.com/divinity-original-sin-2-build-guide/"
+            }
+          ],
+          "gear": "Crossbow at your current level. Keep Knockdown, Water and Elemental Arrows for utility, and equip Tactical Retreat and Ballistic Shot when available.",
+          "stats": "Prioritize Finesse. Take Huntsman 2 for key skills, then raise Warfare for physical damage. Add Wits for initiative and critical hits after Finesse. Add only enough Memory to fit the rotation.",
+          "upgrades": "Buy Huntsman books from Butter in Fort Joy and Trader Haran in Driftwood. Replace the crossbow with higher-level vendor or quest stock. Check the vendor again after level-ups rather than keeping an outdated unique."
+        },
+        {
+          "id": "storm-mage",
+          "title": "Hydrosophist and Aerotheurge control",
+          "summary": "Wet targets make ice and shock control easier once magic armour breaks.",
+          "steps": [
+            "Open with Rain if it helps your party and does not erase a planned surface.",
+            "Break magic armour with focused spells, then use repeated shock or chill to deny turns.",
+            "Use Armour of Frost on a targeted ally and avoid electrifying a puddle your front line needs to occupy."
+          ],
+          "sources": [
+            {
+              "label": "Neoseeker skill list and school requirements",
+              "url": "https://www.neoseeker.com/divinity-original-sin-ii/guides/Skills"
+            },
+            {
+              "label": "PC Gamer character build guide",
+              "url": "https://www.pcgamer.com/divinity-original-sin-2-build-guide/"
+            }
+          ],
+          "gear": "Wand and shield or two wands. Slot Rain, Electric Discharge, Armour of Frost, and later Winter Blast and Uncanny Evasion.",
+          "stats": "Build Intelligence, enough Memory for healing and control, and a few Wits for initiative. Reach Hydrosophist 2 and Aerotheurge 2 for the core kit. Raise the school doing most of your damage afterward.",
+          "upgrades": "Buy Hydro books from Rezik and Aero books from Gawin in Fort Joy before the escape. Resupply each school at Driftwood and use the Lady Vengeance mirror if the party’s damage split changes."
         }
       ],
       "sources": [
@@ -967,18 +1295,76 @@
       ]
     },
     "build": {
-      "intro": "Combine persistent Chanter phrases with an invocation that covers a gap in your party.",
+      "intro": "Build for a party role, then tune defences and recovery to match real-time or turn-based mode.",
       "entries": [
         {
           "id": "chanter",
           "title": "Troubadour support Chanter",
           "summary": "Support and summon pressure built around phrase timing.",
           "steps": [
-            "Equip a defensive weapon set and choose a repeatable phrase that supports nearby allies.",
-            "Take an early summon invocation to block access to weaker allies or distract a flank.",
-            "Use the Troubadour’s modal when you need phrases quickly. Leave it off when overlapping chant effects matter more.",
-            "Add a defensive or control invocation and select which one will matter before spending the accumulated phrases."
-          ]
+            "Leave Brisk Recitation off when you want phrase overlap.",
+            "Turn it on when you need invocation phrases faster, then summon near a flank.",
+            "Keep the shield equipped when holding foes and replace a summon with defensive invocation if the fight is already controlled."
+          ],
+          "sources": [
+            {
+              "label": "Deadfire Chanter mechanics",
+              "url": "https://pillarsofeternity.fandom.com/wiki/Chanter"
+            },
+            {
+              "label": "Sasha’s Singing Scimitar shop",
+              "url": "https://www.neoseeker.com/pillars-of-eternity-ii-deadfire/towns/Neketaka"
+            }
+          ],
+          "gear": "Sasha’s Singing Scimitar and a shield. Use Ancient Brittle Bones for summons and Ancient Memory to support nearby allies.",
+          "stats": "Sample custom priorities: 16 INT, 15 PER and 14 CON, then accommodate race and background. High Intellect improves phrase and invocation area or duration.",
+          "upgrades": "Buy Sasha’s Singing Scimitar from the Dark Cupboard in Periki’s Overlook, Neketaka. Use an ordinary sabre and shield until then. Inspect its enchantments before spending materials."
+        },
+        {
+          "id": "swashbuckler",
+          "title": "Edér Swashbuckler tank",
+          "summary": "Use armour, engagement and precise attacks to support fragile party members.",
+          "steps": [
+            "Let Edér make first contact so enemies engage him instead of a caster.",
+            "Use Fighter discipline to secure a hit, then Rogue attacks against enemies your team has distracted.",
+            "Save a knockdown or other interrupt for a dangerous cast rather than spending it on the first foe."
+          ],
+          "sources": [
+            {
+              "label": "Obsidian forum Edér engagement build",
+              "url": "https://forums.obsidian.net/topic/101219-the-engaging-eder-swashbuckler-build/"
+            },
+            {
+              "label": "Modwyr location and soulbound upgrades",
+              "url": "https://pillarsofeternity.fandom.com/wiki/Modwyr"
+            }
+          ],
+          "gear": "Sword and shield. Use Modwyr as a one-handed upgrade, with medium or heavy armour when the incoming pressure warrants the recovery cost.",
+          "stats": "Edér’s attributes are fixed. Choose Fighter/Rogue at recruitment. Prioritize engagement and sturdiness with Defender Stance and Persistent Distraction, with Discipline for active attacks.",
+          "upgrades": "Recruit Edér early and choose Swashbuckler when offered. Recover Modwyr from the northeast hideout in Old City Ruins below the Gullet. Complete the blade’s soulbound objectives for its upgrades."
+        },
+        {
+          "id": "xoti",
+          "title": "Xoti priest and lantern support",
+          "summary": "A single-class priest plan with encounter healing and party buffs.",
+          "steps": [
+            "Cast a buff before the first big exchange instead of waiting until several allies are low.",
+            "Place healing and armour spells where they cover the target and at least one more ally.",
+            "Save a higher-tier heal or protective spell for the second wave, then use Blessed Harvest on an eligible low-health target."
+          ],
+          "sources": [
+            {
+              "label": "Xoti’s Lantern of Gaun",
+              "url": "https://pillarsofeternity.fandom.com/wiki/The_Lantern_of_Gaun"
+            },
+            {
+              "label": "Deadfire Neketaka companion and gear reference",
+              "url": "https://www.neoseeker.com/pillars-of-eternity-ii-deadfire/towns/Neketaka"
+            }
+          ],
+          "gear": "Xoti’s Sickle and The Lantern of Gaun. Keep Blessing, Armor of Faith and appropriate healing spells as they unlock.",
+          "stats": "Xoti’s attributes are fixed. Choose the Priest route. Prioritize keeping her safely in range and use a light enough armour set to cast on time.",
+          "upgrades": "Meet Xoti at the Port Maje refugee camp and inspect her starting Sickle and Lantern. Use the Lantern’s item enchantment menu or give her a guarded ranged set for fights that overwhelm the front."
         }
       ],
       "sources": [
@@ -1062,17 +1448,72 @@
       ]
     },
     "build": {
-      "intro": "Build for checks across dialogue and investigation. Leave a few points available to retry important white checks.",
+      "intro": "Build a detective around evidence, empathy or physical checks. Clothing changes skill modifiers and can be swapped before a roll.",
       "entries": [
         {
           "id": "thinker",
           "title": "Thinker detective",
           "summary": "Use Intellect for evidence and dialogue, with a plan for fragile health and morale.",
           "steps": [
-            "Choose the Thinker preset or raise Intellect at creation. Start with Logic, Encyclopedia or Visual Calculus according to the conversations you enjoy.",
-            "Keep health and morale recovery items on hand. Carry spare clothes for checks outside your primary attributes.",
-            "Hold back a skill point when a white check fails, then gather more evidence or raise the associated skill to reopen it. Treat a red check as one attempt."
-          ]
+            "Gather evidence on the boardwalk and around the yard before attempting key deduction checks.",
+            "Put on the item that boosts the actual skill listed on the roll.",
+            "Retry a blocked white check after new evidence or a skill increase. Reserve red checks for odds you accept."
+          ],
+          "sources": [
+            {
+              "label": "Dick Mullen’s Hat steps and modifier",
+              "url": "https://discoelysium.wiki.gg/wiki/Dick_Mullen%27s_Hat"
+            },
+            {
+              "label": "Disco Elysium skills and checks",
+              "url": "https://discoelysium.wiki.gg/wiki/Checks"
+            }
+          ],
+          "gear": "Dick Mullen’s Hat adds +1 Encyclopedia. Carry one Nosaphed for health and one Magnesium for morale when possible.",
+          "stats": "Custom start: INT 5, PSY 2, FYS 2, MOT 3. Pick Logic or Visual Calculus as signature, then keep an unused point to reopen a failed white check.",
+          "upgrades": "Speak to Annette, pass her Composure check about nail biting and persuade Plaisance to bring her inside for the hat. Buy recovery items at Frittte."
+        },
+        {
+          "id": "sensitive",
+          "title": "Sensitive Inland Empire detective",
+          "summary": "Use perception of people, hunches and morale management.",
+          "steps": [
+            "Follow your hunches in dialogue, then confirm a lead with either testimony or evidence.",
+            "Wear the glasses for Inland Empire checks and take them off for Perception checks.",
+            "Protect morale with Volition and refill Magnesium at Frittte before long conversations."
+          ],
+          "sources": [
+            {
+              "label": "Inland Empire modifiers and acquisition",
+              "url": "https://discoelysium.wiki.gg/wiki/Inland_Empire"
+            }
+          ],
+          "gear": "Horrific Necktie for +1 Inland Empire. Sub-Insulindic Rendezvous sunglasses add +1 Inland Empire and cost 1 Perception while worn.",
+          "stats": "Custom start: INT 2, PSY 5, FYS 2, MOT 3. Choose Inland Empire as signature, then raise Empathy or Volition according to the checks you want.",
+          "upgrades": "Retrieve the tie from the ceiling fan on day one. Siileng sells the glasses after the relevant Conceptualization check on the nearby container. Carry Magnesium for morale recovery."
+        },
+        {
+          "id": "physical",
+          "title": "Physical Instrument field detective",
+          "summary": "Use endurance and movement for access and evidence across Martinaise.",
+          "steps": [
+            "Walk blocked routes from both sides before spending a point on force.",
+            "Use Physical Instrument on access checks, then switch to a Perception item if the next task is finding evidence.",
+            "Keep a point for a failed white check instead of trying every difficult red roll immediately."
+          ],
+          "sources": [
+            {
+              "label": "Disco Elysium Physical Instrument checks",
+              "url": "https://discoelysium.wiki.gg/wiki/Physical_Instrument"
+            },
+            {
+              "label": "Clothing bonuses by item",
+              "url": "https://discoelysium.wiki.gg/wiki/Clothing"
+            }
+          ],
+          "gear": "Use the Horrific Necktie as an optional dialogue swap and hold Nosaphed for health. Carry the Yellow Plastic Bag to fund supplies through tare.",
+          "stats": "Custom start: INT 2, PSY 2, FYS 5, MOT 3. Use Physical Instrument as signature. Add a point to Perception or Interfacing when a specific evidence check requires it.",
+          "upgrades": "Get the bag by the waterfront west of the Whirling-in-Rags and sell collected bottles at Frittte. Check the clothing list for the available Physical Instrument bonuses. Buy Nosaphed before difficult field checks."
         }
       ],
       "sources": [
@@ -1172,17 +1613,64 @@
       ]
     },
     "build": {
-      "intro": "Combine an upgraded silver and steel sword with signs for openings and alchemy for sustained preparation.",
+      "intro": "Choose a school set for the attacks you actually use. Gear levels refer to the standard new-game versions.",
       "entries": [
         {
           "id": "alchemy-signs",
-          "title": "Quen and alchemy hybrid",
-          "summary": "A flexible story build for enemy types that switch from humans to monsters.",
+          "title": "Quen and alchemy all-rounder",
+          "summary": "A forgiving swords-and-potions setup for unfamiliar monsters.",
           "steps": [
-            "Improve a reliable fast attack and unlock a Quen option while your early skill slots are limited.",
-            "Learn oils and two repeatable potions. Check the bestiary before a new boss and unlock or equip alchemy skills that improve your actual consumable routine.",
-            "Group compatible skills beside matching mutagens and compare gear before replacing a working set. Use the remaining slots for an alternative sign or stamina support."
-          ]
+            "Apply the bestiary oil and cast Quen before engaging.",
+            "Use short sword strings and recast Quen from safety.",
+            "Meditate between fights to refill alchemy charges when you have strong alcohol."
+          ],
+          "sources": [
+            {
+              "label": "Griffin set diagram route",
+              "url": "https://www.gamebanshee.com/thewitcher3/walkthrough/griffinschoolgear.php"
+            }
+          ],
+          "gear": "Crafted Griffin steel and silver swords, medium Griffin armour, Swallow, Thunderbolt and the appropriate oil for the creature.",
+          "stats": "Aim at level 11 for base Griffin gear. Invest in Exploding Shield, Muscle Memory and Acquired Tolerance when available. Equip compatible mutagens once slots open.",
+          "upgrades": "Collect the armour diagrams at Dragonslayer’s Grotto. The steel diagram is at Hindhold and the silver diagram at Lornruk. Buy formulae from herbalists and craft at the appropriate smith or armourer."
+        },
+        {
+          "id": "yrden",
+          "title": "Griffin Yrden sign caster",
+          "summary": "Fight from a sign trap and convert that space into more safe casts.",
+          "steps": [
+            "Place Yrden where enemies must approach and hold a route out of the circle.",
+            "Strike or cast when the target enters the controlled area and cast Quen before resetting.",
+            "Against enemies that ignore the trap advantage, use the bestiary sign and a reliable sword combo."
+          ],
+          "sources": [
+            {
+              "label": "Griffin gear and upgrade diagram locations",
+              "url": "https://witcher3.th.gl/guides/griffin-school-gear-diagram-locations"
+            }
+          ],
+          "gear": "Griffin medium set and both swords. Use Griffin School Techniques, Yrden and Quen, and equip Replenishment or other gear effects only if they support your chosen version.",
+          "stats": "Start at level 11 with Griffin. Prioritize Sign Intensity and Stamina regeneration. Add Sustained Glyphs and Magic Trap when you can support them.",
+          "upgrades": "Craft the base set using the Dragonslayer’s Grotto, Hindhold and Lornruk diagrams. Follow the Griffin scavenger hunts for enhanced, superior and mastercrafted diagrams. Blood and Wine’s Grandmaster smith is in Beauclair."
+        },
+        {
+          "id": "feline",
+          "title": "Feline fast-attack duelist",
+          "summary": "Light armour and short combinations for a more mobile sword build.",
+          "steps": [
+            "Cast Quen, dodge past a swing and answer with two fast attacks.",
+            "Stop when the target winds up. Save stamina for the retreat rather than chaining until the next hit lands.",
+            "Use bombs or a different sign to open enemies that consistently block your fast attacks."
+          ],
+          "sources": [
+            {
+              "label": "PC Gamer Feline sword and armour diagram route",
+              "url": "https://www.pcgamer.com/games/rpg/the-witcher-3-feline-armor-cat-school/"
+            }
+          ],
+          "gear": "Feline armour and school swords, Cat School Techniques, Muscle Memory, Precise Blows and Quen for an opening mistake.",
+          "stats": "Standard Feline gear starts at level 17. Prioritize fast-attack damage, critical hits and stamina income. Upgrade health or defence if one missed dodge costs the fight.",
+          "upgrades": "Enter the Temple Isle cave with the Eye of Nehaleni to get the armour diagrams. Find the steel sword diagram at Drahim Castle and silver at Est Tayiar. Follow the Feline upgrade diagrams as you level."
         }
       ],
       "sources": [
@@ -1282,17 +1770,76 @@
       ]
     },
     "build": {
-      "intro": "Build a cyberdeck around the RAM and range your missions actually need. Patch-specific perk interactions may change.",
+      "intro": "Pick one operating system and let it define the build. Perk thresholds below refer to the 2.x attribute trees.",
       "entries": [
         {
           "id": "netrunner",
           "title": "Intelligence netrunner",
           "summary": "Control first, then damage, with a firearm to cover RAM downtime.",
           "steps": [
-            "Install and upgrade a cyberdeck. Start with a cheap control quickhack and a reliable damage quickhack rather than using every slot on expensive effects.",
-            "Invest in Intelligence and Hack Queue, then test a control-plus-damage queue on one target. Use cameras and cover to reduce the risk of trace.",
-            "Unlock Overclock as you progress and pair it with health recovery before leaning on it for long fights. Retain a weapon that works when hacks are unavailable."
-          ]
+            "Queue a control hack before damage and use cameras when staying out of sight matters.",
+            "Make one target safe before starting a second queue. Use the pistol when RAM or time is tight.",
+            "Activate Overclock only when you have enough health and recovery to pay for it."
+          ],
+          "sources": [
+            {
+              "label": "Cyberpunk Wiki Intelligence perk requirements",
+              "url": "https://cyberpunk.fandom.com/wiki/Intelligence"
+            },
+            {
+              "label": "Cyberpunk Wiki Hack Queue mechanics",
+              "url": "https://cyberpunk.fandom.com/wiki/Hack_Queue"
+            }
+          ],
+          "gear": "Tetratronic Rippler cyberdeck when it becomes available, Cyberware Malfunction, Short Circuit and a backup power pistol. Biomonitor helps support Overclock.",
+          "stats": "Prioritize 9 Intelligence for Hack Queue, 15 for Overclock and 20 if specializing. Raise Technical Ability for cyberware capacity and Body for health if using Overclock often.",
+          "upgrades": "Buy and upgrade the cyberdeck and Biomonitor at a ripperdoc as tiers open. Buy quickhacks from vendors or loot them from access points. Craft higher tiers when you obtain the components and specs."
+        },
+        {
+          "id": "blade",
+          "title": "Sandevistan katana striker",
+          "summary": "Fast close-range kills and a clean exit before time returns to normal.",
+          "steps": [
+            "Approach from cover or use Dash to get near the first priority enemy.",
+            "Activate Sandevistan before crossing open ground, then use short slash bursts and finishers when available.",
+            "End the window behind cover. Stay mobile until the cooldown returns rather than taking sustained gunfire."
+          ],
+          "sources": [
+            {
+              "label": "Cyberpunk iconic weapon locations",
+              "url": "https://alcasthq.com/cp2077-iconic-weapons-locations/"
+            },
+            {
+              "label": "Cyberpunk Wiki Reflexes requirements",
+              "url": "https://cyberpunk.fandom.com/wiki/Reflexes"
+            }
+          ],
+          "gear": "Scalpel early, Byakko later, and Dynalar Sandevistan. The Militech Apogee is a later replacement when it appears at ripperdocs.",
+          "stats": "Reach Reflexes 9 for Dash and 15 for Air Dash, then 20 if specializing in blades. Raise Body for survivability and Technical Ability for the capacity you need.",
+          "upgrades": "Complete Big in Japan for Scalpel. Finish Wakako’s gigs and claim Professional Widow’s reward for Byakko. Check ripperdocs for a higher-tier Sandevistan as your level rises. Upgrade iconics in Crafting."
+        },
+        {
+          "id": "silent",
+          "title": "Cool silenced pistol infiltrator",
+          "summary": "A precision route built around clearing targets before they alert their group.",
+          "steps": [
+            "Ping or tag guards if your equipment supports it, then plan a shot out of other guards’ lines of sight.",
+            "Enter Focus on a clean angle and take one headshot. Let enemies settle and reposition if it does not kill.",
+            "Use Optical Camo to pass exposed gaps rather than fighting through a crowd without a fallback."
+          ],
+          "sources": [
+            {
+              "label": "Cyberpunk iconic acquisition and expansion weapons",
+              "url": "https://alcasthq.com/cp2077-iconic-weapons-locations/"
+            },
+            {
+              "label": "Cyberpunk Wiki Cool perk tree",
+              "url": "https://cyberpunk.fandom.com/wiki/Cool"
+            }
+          ],
+          "gear": "Nue power pistol with a compatible suppressor, Optical Camo when you can afford the capacity, and Her Majesty as a Phantom Liberty upgrade.",
+          "stats": "Reach Cool 9 for Focus and 15 for Deadeye. Preserve Stamina before firing, and raise Technical Ability for utility cyberware only after the pistol perks are reliable.",
+          "upgrades": "Buy a suitable Nue and suppressor from gun vendors or loot them. Buy Optical Camo at a ripperdoc. In Phantom Liberty, Alex gives Her Majesty during Get It Together."
         }
       ],
       "sources": [
@@ -1444,17 +1991,68 @@
       ]
     },
     "build": {
-      "intro": "Use a short Blessed Hammer rotation and enough defence to recover when you leave hammer range.",
+      "intro": "These campaign builds use recognizable skills and Codex upgrades. Use the current skill tree for seasonal point or effect changes.",
       "entries": [
         {
           "id": "hammer",
           "title": "Blessed Hammer Paladin",
           "summary": "Requires Paladin access. A story-oriented build that teaches position and resource management.",
           "steps": [
-            "Equip a one-handed weapon and shield. Unlock a generator, Blessed Hammer and a defensive skill as points become available.",
-            "Put hammers where enemies are going to move and alternate with the generator when your resource runs low.",
-            "Upgrade weapon damage and useful resistances before spending time farming perfect affixes. Add hammer synergy through the current skill tree and confirm the season before copying a gear list."
-          ]
+            "Run through the edge of a pack to make enemies cross the hammer path.",
+            "Alternate generator and spender until you regain enough resource to hold the rotation.",
+            "Use the defensive skill before a heavy hit and put hammers into the boss’s recovery."
+          ],
+          "sources": [
+            {
+              "label": "Blizzard Paladin skill and archetype overview",
+              "url": "https://news.blizzard.com/en-us/article/24244399/wield-divine-might-as-the-paladin"
+            },
+            {
+              "label": "Icy Veins Blessed Hammer leveling and gear",
+              "url": "https://www.icy-veins.com/d4/guides/blessed-hammer-paladin-leveling-build/"
+            }
+          ],
+          "gear": "One-handed sword and shield, Blessed Hammer, a resource generator, a defensive skill and a gap closer. Add the hammer-supporting Aspects listed for your current patch.",
+          "stats": "Prioritize Strength, weapon damage, resource sustain and Life. Keep enough armour and elemental resistance for the selected difficulty instead of trading both for damage.",
+          "upgrades": "Requires Paladin access. Replace the weapon with higher-damage story drops and use the Occultist to imprint Codex effects unlocked by dungeon rewards or salvage. Look for the specific current hammer aspect in the Codex."
+        },
+        {
+          "id": "chain-lightning",
+          "title": "Chain Lightning Sorcerer",
+          "summary": "Clears grouped enemies with an escape button and a sustainable casting loop.",
+          "steps": [
+            "Place a defensive barrier before standing still for several casts.",
+            "Cast Chain Lightning as enemies group, then use Arc Lash until Mana returns.",
+            "Teleport out of marked ground and keep room for the next cast rather than burning every cooldown to open."
+          ],
+          "sources": [
+            {
+              "label": "Icy Veins Chain Lightning leveling gear, dungeon and skills",
+              "url": "https://www.icy-veins.com/d4/guides/chain-lightning-sorcerer-leveling-build/"
+            }
+          ],
+          "gear": "Wand and Focus, Chain Lightning, Arc Lash or a preferred Basic, Teleport, Ice Armor and Recharging Aspect.",
+          "stats": "Prioritize Intelligence, weapon DPS and resource sustain. Add cooldown reduction and maximum Life as available. Keep armour and resistances appropriate to the difficulty.",
+          "upgrades": "Get Recharging Aspect from Zenith in Fractured Peaks or use a compatible salvage unlock. Imprint it at the Occultist. Replace the wand as its damage falls behind and re-imprint sustained-use Aspects on stable slots."
+        },
+        {
+          "id": "pulverize",
+          "title": "Pulverize Werebear Druid",
+          "summary": "Wide melee hits backed by Fortify and a defensive cooldown.",
+          "steps": [
+            "Generate Spirit before gathering a large pack.",
+            "Cast Bulwark when you need to stand near enemies, then aim Pulverize through as many as possible.",
+            "Reset Spirit with Basic attacks during recovery and save the next Pulverize for a clear opening."
+          ],
+          "sources": [
+            {
+              "label": "Icy Veins Pulverize leveling setup and gear",
+              "url": "https://www.icy-veins.com/d4/guides/pulverize-druid-leveling-build/"
+            }
+          ],
+          "gear": "Two-handed mace or staff, Pulverize, Storm Strike, Earthen Bulwark, Grizzly Rage if your selected tree supports it, and Shockwave Aspect.",
+          "stats": "Prioritize Willpower, current weapon DPS and Spirit sustain. Build Life and armour before chasing Overpower affixes on every slot.",
+          "upgrades": "Replace early weapons from quest rewards and drops. Unlock Shockwave by salvaging a Legendary with that Aspect and imprint it at the Occultist once available. Use the base melee attack while waiting for the drop."
         }
       ],
       "sources": [
@@ -1548,17 +2146,68 @@
       ]
     },
     "build": {
-      "intro": "A mace Warrior can level with stuns and short slam windows. Use your client’s gem requirements and support list.",
+      "intro": "These starters use campaign drops and vendor bases. Ascendancy points and gems depend on your installed version.",
       "entries": [
         {
           "id": "slam",
           "title": "Physical slam Warrior",
           "summary": "A mace starter with a separate plan for packs and bosses.",
           "steps": [
-            "Use an available slam such as Rolling Slam when it fits the current gem level. Upgrade physical weapon damage and maintain life and resistances.",
-            "Use Boneshatter on primed targets if your gem setup offers it. Bring a strong short attack for lone enemies that will not give you pack explosions.",
-            "Take a compatible support only if it improves the active skill or makes it safer. Add a mobility skill and reassess armour before the next region."
-          ]
+            "Use the shortest safe slam in small arenas.",
+            "When Earthshatter is online, place spikes and detonate with a compatible warcry.",
+            "Keep boss openings separate from pack explosions and reposition before committing to another slow windup."
+          ],
+          "sources": [
+            {
+              "label": "Slam Titan skill and gearing progression",
+              "url": "https://mobalytics.gg/poe-2/builds/slam-warrior-leveling-build"
+            }
+          ],
+          "gear": "Two-handed mace with added physical damage, life or armour gear and a movement skill. Use Rolling Slam early and Earthshatter when you can support its detonation loop.",
+          "stats": "Meet gem requirements with Strength. Prioritize physical weapon DPS, Life and elemental resistance. Aim toward 75% elemental resistances by mapping while accounting for penalties.",
+          "upgrades": "Check weapon vendors after leveling. Use a Transmutation or useful Essence on a current mace base, and socket Iron Rune when available. Cut a better skill tier with dropped Uncut Skill Gems."
+        },
+        {
+          "id": "lightning-arrow",
+          "title": "Lightning Arrow Ranger",
+          "summary": "Bow clear backed by Lightning Rod placement for stronger enemies.",
+          "steps": [
+            "Fire Lightning Arrow through moving packs while staying outside melee range.",
+            "Drop rods near a boss or in a chokepoint, then use Lightning Arrow to trigger the interaction.",
+            "Move before telegraphed attacks and rebuild the rods on the target’s new landing point."
+          ],
+          "sources": [
+            {
+              "label": "Mobalytics Lightning Arrow leveling and gear",
+              "url": "https://mobalytics.gg/poe-2/builds/fubgun-deadeye-leveling"
+            }
+          ],
+          "gear": "Fast bow with added Lightning or high total elemental damage, a damage quiver, Lightning Arrow and Lightning Rod. Use a Dexterity-based evasion body.",
+          "stats": "Meet Dexterity and support requirements. Seek attack speed, flat lightning, Life and resistance first. In maps work toward 75% elemental resistances rather than overcommitting to offence.",
+          "upgrades": "Check bow vendors after quest and level transitions. Replace an old base with an upgraded quest or vendor bow, add flat damage when the crafting result fits and cut higher gem tiers as they drop."
+        },
+        {
+          "id": "minions",
+          "title": "Skeletal Arsonist Witch",
+          "summary": "Use summons for persistent ranged damage while you manage hazards and commands.",
+          "steps": [
+            "Keep the durable minions between you and a threat and place Flame Wall in a useful firing lane.",
+            "Move while minions deal damage rather than standing next to them through a dangerous ground effect.",
+            "If minions lose a fight to the resurrection delay, disengage until they return and use a different angle."
+          ],
+          "sources": [
+            {
+              "label": "Mobalytics Witch minion leveling reference",
+              "url": "https://mobalytics.gg/poe-2/builds/witch-minions-leveling"
+            },
+            {
+              "label": "Sceptre bases and requirements",
+              "url": "https://mobalytics.gg/poe-2/database/sceptres"
+            }
+          ],
+          "gear": "Rattling Sceptre, a defensive Focus or Shield, Skeletal Arsonist, and Flame Wall for encounters where it helps their projectiles.",
+          "stats": "Keep enough Intelligence for the chosen gem levels. Prioritize Spirit to field the summons, minion gem levels or minion damage, then Life and resistances for yourself.",
+          "upgrades": "Find or buy a Rattling Sceptre early, then compare increased Spirit and minion affixes on higher-level bases. Take permanent Spirit rewards offered by your campaign and cut updated minion gems with Uncut Skill Gems."
         }
       ],
       "sources": [
@@ -1648,18 +2297,76 @@
       ]
     },
     "build": {
-      "intro": "Great Sword rewards timing and angle. Keep one smaller opening option and a plan for charging safely.",
+      "intro": "Compare three weapon roles you can start from the expedition tree, with separate upgrade paths and skill priorities.",
       "entries": [
         {
           "id": "great-sword",
           "title": "Great Sword charge and counter",
           "summary": "A raw progression build with Focus and an optional offset attack.",
           "steps": [
-            "Craft the largest usable raw upgrade in your current tree and compare sharpness. Keep healing and sharpening items on the radial menu.",
-            "Use draw slashes on small recoveries and charge only when you know the boss cannot move. Use Focus Mode to adjust aim and target wounds.",
-            "Fit Focus when it fits the armour you can craft. Practice Tackle and the Offset Rising Slash separately before expecting them to solve every incoming attack.",
-            "In High Rank, build around your best repeatable punish rather than taking all damage skills and losing comfortable sharpness or survivability."
-          ]
+            "Use draw attacks in small openings and save charged slashes for long recoveries.",
+            "Adjust aim in Focus Mode and use the Focus Strike on a confirmed wound.",
+            "Practice Tackle and Offset Rising Slash one at a time before using them against large telegraphed hits."
+          ],
+          "sources": [
+            {
+              "label": "Wilds Great Sword tree and Hope upgrades",
+              "url": "https://www.monsterhunterwiki.org/wiki/MHWilds/Great_Sword"
+            },
+            {
+              "label": "Great Sword attacks and Focus Strike",
+              "url": "https://monsterhunterwiki.org/wiki/MHWilds/Great_Sword_Mechanics"
+            }
+          ],
+          "gear": "Hope Blade I through Hope Blade III initially, then work toward the Esperanza Blade or another high-raw branch. Use suitable Focus decorations or a weapon with Focus.",
+          "stats": "Target Focus 3 if it fits your available slots. Maintain usable sharpness and compare raw attack before swapping a reliable sword for more affinity alone.",
+          "upgrades": "Upgrade Hope Blade I to II at Gemma for 500z and 2 Iron Ore from mining outcrops. Continue Hope or branch into Buster Sword I. Check High Rank quest decorations at the smithy and melder for later skills."
+        },
+        {
+          "id": "lance",
+          "title": "Balahara guard Lance",
+          "summary": "A close-range guard and thrust setup with a water branch.",
+          "steps": [
+            "Use short thrust strings and reset your guard when the monster turns.",
+            "Time a guard into the hit, then counter so Offensive Guard contributes to actual damage.",
+            "Use a guard advance or short step to follow a moving target without dropping all protection."
+          ],
+          "sources": [
+            {
+              "label": "Hope Lance II and Balahara recipe",
+              "url": "https://monsterhunterwiki.org/wiki/Hope_Lance_II_%28MHWilds%29"
+            },
+            {
+              "label": "Offensive Guard levels and weapon sources",
+              "url": "https://www.monsterhunterwiki.org/wiki/Offensive_Guard_%28MHWilds%29"
+            }
+          ],
+          "gear": "Hope Lance II into Balahara Lance I or II, plus armour that supports staying in stabbing range.",
+          "stats": "Start with Guard for steadier blocks. Balahara Lance II supplies Offensive Guard 2; target Offensive Guard 3 if you can fill the remaining weapon skill slot without compromising defence.",
+          "upgrades": "Hope Lance II takes 2 Iron Ore and 500z. At Gemma, branch into Balahara Lance I with 3 Balahara Scales, 1 Balahara Skull and 1 Aqua Sac. Hunt Balahara after its assignment to repeat the material route."
+        },
+        {
+          "id": "bow",
+          "title": "Stamina Bow and wound pressure",
+          "summary": "A ranged style that alternates charge attacks, sidesteps and resource recovery.",
+          "steps": [
+            "Stay in effective distance and avoid spending every dodge on keeping charge.",
+            "Use arrows and coatings appropriate to the chosen bow. Spend Tracer when you can sustain pressure afterward.",
+            "Recover stamina behind the monster’s line, then use Focus Mode to punish visible wounds."
+          ],
+          "sources": [
+            {
+              "label": "Wilds Bow tree",
+              "url": "https://monsterhunterwiki.org/wiki/MHWilds/Bow_Trees"
+            },
+            {
+              "label": "Physique Jewel, Constitution and skills",
+              "url": "https://wilds.gameconductor.com/en/decoration-detail/63"
+            }
+          ],
+          "gear": "Hope Bow I through Hope Bow III, Fitness Charm when available, and Physique Jewels for armour slots.",
+          "stats": "Aim for Constitution 3 initially and add Stamina Surge if you need faster recovery. Tune elemental damage to the monster with the Smithy tree once available.",
+          "upgrades": "Upgrade Hope Bow at Gemma and track the required mine or monster materials in the weapon tree. Build Fitness Charm at the Smithy and look for Physique Jewel in quest decorations or the melder’s available list."
         }
       ],
       "sources": [
@@ -1745,18 +2452,64 @@
       ]
     },
     "build": {
-      "intro": "Cloud can pressure from melee and guard physical attacks, but the rest of the team still needs healing and elemental coverage.",
+      "intro": "Cloud, Tifa and Barret handle pressure, stagger and party protection differently. Master weapon abilities so they survive equipment swaps.",
       "entries": [
         {
           "id": "cloud",
           "title": "Cloud Punisher setup",
           "summary": "A flexible Cloud build using stance changes, pressure and ATB.",
           "steps": [
-            "Keep a healing option and one reliable damage spell while levelling weapon abilities. Equip Fire for the early fights that call for it.",
-            "Use Punisher Mode for close physical counters. Swap to a more mobile stance or dodge against ranged, aerial or unblockable attacks.",
-            "Learn Focused Thrust for building stagger while an enemy is pressured. Use Braver or other damage abilities once the gauge breaks.",
-            "Upgrade the rest of the party before chapters with forced rosters. Elemental coverage and healing on another character can matter more than another damage Materia on Cloud."
-          ]
+            "Use Operator Mode for movement, then Punisher against a physical hit you can counter.",
+            "Use Focused Thrust when the enemy is Pressured.",
+            "Spend Firebolt Blade when its elements are useful or Braver in a clean stagger window."
+          ],
+          "sources": [
+            {
+              "label": "PowerPyx Cloud weapon locations and abilities",
+              "url": "https://www.powerpyx.com/final-fantasy-7-vii-rebirth-all-weapon-locations-weapon-abilities/"
+            }
+          ],
+          "gear": "Buster Sword for Focused Thrust, Sleek Saber for Firebolt Blade, Healing Materia and an elemental Materia suited to the current chapter.",
+          "stats": "Compare Attack and Magic Attack in weapon details. Prioritize Attack for Punisher swings and enough linked slots for the Materia you need. Weapon abilities have proficiency progress rather than points.",
+          "upgrades": "Buster Sword is Cloud’s starter. Open the purple chest at Abandoned Dock in Chapter 2 for Sleek Saber. Use each weapon ability until mastered, then choose the weapon whose stats and upgrades fit the fight."
+        },
+        {
+          "id": "tifa",
+          "title": "Tifa stagger finisher",
+          "summary": "Build stagger damage multipliers before other characters spend their strongest ATB.",
+          "steps": [
+            "Use quick pressure and build Chi before an enemy breaks.",
+            "Fire Rise and Fall, Omnistrike and Whirling Uppercut during stagger to raise its damage modifier.",
+            "Tell allies to spend their heavy ATB abilities after the multiplier rises. Use Divekick if there is extra time."
+          ],
+          "sources": [
+            {
+              "label": "PowerPyx Tifa gear pickups and abilities",
+              "url": "https://www.powerpyx.com/final-fantasy-7-vii-rebirth-all-weapon-locations-weapon-abilities/"
+            }
+          ],
+          "gear": "Leather Gloves with Divekick, Kaiser Knuckles for Overpower and optional ATB Boost Materia.",
+          "stats": "Prioritize Attack and Speed over Magic Attack. Build two ATB bars if possible going into stagger. Two uses of Unbridled Strength arm Tifa’s higher Chi attacks.",
+          "upgrades": "Leather Gloves are Tifa’s starter. Get Kaiser Knuckles from the purple chest in the first freight room in Chapter 5. Master Overpower to retain it when changing gloves."
+        },
+        {
+          "id": "barret",
+          "title": "Barret ranged protector",
+          "summary": "Use Barret’s bulk and range to keep the party working during chaotic fights.",
+          "steps": [
+            "Use Overcharge from a clear position to start building ATB.",
+            "Apply Steelskin before Lifesaver when the party is about to take sustained damage.",
+            "Heal or cancel the pressure with a stagger ability before redirected damage overwhelms Barret."
+          ],
+          "sources": [
+            {
+              "label": "PowerPyx Barret weapon locations and ability list",
+              "url": "https://www.powerpyx.com/final-fantasy-7-vii-rebirth-all-weapon-locations-weapon-abilities/"
+            }
+          ],
+          "gear": "Hi-Caliber Rifle to learn Bonus Round, Barrage Blaster for Lifesaver, and HP Up plus Healing Materia.",
+          "stats": "Prioritize max HP, physical defence and consistent ATB. Keep one bar in reserve so you can heal after covering another character’s damage.",
+          "upgrades": "Find Hi-Caliber Rifle on the swamp island in Chapter 2. Grab Barrage Blaster near Railway Control Tower 1F in Chapter 7. Master Lifesaver before changing to a higher-defence weapon."
         }
       ],
       "sources": [
@@ -1842,17 +2595,76 @@
       ]
     },
     "build": {
-      "intro": "Build stagger with fast Will damage, then spend longer cooldowns during the damage window.",
+      "intro": "Use Will-damage, counter or full-stagger burst loadouts as Eikons unlock. Clive’s core stats grow with level and equipped gear.",
       "entries": [
         {
           "id": "eikon",
           "title": "Phoenix and Garuda stagger setup",
           "summary": "An early combination that expands as more Eikons become available.",
           "steps": [
-            "Start with Phoenix Shift to close distance and Rising Flames as a quick punish. Keep a dodge available instead of using every approach tool.",
-            "Once Garuda unlocks, use Gouge for Will damage. Use Deadly Embrace on the half-stagger opening against larger enemies.",
-            "Pair the fast stagger tool with a high-damage skill you spend once the gauge breaks. Use later Eikons to swap in a defensive option for unfamiliar fights."
-          ]
+            "Close with Phoenix Shift after the target has committed to an animation.",
+            "Use Garuda’s Deadly Embrace on a large enemy’s partial stagger and spend Gouge during the pull-down.",
+            "Use Rising Flames or your best damage skill on the full stagger."
+          ],
+          "sources": [
+            {
+              "label": "Eikon ability and unlock reference",
+              "url": "https://finalfaninsider.com/game-guides/final-fantasy-xvi-eikon-guide/"
+            },
+            {
+              "label": "PowerPyx Blacksmith’s Blues and equipment route",
+              "url": "https://www.powerpyx.com/final-fantasy-16-xvi-all-collectible-locations-guide/"
+            }
+          ],
+          "gear": "Phoenix Shift, Rising Flames, Garuda’s Gouge and Wicked Wheel. Reinforce your current sword at Blackthorne and use a potion accessory if your healing runs low.",
+          "stats": "Prioritize Attack on the weapon and Defence on belt and vambraces. Spend AP on a fast Will-damage ability before mastering skills for use on other Eikons.",
+          "upgrades": "Phoenix is the early Eikon. Unlock Garuda through the story and use Blacksmith’s Blues at the Hideaway for the Drakeslayer equipment recipes."
+        },
+        {
+          "id": "counter",
+          "title": "Titan shield and Berserker counter",
+          "summary": "A midgame setup for reacting to readable melee strings.",
+          "steps": [
+            "Hold Titan Block for a safe guard or time Titanic Block late enough for its counterattack.",
+            "Use Raging Fists on a readable melee windup and reserve Windup for an open or staggered target.",
+            "Use a precision dodge for attacks that are safer to leave than block, then capitalize if the ring triggers."
+          ],
+          "sources": [
+            {
+              "label": "Titan blocking and ability guide",
+              "url": "https://www.gamerguides.com/final-fantasy-xvi/guide/chronolith-trials/titan/how-to-complete-the-titan-trial-by-earth-chronolith-trial-in-ff16"
+            },
+            {
+              "label": "Accessory Renown thresholds",
+              "url": "https://www.powerpyx.com/final-fantasy-16-xvi-all-accessory-locations/"
+            }
+          ],
+          "gear": "Titan Block, Raging Fists and Windup, Drakeslayer’s Belt and Berserker Ring if you prefer to dodge another pattern.",
+          "stats": "Improve Defence and Attack through equipment. Spend AP on Titan skills you can reliably counter with. Berserker Ring is available at 85 Renown.",
+          "upgrades": "Unlock Titan in the main campaign. Complete Blacksmith’s Blues for the Drakeslayer draft, and claim Berserker Ring from The Patron’s Whisper once you reach 85 Renown."
+        },
+        {
+          "id": "burst",
+          "title": "Shiva and Bahamut stagger burst",
+          "summary": "A late-game plan to freeze an opening and cash it out once Will breaks.",
+          "steps": [
+            "Use Cold Snap and try a precision dodge when the cue is familiar.",
+            "Break Will with your dedicated stagger skill, then follow with fast hits while the stagger multiplier builds.",
+            "Use Gigaflare during the full stagger, before the enemy stands back up."
+          ],
+          "sources": [
+            {
+              "label": "Eikon skills and late builds",
+              "url": "https://slashkeys.com/guides/final-fantasy-16/best-builds"
+            },
+            {
+              "label": "Genji Gloves acquisition",
+              "url": "https://www.powerpyx.com/final-fantasy-16-xvi-all-accessory-locations/"
+            }
+          ],
+          "gear": "Shiva Cold Snap, Bahamut Gigaflare, Garuda Gouge or Shiva Diamond Dust for Will, and the best forged sword you can reach. Genji Gloves are an optional late accessory.",
+          "stats": "Aim for high Attack on the sword and enough Defence or HP to preserve healing between phases. Spend AP on mastered cross-Eikon placement only after the core skills are upgraded.",
+          "upgrades": "Unlock Bahamut and Shiva through the story. Forge Brightburn or Icebrand as their recipes become available. Genji Gloves are a 2,365 Renown reward at The Patron’s Whisper."
         }
       ],
       "sources": [
@@ -1942,17 +2754,64 @@
       ]
     },
     "build": {
-      "intro": "Use several fused Personas with clear jobs. Joker can change roles between turns.",
+      "intro": "Joker’s equipped Persona supplies the combat stats and affinities. Check the Velvet Room preview if DLC Personas change a recipe.",
       "entries": [
         {
           "id": "fusion",
           "title": "Joker elemental and support fusion",
           "summary": "A campaign setup that prioritizes coverage over one high-level Persona.",
           "steps": [
-            "Register useful Personas and fuse replacements that inherit missing elements or recovery. Keep a Persona with few dangerous weaknesses for incoming boss turns.",
-            "Carry a cheap single-target attack for Baton Pass and an area attack for the last pass. Add a separate Persona with healing or debuffs.",
-            "Use spare Confidant time to improve fusion options and compare the resulting skills before paying to summon components again. Keep one offensive setup and one defensive swap for the final Palaces."
-          ]
+            "Attack different weaknesses one target at a time to start a Baton Pass chain.",
+            "Use the final pass for an all-target attack or an attack aimed at the priority enemy.",
+            "Swap to healing or defence before ending Joker’s turn if the enemy can punish your current Persona’s weakness."
+          ],
+          "sources": [
+            {
+              "label": "Persona 5 Royal route, fusion and gear reference",
+              "url": "https://gamefaqs.gamespot.com/switch/371756-persona-5-royal/faqs/82271/guide"
+            }
+          ],
+          "gear": "Register Agathion for electric coverage, Jack Frost for ice and a Persona with healing. Keep Joker’s shop-bought dagger and armour current at Untouchable in Shibuya.",
+          "stats": "Jack Frost starts at level 11. Prioritize Magic and enough SP management for several rooms. Keep a separate Persona with defences for the enemy’s taking turn.",
+          "upgrades": "Find recruits in the early Palaces or Mementos and use standard fusion at the Velvet Room. Register inherited elements before refusion. Buy medicines from Takemi when available."
+        },
+        {
+          "id": "shiki-ouji",
+          "title": "Shiki-Ouji physical wall",
+          "summary": "An early defensive Persona for encounters that rely on weapon attacks.",
+          "steps": [
+            "Equip it before an expected physical or gun turn.",
+            "Use a support action or clean elemental weakness instead of trading HP attacks each turn.",
+            "Switch out before any enemy that repeatedly uses Nuclear skills."
+          ],
+          "sources": [
+            {
+              "label": "Shiki-Ouji level, affinities and recipe options",
+              "url": "https://velvetcalc.com/p5r/persona/shiki-ouji/"
+            }
+          ],
+          "gear": "Shiki-Ouji with its innate physical and gun nullification. Inherit a useful elemental or support skill for turns when incoming damage is already covered.",
+          "stats": "Base level 18. Nullifies Physical, Gun, Bless and Curse and is weak to Nuclear. Prioritize Endurance or Magic on its role and do not use it as a universal defensive answer.",
+          "upgrades": "At level 18, use the Velvet Room’s reverse-fusion list to find Shiki-Ouji from Personas you have registered. The Madarame Palace guard encounter introduces it, but standard fusion gives you a dependable way to obtain it. Register it after inheriting a cheap recovery or damage skill."
+        },
+        {
+          "id": "yoshitsune",
+          "title": "Yoshitsune physical burst",
+          "summary": "A late-game multi-target build that spends HP for a large damage window.",
+          "steps": [
+            "Apply the defence debuff and Charge before the damage turn.",
+            "Use Hassou Tobi only when Joker can afford the HP cost and the enemy does not repel or drain Physical.",
+            "Keep a healer or healing item for repeated casts and swap Personas if the enemy is about to exploit a weak defence."
+          ],
+          "sources": [
+            {
+              "label": "Yoshitsune advanced fusion, levels and skills",
+              "url": "https://velvetcalc.com/p5r/persona/yoshitsune/"
+            }
+          ],
+          "gear": "Yoshitsune with Hassou Tobi, Charge and a reliable accuracy buff from Joker or an ally. Carry an alternative Persona for physical-immune targets.",
+          "stats": "Base level 87. Hassou Tobi is learned at level 94. Prioritize Strength and Agility, and keep enough HP to pay the attack cost after taking a hit.",
+          "upgrades": "Use advanced fusion with Shiki-Ouji, Arahabaki, Okuninushi, Yatagarasu and Futsunushi. Futsunushi requires the Magician Confidant’s final rank. Check the Strength fusion unlocks if the five-Persona option is missing."
         }
       ],
       "sources": [
@@ -2052,17 +2911,72 @@
       ]
     },
     "build": {
-      "intro": "Swap the protagonist’s Persona to fit the current threat. Build one safe default alongside your specialist options.",
+      "intro": "The protagonist borrows equipped Persona stats and affinities. Build separately for Tartarus coverage, elemental damage and a boss’s neutral phase.",
       "entries": [
         {
           "id": "wildcard",
           "title": "Wild Card coverage build",
           "summary": "Use fusion for weaknesses, neutral damage, buffs and emergency healing.",
           "steps": [
-            "Register old Personas before fusion and cover more than one element in the early blocks.",
-            "Keep a second Persona for healing or debuffs and check the weakness added by every swap.",
-            "In January, fuse around consistent damage and recovery over several phases. Use a strong neutral attack when testing unfamiliar affinities."
-          ]
+            "Hit a weakness and Shift to a party member who can cover another target.",
+            "Use All-Out Attack when every target is down and its recovery would otherwise cost you.",
+            "Swap to a defensive Persona at the end of a turn if a boss can exploit the current one."
+          ],
+          "sources": [
+            {
+              "label": "Persona 3 Reload fusion and Compendium",
+              "url": "https://gameludens.com/tool/p3r/en/recipes/"
+            },
+            {
+              "label": "Persona 3 Reload equipment and chapter guide",
+              "url": "https://gamefaqs.gamespot.com/ps5/410283-persona-3-reload/faqs/81177/guide"
+            }
+          ],
+          "gear": "Orpheus for early fire, Jack Frost for ice and a Persona with Dia or Media. Use armour from Officer Kurosawa at the Police Station as new stock opens.",
+          "stats": "Keep Magic and elemental coverage on early attackers and enough Endurance to survive missed Shift opportunities. Check the active Persona’s weaknesses before leaving the protagonist exposed.",
+          "upgrades": "Fuse and register useful results in the Velvet Room. Recover Persona cards through Shuffle Time in Tartarus and use the Police Station for immediate equipment gaps."
+        },
+        {
+          "id": "black-frost",
+          "title": "Black Frost elemental dealer",
+          "summary": "A midgame multi-element Persona with several useful resistances.",
+          "steps": [
+            "Open with the target’s known elemental weakness to gain an extra action.",
+            "Use an area spell when it secures multiple downs, then Shift instead of spending the rest of your SP alone.",
+            "Against a neutral boss, use your highest reliable magic with attack support and heal when your party can safely spare a turn."
+          ],
+          "sources": [
+            {
+              "label": "Black Frost special fusion and exact skills",
+              "url": "https://gameludens.com/tool/p3r/en/personas/BlackFrost/"
+            },
+            {
+              "label": "King Frost unlock request and level",
+              "url": "https://primagames.com/tips/persona-3-reload-p3r-how-to-get-king-frost-fusion-explained"
+            }
+          ],
+          "gear": "Black Frost, the unlocked Ice and Dark skills on its tree, and a different Persona for coverage against its blocked damage types.",
+          "stats": "Black Frost starts at level 37. Build Magic for spells and preserve enough SP for the boss. Keep a backup with support or physical damage when a target resists Ice and Dark.",
+          "upgrades": "Finish the relevant Elizabeth request for King Frost’s fusion item, then use the Special Fusion of Jack Frost, Jack-o’-Lantern and King Frost shown in the Velvet Room. Register each component before fusion."
+        },
+        {
+          "id": "siegfried",
+          "title": "Siegfried Slash burst",
+          "summary": "A level-54 physical attacker whose best turns need setup and recovery.",
+          "steps": [
+            "Buff or apply Charge before the opening rather than losing the actual damage turn to setup.",
+            "Use Deathbound for groups and Brave Blade when learned for a strong single foe.",
+            "Heal the HP costs between bursts and switch off physical damage when the target blocks it."
+          ],
+          "sources": [
+            {
+              "label": "Siegfried base skills, recipes and Scarlet Havoc combination",
+              "url": "https://gameludens.com/tool/p3r/en/personas/Siegfried/"
+            }
+          ],
+          "gear": "Siegfried with Deathbound and later Brave Blade, a Charge source or other damage support, and a backup Persona for Slash immunity.",
+          "stats": "Base level 54. Prioritize Strength and accuracy over more HP-cost attacks. Keep a reliable Magic or support swap if Slash is resisted.",
+          "upgrades": "Consult the level-54 recipe using your current Compendium, then register before changing skills. Pair Siegfried with a registered Mithras to unlock the Scarlet Havoc Theurgy in the main game."
         }
       ],
       "sources": [
@@ -2156,17 +3070,80 @@
       ]
     },
     "build": {
-      "intro": "Use an Archetype lineup that covers magic, protection, recovery and physical damage. Inherit skills for gaps before changing the whole party.",
+      "intro": "Choose a magic support, a front-row tank, or a money-spending damage dealer. Archetype ranks and Follower bonds control what you can equip.",
       "entries": [
         {
           "id": "archetypes",
-          "title": "Balanced Archetype squad",
-          "summary": "Seeker or Mage utility alongside a durable front and a reliable healer.",
+          "title": "Mage and Healer coverage squad",
+          "summary": "A first-campaign team that earns turns by hitting weaknesses.",
           "steps": [
-            "Raise Healer and Mage access early, then keep a Warrior or Knight available for physical work or defence.",
-            "Inherit a missing element or recovery skill on characters likely to start an encounter. Check which ally Archetypes enable an important Synthesis attack.",
-            "At each late boss, reassign inherited skills and accessories before switching your entire lineup. Build around stable turns against neutral enemies as well as exploiting weaknesses."
-          ]
+            "Try one inexpensive elemental spell to check a target’s affinity.",
+            "Inherit healing on a second character when the healer cannot handle every turn.",
+            "Use Synthesis when its partner requirement is met and the extra turn cost solves a real problem."
+          ],
+          "sources": [
+            {
+              "label": "Spado Smithy prices and equipment",
+              "url": "https://metaphor.mtwildwood.net/shops/spado-smithy/"
+            },
+            {
+              "label": "Archetype unlock conditions",
+              "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-archetypes-and-how-to-unlock-them"
+            }
+          ],
+          "gear": "Kindling Staff for Mage and Apprentice’s Mace for Healer. Pair with a Warrior or Knight while the protagonist uses elemental and recovery skills.",
+          "stats": "Favor Magic on the protagonist for damage and healing. Learn Mage and Healer skills early and raise a supporting Archetype to fill one missing element or status recovery.",
+          "upgrades": "Buy Kindling Staff for 2,500 reeve or Apprentice’s Mace for 2,660 at Spado Smithy in Grand Trad when available. Advance Gallica and Maria’s respective unlocks to broaden Mage and Healer options."
+        },
+        {
+          "id": "knight",
+          "title": "Hulkenberg Magic Knight protector",
+          "summary": "A defensive front row that frees casters to act.",
+          "steps": [
+            "Use Knight’s Proclamation to draw eligible attacks before a fragile ally is targeted.",
+            "Defend or use an inherited shield or heal while allies attack safely.",
+            "Use a suitable Synthesis when the whole squad can afford the turn cost. Keep enough MP to defend the next enemy cycle."
+          ],
+          "sources": [
+            {
+              "label": "Magic Knight and Follower requirements",
+              "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-archetypes-and-how-to-unlock-them"
+            },
+            {
+              "label": "Comet Lance shop and price",
+              "url": "https://metaphor.mtwildwood.net/shops/spado-smithy/"
+            }
+          ],
+          "gear": "Use Hulkenberg’s starting Knight gear. Later compare Comet Lance from Spado Smithy, or equip a currently affordable lance and stout armour.",
+          "stats": "Prioritize Endurance on the defensive role. Magic Knight requires Hulkenberg Follower rank 3, Knight rank 20 and Mage rank 10.",
+          "upgrades": "Advance Hulkenberg’s bond, train Mage separately and unlock Magic Knight in Akademia. Comet Lance is listed at 93,500 reeve in Spado Smithy’s later stock."
+        },
+        {
+          "id": "merchant",
+          "title": "Merchant to Tycoon money attacker",
+          "summary": "Spend reeve on Almighty damage when exploiting ordinary elements is awkward.",
+          "steps": [
+            "Use Merchant on manageable overworld enemies when you want to build reserves.",
+            "Spend Gold Attack on durable targets with awkward affinities and conserve it on normal groups.",
+            "Keep an ally on healing or debuffs so the Merchant can use the opportunity the moment it opens."
+          ],
+          "sources": [
+            {
+              "label": "Brigitta and Merchant unlock",
+              "url": "https://metaphor.mtwildwood.net/followers/brigitta/"
+            },
+            {
+              "label": "Tycoon requirements and skills",
+              "url": "https://metaphor.mtwildwood.net/archetypes/tycoon/"
+            },
+            {
+              "label": "Spado Smithy abacus stock",
+              "url": "https://metaphor.mtwildwood.net/shops/spado-smithy/"
+            }
+          ],
+          "gear": "Merchant abacus as soon as the lineage unlocks, then compare Comet Abacus and Medici Abacus at Spado. Keep a separate low-cost Archetype for routine clearing.",
+          "stats": "Tycoon needs Brigitta bond rank 8, Merchant rank 20, Commander rank 10 and 32,000 MAG. Maintain a reeve reserve for gear before spending money to attack.",
+          "upgrades": "Reach Wisdom 2 and complete Brigitta’s requested dungeon to open Merchant. Follow her bond to the Tycoon unlock requirements. Check Spado for Comet Abacus at 90,900 reeve and Medici Abacus at 136,350 reeve when their stock opens."
         }
       ],
       "sources": [
@@ -2256,17 +3233,76 @@
       ]
     },
     "build": {
-      "intro": "Choose either sword-and-shield stability or greatsword damage and build the Luminary’s skills around it.",
+      "intro": "Equip the Luminary for defence or damage, or run a Sylvando support core. Attributes largely grow with level and skill panels.",
       "entries": [
         {
           "id": "luminary",
           "title": "Durable sword-and-shield Luminary",
           "summary": "One-handed story progression with a reserve heal or Zap option.",
           "steps": [
-            "Buy or forge an appropriate sword, equip a shield and unlock compatible Sword skills first.",
-            "Pick up healing or elemental coverage when it solves a real party gap. Use another character for main healing so the Luminary can keep pressure.",
-            "If you want to switch to greatswords later, reset the relevant panel at a church or statue and compare equipment before spending again."
-          ]
+            "Open with a one-handed attack suited to the enemy rather than losing a turn to a weaker spell.",
+            "Use Heal or a recovery item if the party healer is disabled.",
+            "Save a shield-equipped set for longer fights and use Rectification at a church or statue if changing weapon trees."
+          ],
+          "sources": [
+            {
+              "label": "Luminary skills and equipment reference",
+              "url": "https://www.neoseeker.com/dragon-quest-xi/Luminary"
+            },
+            {
+              "label": "Dragon Quest XI shield list",
+              "url": "https://dragon-quest.org/wiki/List_of_shields_in_Dragon_Quest_XI"
+            }
+          ],
+          "gear": "Cobblestone Sword, then a Bronze Sword or stronger one-handed sword, and a Leather Shield or its direct replacement. Retain a slot for status resistance.",
+          "stats": "Prioritize the Swords panel and staying alive for emergency healing. Compare displayed Attack and Defence on each upgrade. Open a Luminary spell node only when it covers an actual party gap.",
+          "upgrades": "Start with Cobblestone Sword and check Heliodor-region sellers for Bronze Sword and Leather Shield. Forge improvements at camps with the Fun-Size Forge. The Sword of Light is later tied to the story forge."
+        },
+        {
+          "id": "greatsword",
+          "title": "Greatsword Luminary",
+          "summary": "Two-handed boss damage supported by another character’s healing.",
+          "steps": [
+            "Use a heavy single-target skill while another character buffs Attack or handles healing.",
+            "Save MP in routine battles with standard attacks so the strong move is available on a boss.",
+            "Swap back to a shield setup or a defensive party member if you cannot safely maintain the two-handed role."
+          ],
+          "sources": [
+            {
+              "label": "Dragon Quest XI weapon types and availability",
+              "url": "https://dragon-quest.org/wiki/List_of_weapons_in_Dragon_Quest_XI"
+            },
+            {
+              "label": "Brilliant Blade and Wheel of Harma reward",
+              "url": "https://dragon-quest.org/wiki/Brilliant_blade"
+            }
+          ],
+          "gear": "Copper Chopper or an available greatsword from the shop list. The Brilliant Blade is a late optional goal.",
+          "stats": "Take Greatswords panels through Cutting Edge and later Unbridled Blade. Prefer Attack on the sword and enough Defence on the remaining gear to cover the missing shield.",
+          "upgrades": "Buy the early greatsword when shop stock opens and upgrade it with the Fun-Size Forge if supported. The Brilliant Blade is a reward from the final Wheel of Harma trial at Angri-La within 30 moves."
+        },
+        {
+          "id": "sylvando",
+          "title": "Sylvando Charm support",
+          "summary": "A party-wide healer and damage buffer who still contributes in long fights.",
+          "steps": [
+            "Buff the strongest attacker with Oomphle when available and the team is stable.",
+            "Use Hustle Dance when several allies are injured instead of spending turns on single-target recovery.",
+            "Use a spare action for an item or status removal if the buff is already active."
+          ],
+          "sources": [
+            {
+              "label": "Sylvando’s spells and skill panel",
+              "url": "https://www.neoseeker.com/dragon-quest-xi/Sylvando"
+            },
+            {
+              "label": "Dapper Chap recipe and outfit pieces",
+              "url": "https://www.neoseeker.com/dragon-quest-xi/Sylvando%27s_Outfits"
+            }
+          ],
+          "gear": "Dapper Doublet and Natty Cravat, one-handed sword and shield where usable. Slot Hustle Dance and Oomph or Oomphle as Sylvando learns them.",
+          "stats": "Chase Charm because it helps Hustle Dance. Prioritize the Showmanship path to the healing panel and adequate MP for repeated support.",
+          "upgrades": "Complete Skincare for the Fierce and Fabulous in Octagonia for The Dapper Chap recipe. Craft the outfit pieces at the Fun-Size Forge. Upgrade sword and shield only after securing adequate Charm and Defence."
         }
       ],
       "sources": [
@@ -2364,17 +3400,76 @@
       ]
     },
     "build": {
-      "intro": "Make Burn and Virtuose available without relying on a single late weapon.",
+      "intro": "Build around a stance, stain or Foretell engine. Invest in the attributes shown on the equipped weapon rather than using one stat spread for every character.",
       "entries": [
         {
           "id": "maelle",
           "title": "Maelle Burn into Virtuose",
           "summary": "Use a teammate to set Burn, then move Maelle into her damage stance.",
           "steps": [
-            "Put a reliable Burn skill on Maelle or another early party member. Equip Swift Stride so Maelle can enter Virtuose against a burning target.",
-            "Use the stance window for a strong single-target hit such as Percee where you have it. Keep a separate way to build AP when Burn is unavailable.",
-            "Learn useful Pictos by keeping them equipped through wins, then fit their Luminas around available points. Use defensive Pictos while learning the parry timings."
-          ]
+            "Against a strong enemy, start in Virtuose when Medalum permits and spend the opening on a meaningful hit.",
+            "Re-enter Virtuose with Swift Stride against a burning target.",
+            "Equip learned Luminas for AP or defence based on the fight and keep a safe action to recover between bursts."
+          ],
+          "sources": [
+            {
+              "label": "Medalum effects and Gestral Village acquisition",
+              "url": "https://clair-obscur.fandom.com/wiki/Medalum"
+            },
+            {
+              "label": "Maelle skills and equipment setup",
+              "url": "https://www.dexerto.com/gaming/best-maelle-build-in-clair-obscur-expedition-33-3185090/"
+            }
+          ],
+          "gear": "Maellum as an accessible starter, then Medalum. Equip Swift Stride, Percee and a Burn skill on Maelle or an ally.",
+          "stats": "Medalum starts combat in Virtuose Stance after its level 4 effect unlocks. Follow its displayed weapon scaling and add Vitality if an early missed dodge ends the attempt.",
+          "upgrades": "Win the Gestral Village tournament’s final fight using Maelle for an early Medalum. Unlock the Curator and spend Chroma Catalysts at camp for weapon levels."
+        },
+        {
+          "id": "lune",
+          "title": "Lune stain caster and emergency heal",
+          "summary": "Alternate elements to build stains, then spend them on sustained damage or recovery.",
+          "steps": [
+            "Use a matching element to start stains and spend them with the next compatible skill.",
+            "Keep spare AP for Healing Light when the team is in danger.",
+            "Use Free Aim to spend a small opening or work with Trebuchim’s passive, then resume the stain loop."
+          ],
+          "sources": [
+            {
+              "label": "Gamer Guides Lune weapon acquisition",
+              "url": "https://www.gamerguides.com/clair-obscur-expedition-33/guide/weapons/"
+            },
+            {
+              "label": "Trebuchim weapon effects",
+              "url": "https://clair-obscur.fandom.com/wiki/Trebuchim"
+            }
+          ],
+          "gear": "Lunerim early, Trebuchim after Ancient Sanctuary, and Lighter, Immolation and Healing Light as their skills become available.",
+          "stats": "Invest in the main and secondary stats displayed for Trebuchim. Keep a useful HP floor and enough action speed to heal before an enemy’s second move.",
+          "upgrades": "Defeat the Ranger Sakapatate encounter in Ancient Sanctuary for Trebuchim. Reinforce at the Curator with Chroma Catalysts. Level Pictos by equipping them through victories to make their Luminas available."
+        },
+        {
+          "id": "sciel",
+          "title": "Sciel Foretell and Twilight",
+          "summary": "Queue Foretell for a decisive hit, with support when another party member has the better damage turn.",
+          "steps": [
+            "Apply Foretell with Sun skills when the target will live through a setup turn.",
+            "Use a Moon skill to consume Foretell and set up Twilight when both charges are ready.",
+            "Preserve recovery AP or pass offensive momentum to an ally when the enemy’s defences make Sciel a poor finisher."
+          ],
+          "sources": [
+            {
+              "label": "Charnon acquisition and abilities",
+              "url": "https://expedition33.wiki/charnon"
+            },
+            {
+              "label": "Weapon locations and upgrade reference",
+              "url": "https://www.gamerguides.com/clair-obscur-expedition-33/guide/weapons/"
+            }
+          ],
+          "gear": "Scieleson early or a preferred Foretell-compatible weapon. Later use Charnon, with a Sun skill such as Focused Foretell and a Moon spender like Twilight Slash.",
+          "stats": "Match the actual affinity letters on your weapon. Prioritize Speed if you want to set up teammates or reach Twilight before their burst.",
+          "upgrades": "Begin with Sciel’s available weapon, then travel to Renoir’s Drafts once the late access route opens. Reach the merchant past the grapple point to purchase Charnon. Reinforce it at the Curator."
         }
       ],
       "sources": [
@@ -2472,17 +3567,76 @@
       ]
     },
     "build": {
-      "intro": "Gear by item level and use the tools available at the duty’s synced level. This example is for a White Mage in normal group content.",
+      "intro": "These loadouts cover synced story duties and early roulettes. Gear item level and key actions matter more here than a current raid best-in-slot set.",
       "entries": [
         {
           "id": "white-mage",
           "title": "White Mage normal-duty healing",
           "summary": "An accessible spell and lily setup for Main Scenario duties.",
           "steps": [
-            "Complete your Conjurer and White Mage job quests and equip the job stone. Prioritize appropriate Mind gear and item level.",
-            "Keep Regen or another appropriate recovery on the tank when needed. Use Holy on packs when you have the level and room, and use normal attacks or damage spells between heals.",
-            "Use lilies when available for movement or necessary recovery, spend Afflatus Misery once prepared, and plan a party heal around known raid-wide damage."
-          ]
+            "Use Holy to stun eligible dungeon packs when the tank is stable.",
+            "Heal using Regen and available cooldowns first, then lilies when synced high enough.",
+            "Keep healing ready for raid-wide attacks. Use Afflatus Misery after building the required lily uses."
+          ],
+          "sources": [
+            {
+              "label": "Square Enix White Mage action levels",
+              "url": "https://na.finalfantasyxiv.com/jobguide/whitemage/"
+            },
+            {
+              "label": "Ironworks and other level 50 gear",
+              "url": "https://ffxiv.consolegameswiki.com/wiki/Level_50_Gear_Guide"
+            }
+          ],
+          "gear": "Augmented Ironworks Magitek Cane and Ironworks Healing gear at level 50. Use Regen, Holy and level-appropriate lilies later.",
+          "stats": "Target item level 130 for early level-50 gear. Mind and weapon damage take priority over small substat choices. Equip the White Mage soul crystal.",
+          "upgrades": "Complete Conjurer and White Mage job quests. Buy the Ironworks Healing pieces and weapon with Poetics in Mor Dhona or the equivalent Sundry Splendors after the unlock."
+        },
+        {
+          "id": "warrior",
+          "title": "Warrior dungeon tank",
+          "summary": "Group enemies, maintain threat and rotate mitigation between pulls.",
+          "steps": [
+            "Keep Defiance on when tanking a dungeon and hit every enemy with your area combo.",
+            "Apply one mitigation before the enemies start their burst instead of exhausting all cooldowns at once.",
+            "Use Raw Intuition or its later upgrade during a dense pack and consume Beast Gauge with a synced spender during damage windows."
+          ],
+          "sources": [
+            {
+              "label": "Square Enix Warrior abilities",
+              "url": "https://na.finalfantasyxiv.com/jobguide/warrior/"
+            },
+            {
+              "label": "Ironworks Fending gear and acquisition",
+              "url": "https://ffxiv.consolegameswiki.com/wiki/Augmented_Ironworks_Armor_of_Fending"
+            }
+          ],
+          "gear": "Augmented Ironworks Magitek Axe and Ironworks Fending gear at level 50. Use Rampart and Thrill of Battle, then Raw Intuition and Bloodwhetting as levels permit.",
+          "stats": "Equip a Warrior soul crystal and target item level 130 as a level-50 gear bridge. Main gear Strength and Vitality come with the Fending set. Higher synced levels unlock more healing.",
+          "upgrades": "Complete Marauder and Warrior quests and purchase the axe and armour with Poetics. Pick up newer Poetics Fending sets as you reach later cap levels and unlock their vendors."
+        },
+        {
+          "id": "summoner",
+          "title": "Summoner mobile caster",
+          "summary": "Use elemental summons for travel-friendly damage without forcing every hard cast.",
+          "steps": [
+            "Summon Carbuncle outside combat and spend the appropriate major summon as it opens.",
+            "Use Titan or Garuda windows where available for movement-heavy parts and plan slower Ifrit actions for safe floor time.",
+            "Save Swiftcast for a raise when another party member is down and your team needs it."
+          ],
+          "sources": [
+            {
+              "label": "Square Enix Summoner action and level guide",
+              "url": "https://na.finalfantasyxiv.com/jobguide/summoner/"
+            },
+            {
+              "label": "Level 50 gear and Poetics vendor reference",
+              "url": "https://ffxiv.consolegameswiki.com/wiki/Level_50_Gear_Guide"
+            }
+          ],
+          "gear": "Augmented Ironworks Magitek Grimoire and Caster gear at level 50. Keep aetherflow actions, your available summons and Resurrection on the bar.",
+          "stats": "Equip the Summoner soul crystal and prioritize weapon damage, Intelligence and item level. The early Poetics set is item level 130. Actions and summon names change with level sync.",
+          "upgrades": "Finish the Arcanist and Summoner unlock, then buy Caster gear and the Summoner book with Poetics. Replace it at later Poetics vendors or use higher-item-level MSQ rewards."
         }
       ],
       "sources": [
@@ -2552,17 +3706,68 @@
       ]
     },
     "build": {
-      "intro": "Pick a reaction core, then build enough Energy Recharge to execute its rotation repeatedly.",
+      "intro": "These teams play differently: an off-field Vaporize core, a Hyperbloom trigger, or a charged-attack carry.",
       "entries": [
         {
           "id": "reverse-vape",
           "title": "Xiangling reverse Vaporize core",
           "summary": "Xiangling, Bennett and Xingqiu give Pyro damage, buffs and Hydro application.",
           "steps": [
-            "Invest in Xiangling’s Burst and Energy Recharge before chasing perfect crit ratios. Put sufficient recharge on Xingqiu and Bennett as well.",
-            "Apply Xingqiu’s Hydro using normal attacks during his Burst. Cast Xiangling’s Pyronado while Bennett’s buff applies to her.",
-            "Use Bennett’s Skill and collect the Pyro particles on Xiangling when she needs energy. Add an Anemo support or another flexible slot based on your available roster."
-          ]
+            "Apply Xingqiu’s Burst and set up Bennett’s field.",
+            "Cast Pyronado inside Bennett’s buff, then keep normal attacks going to trigger Xingqiu’s rain swords.",
+            "Funnel Bennett’s Skill particles into Xiangling after the damage window so the next rotation starts on time."
+          ],
+          "sources": [
+            {
+              "label": "Xiangling artifacts, ER and rotation guide",
+              "url": "https://keqingmains.com/q/xiangling-quickguide/"
+            },
+            {
+              "label": "The Catch exchange and refinement materials",
+              "url": "https://genshin-impact.fandom.com/wiki/%22The_Catch%22"
+            }
+          ],
+          "gear": "Xiangling with The Catch and 4-piece Emblem of Severed Fate, Bennett, Xingqiu, and Sucrose or another Anemo support.",
+          "stats": "Start around 200% Energy Recharge on Xiangling and tune from actual rotations. Use an Energy Recharge or ATK/EM sands according to uptime, Pyro goblet and Crit circlet. Level Pyronado first.",
+          "upgrades": "Exchange fish for The Catch at the Inazuma Fishing Association. Farm Emblem in Momiji-Dyed Court on Yashiori Island. Upgrade Xingqiu and Bennett’s recharge before spending time on Xiangling’s crit substats."
+        },
+        {
+          "id": "hyperbloom",
+          "title": "Kuki Hyperbloom",
+          "summary": "A reaction team whose damage comes from Kuki’s Elemental Mastery and level.",
+          "steps": [
+            "Put down Dendro Traveler’s lamp and start Xingqiu’s Hydro application.",
+            "Use Kuki’s Skill and stay near the cores while normal attacking to drive Xingqiu.",
+            "Refresh Dendro and Hydro before Kuki’s next skill window. Avoid accidentally blowing up the Traveler lamp with Pyro."
+          ],
+          "sources": [
+            {
+              "label": "KQM Kuki Shinobu Hyperbloom and gear",
+              "url": "https://keqingmains.com/q/shinobu-quickguide/"
+            }
+          ],
+          "gear": "Kuki Shinobu with Iron Sting and 4-piece Gilded Dreams, Dendro Traveler with 4-piece Deepwood Memories, Xingqiu, and a flex Dendro or Hydro teammate.",
+          "stats": "Raise Kuki to level 90 for Hyperbloom and use EM/EM/EM main stats. Build enough Energy Recharge on Dendro Traveler and Xingqiu for regular Bursts. Crit on Kuki does not increase normal Hyperbloom damage.",
+          "upgrades": "Resonate with a Sumeru Statue as Traveler for Dendro. Forge Iron Sting using a Northlander Sword Billet at a blacksmith. Farm Gilded and Deepwood together at Spire of Solitary Enlightenment in Sumeru."
+        },
+        {
+          "id": "neuvillette",
+          "title": "Neuvillette charged-attack carry",
+          "summary": "A ranged HP-scaling carry that benefits from varied Hydro reactions and interruption protection.",
+          "steps": [
+            "Set up teammate reactions and use Neuvillette’s Skill or Burst to create Sourcewater Droplets.",
+            "Absorb nearby droplets to start a charged beam without sitting through the full charge.",
+            "Move behind cover or a shield while beaming. Refresh support effects and droplets before starting another sequence."
+          ],
+          "sources": [
+            {
+              "label": "KQM Neuvillette stats, weapons, artifacts and teams",
+              "url": "https://keqingmains.com/neuvillette/"
+            }
+          ],
+          "gear": "Neuvillette with Prototype Amber and 4-piece Marechaussee Hunter. A practical core is Neuvillette, Fischl, Kazuha or Sucrose, and Zhongli or another defensive flex.",
+          "stats": "Prefer an HP or Hydro goblet according to your substats, an HP sands and a Crit circlet. Account for Hunter’s 36% in-combat Crit Rate at full stacks and start around 130% Energy Recharge, adjusting for team and weapon.",
+          "upgrades": "Forge Prototype Amber with a Northlander Catalyst Billet. Farm Marechaussee Hunter at Denouement of Sin in Fontaine and gather Fontemer Unihorns from Millennial Pearl Seahorse for ascension."
         }
       ],
       "sources": [
@@ -2632,17 +3837,72 @@
       ]
     },
     "build": {
-      "intro": "Use one target-facing damage dealer, a sustain, and support characters who can pay for the rotation.",
+      "intro": "Build for a specific engine: skill-point-efficient story fights, Super Break, or repeated debuff application.",
       "entries": [
         {
           "id": "balanced",
-          "title": "Weakness-aware story team",
-          "summary": "A resource-balanced squad that you can build with available characters.",
+          "title": "Low-cost story carry and sustain",
+          "summary": "Use a flexible early DPS and a healer who generates skill points between recoveries.",
           "steps": [
-            "Pick a main damage dealer whose element matches at least one current target, then add a healer or shielder for the fight.",
-            "Pair the attacker with a speed, damage or debuff support. Use a basic-attack-heavy teammate if you keep running out of Skill Points.",
-            "Improve weapons and survival first, then tune Speed and damage. Spend enough actions on toughness to create a safe Break before a large enemy attack."
-          ]
+            "Use Asta to buff and cover Fire weaknesses, and attack with the current best-matching element.",
+            "Basic attack with Natasha between heals so Dan Heng can keep using his Skill.",
+            "Use the shielder ahead of known burst rather than waiting until most of the party needs recovery."
+          ],
+          "sources": [
+            {
+              "label": "KQM starter team and relic investment guide",
+              "url": "https://hsr.keqingmains.com/misc/beginner-guide/"
+            },
+            {
+              "label": "Honkai Star Rail relic sets and acquisition",
+              "url": "https://www.prydwen.gg/star-rail/relic-sets"
+            }
+          ],
+          "gear": "Dan Heng (The Hunt), Asta, Preservation Trailblazer and Natasha. Equip comparable early Hunt gear and give Natasha Multiplication if available.",
+          "stats": "Use ATK or Crit on the main attacker, Speed boots on support when they improve turn order, and HP or Outgoing Healing on Natasha. A support speed of 134 is a later planning target, not a campaign gate.",
+          "upgrades": "Gather Musketeer and Passerby pieces from the Path of Drifting in Corridor of Fading Echoes. Natasha is made available during Belobog. Improve your Light Cones and main-stat pieces before using fuel to chase substats."
+        },
+        {
+          "id": "super-break",
+          "title": "Harmony Trailblazer Super Break",
+          "summary": "Fight around broken toughness with Xueyi or another breaker, a support, and Gallagher.",
+          "steps": [
+            "Activate the Trailblazer’s Ultimate before the key toughness break.",
+            "Break with the quickest useful character, then spend high-toughness-reduction attacks while the target stays broken.",
+            "Use Gallagher’s Basic attacks to fund the team and apply his Ultimate when recovery or toughness damage is needed."
+          ],
+          "sources": [
+            {
+              "label": "Harmony Trailblazer gear, effects and teams",
+              "url": "https://www.prydwen.gg/star-rail/characters/trailblazer-harmony"
+            },
+            {
+              "label": "Gallagher gear and Break Effect",
+              "url": "https://www.prydwen.gg/star-rail/characters/gallagher"
+            }
+          ],
+          "gear": "Harmony Trailblazer with Memories of the Past or Meshing Cogs, 4-piece Watchmaker, Gallagher with What Is Real?, Xueyi or another weakness-matching DPS, and Pela or Ruan Mei.",
+          "stats": "Prioritize Speed and Break Effect on Harmony Trailblazer. Start with 134 Speed if reachable and choose an Energy Regeneration rope when the Ultimate is late.",
+          "upgrades": "Unlock the Harmony path through the available story or account unlock. Farm Watchmaker in the Penacony Path of Dreamdive cavern. Buy What Is Real? in the Light Cone Manifest shop."
+        },
+        {
+          "id": "acheron",
+          "title": "Acheron debuff carry",
+          "summary": "Acheron’s Ultimate is charged by debuffs and the rest of the team sets up its damage turn.",
+          "steps": [
+            "Apply debuffs on separate character actions to build stacks and preserve skill points for Acheron.",
+            "Put Pela’s defence reduction in place before firing Acheron’s Ultimate.",
+            "Heal and refresh required debuffs before spending another Ultimate instead of using it as soon as it lights up."
+          ],
+          "sources": [
+            {
+              "label": "Acheron trace, equipment and rotations",
+              "url": "https://www.prydwen.gg/star-rail/characters/acheron"
+            }
+          ],
+          "gear": "Acheron with It’s Showtime or Good Night and Sleep Well, 4-piece Pioneer Diver and Izumo Gensei. Run Pela, Guinaifen and Gallagher as one accessible roster if you own them.",
+          "stats": "At E0 bring two other Nihility units for her trace. Build balanced Crit and ATK, then choose Speed or ATK boots to match your turn order. Use Effect Hit Rate on the debuffers where needed.",
+          "upgrades": "Farm Pioneer Diver in Path of Dreamdive at The Reverie (Dreamscape) and Izumo in the World 9 ornament set or its equivalent extraction. It’s Showtime is a Light Cone Manifest exchange."
         }
       ],
       "sources": [
@@ -2702,17 +3962,76 @@
       ]
     },
     "build": {
-      "intro": "Set up a solo skill bar with damage, self-healing and one answer to a dangerous attack.",
+      "intro": "These are base-class PvE loadouts. Use affordable crafted or overland pieces at CP160 and change one thing at a time as your role changes.",
       "entries": [
         {
           "id": "dragonknight",
-          "title": "Stamina Dragonknight story build",
-          "summary": "A two-handed or melee class setup that can survive without group support.",
+          "title": "Stamina Dragonknight two-handed solo",
+          "summary": "Keep damage-over-time active while Brawler and Vigor cover burst damage.",
           "steps": [
-            "Choose Stamina as the main resource, start with available Dragonknight and weapon skills, and place a heal on the accessible bar.",
-            "Open with a damage-over-time skill, then use a repeatable direct hit while effects tick. Block a heavy attack or roll out of the marked area.",
-            "Level with easily replaced gear and use your current skill tooltips before copying a named endgame set. Add sustain or defence if boss retries end with no resources."
-          ]
+            "Apply Noxious Breath and Venomous Claw before spending time on direct damage.",
+            "Use Brawler into several targets for its shield and cast Vigor before health drops too far.",
+            "Refresh Claw late enough for its ramping damage rather than overwriting it every time you can."
+          ],
+          "sources": [
+            {
+              "label": "Hunding’s Rage traits and crafting sites",
+              "url": "https://eso-hub.com/en/sets/hundings-rage"
+            },
+            {
+              "label": "Order’s Wrath crafting requirements",
+              "url": "https://eso-hub.com/en/sets/orders-wrath"
+            }
+          ],
+          "gear": "Two-handed weapon, 5-piece Hunding’s Rage and 5-piece Order’s Wrath when you can pair them. Slot Noxious Breath, Venomous Claw, Brawler and Resolving Vigor.",
+          "stats": "Allocate 64 Stamina at level 50 as a starting point. Use weapon damage, penetration and critical stats as gear allows. Raise health through food or armour if you repeatedly die before healing.",
+          "upgrades": "Ask a crafter or use a set station with 6 researched traits for Hunding’s Rage. Order’s Wrath needs 3 traits at Steadfast Hammer and Saw in High Isle. Gear below CP160 is temporary."
+        },
+        {
+          "id": "magplar",
+          "title": "Magicka Templar solo damage",
+          "summary": "A short-range caster with healing built into its attack loop.",
+          "steps": [
+            "Set Channeled Focus and cast Spear where enemies will stay.",
+            "Use Sweeps at a safe angle to damage and recover while enemies are close.",
+            "Move out of harmful ground before recasting. Use the emergency heal instead of expecting Sweeps to cover a large burst."
+          ],
+          "sources": [
+            {
+              "label": "Mother’s Sorrow item sources",
+              "url": "https://eso-hub.com/en/sets/mothers-sorrow"
+            },
+            {
+              "label": "Templar class skill morphs",
+              "url": "https://eso-hub.com/en/skills/templar"
+            }
+          ],
+          "gear": "Lightning staff and 5-piece Mother’s Sorrow plus Order’s Wrath. Slot Puncturing Sweep, Blazing Spear, Channeled Focus and a separate emergency heal.",
+          "stats": "Start with 64 Magicka at level 50, then balance critical chance, sustain and penetration. Use a health-and-Magicka meal before trying more difficult content solo.",
+          "upgrades": "Get Mother’s Sorrow from Deshaan overland bosses, delves, public dungeons or guild traders. Craft or commission Order’s Wrath at the High Isle set station. Replace both at CP160 if you farmed lower-level pieces."
+        },
+        {
+          "id": "healer",
+          "title": "Templar support healer",
+          "summary": "An entry group build using overhealing to activate an ally damage buff.",
+          "steps": [
+            "Set a heal-over-time where the group can stay in range and use Combat Prayer from behind them.",
+            "Keep healthy allies in the heal briefly to trigger Spell Power Cure’s overheal effect.",
+            "Save Breath of Life for rescue and use heavy staff attacks during quiet windows to recover resources."
+          ],
+          "sources": [
+            {
+              "label": "Spell Power Cure dungeon and effects",
+              "url": "https://eso-hub.com/en/sets/spell-power-cure"
+            },
+            {
+              "label": "ESO Hub Templar skills",
+              "url": "https://eso-hub.com/en/skills/templar"
+            }
+          ],
+          "gear": "Restoration Staff with Combat Prayer and Healing Springs, Templar Extended Ritual and Breath of Life, 5-piece Spell Power Cure and a crafted interim set.",
+          "stats": "Start with 64 Magicka at level 50, with Magicka Recovery on jewelry if sustain is the bottleneck. Prefer enough Magicka and Spell Damage to maintain healing and protection across both bars.",
+          "upgrades": "Farm Spell Power Cure from White-Gold Tower or equip an available crafted healing set until the pieces drop. Level the Restoration Staff line by completing activities with its skills slotted."
         }
       ],
       "sources": [
@@ -2796,17 +4115,76 @@
       ]
     },
     "build": {
-      "intro": "Byleth’s flying mage option requires DLC and a specific certification. A grounded caster avoids that requirement.",
+      "intro": "Choose between mobile magic, a physical flier and a reliable ranged finisher. Certification ranks are shared targets, with unit-specific stats growing along the way.",
       "entries": [
         {
           "id": "dark-flier",
           "title": "Dark Flier Byleth",
           "summary": "A mobile black-magic option for female Byleth with DLC access.",
           "steps": [
-            "Aim for B+ Reason and C Flying using faculty training and class practice. Use an Abyssian Exam Pass when certification is available.",
-            "Equip a compatible flying battalion and keep a spell covering your intended targets. Use flight and Canto to escape attack range after acting.",
-            "Keep your healing and sword options if useful, but plan around the class’s magic and movement. Use an available grounded spell class if the DLC or eligibility condition is missing."
-          ]
+            "Use spell range to target enemies without entering their overlapping attack ranges.",
+            "Move away with Canto after casting instead of ending the turn next to the target.",
+            "Keep another unit nearby for healing and equip a usable flying battalion before each mission."
+          ],
+          "sources": [
+            {
+              "label": "Dark Flier certification and class abilities",
+              "url": "https://fireemblemwiki.org/wiki/Dark_Flier"
+            },
+            {
+              "label": "Caduceus Staff paralogue and bonuses",
+              "url": "https://fireemblemwiki.org/wiki/Caduceus_Staff"
+            }
+          ],
+          "gear": "Female Byleth, a battalion compatible with flying, and Caduceus Staff for +1 offensive spell range.",
+          "stats": "Requires the DLC class and an Abyssian Exam Pass. Aim for B+ Reason and C Flying. Favor Magic and Speed while retaining enough Charm to land the equipped gambit.",
+          "upgrades": "Train Reason and Flying through faculty or advanced drills. Get Caduceus Staff from Seteth and Flayn’s An Ocean View paralogue. Obtain an Abyssian Exam Pass and certify once eligible."
+        },
+        {
+          "id": "wyvern",
+          "title": "Wyvern Lord player-phase striker",
+          "summary": "Use high Strength, flight and Canto to hit a weak point and retreat.",
+          "steps": [
+            "Fly around the main formation and check the forecast for an isolated target.",
+            "Initiate with Death Blow active and use the weapon that gives the reliable kill.",
+            "Canto out of enemy bow range after attacking, or dismount in terrain where it protects you."
+          ],
+          "sources": [
+            {
+              "label": "Wyvern Lord rank requirements and abilities",
+              "url": "https://fireemblemwiki.org/wiki/Wyvern_Lord"
+            },
+            {
+              "label": "Death Blow from Brigand mastery",
+              "url": "https://fireemblemwiki.org/wiki/Death_Blow"
+            }
+          ],
+          "gear": "Killer Axe+ when you can maintain its durability, Iron Axe+ for routine strikes and a compatible flying battalion. Master Brigand for Death Blow.",
+          "stats": "Aim for level 30, Axe A, Flying A and Lance C for Wyvern Lord. Use Strength and physical Hit to determine whether to take the critical option. Keep enough Speed or a retreat path to avoid doubles.",
+          "upgrades": "Train a suitable physical unit across Brigand and Wyvern Rider before certifying at Master tier. Forge or repair Killer Axe+ at the monastery blacksmith with the required Black-Sand Steel."
+        },
+        {
+          "id": "sniper",
+          "title": "Shamir Hunter’s Volley Sniper",
+          "summary": "A predictable two-shot physical finisher for enemies your frontline has contained.",
+          "steps": [
+            "Keep the frontline between Shamir and melee enemies.",
+            "Use Hunter’s Volley to secure two attacks when a normal shot would fail to double.",
+            "Spend Killer Bow+ on high-confidence kill turns and conserve its durability during cleanup."
+          ],
+          "sources": [
+            {
+              "label": "Shamir recruitment and starting class",
+              "url": "https://fireemblemwiki.org/wiki/Shamir"
+            },
+            {
+              "label": "Fire Emblem Wiki Sniper mastery",
+              "url": "https://fireemblemwiki.org/wiki/Class_mastery"
+            }
+          ],
+          "gear": "Killer Bow+, Iron Bow+ and a hit-boosting battalion. Keep Shamir in Sniper to use Hunter’s Volley.",
+          "stats": "Recruitment commonly checks Byleth level 15 from Chapter 6. Hunter’s Volley requires 150 Sniper class experience. Prioritize Strength, Dexterity and Hit over Speed for the two-hit combat art.",
+          "upgrades": "Recruit Shamir at Garreg Mach and master Sniper before switching classes. Forge Killer Bow+ at the blacksmith and keep Black-Sand Steel to repair it. Use Iron Bow+ while building mastery."
         }
       ],
       "sources": [
@@ -2910,17 +4288,76 @@
       ]
     },
     "build": {
-      "intro": "Build a party around roles rather than only around the strongest individual damage units.",
+      "intro": "Build whole squads around terrain and tactical points. Weapons are tied to their units, so pick the relevant upgrade node at the Smithy.",
       "entries": [
         {
           "id": "balanced",
-          "title": "Serenoa frontline and ranged control",
-          "summary": "A widely available core with Erador, Geela and Hughette.",
+          "title": "Erador choke-point squad",
+          "summary": "A durable formation where Serenoa and Geela capitalize on Erador’s control.",
           "steps": [
-            "Put Serenoa behind or beside your frontline so he can punish enemies engaged by Erador. Give Geela a route to heal without exposing her to a flank.",
-            "Use Hughette’s height and ranged control to delay attacks while your main group clears a choke point.",
-            "Invest scarce weapon upgrades in a tank, healer and repeatable source of damage first. Build substitutes for battles that split the party or deny elevation."
-          ]
+            "Put Erador at the narrow approach and taunt only the enemies likely to reach him.",
+            "Position Serenoa to hit a flank or trigger a follow-up while Geela stays one move behind.",
+            "Save a heal and keep a second retreat route if an enemy can bypass the choke."
+          ],
+          "sources": [
+            {
+              "label": "Triangle Strategy unit selection and roles",
+              "url": "https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/79838/principle-of-character-selection"
+            },
+            {
+              "label": "Smithy weapon upgrades",
+              "url": "https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/81587/preferred-weapon-upgrades"
+            }
+          ],
+          "gear": "Erador with Provoke and physical-defence upgrades, Serenoa with Hawk Dive, Geela with Cure Wounds, and a Defence or HP accessory of your choice.",
+          "stats": "Prioritize Erador’s Physical Defence and HP, then Serenoa’s Strength and Geela’s Magic Attack. Keep enough TP for Provoke and at least one heal when enemies arrive.",
+          "upgrades": "Use the Smithy in the Encampment to upgrade Erador’s defence and Serenoa’s weapon damage. Earn replacement materials from story rewards and repeatable mock battles. Promote your core units when their class medals open."
+        },
+        {
+          "id": "archers",
+          "title": "Hughette high-ground control",
+          "summary": "Win time with Blind and Immobilize while melee allies finish the front.",
+          "steps": [
+            "Fly to elevation outside the enemy archers’ effective range.",
+            "Blind damage dealers or pin melee targets that can otherwise reach Geela.",
+            "Use the turn-order bar before ending. Move if a fast ranged target will act before Hughette can escape."
+          ],
+          "sources": [
+            {
+              "label": "Hughette skill and terrain guide",
+              "url": "https://progameguides.com/project-triangle-strategy/how-use-hughette-bucklar-triangle-strategy-unit-guide/"
+            },
+            {
+              "label": "Exact Hughette weapon upgrade node",
+              "url": "https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/81587/preferred-weapon-upgrades"
+            }
+          ],
+          "gear": "Hughette with Blinding Arrow and Shadowstitching Arrow, plus an accuracy accessory you can already craft or buy. Use the named Blinding Arrow Duration +1 weapon node.",
+          "stats": "Prioritize Hit and Speed. Reserve TP for Shadowstitching when stopping the target’s movement matters more than steady damage.",
+          "upgrades": "Unlock the bow upgrade path at the Encampment Smithy. Select Blinding Arrow Duration +1 when the node appears, and earn materials from Mental Mock Battles if the story rewards are spoken for."
+        },
+        {
+          "id": "frederica",
+          "title": "Frederica and Julio spell battery",
+          "summary": "Keep a strong caster funded while another unit holds the front.",
+          "steps": [
+            "Use Julio to fund and buff Frederica before her damage turn.",
+            "Use Scorch on a useful group and Blazing Chains when one stronger target needs to fall.",
+            "Move off flammable or exposed ground before ending the turn and keep another damage type for fire-resistant foes."
+          ],
+          "sources": [
+            {
+              "label": "Preferred Frederica weapon upgrades",
+              "url": "https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/81587/preferred-weapon-upgrades"
+            },
+            {
+              "label": "Triangle Strategy recruit requirements",
+              "url": "https://www.neoseeker.com/triangle-strategy/guides/Character_Recruitment_Guide"
+            }
+          ],
+          "gear": "Frederica with Scorch and Blazing Chains, Julio with Moment of Truth, and a frontline unit that can keep the caster out of direct attack range.",
+          "stats": "Prioritize Magic Attack on Frederica and enough Speed for Julio to supply TP before her turn. Keep one TP buffer for an emergency reposition or utility skill.",
+          "upgrades": "Recruit Julio through his available Character Story once convictions allow it. Use the Encampment Smithy for Magic Attack and the Blazing Chains Damage Up node. Collect higher-tier materials through the story or mock battles."
         }
       ],
       "sources": [
@@ -3021,17 +4458,80 @@
       ]
     },
     "build": {
-      "intro": "Use tactics conditions so attacks find the right target without exhausting points on a poor matchup.",
+      "intro": "Build for the combat forecast: a protected mixed unit, mobile cavalry, or a flying anti-cavalry unit.",
       "entries": [
         {
           "id": "formation",
           "title": "Early Alain formation",
           "summary": "A durable front with back-row recovery and anti-armour help.",
           "steps": [
-            "Place Alain in front of a caster or healer. Use a complementary attacker who can handle an armoured enemy.",
-            "Prioritize low-health allies for limited heals, and one attack condition that sends anti-armour or anti-flying damage to the right target.",
-            "Use the forecast and mock battles to catch passive point conflicts. Add another formation with a different movement or damage profile instead of asking one group to solve every map."
-          ]
+            "Set Sharon's heal to prioritize injured allies.",
+            "Direct the caster’s magic at armoured foes whose protection stops Alain’s basic attack.",
+            "Recheck the forecast whenever the first round spends all PP before the important guard or heal."
+          ],
+          "sources": [
+            {
+              "label": "Atlus official tactics and formations guide",
+              "url": "https://unicornoverlord.atlus.com/media/pdf/unicorn_overlord_tips_v2.pdf#page=10"
+            },
+            {
+              "label": "Runic Sword acquisition",
+              "url": "https://unicornoverlord.fandom.com/wiki/Runic_Sword"
+            },
+            {
+              "label": "Lapis Pendant sources",
+              "url": "https://unicornoverlord.fandom.com/wiki/Lapis_Pendant"
+            }
+          ],
+          "gear": "Alain in front, with Sharon and Auch or another magic attacker behind. Runic Sword for Alain is an optional anti-armour switch and Lapis Pendant gives +1 PP to a support.",
+          "stats": "Prioritize Alain’s guard and survivability. Reserve passive points for an ally guard or emergency heal and favor initiative on the magic attacker if armour must fall first.",
+          "upgrades": "Buy Runic Sword at Ouvrir Harbor for 12,000G if that investment fits the route. Exchange 20 Divine Shards at Rondmort Church for an early Lapis Pendant or collect the one from Cornia Treasure Map 5."
+        },
+        {
+          "id": "cavalry",
+          "title": "Clive cavalry pursuit",
+          "summary": "Fast capture and a strong opening when the target is vulnerable to cavalry.",
+          "steps": [
+            "Set order so Cavalier Call or equivalent support helps the main cavalry attacks.",
+            "Use the mounted leader to seize open objectives, then check the combat forecast before running into spearmen, flyers or heavy protection.",
+            "Choose the spear’s Truestrike option when evasion is the real blocker rather than using it on every opponent."
+          ],
+          "sources": [
+            {
+              "label": "Cornia quests, towns and equipment",
+              "url": "https://www.neoseeker.com/unicorn-overlord/Call_to_Action"
+            },
+            {
+              "label": "Atlus formation positioning and unit leaders",
+              "url": "https://unicornoverlord.atlus.com/media/pdf/unicorn_overlord_tips_v2.pdf#page=4"
+            }
+          ],
+          "gear": "Clive with Unwavering Spear, another Knight such as Adel when recruited, and a supporting healer or shield-bearer.",
+          "stats": "Prioritize Physical Attack and enough Initiative to open ahead of the target. Keep AP for a decisive active and PP if you rely on cavalry synergy.",
+          "upgrades": "Buy Unwavering Spear for 3,000G at Ouvrir Harbor. Recruit cavalry through the early Cornia route and spend Honors at a fort to expand the formation. Promote when your Renown and Honors allow it."
+        },
+        {
+          "id": "gryphon",
+          "title": "Fran flying anti-cavalry squad",
+          "summary": "Cross obstacles quickly and use an attack that can clear multiple cavalry units.",
+          "steps": [
+            "Set High Swing to prioritize a cavalry row when one is present.",
+            "Send the flying leader across terrain to an objective, with a ground unit covering garrisoned archers.",
+            "Change the row target or insert defence when the forecast says archers beat the flyer before it attacks."
+          ],
+          "sources": [
+            {
+              "label": "Atlus tactics and formation examples",
+              "url": "https://unicornoverlord.atlus.com/media/pdf/unicorn_overlord_tips_v2.pdf#page=10"
+            },
+            {
+              "label": "Unicorn Overlord Cornia route and recruitment",
+              "url": "https://www.neoseeker.com/unicorn-overlord/Call_to_Action"
+            }
+          ],
+          "gear": "Fran’s starting Gryphon Knight axe, a Carnelian Pendant for +1 AP when available, and a frontline defender. Put an accurate archer or support in the free slot if you need the coverage.",
+          "stats": "Prioritize Physical Attack and Hit on Fran, then initiative if a row attack must land before the front collapses. Give the defender enough PP to cover the incoming shots you expect.",
+          "upgrades": "Recruit Fran through the Cornia main arc. Check fortified town shops for Pendants and buy the Carnelian when it opens a useful extra action. At the fort, invest in formation size before buying weapons for slots you cannot deploy."
         }
       ],
       "sources": [
@@ -3111,17 +4611,76 @@
       ]
     },
     "build": {
-      "intro": "Leave enough time for town, mining and fishing. Expand the farm after it saves labour, not simply because you can afford more seeds.",
+      "intro": "Choose an income plan that fits your farm days. These playstyles use skill levels, recipes, machine throughput and seasonal timing.",
       "entries": [
         {
           "id": "year-one",
-          "title": "Year-one crop, mine and sprinkler plan",
-          "summary": "Balance immediate cash with setup that frees time later in the year.",
+          "title": "Quality Sprinkler crop farm",
+          "summary": "Use early watering time to invest in a larger field that can largely water itself.",
           "steps": [
-            "Plant a manageable spring field and save crops needed by your actual bundle layout before shipping. Keep some gold for Summer 1.",
-            "Use rainy days and elevator checkpoints to gather ore. Work toward Farming level 6 and Quality Sprinklers if automating a modest plot fits your goals.",
-            "Expand to match your sprinklers and growing calendar, then save a reserve for livestock and tools. Choose short crops when a slow one would miss the season."
-          ]
+            "Plant only what you can water and harvest in the remaining season.",
+            "Use sprinklers on the highest-maintenance crops and reserve some gold for Summer or Fall day one.",
+            "Save any required bundle items before shipping. Use the newly free hours to mine or fish."
+          ],
+          "sources": [
+            {
+              "label": "Quality Sprinkler recipe, tiles and unlock",
+              "url": "https://stardewvalleywiki.com/Quality_Sprinkler"
+            },
+            {
+              "label": "Stardew Valley Farming professions",
+              "url": "https://stardewvalleywiki.com/Farming"
+            }
+          ],
+          "gear": "Watering Can, quality sprinklers, a field of ripe-date-compatible crops and a separate row for bundle items.",
+          "stats": "Reach Farming 6 for Quality Sprinklers. Each waters 8 surrounding tiles and takes 1 Iron Bar, 1 Gold Bar and 1 Refined Quartz. Tiller at Farming 5 adds 10% to most crop sales.",
+          "upgrades": "Mine iron from the frozen part of the Mines and gold on lower floors. Smelt ore and Refined Quartz, then craft sprinklers from the Farming 6 recipe. Upgrade the watering can at Clint before a rainy day if crops still need hand watering."
+        },
+        {
+          "id": "fish-smoker",
+          "title": "Fishing and smoked-fish income",
+          "summary": "Spend less time watering and make high-value catches worth the fuel.",
+          "steps": [
+            "Fish the best accessible spot for the weather and available hours.",
+            "Smoke the catches where the extra price is worth a Coal, then sell low-value catches unprocessed.",
+            "Keep fish needed for Community Center bundles separate from your processing chest."
+          ],
+          "sources": [
+            {
+              "label": "Fish Smoker price, recipe and effects",
+              "url": "https://stardewvalleywiki.com/Fish_Smoker"
+            },
+            {
+              "label": "Fishing levels and professions",
+              "url": "https://stardewvalleywiki.com/Fishing"
+            }
+          ],
+          "gear": "Bamboo Pole early, Iridium Rod with bait or tackle later, Fish Smoker and a supply of Coal.",
+          "stats": "Buy the Iridium Rod at Fishing 6. Fisher gives +25% fish sale price at level 5 and Angler gives +50% at level 10 instead of +25%. The smoker doubles the fish value before applicable profession effects.",
+          "upgrades": "Willy gives the Bamboo Pole. His Fish Shop sells the smoker recipe for 10,000g. Craft with 10 Hardwood and one each Sea Jelly, River Jelly and Cave Jelly. Riverland Farm starts with a smoker."
+        },
+        {
+          "id": "artisan",
+          "title": "Preserves-to-wine artisan farm",
+          "summary": "Use shorter jar batches early, then shift expensive fruit to kegs as capacity grows.",
+          "steps": [
+            "Put lower-base-value surplus fruit or vegetables into jars for shorter processing.",
+            "Reserve kegs for higher-value fruit such as Starfruit or Ancient Fruit if you grow them.",
+            "Plan around the machines you actually own. Sell some raw crops if waiting for processing would stall the next season."
+          ],
+          "sources": [
+            {
+              "label": "Preserves Jar recipe, duration and prices",
+              "url": "https://stardewvalleywiki.com/Preserves_Jar"
+            },
+            {
+              "label": "Keg recipe and processing table",
+              "url": "https://stardewvalleywiki.com/Keg"
+            }
+          ],
+          "gear": "Preserves Jars, Kegs, Tappers on oak trees and a designated fruit storage chest.",
+          "stats": "Preserves Jar unlocks at Farming 4, Keg at Farming 8 and Artisan at Farming 10 after Tiller. Artisan raises most artisan goods’ prices by 40%.",
+          "upgrades": "Craft jars with 50 Wood, 40 Stone and 8 Coal. Craft each Keg with 30 Wood, 1 Copper Bar, 1 Iron Bar and 1 Oak Resin. Use Tappers on mature oak trees early to prepare for the Keg bottleneck."
         }
       ],
       "sources": [
@@ -3233,17 +4792,80 @@
       ]
     },
     "build": {
-      "intro": "Undertale’s Pacifist setup is about survival and route choices, with no EXP from enemy kills.",
+      "intro": "Undertale changes what is viable with the ending route. Choose defensive gear for a spare run and different items when you intend to fight.",
       "entries": [
         {
           "id": "pacifist",
-          "title": "Pacifist defence and healing",
-          "summary": "Carry armour, safe healing and a plan for each encounter’s nonlethal action.",
+          "title": "Pacifist survival",
+          "summary": "Stay at zero EXP and give yourself more margin in long patterns.",
           "steps": [
-            "Check that EXP stays at zero. Inspect ACT options or flee rather than weakening targets with attacks that might kill.",
-            "Upgrade armour when it helps and carry healing food for demanding boss patterns.",
-            "After Snowdin and Waterfall, finish Papyrus’s and Undyne’s friendship events. After your Neutral completion, follow the letter and lab route instead of grinding for levels."
-          ]
+            "Use ACT, Mercy or Flee instead of attacking for damage.",
+            "Keep enough healing to spend one turn recovering during difficult patterns.",
+            "Complete the friendship events even if the gear already makes the fights easy."
+          ],
+          "sources": [
+            {
+              "label": "Torn Notebook price and effects",
+              "url": "https://undertale.wiki/w/Torn_Notebook"
+            },
+            {
+              "label": "Cloudy Glasses price and effects",
+              "url": "https://undertale.wiki/w/Cloudy_Glasses"
+            },
+            {
+              "label": "Temmie Armor unlock and price",
+              "url": "https://undertale.wiki/w/Temmie_Armor"
+            }
+          ],
+          "gear": "Torn Notebook, Cloudy Glasses, Cinnamon Bunny or other food you can restock. Temmie Armor is an optional late safety net where available.",
+          "stats": "Keep EXP at 0 and LV at 1. Torn Notebook gives +2 AT and extra invulnerability. Temmie Armor gives +20 DF but can be expensive.",
+          "upgrades": "Gerson sells Torn Notebook for 55G and Cloudy Glasses for 30G. At Tem Shop, pay 1,000G for college before the armour is offered. Its price falls after deaths."
+        },
+        {
+          "id": "neutral",
+          "title": "Neutral short-fight damage",
+          "summary": "A straightforward attack setup with a recovery boost when you need it.",
+          "steps": [
+            "Time every swing’s attack confirmations rather than treating a multi-hit weapon as one press.",
+            "Use the Pan before consuming expensive food to get more from the item.",
+            "If you want to change to a Pacifist ending later, check your EXP before assuming this run can qualify."
+          ],
+          "sources": [
+            {
+              "label": "Undertale weapon and armour effects",
+              "url": "https://undertale.wiki/w/Armour"
+            },
+            {
+              "label": "Burnt Pan route and timing",
+              "url": "https://undertale.wiki/w/Pan"
+            }
+          ],
+          "gear": "Ballet Shoes early, Burnt Pan and Stained Apron once Hotland is accessible. Use your best available food when a boss has long strings.",
+          "stats": "Ballet Shoes add +7 AT. Burnt Pan adds +10 AT and +4 HP per healing consumable. Stained Apron adds +11 DF and periodic healing.",
+          "upgrades": "Find Ballet Shoes in the Waterfall grass. Get Burnt Pan using the side vent in Hotland’s Magma Chamber. Pick up Stained Apron on the Hotland side path when present on your route."
+        },
+        {
+          "id": "sans",
+          "title": "Genocide finale inventory",
+          "summary": "For the Sans encounter, pick recovery and invulnerability benefits over raw damage.",
+          "steps": [
+            "Use a small heal only if the next pattern needs it and save big recovery for low health.",
+            "Stay still through blue bones where appropriate and learn the menu attack positions.",
+            "Continue the attack sequence after the false Mercy offer. Do not spend turns trying to optimize outgoing damage."
+          ],
+          "sources": [
+            {
+              "label": "Sans mechanics and invulnerability interactions",
+              "url": "https://undertale.wiki/w/Sans_in_battle"
+            },
+            {
+              "label": "Burnt Pan healing bonus and location",
+              "url": "https://undertale.wiki/w/Pan"
+            }
+          ],
+          "gear": "Burnt Pan with Cloudy Glasses. If you prefer more invulnerability over the Pan’s recoveries, use Torn Notebook. Carry a saved Butterscotch Pie and available large restores.",
+          "stats": "Pan adds 4 HP to each healing item. Sans dodges ordinary attacks during his main sequence, so weapon AT is not the practical lever.",
+          "upgrades": "Save the Ruins pie in the dimensional box. Buy the Waterfall equipment from Gerson and collect the Pan in Hotland before the late route takes you away from shops."
         }
       ],
       "sources": [
@@ -3343,17 +4965,64 @@
       ]
     },
     "build": {
-      "intro": "Build for one repeatable staff attack, a Magick source, and room to move between Omega attacks.",
+      "intro": "Plan for boons offered during the run. The Staff emphasizes stable range, Pan uses homing knives, and Charon detonates Casts.",
       "entries": [
         {
           "id": "staff",
           "title": "Witch’s Staff Omega starter",
           "summary": "A ranged and mid-range plan using the Melinoë aspect.",
           "steps": [
-            "Start with the basic Staff and pick an Attack or Special boon you can activate repeatedly. Avoid spending every early reward on setup for a rare synergy.",
-            "Take a Gain boon when you start using Omega attacks frequently, and use the Cast to hold small enemies at a predictable distance.",
-            "Use Omega attacks after a Guardian finishes an attack. Prioritize health or a defensive Arcana when the run keeps failing before reaching the boss."
-          ]
+            "Use normal strikes on short openings and place a Cast under groups before charging.",
+            "Trigger Lucid Gain by letting the Cast expire when it fits the encounter’s timing.",
+            "Save Omega strikes for enemies that will stay lined up long enough to absorb the hit."
+          ],
+          "sources": [
+            {
+              "label": "Staff Aspect of Melinoë boons and keepsakes",
+              "url": "https://hades2.guide.neonspace.dev/knowledge/builds/witchs-staff-aspect-of-melinoe/"
+            }
+          ],
+          "gear": "Witch’s Staff, Aspect of Melinoë. Try Nova Strike, Lucid Gain and a Cast that works in your preferred range. Open with Harmonic Photon to favor Apollo.",
+          "stats": "Raise available Grasp for survival and Magick Arcana. Keep enough Magick for two planned Omega moves before accepting Priming, and fit a Death Defiance source when learning a Guardian.",
+          "upgrades": "Staff is available at the start. Unlock Aspects of Night and Darkness at the Cauldron when offered and rank the staff at the Silver Pool. Give Apollo Nectar for Harmonic Photon."
+        },
+        {
+          "id": "pan",
+          "title": "Pan homing Omega Special",
+          "summary": "Put enemies in a Cast, then let the charged knives find them.",
+          "steps": [
+            "Put the Cast where the target will stop, not where it began moving.",
+            "Charge Omega Special outside immediate melee. Send the volley while the target is inside the Cast.",
+            "Use shorter volleys or basic attacks against fast enemies when a full channel is unsafe."
+          ],
+          "sources": [
+            {
+              "label": "Pan unlock materials, boons and play pattern",
+              "url": "https://hades2.guide.neonspace.dev/knowledge/builds/sister-blades-aspect-of-pan/"
+            }
+          ],
+          "gear": "Sister Blades with Aspect of Pan, Poseidon’s Wave Flourish, and a Magick recovery boon. Start with Vivid Sea for Poseidon if you have it.",
+          "stats": "Prioritize repeatable Magick income before more knife damage. Rank the aspect for its volley benefits. Leave enough max Magick for another charge when the target moves.",
+          "upgrades": "Unlock Pan at the Silver Pool for 2 Wool and 2 Shaderot. Get Wool from Polyphemus in Ephyra and gather Shaderot in Tartarus. Later aspect ranks use Nightmare."
+        },
+        {
+          "id": "charon",
+          "title": "Charon Cast detonation axe",
+          "summary": "A ranged detonation rotation with a slower but powerful setup.",
+          "steps": [
+            "Put down the Cast and take a short step to create a safe channel line.",
+            "Send Omega Special through the Cast to detonate it. Use its range instead of charging from inside the boss.",
+            "Reposition and refresh the ring when enemies move. Use ordinary axe hits during moments that are too short for a full detonation."
+          ],
+          "sources": [
+            {
+              "label": "Charon aspect requirements and Cast effects",
+              "url": "https://hades2.guide.neonspace.dev/knowledge/builds/moonstone-axe-aspect-of-charon/"
+            }
+          ],
+          "gear": "Moonstone Axe with Aspect of Charon, Apollo’s Solar Ring and Lucid Gain. Choose a Special boon such as Sworn Flourish to improve the follow-up.",
+          "stats": "Preserve the Magick to charge Omega Special repeatedly. Prioritize Cast damage and usable channel time over ordinary axe attack damage.",
+          "upgrades": "Unlock Charon at the Silver Pool for 3 Obol Points and 3 Pearls. Claim Obol Points from Charon’s reward system and Pearls from Scylla in Oceanus. Use Nightmare for the subsequent ranks."
         }
       ],
       "sources": [
