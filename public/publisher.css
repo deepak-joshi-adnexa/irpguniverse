@@ -53,6 +53,11 @@
 .ncart.publisher-art .publisher-wordmark { height: 64px; margin-top: 70px; }
 .publisher-shelf { padding-block: 30px 42px; }
 .publisher-home { padding: 0; }
+.publisher-home .grid > * { animation: none; }
+.publisher-home #lib, .publisher-home #realms, .publisher-home #feat {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 760px;
+}
 .publisher-brand-mark { display: inline-block; flex: none; vertical-align: middle; object-fit: contain; }
 .publisher-notes-title {
   padding: 26px;
@@ -120,6 +125,9 @@
   .publisher-shelf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 480px) {
+  .publisher-home #grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .publisher-home #grid .cv { aspect-ratio: 1 / 1; }
+  .publisher-home #grid .cv h4 { font-size: 1rem; inset-inline: 9px; }
   .publisher-shelf-grid { gap: 10px; }
   .publisher-pick h3, .publisher-pick p { margin-inline: 10px; }
   .publisher-pick-art { padding: 8px; }
