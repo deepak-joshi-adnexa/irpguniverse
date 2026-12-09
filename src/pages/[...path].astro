@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { publisherLayout } from '../lib/publisher-layout';
 import { gameArt } from '../lib/game-art';
+import { legacyDemoPaths } from '../lib/crawl-paths.mjs';
 export async function getStaticPaths() {
   const names = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data.name]));
   return (await getCollection('templates')).map(({ data }) => ({
@@ -48,7 +49,7 @@ if (topic) schema.push({
   mainEntityOfPage: url, image: art && new URL(art, Astro.site).href, author: brand,
 });
 ---
-<Base chrome={false} {title} {description} {styles} {scripts} {schema} article={Boolean(topic)}>
+<Base chrome={false} {title} {description} {styles} {scripts} {schema} article={Boolean(topic)} noindex={legacyDemoPaths.has(route)}>
   <Fragment set:html={publisherLayout(route, body)} />
 </Base>
 

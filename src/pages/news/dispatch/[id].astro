@@ -6,6 +6,7 @@ export const prerender = false;
 const story = (await readNewsroom().catch(() => [])).find(item => item.id === Astro.params.id);
 if (!story) return new Response('Dispatch not found', { status: 404, headers: { 'X-Robots-Tag': 'noindex' } });
 const dateText = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(story.announced));
+const publishedText = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(story.published));
 const answer = story.editorial?.answer ?? `${story.name} published a ${story.kind.toLowerCase()} announcement on ${dateText}. Check the studio’s notes for platform availability and changes that affect your save, build, or next session.`;
 const guide = '/games/' + story.game + '/';
 const ogPath = '/og/games--' + story.game + '.png';
@@ -13,7 +14,8 @@ const schema = {
   '@context': 'https://schema.org', '@type': 'NewsArticle', headline: story.title,
   description: answer, datePublished: story.published, isBasedOn: story.source,
   image: new URL(ogPath, Astro.site).href, mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
-  author: { '@type': 'Organization', name: 'IRPGUniverse' },
+  author: { '@type': 'Organization', name: 'IRPGUniverse', url: new URL('/legal/about/', Astro.site).href },
+  publisher: { '@type': 'Organization', name: 'IRPGUniverse', logo: { '@type': 'ImageObject', url: new URL('/brand/mark.png', Astro.site).href } },
 };
 ---
 <Base title={story.title} description={answer} article {ogPath} styles={['/pages.css','/polish.css']} schema={[schema]}>
@@ -21,11 +23,11 @@ const schema = {
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/news/dispatch/">Studio dispatches</a></nav>
     <GameBanner slug={story.game} title={story.name} />
     <article class="publisher-field-note">
-      <p class="eyebrow">Studio dispatch · <time datetime={story.announced}>{dateText}</time></p>
+      <p class="eyebrow">Studio dispatch · Published <time datetime={story.published}>{publishedText}</time></p>
       <h1>{story.title}</h1>
       <p class="publisher-answer">{answer}</p>
       <h2>What the studio announced</h2>
-      <p><a href={story.source}>{story.sourceTitle}</a></p>
+      <p><a href={story.source}>{story.sourceTitle}</a> · <time datetime={story.announced}>{dateText}</time></p>
       {story.editorial && <>
         {story.editorial.sections.map(section => <section><h2>{section.heading}</h2><p>{section.body}</p></section>)}
         <p><a href={story.editorial.source}>Read the publisher’s full release notes</a></p>

@@ -10,6 +10,7 @@ const home = readFileSync(new URL('../dist/client/index.html', import.meta.url))
 const homeVariants = { br: brotliCompressSync(home), gzip: gzipSync(home) };
 const templates = JSON.parse(readFileSync(new URL('../src/content/templates.json', import.meta.url), 'utf8'));
 const redirects = new Map(templates.map(({ original, route }) => [original, route]));
+redirects.set('/sitemap.xml', '/sitemap-index.xml');
 const archivePosts = JSON.parse(readFileSync(new URL('../src/content/wordpress-posts.json', import.meta.url), 'utf8'));
 const postPaths = new Map(archivePosts.map(({ wpId, slug }) => [String(wpId), '/' + slug + '/']));
 for (const [path, target] of [['/home', '/'], ['/home-2', '/'], ['/blog', '/archive/'], ['/contact', '/legal/contact/']]) {

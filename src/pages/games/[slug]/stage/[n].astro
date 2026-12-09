@@ -18,13 +18,20 @@ const description = excerpt || (section.number ? `Follow ${section.title.toLower
   : `Browse the draft walkthrough overview for ${title}.`);
 const body = section.number > 0 ? section.html.replace(/^<h2>.*?<\/h2>\s*/s, '') : section.html;
 const art = gameArt(game).image;
+const trail = [['Home', '/'], ['Walkthroughs', '/walkthroughs/'], [title, hub], [section.title, Astro.url.pathname]];
+const breadcrumbs = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: trail.map(([name, path], index) => ({
+    '@type': 'ListItem', position: index + 1, name, item: new URL(path, Astro.site).href,
+  })),
+};
 const schema = {
   '@context': 'https://schema.org', '@type': 'Article', headline: section.title, description, citation: section.sources,
   mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
   image: art && new URL(art, Astro.site).href, author: { '@type': 'Organization', name: 'IRPGUniverse' },
 };
 ---
-<Base title={section.number ? title + ' Walkthrough: ' + section.title : title + ' Walkthrough Overview'} {description} article schema={[schema]} styles={['/pages.css','/polish.css']}>
+<Base title={section.number ? title + ' Walkthrough: ' + section.title : title + ' Walkthrough Overview'} {description} article noindex={section.number === 0} schema={[schema, breadcrumbs]} styles={['/pages.css','/polish.css']}>
   <main class="wrap runtime-section" data-current-stage={section.number > 0 ? game : undefined}>
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/walkthroughs/">Walkthroughs</a> › <a href={hub}>{title}</a></nav>
     <GameBanner slug={game} {title} />

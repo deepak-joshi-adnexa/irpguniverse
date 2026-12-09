@@ -34,10 +34,15 @@ jobs:
       - name: Wait for deployment
         if: env.SITE_URL != ''
         run: |
-          for attempt in $(seq 1 60); do
-            if curl -fsS "$SITE_URL/api/health" | jq -e --arg sha "$RELEASE_SHA" '.ok and .version == $sha' >/dev/null; then exit 0; fi
+          deadline=$((SECONDS + 600))
+          while (( SECONDS < deadline )); do
+            if curl -fsS --connect-timeout 4 --max-time 8 "${SITE_URL%/}/api/health" |
+              jq -e --arg sha "$RELEASE_SHA" '.ok and .version == $sha' >/dev/null; then
+              exit 0
+            fi
             sleep 10
           done
+          echo '::error::The deployed SHA did not become healthy within ten minutes.'
           exit 1
       - name: Live smoke
         if: env.SITE_URL != ''
