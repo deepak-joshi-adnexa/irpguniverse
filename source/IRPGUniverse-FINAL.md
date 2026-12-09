@@ -1868,7 +1868,7 @@ Post-game story; the Abyss of Time.
 
 **Endgame:** Spiral Abyss, Imaginarium Theater, Stygian Onslaught ⚠ (updated each cycle).
 
-**Map data:** HoYoverse runs an official interactive map ([act.hoyolab.com](https://act.hoyolab.com/)). Link to it; don't copy.
+**Map data:** HoYoverse runs an official interactive map ([act.hoyolab.com](https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us)). Link to it; don't copy.
 
 
 ---
