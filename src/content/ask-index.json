@@ -1076,40 +1076,232 @@
     "url": "/games/divinity-original-sin-2/stage/0/",
     "title": "Divinity: Original Sin 2 – Definitive Edition: act-by-act walkthrough (text draft)",
     "game": "divinity-original-sin-2",
-    "text": "# Divinity: Original Sin 2 – Definitive Edition: act-by-act walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Chapter (guides: Fort Joy, Reaper's Coast, Lady Vengeance, Nameless Isle, Arx ✅) | Area | Main goals | Key fights |\n|---|---|---|---|\n| Prologue | Merryweather (prison ship) | Meet companions; ship sinks | Voidwoken kraken ⚠ |\n| 1 | Fort Joy | Escape the fort, remove the Source collar | Griff / Saheila ⚠, Alexandar, Dallis (escape) |\n| 1 | Hall of Echoes | Meet your god | — |\n| 2 | Reaper's Coast (Driftwood) | Find the Seeker, Bishop Alexandar? ⚠, Mordus | Lohar, Bloodmoon Island ⚠ |\n| 2 | Lady Vengeance (ship) | Sail to the Nameless Isle | — |\n| 3 | Nameless Isle | Temple of the Gods, the Academy, Fane's Path ⚠ | Kraken, Dallis ⚠ |\n| 4 | Arx | Final city; the Council of Seven / Lucian's tomb | Final fight varies with your allies ✅; Braccus Rex's death ends it ✅; Lucian on some paths ✅ |\n\n**Fort Joy escape routes:** sneaking past the guards, the Sallow Man questline, Griff's tunnels, or the Beach route.\n\n**Endings ✅:** ascend and become Divine, release the Source, or share Divinity with others (e.g. The Doctor); the options depend on companions and choices.\n\n**Companion quests:** Fane, Ifan, Lohse, Red Prince, Sebille, Beast. One page each.\n\n**Map data:** in-game map. Make your own annotated maps per act.\n",
+    "text": "# Divinity: Original Sin 2 – Definitive Edition: act-by-act walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Chapter (guides: Fort Joy, Reaper's Coast, Lady Vengeance, Nameless Isle, Arx ✅) | Area | Main goals | Key fights |\n|---|---|---|---|\n| Prologue | Merryweather (prison ship) | Meet companions; ship sinks | Voidwoken kraken ⚠ |\n| 1 | Fort Joy | Escape the fort, remove the Source collar | Griff / Saheila ⚠, Alexandar, Dallis (escape) |\n| 1 | Hall of Echoes | Meet your god | — |\n| 2 | Reaper's Coast (Driftwood) | Find the Seeker, Bishop Alexandar? ⚠, Mordus | Lohar, Bloodmoon Island ⚠ |\n| 2 | Lady Vengeance (ship) | Sail to the Nameless Isle | — |\n| 3 | Nameless Isle | Temple of the Gods, the Academy, Fane's Path ⚠ | Kraken, Dallis ⚠ |\n| 4 | Arx | Final city; the Council of Seven / Lucian's tomb | Final fight varies with your allies ✅; Braccus Rex's death ends it ✅; Lucian on some paths ✅ |\n\n**Fort Joy escape routes:** sneaking past the guards, the Sallow Man questline, Griff's tunnels, or the Beach route.\n\n**Endings ✅:** ascend and become Divine, release the Source, or share Divinity with others (e.g. The Doctor); the options depend on companions and choices.\n\n**Companion quests:** Fane, Ifan, Lohse, Red Prince, Sebille, Beast. One page each.\n\n**Map data:** in-game map. Make your own annotated maps per act.\n\n",
     "stage": 0
+  },
+  {
+    "id": "divinity-original-sin-2-1",
+    "url": "/games/divinity-original-sin-2/stage/1/",
+    "title": "Merryweather and the road to Fort Joy",
+    "game": "divinity-original-sin-2",
+    "text": "## Merryweather and the road to Fort Joy\n\nSurvive the prison ship and assemble a party on the island.\n\n### Walkthrough\n\n1. On the Merryweather, talk to the prisoners and collect usable equipment before investigating the commotion above. When the ship is attacked, follow the route to the lifeboat.\n2. At the beach, recruit companions before challenging groups of Magisters. Spend early gold on equipment that fills empty armour slots and skills your characters can actually cast.\n3. Enter Fort Joy and secure a waypoint before exploring its underground routes. Keep physical attackers focused on one target and magic attackers on enemies whose magic armour they can break.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/divinity-original-sin-ii/)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "divinity-original-sin-2-2",
+    "url": "/games/divinity-original-sin-2/stage/2/",
+    "title": "Fort Joy, the Hollow Marshes and Lady Vengeance",
+    "game": "divinity-original-sin-2",
+    "text": "## Fort Joy, the Hollow Marshes and Lady Vengeance\n\nLeave the prison, find the Seekers and secure passage off the island.\n\n### Walkthrough\n\n1. Scout the prison, caves and Magister-controlled exits. Choose an escape route that suits your party. Escaping the fort does not commit you to leaving the island.\n2. In the Hollow Marshes, reach the Seeker camp at Amadia’s Sanctuary. Investigate the ruined tower and help free Gareth when you are ready. Follow the Seekers toward the harbour when they regroup.\n3. Prepare for Bishop Alexandar at the harbour. Use combat positioning that still works if another hostile creature joins the fight. Board the Lady Vengeance only after finishing island objectives you care about.\n4. Explore the ship and solve its departure objective with Malady. During the forced boarding encounter, keep threats away from Malady while she completes her spell.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/divinity-original-sin-ii/)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "divinity-original-sin-2-3",
+    "url": "/games/divinity-original-sin-2/stage/3/",
+    "title": "Reaper’s Coast and Source training",
+    "game": "divinity-original-sin-2",
+    "text": "## Reaper’s Coast and Source training\n\nUse Driftwood as a base and progress the Source training in Powerful Awakening.\n\n### Walkthrough\n\n1. Travel inland from the landing and meet Meistr Siva. Follow the ritual instructions from her encounter to open the Hall of Echoes and advance Powerful Awakening.\n2. In Driftwood, speak to the locals and follow leads such as Lohar and Mordus. Work through lower-level encounters before making trips into harder parts of Reaper’s Coast.\n3. Seek Source teachers and gain additional capacity through their offers. Revisit Siva’s ritual when the quest calls for it. Read each offer before committing because instructors come with different consequences.\n4. When you have finished Source training and the regional business you want to keep, return to Malady aboard the Lady Vengeance and sail to the Nameless Isle.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/divinity-original-sin-ii/)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "divinity-original-sin-2-4",
+    "url": "/games/divinity-original-sin-2/stage/4/",
+    "title": "Nameless Isle and the Academy",
+    "game": "divinity-original-sin-2",
+    "text": "## Nameless Isle and the Academy\n\nLearn the shrine alignments and open access to the Academy.\n\n### Walkthrough\n\n1. Visit the temples and pay attention to each god’s sun or moon alignment. Keep notes of the answers you learn rather than guessing every symbol at the entrance.\n2. Approach the Lunar Gate and adjust its pillars using the temple clues. Use a Phase Capacitor to power the gate mechanism when required.\n3. Resolve companion conversations before the Academy’s decisive sequence. Make a separate save before entering the Arena of the One, then follow Malady’s route when it is time to leave.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/divinity-original-sin-ii/)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "divinity-original-sin-2-5",
+    "url": "/games/divinity-original-sin-2/stage/5/",
+    "title": "Arx and Lucian’s tomb",
+    "game": "divinity-original-sin-2",
+    "text": "## Arx and Lucian’s tomb\n\nUse Arx to investigate the cathedral and prepare for the final encounter.\n\n### Walkthrough\n\n1. Reach the city and clear the fight at its approach. Treat the city as a base to upgrade equipment and finish companion quests before following the cathedral objective.\n2. Investigate the Path of Blood and the cathedral’s access mechanism. Inspect the relevant clues and obtain the items your chosen route needs before attempting the hidden passage.\n3. Save before entering the final chamber. Read the dialogue and victory conditions before committing your party to a target. Your choices can alter which characters fight beside or against you.\n4. After the fight, read each Source and Divinity decision carefully. Keep the pre-finale save to revisit the final choice without replaying Arx.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/divinity-original-sin-ii/)\n",
+    "stage": 5
   },
   {
     "id": "pillars-of-eternity-2-0",
     "url": "/games/pillars-of-eternity-2/stage/0/",
     "title": "Pillars of Eternity II: Deadfire: region-by-region walkthrough (text draft)",
     "game": "pillars-of-eternity-2",
-    "text": "# Pillars of Eternity II: Deadfire: region-by-region walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Location | Main goals |\n|---|---|---|\n| Prologue | The Defiant (ship) | Chase Eothas; tutorial |\n| 1 | Port Maje | Recruit crew; Ancient ruins; leave the island |\n| 2 | Neketaka | Meet the four factions: Huana, Príncipi, Royal Deadfire Company, Vailian Trading Company |\n| 3 | Open archipelago | Islands, side quests, ship combat |\n| 4 | Faction choice | Decide who helps you reach Ukaizo |\n| 5 | Ukaizo | Final confrontation with Eothas |\n\n**DLC:** Beast of Winter, Seeker Slayer Survivor, The Forgotten Sanctum.\n\n**Endings:** the faction chosen, companion fates and the Watcher's conversation with Eothas decide the epilogue slides.\n\n**Cheats (PC, confirmed):** press `~`, type `iroll20s` to enable or disable. Achievements stay off for that save.\n\n**Map data:** world map with islands. Make your own island location guides.\n",
+    "text": "# Pillars of Eternity II: Deadfire: region-by-region walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Location | Main goals |\n|---|---|---|\n| Prologue | The Defiant (ship) | Chase Eothas; tutorial |\n| 1 | Port Maje | Recruit crew; Ancient ruins; leave the island |\n| 2 | Neketaka | Meet the four factions: Huana, Príncipi, Royal Deadfire Company, Vailian Trading Company |\n| 3 | Open archipelago | Islands, side quests, ship combat |\n| 4 | Faction choice | Decide who helps you reach Ukaizo |\n| 5 | Ukaizo | Final confrontation with Eothas |\n\n**DLC:** Beast of Winter, Seeker Slayer Survivor, The Forgotten Sanctum.\n\n**Endings:** the faction chosen, companion fates and the Watcher's conversation with Eothas decide the epilogue slides.\n\n**Cheats (PC, confirmed):** press `~`, type `iroll20s` to enable or disable. Achievements stay off for that save.\n\n**Map data:** world map with islands. Make your own island location guides.\n\n",
     "stage": 0
+  },
+  {
+    "id": "pillars-of-eternity-2-1",
+    "url": "/games/pillars-of-eternity-2/stage/1/",
+    "title": "Port Maje and the Defiant",
+    "game": "pillars-of-eternity-2",
+    "text": "## Port Maje and the Defiant\n\nRefloat the Defiant after investigating the digsite on Maje Island.\n\n### Walkthrough\n\n1. Talk to Governor Clario in Port Maje and pick up To Hunt a God. Buy essentials and check the party’s formation before leaving town.\n2. Travel to the Engwithan Digsite. Use alternate paths or stealth if a frontal fight is too expensive, then continue into the arena sublevel and interact with the adra objective.\n3. Return to Clario after the digsite. Rejoin the crew at the ship and stock food and drink before leaving the island.\n\n### Sources\n\n- [Quest and progression reference](https://pillarsofeternity.fandom.com/wiki/Pillars_of_Eternity_II:_Deadfire_quests)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "pillars-of-eternity-2-2",
+    "url": "/games/pillars-of-eternity-2/stage/2/",
+    "title": "Neketaka and the factions",
+    "game": "pillars-of-eternity-2",
+    "text": "## Neketaka and the factions\n\nReport to Queen Onekaza and open the pursuit beyond the capital.\n\n### Walkthrough\n\n1. In Queen’s Berth, secure access to vendors and medical supplies before heading inland. Travel up to Serpent’s Crown and enter Kahanga Palace for the audience.\n2. Record the four major faction lines separately. Their early requests can help you explore the city. Read the objective before resolving a late faction demand that might shut out another faction.\n3. Follow the main quest toward Hasongo when ready. Review ship provisions and injury status before leaving Neketaka.\n\n### Sources\n\n- [Quest and progression reference](https://pillarsofeternity.fandom.com/wiki/Pillars_of_Eternity_II:_Deadfire_quests)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "pillars-of-eternity-2-3",
+    "url": "/games/pillars-of-eternity-2/stage/3/",
+    "title": "Hasongo lighthouse",
+    "game": "pillars-of-eternity-2",
+    "text": "## Hasongo lighthouse\n\nInvestigate the outpost and use the adra pillar to follow Eothas.\n\n### Walkthrough\n\n1. Land at Hasongo and work through the damaged outpost. Use the map to check routes around flooded or enemy-held sections before committing your whole party.\n2. Find the northern lighthouse. If the meeting with the naga turns hostile, avoid pulling additional enemies while your front line is engaged.\n3. Interact with the luminous adra pillar and complete the conversation. Restock once the quest points you onward instead of immediately taking a longer voyage while injured.\n\n### Sources\n\n- [Quest and progression reference](https://pillarsofeternity.fandom.com/wiki/Pillars_of_Eternity_II:_Deadfire_quests)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "pillars-of-eternity-2-4",
+    "url": "/games/pillars-of-eternity-2/stage/4/",
+    "title": "Ashen Maw and the endgame decision",
+    "game": "pillars-of-eternity-2",
+    "text": "## Ashen Maw and the endgame decision\n\nFollow Eothas to Ashen Maw and decide how you will cross to Ukaizo.\n\n### Walkthrough\n\n1. Navigate to Ashen Maw and prepare for Rathun encounters on land. Explore the site and advance through the interior to the conversation with Eothas.\n2. Return to the capital after the main quest changes. Review what each faction asks you to do in exchange for reaching Ukaizo, including the rivals or interests it wants you to oppose.\n3. If you want an independent crossing, prepare the ship for the storms according to the quest and ship upgrade requirements. Make a save before you commit to the crossing.\n\n### Sources\n\n- [Quest and progression reference](https://pillarsofeternity.fandom.com/wiki/Pillars_of_Eternity_II:_Deadfire_quests)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "pillars-of-eternity-2-5",
+    "url": "/games/pillars-of-eternity-2/stage/5/",
+    "title": "Ondra’s Mortar and Ukaizo",
+    "game": "pillars-of-eternity-2",
+    "text": "## Ondra’s Mortar and Ukaizo\n\nCross the storm and complete the Watcher’s pursuit.\n\n### Walkthrough\n\n1. Sail to Ukaizo through the final storm after arranging faction passage or preparing for an independent crossing. Read the ship event choices against your actual crew and equipment.\n2. Explore the landing and reach the city objective. Resolve the Guardian encounter if your route presents it and finish any remaining faction confrontation before proceeding.\n3. Save before the last conversation with Eothas. The Watcher can influence his decision, and the closing slides reflect decisions made across the archipelago.\n\n### Sources\n\n- [Quest and progression reference](https://pillarsofeternity.fandom.com/wiki/Pillars_of_Eternity_II:_Deadfire_quests)\n",
+    "stage": 5
   },
   {
     "id": "disco-elysium-0",
     "url": "/games/disco-elysium/stage/0/",
     "title": "Disco Elysium – The Final Cut: day-by-day walkthrough (text draft)",
     "game": "disco-elysium",
-    "text": "# Disco Elysium – The Final Cut: day-by-day walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Day | Main goals | Key moments |\n|---|---|---|\n| 1 | Wake up, get your clothes, meet Kim Kitsuragi, examine the body | Removing the hanged man from the tree (needs a skill check or help) |\n| 2 | The autopsy; the Union (Evrart Claire); the harbour | Getting the body to the Whirling-in-Rags |\n| 3 | Find the shooter; investigate the boardwalk; Klaasje | Klaasje's secret |\n| 4 | The Hardie Boys; the Mercenary Tribunal | The tribunal shootout (combat-like event) |\n| 5 | The Island | The Deserter, and the Insulindian Phasmid |\n\n**Skill checks:** each page lists the key white (retryable) and red (one-time) checks.\n\n**Thought Cabinet:** a page for every thought, with how to unlock it.\n\n**Map data:** Martinaise is one district map. Make your own annotated version.\n",
+    "text": "# Disco Elysium – The Final Cut: day-by-day walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Day | Main goals | Key moments |\n|---|---|---|\n| 1 | Wake up, get your clothes, meet Kim Kitsuragi, examine the body | Removing the hanged man from the tree (needs a skill check or help) |\n| 2 | The autopsy; the Union (Evrart Claire); the harbour | Getting the body to the Whirling-in-Rags |\n| 3 | Find the shooter; investigate the boardwalk; Klaasje | Klaasje's secret |\n| 4 | The Hardie Boys; the Mercenary Tribunal | The tribunal shootout (combat-like event) |\n| 5 | The Island | The Deserter, and the Insulindian Phasmid |\n\n**Skill checks:** each page lists the key white (retryable) and red (one-time) checks.\n\n**Thought Cabinet:** a page for every thought, with how to unlock it.\n\n**Map data:** Martinaise is one district map. Make your own annotated version.\n\n",
     "stage": 0
+  },
+  {
+    "id": "disco-elysium-1",
+    "url": "/games/disco-elysium/stage/1/",
+    "title": "Whirling-in-Rags and the crime scene",
+    "game": "disco-elysium",
+    "text": "## Whirling-in-Rags and the crime scene\n\nRecover your equipment, meet Kim and record what you can learn from the yard.\n\n### Walkthrough\n\n1. Collect your clothes from the room and nearby balcony before going downstairs. Speak to Kim at the entrance and check your journal after the briefing.\n2. Examine the hanging body behind the hostel and ask Cuno what he saw. If you cannot get the body down immediately, keep investigating and return with help or a better chance at the check.\n3. Speak to Garte and deal with accommodation before the evening deadline. Keep enough money to sleep if you can and use the remaining hours to follow leads with Kim.\n\n### Sources\n\n- [Quest and progression reference](https://slashkeys.com/guides/disco-elysium/walkthrough)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "disco-elysium-2",
+    "url": "/games/disco-elysium/stage/2/",
+    "title": "The harbour, field autopsy and Hardie Boys",
+    "game": "disco-elysium",
+    "text": "## The harbour, field autopsy and Hardie Boys\n\nFind out who controls the harbour and compare the witness story with the evidence.\n\n### Walkthrough\n\n1. Investigate access to the harbour through Measurehead or the alternative approach near Cuno’s shack. Speak to Evrart if you get inside and read what he requests before agreeing.\n2. Once the body is down, perform the field autopsy with Kim and examine additional clues before deciding whether to send it for processing.\n3. Interview the Hardie Boys when available. Return with evidence or information from other conversations if a white check is locked. Examine Klaasje’s account alongside what you learn from the body.\n\n### Sources\n\n- [Quest and progression reference](https://slashkeys.com/guides/disco-elysium/walkthrough)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "disco-elysium-3",
+    "url": "/games/disco-elysium/stage/3/",
+    "title": "The coast and the possible firing positions",
+    "game": "disco-elysium",
+    "text": "## The coast and the possible firing positions\n\nCross the water lock when it opens and trace where the shot could have come from.\n\n### Walkthrough\n\n1. From Wednesday, use the repaired water lock to reach the fishing village and coast. Speak to locals and examine the boardwalk for leads that connect to your investigation.\n2. Inspect the window and other trajectory clues around the hostel. Compare possible firing positions with the evidence you have gathered instead of treating one witness as decisive.\n3. Follow the leads involving Ruby out on the coast. Before entering her encounter, check your Health and Morale medicines and make a separate save.\n\n### Sources\n\n- [Quest and progression reference](https://slashkeys.com/guides/disco-elysium/walkthrough)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "disco-elysium-4",
+    "url": "/games/disco-elysium/stage/4/",
+    "title": "The Tribunal and the island",
+    "game": "disco-elysium",
+    "text": "## The Tribunal and the island\n\nSurvive the confrontation and follow the final lead across the water.\n\n### Walkthrough\n\n1. Return to the Whirling-in-Rags after the Ruby sequence and resolve the Tribunal. Read each dialogue and check carefully. Outcomes can depend on earlier preparation, your skills and who is present.\n2. After recovering, revisit Klaasje’s room and check the trajectory task. When your journal identifies the island as the remaining lead, arrange the boat from the fishing village.\n3. Explore the island and follow the trail to the final interview. Inspect physical evidence and exhaust the relevant dialogue before you conclude the case.\n\n### Sources\n\n- [Quest and progression reference](https://slashkeys.com/guides/disco-elysium/walkthrough)\n",
+    "stage": 4
   },
   {
     "id": "witcher-3-0",
     "url": "/games/witcher-3/stage/0/",
     "title": "The Witcher 3: Wild Hunt – Complete Edition: region-by-region walkthrough (text draft)",
     "game": "witcher-3",
-    "text": "# The Witcher 3: Wild Hunt – Complete Edition: region-by-region walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet; tested version should be v4.04. ⚠ = check first.\n\n| Stage | Region | Main quests | Key boss / fight |\n|---|---|---|---|\n| Prologue | Kaer Morhen (dream) | Tutorial with Ciri | — |\n| 1 | White Orchard | Lilac and Gooseberries; The Beast of White Orchard | Griffin |\n| 2 | Vizima | Imperial Audience with Emhyr | — |\n| 3 | Velen | Family Matters (the Bloody Baron); Ladies of the Wood (the Crones) | Botchling or Lubberkin choice; the Crones' trials |\n| 4 | Novigrad | Pyres of Novigrad, Get Junior, A Favor for a Friend, Count Reuven's Treasure | Whoreson Junior ⚠, Dudu |\n| 5 | Skellige | Destination: Skellige, The King is Dead – Long Live the King, The Calm Before the Storm | Imlerith? (later), Uma curse? ⚠ |\n| 6 | Kaer Morhen | Ugly Baby (lifting Uma's curse); Battle of Kaer Morhen | Wild Hunt attack |\n| 7 | Isle of Mists | Find Ciri | — |\n| 8 | Endgame | Bald Mountain (Imlerith), Caranthir (Ard Skellig), Eredin (Tedd Deireadh) | Eredin |\n\n**Ciri's ending:** decided by five Ciri choices (snowball fight, Skjall's grave, Avallac'h's lab, the lodge, and not taking Emhyr's money ⚠). Make a dedicated page.\n\n**Hearts of Stone** (Velen/Oxenfurt): Gaunter O'Dimm, Olgierd. Two endings.\n**Blood and Wine** (Toussaint): the Beast of Beauclair, Regis, Syanna. Three endings.\n\n**Map data:** large in-game map. Make your own annotated maps of signposts, Places of Power and treasure hunts.\n",
+    "text": "# The Witcher 3: Wild Hunt – Complete Edition: region-by-region walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet; tested version should be v4.04. ⚠ = check first.\n\n| Stage | Region | Main quests | Key boss / fight |\n|---|---|---|---|\n| Prologue | Kaer Morhen (dream) | Tutorial with Ciri | — |\n| 1 | White Orchard | Lilac and Gooseberries; The Beast of White Orchard | Griffin |\n| 2 | Vizima | Imperial Audience with Emhyr | — |\n| 3 | Velen | Family Matters (the Bloody Baron); Ladies of the Wood (the Crones) | Botchling or Lubberkin choice; the Crones' trials |\n| 4 | Novigrad | Pyres of Novigrad, Get Junior, A Favor for a Friend, Count Reuven's Treasure | Whoreson Junior ⚠, Dudu |\n| 5 | Skellige | Destination: Skellige, The King is Dead – Long Live the King, The Calm Before the Storm | Imlerith? (later), Uma curse? ⚠ |\n| 6 | Kaer Morhen | Ugly Baby (lifting Uma's curse); Battle of Kaer Morhen | Wild Hunt attack |\n| 7 | Isle of Mists | Find Ciri | — |\n| 8 | Endgame | Bald Mountain (Imlerith), Caranthir (Ard Skellig), Eredin (Tedd Deireadh) | Eredin |\n\n**Ciri's ending:** decided by five Ciri choices (snowball fight, Skjall's grave, Avallac'h's lab, the lodge, and not taking Emhyr's money ⚠). Make a dedicated page.\n\n**Hearts of Stone** (Velen/Oxenfurt): Gaunter O'Dimm, Olgierd. Two endings.\n**Blood and Wine** (Toussaint): the Beast of Beauclair, Regis, Syanna. Three endings.\n\n**Map data:** large in-game map. Make your own annotated maps of signposts, Places of Power and treasure hunts.\n\n",
     "stage": 0
+  },
+  {
+    "id": "witcher-3-1",
+    "url": "/games/witcher-3/stage/1/",
+    "title": "White Orchard and Vizima",
+    "game": "witcher-3",
+    "text": "## White Orchard and Vizima\n\nComplete the griffin contract to leave the opening region.\n\n### Walkthrough\n\n1. Talk to the Nilfgaardian garrison commander. Gather buckthorn and use Witcher Senses to investigate the griffin site through The Beast of White Orchard.\n2. Meet Vesemir for the fight. Use the crossbow to bring an airborne griffin down when you have a clear shot, then strike during its recovery with the silver sword.\n3. Return to the commander, then meet Vesemir at the inn. In Vizima, complete the audience and take up the leads on Ciri before leaving for Velen.\n\n### Sources\n\n- [Quest and progression reference](https://www.gamebanshee.com/thewitcher3/walkthrough-main.php)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "witcher-3-2",
+    "url": "/games/witcher-3/stage/2/",
+    "title": "Velen and the Bloody Baron",
+    "game": "witcher-3",
+    "text": "## Velen and the Bloody Baron\n\nAdvance Family Matters and the Crones’ trail until the Velen lead resolves.\n\n### Walkthrough\n\n1. Follow the Nilfgaardian spy lead in The Nilfgaardian Connection and then travel to Crow’s Perch. Investigate the Baron’s rooms with Witcher Senses when asked.\n2. Follow the missing-family trail. During the botchling decision, read the available approach and follow the related clues through the village and toward Oxenfurt.\n3. Pursue Keira Metz’s lead through Wandering in the Dark. Continue to the Ladies of the Wood and compare what you learn with the Baron’s account before wrapping up his branch.\n\n### Sources\n\n- [Quest and progression reference](https://www.gamebanshee.com/thewitcher3/walkthrough-main.php)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "witcher-3-3",
+    "url": "/games/witcher-3/stage/3/",
+    "title": "Novigrad and Skellige",
+    "game": "witcher-3",
+    "text": "## Novigrad and Skellige\n\nComplete the city and island leads in In Ciri’s Footsteps.\n\n### Walkthrough\n\n1. In Novigrad, look for Triss and pursue the leads through the dreamer, Dijkstra and Dandelion. Follow the journal as it branches across Broken Flowers and the investigations that follow.\n2. For Skellige, book passage when your quest points you to the captain. Once on the islands, follow Yennefer’s trail through the feast, the site of the magical disturbance and the next investigation.\n3. Finish the three regional leads before following the Uma objective. Handle any Novigrad or Skellige companion quests you want to keep available before the later travel warning.\n\n### Sources\n\n- [Quest and progression reference](https://www.gamebanshee.com/thewitcher3/walkthrough-main.php)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "witcher-3-4",
+    "url": "/games/witcher-3/stage/4/",
+    "title": "Kaer Morhen and the Isle of Mists",
+    "game": "witcher-3",
+    "text": "## Kaer Morhen and the Isle of Mists\n\nResolve Uma’s curse and assemble allies before going after Ciri.\n\n### Walkthrough\n\n1. Take Uma to Kaer Morhen and complete Ugly Baby’s associated errands with the witchers and Yennefer. Follow the ritual sequence as the main quest directs.\n2. Work through Brothers in Arms to invite available allies. Some will only respond after their regional questlines are resolved.\n3. Save before entering the Isle of Mists and review the game’s warning. Follow the island objectives, then use the preparations at Kaer Morhen before the defence begins.\n\n### Sources\n\n- [Quest and progression reference](https://www.gamebanshee.com/thewitcher3/walkthrough-main.php)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "witcher-3-5",
+    "url": "/games/witcher-3/stage/5/",
+    "title": "Final Preparations and the Wild Hunt",
+    "game": "witcher-3",
+    "text": "## Final Preparations and the Wild Hunt\n\nClose the main story through Novigrad, the Sunstone and the final battles.\n\n### Walkthrough\n\n1. After the defence, follow the road back through Bald Mountain and regroup in Novigrad. Complete the threads under Final Preparations before sailing onward.\n2. In Skellige, finish the Battle Preparations objectives, including the Sunstone. Repair your equipment and set up healing before committing to the final confrontation.\n3. During the last battles, prioritize surviving each enemy’s attack sequence over long combos. Continue through the post-battle story to see the outcome of the choices you made with Ciri.\n\n### Sources\n\n- [Quest and progression reference](https://www.gamebanshee.com/thewitcher3/walkthrough-main.php)\n",
+    "stage": 5
   },
   {
     "id": "cyberpunk-2077-0",
     "url": "/games/cyberpunk-2077/stage/0/",
     "title": "Cyberpunk 2077 (+ Phantom Liberty): act-by-act walkthrough (text draft)",
     "game": "cyberpunk-2077",
-    "text": "# Cyberpunk 2077 (+ Phantom Liberty): act-by-act walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet; tested version should be 2.3. ⚠ = check first.\n\n| Stage | Main jobs | Notes |\n|---|---|---|\n| Prologue | Lifepath intro (Nomad / Streetkid / Corpo) → The Rescue → The Ripperdoc → The Ride | Choose your lifepath |\n| Act 1 | The Pickup (Maelstrom), The Information, The Heist | Konpeki Plaza heist |\n| Act 2 | Playing for Time; three threads: Judy/Evelyn, Panam (Aldecaldos), Takemura/Hanako | Open-world; Johnny relationship |\n| Point of No Return | Nocturne Op55N1 | Ending choice |\n\n**Endings:** The Devil (Arasaka), The Star (Aldecaldos), The Sun (Rogue / Johnny), Temperance (Johnny lives), the secret ending (Johnny relationship ≥70% ⚠), and Path of Least Resistance. *Phantom Liberty* adds The Tower.\n\n**Phantom Liberty:** Dogtown; Songbird, Solomon Reed, Kurt Hansen. Main choice: side with Reed or Songbird.\n\n**Map data:** large in-game map with fast travel points. Make your own district maps.\n",
+    "text": "# Cyberpunk 2077 (+ Phantom Liberty): act-by-act walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet; tested version should be 2.3. ⚠ = check first.\n\n| Stage | Main jobs | Notes |\n|---|---|---|\n| Prologue | Lifepath intro (Nomad / Streetkid / Corpo) → The Rescue → The Ripperdoc → The Ride | Choose your lifepath |\n| Act 1 | The Pickup (Maelstrom), The Information, The Heist | Konpeki Plaza heist |\n| Act 2 | Playing for Time; three threads: Judy/Evelyn, Panam (Aldecaldos), Takemura/Hanako | Open-world; Johnny relationship |\n| Point of No Return | Nocturne Op55N1 | Ending choice |\n\n**Endings:** The Devil (Arasaka), The Star (Aldecaldos), The Sun (Rogue / Johnny), Temperance (Johnny lives), the secret ending (Johnny relationship ≥70% ⚠), and Path of Least Resistance. *Phantom Liberty* adds The Tower.\n\n**Phantom Liberty:** Dogtown; Songbird, Solomon Reed, Kurt Hansen. Main choice: side with Reed or Songbird.\n\n**Map data:** large in-game map with fast travel points. Make your own district maps.\n\n",
     "stage": 0
+  },
+  {
+    "id": "cyberpunk-2077-1",
+    "url": "/games/cyberpunk-2077/stage/1/",
+    "title": "Lifepath, The Rescue and Watson",
+    "game": "cyberpunk-2077",
+    "text": "## Lifepath, The Rescue and Watson\n\nFinish V’s opening and open the leads that set up the heist.\n\n### Walkthrough\n\n1. Complete the Nomad, Streetkid or Corpo introduction. The branches reconverge on The Rescue, so focus the early choice on the dialogue and background you want.\n2. Follow Jackie into the apartment complex and clear a path to Sandra Dorsett. Use cover and scan the rooms before entering, then take Sandra to the extraction point.\n3. See Viktor during The Ripperdoc and meet Dexter DeShawn during The Ride. Check your map and loadout before following one of the two heist-preparation jobs.\n\n### Sources\n\n- [Quest and progression reference](https://www.gamesatlas.com/cyberpunk-2077/main-quests-jobs-mission-walkthrough/)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "cyberpunk-2077-2",
+    "url": "/games/cyberpunk-2077/stage/2/",
+    "title": "The Information, The Pickup and The Heist",
+    "game": "cyberpunk-2077",
+    "text": "## The Information, The Pickup and The Heist\n\nInvestigate Konpeki Plaza, obtain the Flathead and finish Act 1.\n\n### Walkthrough\n\n1. Meet Evelyn and examine the braindance in The Information. Scan the visual, audio and thermal layers for the required clues as the tutorial introduces them.\n2. At All Foods, decide how to handle the Maelstrom exchange during The Pickup. Save before entering if you want to compare the negotiation outcomes.\n3. Bring both preparations to the Afterlife meeting and start The Heist. In Konpeki Plaza, use the Flathead sequence to advance the infiltration and follow the escape markers when the situation changes.\n\n### Sources\n\n- [Quest and progression reference](https://www.gamesatlas.com/cyberpunk-2077/main-quests-jobs-mission-walkthrough/)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "cyberpunk-2077-3",
+    "url": "/games/cyberpunk-2077/stage/3/",
+    "title": "Act 2: Evelyn, Hellman and Takemura",
+    "game": "cyberpunk-2077",
+    "text": "## Act 2: Evelyn, Hellman and Takemura\n\nFollow the three main investigations to open the final main job.\n\n### Walkthrough\n\n1. After Playing for Time, follow Automatic Love to Clouds and pursue Evelyn’s trail through Judy. Use the journal to continue the associated jobs when the active marker changes.\n2. Follow Ghost Town with Rogue and Panam to find Anders Hellman. Use Panam’s side jobs if you want to develop the Aldecaldos relationship beyond the required investigation.\n3. Follow Takemura’s calls through his reconnaissance and parade jobs. Keep a separate save near Search and Destroy if you want to preserve choices during the building sequence.\n\n### Sources\n\n- [Quest and progression reference](https://www.gamesatlas.com/cyberpunk-2077/main-quests-jobs-mission-walkthrough/)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "cyberpunk-2077-4",
+    "url": "/games/cyberpunk-2077/stage/4/",
+    "title": "Embers, the rooftop and the finale",
+    "game": "cyberpunk-2077",
+    "text": "## Embers, the rooftop and the finale\n\nFinish optional alliances before committing to Nocturne Op55N1.\n\n### Walkthrough\n\n1. Approach Embers only when ready for the point-of-no-return prompt. Complete the Panam or Rogue and Johnny quest chains beforehand if you want their potential routes.\n2. After the meeting, follow the story to the rooftop and read the available choices. What you can choose reflects prior quests and, on applicable expansion routes, prior decisions.\n3. Use the combat setup you know and restock before the commitment. Complete the ending branch and save separately if you want to compare another route from the pre-Embers point.\n\n### Sources\n\n- [Quest and progression reference](https://www.gamesatlas.com/cyberpunk-2077/main-quests-jobs-mission-walkthrough/)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "cyberpunk-2077-5",
+    "url": "/games/cyberpunk-2077/stage/5/",
+    "title": "Phantom Liberty: entry and branch checkpoint",
+    "game": "cyberpunk-2077",
+    "text": "## Phantom Liberty: entry and branch checkpoint\n\nStart the expansion through Dog Eat Dog and recognize its major decision point.\n\n### Walkthrough\n\n1. With Phantom Liberty installed, finish Transmission on a normal campaign save and watch for Songbird’s call. Track Dog Eat Dog when it appears.\n2. Enter Dogtown and follow the rescue sequence. Let the journal lead through the early safehouse and contact missions before treating the district as an open diversion.\n3. Make a separate save before Firestarter if comparing sides matters to you. Follow the available jobs after that decision because the two branches do not present the same finale.\n\n### Sources\n\n- [Quest and progression reference](https://www.gamesatlas.com/cyberpunk-2077/main-quests-jobs-mission-walkthrough/)\n",
+    "stage": 5
   },
   {
     "id": "diablo-iv-0",
@@ -1156,40 +1348,256 @@
     "url": "/games/path-of-exile-2/stage/0/",
     "title": "Path of Exile 2: act-by-act walkthrough (text draft)",
     "game": "path-of-exile-2",
-    "text": "# Path of Exile 2: act-by-act walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. 🔒 Online game: no cheat section. ⚠ = check first. **1.0 launches 11 Dec 2026 and adds the remaining acts.** Rewrite after launch.\n\n| Act | Setting | Final boss |\n|---|---|---|\n| 1 | Ogham (Clearfell, Grelwood, Freythorn) | Count Geonor |\n| 2 | Vastiri desert | Jamanra, the Abomination |\n| 3 | Utzaal jungle | Doryani ✅ |\n| 4 | Added in The Third Edict update ✅ | ⚠ |\n| 5–6 | Oriath; added in 1.0 (24 areas, 18 bosses in total) ✅ | ⚠ |\n| Endgame | Atlas of Worlds (maps, Pinnacle bosses) | Arbiter of Ash and others ⚠ |\n\n**Interludes:** being removed in 1.0 ✅.\n\n**Ascendancy trials:** Trial of the Sekhemas and Trial of Chaos unlock ascendancy points.\n\n**Map data:** zones are randomised each run. Publish layout tips (what the exit tends to look like) instead of fixed maps.\n",
+    "text": "# Path of Exile 2: act-by-act walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. 🔒 Online game: no cheat section. ⚠ = check first. **1.0 launches 11 Dec 2026 and adds the remaining acts.** Rewrite after launch.\n\n| Act | Setting | Final boss |\n|---|---|---|\n| 1 | Ogham (Clearfell, Grelwood, Freythorn) | Count Geonor |\n| 2 | Vastiri desert | Jamanra, the Abomination |\n| 3 | Utzaal jungle | Doryani ✅ |\n| 4 | Added in The Third Edict update ✅ | ⚠ |\n| 5–6 | Oriath; added in 1.0 (24 areas, 18 bosses in total) ✅ | ⚠ |\n| Endgame | Atlas of Worlds (maps, Pinnacle bosses) | Arbiter of Ash and others ⚠ |\n\n**Interludes:** being removed in 1.0 ✅.\n\n**Ascendancy trials:** Trial of the Sekhemas and Trial of Chaos unlock ascendancy points.\n\n**Map data:** zones are randomised each run. Publish layout tips (what the exit tends to look like) instead of fixed maps.\n\n",
     "stage": 0
+  },
+  {
+    "id": "path-of-exile-2-1",
+    "url": "/games/path-of-exile-2/stage/1/",
+    "title": "Act 1: Clearfell to Ogham Manor",
+    "game": "path-of-exile-2",
+    "text": "## Act 1: Clearfell to Ogham Manor\n\nReach Clearfell Encampment, follow the Hooded One’s trail and defeat Count Geonor.\n\n### Walkthrough\n\n1. After reaching camp, push through Clearfell and Grelwood. Take nearby side objectives if your weapon or armour is falling behind. Read the reward before choosing a gem.\n2. Work through the cemetery, then follow the main markers toward Ogham. Use map exits and quest rewards to distinguish optional encounters from the path you need.\n3. At Ogham Manor, save a movement skill or dodge for Geonor’s long attacks. In the fog phase, leave room to avoid repeated lunges before resuming damage.\n\n### Sources\n\n- [Quest and progression reference](https://exilecompanion.com/poe2-campaign-guide/)\n\nScope checked December 9, 2026. This is the playable early-access route. The announced 1.0 Acts 5 and 6 are outside this guide.\n\n",
+    "stage": 1
+  },
+  {
+    "id": "path-of-exile-2-2",
+    "url": "/games/path-of-exile-2/stage/2/",
+    "title": "Act 2: Vastiri caravan and the Dreadnought",
+    "game": "path-of-exile-2",
+    "text": "## Act 2: Vastiri caravan and the Dreadnought\n\nAdvance the caravan route until it reaches the Dreadnought and Jamanra.\n\n### Walkthrough\n\n1. Use the Ardura Caravan’s map to travel to marked objectives. Complete the routes that open the sandstorm passage, including the horn-related quest chain.\n2. Follow the caravan into its later zones and check your elemental resistances when an encounter repeatedly overwhelms you. Equip a useful defensive piece even if it offers less tooltip damage.\n3. Fight across the Dreadnought to the Vanguard. In Jamanra’s arena, save space around hazard effects and use the protection the encounter offers when the storm closes in.\n\n### Sources\n\n- [Quest and progression reference](https://exilecompanion.com/poe2-campaign-guide/)\n\nScope checked December 9, 2026. This is the playable early-access route. The announced 1.0 Acts 5 and 6 are outside this guide.\n\n",
+    "stage": 2
+  },
+  {
+    "id": "path-of-exile-2-3",
+    "url": "/games/path-of-exile-2/stage/3/",
+    "title": "Act 3: Ziggurat, waterways and Utzaal",
+    "game": "path-of-exile-2",
+    "text": "## Act 3: Ziggurat, waterways and Utzaal\n\nOpen the way from the Ziggurat Encampment into the past and defeat Doryani.\n\n### Walkthrough\n\n1. Follow the jungle route into the Ziggurat Encampment. Push through the waterways objectives and use the quest updates to find the next part of the mechanism.\n2. Explore the Temple of Kopec route and continue into Utzaal through the campaign’s transition. Replace underleveled equipment before you commit to the deeper city areas.\n3. Reach the Black Chambers and defeat Doryani. Move out of clearly telegraphed lines and reserve a safe window to use your damage setup.\n\n### Sources\n\n- [Quest and progression reference](https://exilecompanion.com/poe2-campaign-guide/)\n\nScope checked December 9, 2026. This is the playable early-access route. The announced 1.0 Acts 5 and 6 are outside this guide.\n\n",
+    "stage": 3
+  },
+  {
+    "id": "path-of-exile-2-4",
+    "url": "/games/path-of-exile-2/stage/4/",
+    "title": "Act 4: Ngamakanui and the island route",
+    "game": "path-of-exile-2",
+    "text": "## Act 4: Ngamakanui and the island route\n\nTravel between the Karui islands until the campaign opens its closing Act 4 encounters.\n\n### Walkthrough\n\n1. Start in Kingsmarch and use the ship to reach the island objectives. The campaign later takes you through Ngakanu toward Tavakai in Heart of the Tribe. Check the quest log after each island because several objectives can run in parallel.\n2. Use the town hub to upgrade your weapon, resistances and flasks between islands. Pick up permanent quest rewards as you go if your journal or map shows an uncleared reward objective.\n3. When the island threads converge, continue the main markers through Act 4’s final areas. Keep a campaign save and quest list appropriate to the version you are playing.\n\n### Sources\n\n- [Quest and progression reference](https://exilecompanion.com/poe2-campaign-guide/)\n\nScope checked December 9, 2026. This is the playable early-access route. The announced 1.0 Acts 5 and 6 are outside this guide.\n\n",
+    "stage": 4
+  },
+  {
+    "id": "path-of-exile-2-5",
+    "url": "/games/path-of-exile-2/stage/5/",
+    "title": "Interludes and Atlas entry",
+    "game": "path-of-exile-2",
+    "text": "## Interludes and Atlas entry\n\nFinish the early-access transition into endgame on the December 9 build.\n\n### Walkthrough\n\n1. After Act 4, follow the three temporary interludes in the quest log. Keep required objectives active when an area has multiple exits.\n2. Claim campaign rewards and review your elemental resistances before mapping. Bring a reliable way to move out of area attacks and a setup that can clear both groups and bosses.\n3. Once the Atlas is available, start with accessible waystones and read modifiers before opening them. Save harder modifiers until you know how the build handles a normal map.\n\n### Sources\n\n- [Quest and progression reference](https://exilecompanion.com/poe2-campaign-guide/)\n\nScope checked December 9, 2026. This is the playable early-access route. The announced 1.0 Acts 5 and 6 are outside this guide.\n",
+    "stage": 5
   },
   {
     "id": "monster-hunter-wilds-0",
     "url": "/games/monster-hunter-wilds/stage/0/",
     "title": "Monster Hunter Wilds: chapter-by-chapter walkthrough (text draft)",
     "game": "monster-hunter-wilds",
-    "text": "# Monster Hunter Wilds: chapter-by-chapter walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Locale | Story focus | Key monsters ⚠ |\n|---|---|---|---|\n| Chapter 1 | Windward Plains | Arrival; the White Wraith | Chatacabra, Quematrice, Lala Barina, Doshaguma |\n| Chapter 2 | Scarlet Forest | — | Balahara, Rompopolo |\n| Chapter 3 | Oilwell Basin | — | Ajarakan, Nerscylla |\n| Chapter 4 | Iceshard Cliffs | — | Hirabami, Gore Magala |\n| Chapter 5 | Ruins of Wyveria | The Guardians | Guardian monsters, Arkveld |\n| Chapter 6–7 | Wyveria / final | — | Zoh Shia (final) |\n| High Rank | All locales | Tempered monsters, Arch-Tempered | Arch-Tempered Arkveld (update 1.041) |\n\n**Weapon guides:** 14 weapons, one page each.\n\n**Map data:** five locales with fixed layouts. Make your own annotated locale maps (camps, gathering spots, endemic life).\n",
+    "text": "# Monster Hunter Wilds: chapter-by-chapter walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Locale | Story focus | Key monsters ⚠ |\n|---|---|---|---|\n| Chapter 1 | Windward Plains | Arrival; the White Wraith | Chatacabra, Quematrice, Lala Barina, Doshaguma |\n| Chapter 2 | Scarlet Forest | — | Balahara, Rompopolo |\n| Chapter 3 | Oilwell Basin | — | Ajarakan, Nerscylla |\n| Chapter 4 | Iceshard Cliffs | — | Hirabami, Gore Magala |\n| Chapter 5 | Ruins of Wyveria | The Guardians | Guardian monsters, Arkveld |\n| Chapter 6–7 | Wyveria / final | — | Zoh Shia (final) |\n| High Rank | All locales | Tempered monsters, Arch-Tempered | Arch-Tempered Arkveld (update 1.041) |\n\n**Weapon guides:** 14 weapons, one page each.\n\n**Map data:** five locales with fixed layouts. Make your own annotated locale maps (camps, gathering spots, endemic life).\n\n",
     "stage": 0
+  },
+  {
+    "id": "monster-hunter-wilds-1",
+    "url": "/games/monster-hunter-wilds/stage/1/",
+    "title": "Chapter 1: first hunts in the Forbidden Lands",
+    "game": "monster-hunter-wilds",
+    "text": "## Chapter 1: first hunts in the Forbidden Lands\n\nMeet Alma, reach base camp and complete the opening assigned hunts.\n\n### Walkthrough\n\n1. In Desert Trotters, follow the prompts on the Seikret before entering the first hunt. Select a weapon at camp and use short attacks until you know its recovery time.\n2. During the Chatacabra fight, stay beside its head and watch the forelimb wind-ups. Use the opening after a landed sequence to heal or sharpen rather than extending a combo.\n3. Follow Village of Whispering Winds and the next assignments from Alma. Visit the smithy when you return with materials and replace the first pieces that put you behind on defence.\n\n### Sources\n\n- [Quest and progression reference](https://monsterhunterwiki.org/wiki/MHWilds/Missions)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "monster-hunter-wilds-2",
+    "url": "/games/monster-hunter-wilds/stage/2/",
+    "title": "Chapter 2: Scarlet Forest and Oilwell Basin",
+    "game": "monster-hunter-wilds",
+    "text": "## Chapter 2: Scarlet Forest and Oilwell Basin\n\nFollow the story through the forest and into the basin’s assigned hunt sequence.\n\n### Walkthrough\n\n1. Track the active mission after changing locales and use the Seikret to reach the marked meeting point. If no hunt appears, check for a conversation at the camp before departing.\n2. When pursuing a burrowing monster such as Balahara, watch where the ground changes and move laterally. Commit to a strike after it resurfaces rather than chasing the tunnel.\n3. In the Oilwell Basin, leave hazardous ground before healing. Use Focus Mode to identify reachable wounds and switch sides instead of trying to strike through the monster.\n\n### Sources\n\n- [Quest and progression reference](https://monsterhunterwiki.org/wiki/MHWilds/Missions)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "monster-hunter-wilds-3",
+    "url": "/games/monster-hunter-wilds/stage/3/",
+    "title": "Chapter 3: the main Low Rank climax",
+    "game": "monster-hunter-wilds",
+    "text": "## Chapter 3: the main Low Rank climax\n\nComplete the assigned hunts and finish the first story campaign.\n\n### Walkthrough\n\n1. Follow the assignments through the Iceshard Cliffs and the last Low Rank areas. Upgrade a primary weapon before relying on a chain of area-specific gear upgrades.\n2. When the assignments reach Arkveld and the final Low Rank encounter, watch for repeated sweeps and delay your follow-up until the attack chain ends.\n3. After the closing sequence, speak to the expedition team and follow the High Rank introduction. Review your item loadout and re-stock consumables before the next chapters.\n\n### Sources\n\n- [Quest and progression reference](https://monsterhunterwiki.org/wiki/MHWilds/Missions)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "monster-hunter-wilds-4",
+    "url": "/games/monster-hunter-wilds/stage/4/",
+    "title": "Chapters 4–5: High Rank investigations",
+    "game": "monster-hunter-wilds",
+    "text": "## Chapters 4–5: High Rank investigations\n\nRaise Hunter Rank and complete the story assignments as their thresholds open.\n\n### Walkthrough\n\n1. Follow the assignments from Alma. When the next main objective requires more Hunter Rank, run hunts or investigations that also reward materials for the piece you need.\n2. Replace Low Rank armour where it leaves you vulnerable. Use the smithy preview to compare available High Rank pieces and treat the listed skills as part of the decision.\n3. After reaching a threshold, return to the story marker and finish the new assignment before grinding further. Check the chapter name in the mission log if the next story event is unclear.\n\n### Sources\n\n- [Quest and progression reference](https://monsterhunterwiki.org/wiki/MHWilds/Missions)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "monster-hunter-wilds-5",
+    "url": "/games/monster-hunter-wilds/stage/5/",
+    "title": "Chapter 6 and repeatable hunts",
+    "game": "monster-hunter-wilds",
+    "text": "## Chapter 6 and repeatable hunts\n\nFinish the base-game High Rank story and use the resulting hunt loop.\n\n### Walkthrough\n\n1. Follow the Chapter 6 assignment chain, including What Lies Ahead. Prepare before the final quest by updating armour and filling your item pouch.\n2. Use your familiar weapon during new encounters and move to a side where you can see the monster’s head. Use Focus Strikes when a wound is aligned and the monster has finished attacking.\n3. After the base story, check Alma for newly unlocked hunts. Treat title-update or event quests as separate from the six-chapter route and check their unlock conditions in-game.\n\n### Sources\n\n- [Quest and progression reference](https://monsterhunterwiki.org/wiki/MHWilds/Missions)\n",
+    "stage": 5
   },
   {
     "id": "ff7-rebirth-0",
     "url": "/games/ff7-rebirth/stage/0/",
     "title": "Final Fantasy VII Rebirth: chapter-by-chapter walkthrough (text draft)",
     "game": "ff7-rebirth",
-    "text": "# Final Fantasy VII Rebirth: chapter-by-chapter walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Ch. | Title / area ⚠ | Key events | Main boss ⚠ |\n|---|---|---|---|\n| 1 | Fall of a Hero (Nibelheim flashback) | Cloud and Sephiroth's past | Materia Guardian |\n| 2 | Grasslands (Kalm, Chocobo Ranch) | Open world begins; Chadley's intel | Midgardsormr ⚠ |\n| 3 | Junon Region (Under Junon) | Yuffie joins | Gi Nattak? ⚠ |\n| 4 | Junon / Cargo ship | Rufus' parade; ship | Jenova Life-Clinging ⚠ |\n| 5 | Costa del Sol | Beach, minigames | Abzu? ⚠ |\n| 6 | Corel Region | Mt. Corel reactor | Rude ⚠ |\n| 7 | Gold Saucer → Corel Prison | Barret's past; Dyne | Dyne |\n| 8 | Gongaga | Zack's home | ⚠ |\n| 9 | Cosmo Canyon | Red XIII's past | Gi Nattak ⚠ |\n| 10 | Shinra Mansion / Nibelheim | Shinra Manor | Lost Number |\n| 11 | Temple of the Ancients | — | Demon Wall |\n| 12 | Gold Saucer date | Date scene | — |\n| 13 | Forgotten Capital | Aerith | ⚠ |\n| 14 | Final | Sephiroth | Sephiroth (multi-phase) |\n\n**Official chapter titles checked 9 Dec 2026 ✅:** 1 Fall of a Hero · 2 A New Journey Begins · 3 Deeper into Darkness · 4 Dawn of a New Era · 5 Blood in the Water · 6 Fool's Paradise · 7 Those Left Behind · 8–11 ⚠ · 12 A Golden Key · 13 Where Angels Fear to Tread · 14 End of the World. The game has 36 boss fights ✅; the final one is Sephiroth ✅.\n\n⚠ The area and boss columns above are still unchecked: confirm every chapter title and boss in-game.\n\n**Side content pages:** Queen's Blood (card game), Chocobo races, Protorelics, World Intel, Fiend Intel, Folios (party levels), Combat Simulator.\n\n**Map data:** seven open regions. Make your own region maps (towers, Lifesprings, Chocobo stops).\n",
+    "text": "# Final Fantasy VII Rebirth: chapter-by-chapter walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Ch. | Title / area ⚠ | Key events | Main boss ⚠ |\n|---|---|---|---|\n| 1 | Fall of a Hero (Nibelheim flashback) | Cloud and Sephiroth's past | Materia Guardian |\n| 2 | Grasslands (Kalm, Chocobo Ranch) | Open world begins; Chadley's intel | Midgardsormr ⚠ |\n| 3 | Junon Region (Under Junon) | Yuffie joins | Gi Nattak? ⚠ |\n| 4 | Junon / Cargo ship | Rufus' parade; ship | Jenova Life-Clinging ⚠ |\n| 5 | Costa del Sol | Beach, minigames | Abzu? ⚠ |\n| 6 | Corel Region | Mt. Corel reactor | Rude ⚠ |\n| 7 | Gold Saucer → Corel Prison | Barret's past; Dyne | Dyne |\n| 8 | Gongaga | Zack's home | ⚠ |\n| 9 | Cosmo Canyon | Red XIII's past | Gi Nattak ⚠ |\n| 10 | Shinra Mansion / Nibelheim | Shinra Manor | Lost Number |\n| 11 | Temple of the Ancients | — | Demon Wall |\n| 12 | Gold Saucer date | Date scene | — |\n| 13 | Forgotten Capital | Aerith | ⚠ |\n| 14 | Final | Sephiroth | Sephiroth (multi-phase) |\n\n**Official chapter titles checked 9 Dec 2026 ✅:** 1 Fall of a Hero · 2 A New Journey Begins · 3 Deeper into Darkness · 4 Dawn of a New Era · 5 Blood in the Water · 6 Fool's Paradise · 7 Those Left Behind · 8–11 ⚠ · 12 A Golden Key · 13 Where Angels Fear to Tread · 14 End of the World. The game has 36 boss fights ✅; the final one is Sephiroth ✅.\n\n⚠ The area and boss columns above are still unchecked: confirm every chapter title and boss in-game.\n\n**Side content pages:** Queen's Blood (card game), Chocobo races, Protorelics, World Intel, Fiend Intel, Folios (party levels), Combat Simulator.\n\n**Map data:** seven open regions. Make your own region maps (towers, Lifesprings, Chocobo stops).\n\n",
     "stage": 0
+  },
+  {
+    "id": "ff7-rebirth-1",
+    "url": "/games/ff7-rebirth/stage/1/",
+    "title": "Chapters 1–2: Nibelheim and the Grasslands",
+    "game": "ff7-rebirth",
+    "text": "## Chapters 1–2: Nibelheim and the Grasslands\n\nComplete the flashback and cross the marsh to Mythril Mine.\n\n### Walkthrough\n\n1. In Nibelheim, follow Sephiroth up Mt. Nibel and use both characters during fights. Reach the reactor after dealing with Materia Guardian and finish the remaining flashback objectives.\n2. Once in the Grasslands, reach Bill’s ranch and learn to wrangle a chocobo. Use the journal to track the main objective while you add optional points of interest around the route.\n3. Ride across the marsh and prepare to face Midgardsormr. Check its weaknesses with Assess, manage distance when it submerges and move toward Mythril Mine after the fight.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/final-fantasy-7-vii-rebirth-walkthrough-all-chapters-side-quests/)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "ff7-rebirth-2",
+    "url": "/games/ff7-rebirth/stage/2/",
+    "title": "Chapters 3–4: Mythril Mine and Junon",
+    "game": "ff7-rebirth",
+    "text": "## Chapters 3–4: Mythril Mine and Junon\n\nCross the mine, reach Under Junon and get through the parade.\n\n### Walkthrough\n\n1. When the mine splits the party, remember that each group has its own materia. Use Barret’s range where the route calls for it, and continue until both groups reconnect.\n2. Follow the lower town objective and deal with the Terror of the Deep. Use ranged attacks when it draws away, then continue with the dolphin sequence.\n3. In Upper Junon, follow the disguise and parade route. Scout the required squad members before you take the parade controls, then follow the escort to the ship.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/final-fantasy-7-vii-rebirth-walkthrough-all-chapters-side-quests/)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "ff7-rebirth-3",
+    "url": "/games/ff7-rebirth/stage/3/",
+    "title": "Chapters 5–7: ship, Costa del Sol and Mt. Corel",
+    "game": "ff7-rebirth",
+    "text": "## Chapters 5–7: ship, Costa del Sol and Mt. Corel\n\nReach Costa del Sol and cross the mountain road toward the Gold Saucer.\n\n### Walkthrough\n\n1. On the ship, follow the tournament and incident markers until the Jenova fight. Keep enough healing to cover attacks aimed at more than one party member.\n2. At Costa del Sol, use the resort activities to obtain the outfits needed for the beach objective. Finish the beach encounter and leave town along the marked route.\n3. At Mt. Corel, follow the split-party mine cart route through the bridge and lift controls. Continue through North Corel toward the Gold Saucer.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/final-fantasy-7-vii-rebirth-walkthrough-all-chapters-side-quests/)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "ff7-rebirth-4",
+    "url": "/games/ff7-rebirth/stage/4/",
+    "title": "Chapters 8–9: Gold Saucer, the Dustbowl and Gongaga",
+    "game": "ff7-rebirth",
+    "text": "## Chapters 8–9: Gold Saucer, the Dustbowl and Gongaga\n\nWin the required race and follow the Gongaga reactor objective.\n\n### Walkthrough\n\n1. Follow the Gold Saucer’s introductory attractions until the story takes you to the Dustbowl. Complete the tasks Piko needs before entering the required chocobo race.\n2. Follow the Gongaga objectives from the village. Learn the forest chocobo jumps and check the map after a short landing, since some mushrooms send you away from your intended route.\n3. At the reactor, review materia when the party changes. Use the active party’s abilities and keep ATB available during the tougher encounters.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/final-fantasy-7-vii-rebirth-walkthrough-all-chapters-side-quests/)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "ff7-rebirth-5",
+    "url": "/games/ff7-rebirth/stage/5/",
+    "title": "Chapters 10–11: Cosmo Canyon and Nibelheim",
+    "game": "ff7-rebirth",
+    "text": "## Chapters 10–11: Cosmo Canyon and Nibelheim\n\nFinish the Cave of the Gi route and reach Shinra Manor’s objective.\n\n### Walkthrough\n\n1. Use the Cosmo Canyon chocobo’s glide points where the route requires them. Follow Red XIII’s trial through the Cave of the Gi and bring healing for the final fight.\n2. Investigate the Gi sequence and follow the main marker back to the group. Review the next region’s travel route before leaving Cosmo Canyon.\n3. In Nibel, learn the chocobo’s water-jet movement for the terrain. Follow the marked route through Shinra Manor and complete the assigned party encounters before returning.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/final-fantasy-7-vii-rebirth-walkthrough-all-chapters-side-quests/)\n\n",
+    "stage": 5
+  },
+  {
+    "id": "ff7-rebirth-6",
+    "url": "/games/ff7-rebirth/stage/6/",
+    "title": "Chapters 12–14: the date, Temple and Forgotten Capital",
+    "game": "ff7-rebirth",
+    "text": "## Chapters 12–14: the date, Temple and Forgotten Capital\n\nComplete the late campaign and unlock Chapter Select.\n\n### Walkthrough\n\n1. In Chapter 12, finish any Gold Saucer or regional errands you want before the departure sequence. Progress the date events and remaining main fights.\n2. At the Temple of the Ancients, read prompts when gravity or the active party changes. Review equipment for both halves of the group, then complete the trial and treasure sequences.\n3. In Chapter 14, anticipate linked fights with different party combinations. Heal when a new phase gives you room, preserve revival options and finish the ending to unlock Chapter Select.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/final-fantasy-7-vii-rebirth-walkthrough-all-chapters-side-quests/)\n",
+    "stage": 6
   },
   {
     "id": "ff16-0",
     "url": "/games/ff16/stage/0/",
     "title": "Final Fantasy XVI: main-quest walkthrough (text draft)",
     "game": "ff16",
-    "text": "# Final Fantasy XVI: main-quest walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Part | Period | Key events | Eikon fight |\n|---|---|---|---|\n| Prologue | Clive's youth (Rosaria) | Phoenix Gate | Ifrit vs Phoenix |\n| Part 1 | 13 years later | Cid's Hideaway; Benedikta | Garuda |\n| Part 2 | ⚠ | Hugo Kupka; Dhalmekia | Titan |\n| Part 3 | 5 years later ⚠ | Clive's mission vs the Mothercrystals; Barnabas | Odin |\n| Part 4 | ⚠ | Dion; Bahamut | Bahamut |\n| Finale | Origin | Ultima | Ultima |\n\n**DLC:** Echoes of the Fallen; The Rising Tide (Leviathan).\n\n**Map data:** hub-based zones (not fully open). Make your own zone maps with Notorious Mark locations.\n",
+    "text": "# Final Fantasy XVI: main-quest walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Part | Period | Key events | Eikon fight |\n|---|---|---|---|\n| Prologue | Clive's youth (Rosaria) | Phoenix Gate | Ifrit vs Phoenix |\n| Part 1 | 13 years later | Cid's Hideaway; Benedikta | Garuda |\n| Part 2 | ⚠ | Hugo Kupka; Dhalmekia | Titan |\n| Part 3 | 5 years later ⚠ | Clive's mission vs the Mothercrystals; Barnabas | Odin |\n| Part 4 | ⚠ | Dion; Bahamut | Bahamut |\n| Finale | Origin | Ultima | Ultima |\n\n**DLC:** Echoes of the Fallen; The Rising Tide (Leviathan).\n\n**Map data:** hub-based zones (not fully open). Make your own zone maps with Notorious Mark locations.\n\n",
     "stage": 0
+  },
+  {
+    "id": "ff16-1",
+    "url": "/games/ff16/stage/1/",
+    "title": "Rosaria, Phoenix Gate and the first Hideaway",
+    "game": "ff16",
+    "text": "## Rosaria, Phoenix Gate and the first Hideaway\n\nPlay Clive’s opening and follow Cid to the first hideout.\n\n### Walkthrough\n\n1. Treat the Phoenix Gate flashback as combat practice. Use dodge and short attack chains through the tutorial, then follow the present-day mission markers after the story returns.\n2. When Clive meets Cid and Jill, advance the early encounters to the Hideaway. Talk to the marked residents and check your available gear and ability points before departing.\n3. Follow the early Greatwood and Lostwing objectives toward the Garuda confrontation. Time your dodge by Benedikta’s animation rather than by how close she is when the cue begins.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/final-fantasy-16-xvi-walkthrough-all-quests/)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "ff16-2",
+    "url": "/games/ff16/stage/2/",
+    "title": "From Rosaria to Drake’s Head",
+    "game": "ff16",
+    "text": "## From Rosaria to Drake’s Head\n\nComplete the return to Phoenix Gate and commit to the first Mothercrystal mission.\n\n### Walkthrough\n\n1. Use the Phoenix Gate ruins’ main path through the Imperial Switches. When an objective opens after a fight, check the new marker before backtracking.\n2. Work through the Oriflamme approach and Righting Wrongs at the Hideaway. Complete any early side quests you care about before accepting the warning at Drake’s Head.\n3. Use the Drake’s Head checkpoints to reset between encounters. When Typhon’s long attacks change the fight’s rhythm, move clear first and attack after the effect ends.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/final-fantasy-16-xvi-walkthrough-all-quests/)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "ff16-3",
+    "url": "/games/ff16/stage/3/",
+    "title": "The second Hideaway and Drake’s Breath",
+    "game": "ff16",
+    "text": "## The second Hideaway and Drake’s Breath\n\nRebuild after the time skip and follow Jill into the Iron Kingdom.\n\n### Walkthrough\n\n1. Report to the Hideaway staff in the new base. Follow the story’s search for the missing Bearers and use the hunt board once the related sequence unlocks it.\n2. Follow the main quests to the Iron Kingdom. Replenish potions and select Eikonic abilities that let you pressure the stagger bar between heavier attack windows.\n3. Inside Drake’s Breath, watch for lava and other lingering hazards during Liquid Flame. Save longer moves for the end of its attack patterns.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/final-fantasy-16-xvi-walkthrough-all-quests/)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "ff16-4",
+    "url": "/games/ff16/stage/4/",
+    "title": "Drake’s Fang and Drake’s Tail",
+    "game": "ff16",
+    "text": "## Drake’s Fang and Drake’s Tail\n\nFinish the Titan sequence and the assault on the Crystalline Dominion.\n\n### Walkthrough\n\n1. Follow Hugo’s trail to Drake’s Fang. During Titan’s segmented fight, respond to each cinematic prompt and prioritize surviving the transitions before returning to longer attacks.\n2. Regroup at the Hideaway and follow the Crystalline Dominion objectives. Set a ranged option to keep pressure during encounters where Clive cannot stay close.\n3. At Drake’s Tail, follow the Bahamut phase cues and use the available aerial tools. Keep moving when effects fill a large part of the screen rather than forcing a chase.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/final-fantasy-16-xvi-walkthrough-all-quests/)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "ff16-5",
+    "url": "/games/ff16/stage/5/",
+    "title": "Waloed, Drake’s Spine and Origin",
+    "game": "ff16",
+    "text": "## Waloed, Drake’s Spine and Origin\n\nResolve Barnabas’s route and open the final main quest.\n\n### Walkthrough\n\n1. Sail through the later story to Waloed. Follow the main markers through the abandoned areas and the encounters around the castle, then finish Barnabas’s sequence.\n2. Continue to Drake’s Spine and the late Hideaway objectives. Complete any side quests, hunts or ability upgrades you want for the finale before selecting Origin.\n3. During Back to Their Origin, work through the phase transitions carefully. Commit heavier cooldowns when an enemy is staggered and keep enough healing for the last phases.\n\n### Sources\n\n- [Quest and progression reference](https://www.powerpyx.com/final-fantasy-16-xvi-walkthrough-all-quests/)\n",
+    "stage": 5
   },
   {
     "id": "persona-5-royal-0",
     "url": "/games/persona-5-royal/stage/0/",
     "title": "Persona 5 Royal: Palace-by-Palace walkthrough (text draft)",
     "game": "persona-5-royal",
-    "text": "# Persona 5 Royal: Palace-by-Palace walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first. Deadlines are in-game dates; confirm each.\n\n| # | Palace | Ruler | Deadline ⚠ | Recommended level ⚠ |\n|---|---|---|---|---|\n| 1 | Castle of Lust | Suguru Kamoshida | 2 May | 10 |\n| 2 | Museum of Vanity | Ichiryusai Madarame | 5 Jun | 20 |\n| 3 | Bank of Gluttony | Junya Kaneshiro | 2 Jul | 28 |\n| 4 | Pyramid of Wrath | Futaba Sakura | 21 Aug | 35 |\n| 5 | Spaceport of Greed | Kunikazu Okumura | 1 Oct | 45 |\n| 6 | Casino of Envy | Sae Niijima | 20 Nov | 55 |\n| 7 | Cruiser of Pride | Masayoshi Shido | 18 Dec | 65 |\n| 8 | Depths of Mementos / Qliphoth World | Yaldabaoth | 24 Dec | 75 |\n| 9 | Maruki's Lab (Royal) | Takuto Maruki | 2 Feb | 80 |\n\n**Third semester (Royal content):** unlocked by maxing Akechi, Maruki and Kasumi Confidants by their deadlines ⚠.\n\n**Main tool:** a day-by-day calendar (April–February) showing the best activity each day.\n\n**Confidants:** a page for each of the ~23 Confidants, with answers.\n\n**Map data:** Tokyo districts + Mementos. Make your own district maps (shops, part-time jobs).\n",
+    "text": "# Persona 5 Royal: Palace-by-Palace walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first. Deadlines are in-game dates; confirm each.\n\n| # | Palace | Ruler | Deadline ⚠ | Recommended level ⚠ |\n|---|---|---|---|---|\n| 1 | Castle of Lust | Suguru Kamoshida | 2 May | 10 |\n| 2 | Museum of Vanity | Ichiryusai Madarame | 5 Jun | 20 |\n| 3 | Bank of Gluttony | Junya Kaneshiro | 2 Jul | 28 |\n| 4 | Pyramid of Wrath | Futaba Sakura | 21 Aug | 35 |\n| 5 | Spaceport of Greed | Kunikazu Okumura | 1 Oct | 45 |\n| 6 | Casino of Envy | Sae Niijima | 20 Nov | 55 |\n| 7 | Cruiser of Pride | Masayoshi Shido | 18 Dec | 65 |\n| 8 | Depths of Mementos / Qliphoth World | Yaldabaoth | 24 Dec | 75 |\n| 9 | Maruki's Lab (Royal) | Takuto Maruki | 2 Feb | 80 |\n\n**Third semester (Royal content):** unlocked by maxing Akechi, Maruki and Kasumi Confidants by their deadlines ⚠.\n\n**Main tool:** a day-by-day calendar (April–February) showing the best activity each day.\n\n**Confidants:** a page for each of the ~23 Confidants, with answers.\n\n**Map data:** Tokyo districts + Mementos. Make your own district maps (shops, part-time jobs).\n\n",
     "stage": 0
+  },
+  {
+    "id": "persona-5-royal-1",
+    "url": "/games/persona-5-royal/stage/1/",
+    "title": "April: Kamoshida’s Castle",
+    "game": "persona-5-royal",
+    "text": "## April: Kamoshida’s Castle\n\nSecure the treasure route early enough to account for the calling card and boss day.\n\n### Walkthrough\n\n1. Use the story visits to learn cover, ambushes and Persona recruitment. After free exploration opens, save in safe rooms and watch SP so you can stay inside longer.\n2. Follow the tower route and clear the marked obstacles to reach the treasure. Make time for the calling card and the required return to the Palace rather than leaving both for the last day.\n3. During the boss, respond to the objects and team prompts when they open up. Keep one character available to heal instead of spending every turn on damage.\n\n### Sources\n\n- [Quest and progression reference](https://ntgame.com/en/persona5royal/palaces/)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "persona-5-royal-2",
+    "url": "/games/persona-5-royal/stage/2/",
+    "title": "May and June: Madarame’s Museum and Kaneshiro’s Bank",
+    "game": "persona-5-royal",
+    "text": "## May and June: Madarame’s Museum and Kaneshiro’s Bank\n\nSolve each infiltration’s access barriers and reserve calendar days for the finish.\n\n### Walkthrough\n\n1. At the museum, check exhibit barriers for the path forward. When the game ejects you for a real-world obstacle, resolve the related story event before re-entering.\n2. In Madarame’s fight, check each painting or copy before choosing an attack. Use elements that exploit weaknesses and spread your actions with Baton Pass when available.\n3. At the bank, collect the password hints before using the vault keypads. Keep healing and a plan for the Piggytron sequence ready before sending the calling card.\n\n### Sources\n\n- [Quest and progression reference](https://ntgame.com/en/persona5royal/palaces/)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "persona-5-royal-3",
+    "url": "/games/persona-5-royal/stage/3/",
+    "title": "Summer and early autumn: Futaba and Okumura",
+    "game": "persona-5-royal",
+    "text": "## Summer and early autumn: Futaba and Okumura\n\nClear the pyramid and prepare a turn-efficient setup for the spaceport.\n\n### Walkthrough\n\n1. In Futaba’s pyramid, move the devices and line up the murals to access new corridors. Open safe rooms before continuing into the next trap sequence.\n2. At the spaceport, read the control panels and follow the airlock switching sequence. Carry attacks across several elements and a safe healing option into the final fight.\n3. During Okumura’s waves, target weaknesses and pass turns to build damage. Defeat the robots in a wave before they can escape and force you to repeat it.\n\n### Sources\n\n- [Quest and progression reference](https://ntgame.com/en/persona5royal/palaces/)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "persona-5-royal-4",
+    "url": "/games/persona-5-royal/stage/4/",
+    "title": "Late autumn: Sae’s Casino and the Royal gate",
+    "game": "persona-5-royal",
+    "text": "## Late autumn: Sae’s Casino and the Royal gate\n\nFinish the casino sequence and meet Maruki’s deadline if you want the third semester.\n\n### Walkthrough\n\n1. In Sae’s Palace, check which game objectives and card ranks the route needs, then use the casino chips on required progression before optional spending.\n2. Advance the Councillor Confidant with Maruki to rank 9 by his final scheduled availability on November 17. Rank 10 follows through the story when the condition is met.\n3. Make a separate save before the interrogation. Read the deal carefully and protect your teammates’ identities if proceeding toward the main good-ending path.\n\n### Sources\n\n- [Quest and progression reference](https://ntgame.com/en/persona5royal/palaces/)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "persona-5-royal-5",
+    "url": "/games/persona-5-royal/stage/5/",
+    "title": "December: Shido, Mementos and the base-game climax",
+    "game": "persona-5-royal",
+    "text": "## December: Shido, Mementos and the base-game climax\n\nFinish the cruise ship and resolve the descent into Mementos.\n\n### Walkthrough\n\n1. On the ship, collect the required letters of introduction. In the mouse corridors, use vents and statue controls to plan where you need to keep or remove the transformation.\n2. Prepare for multiple phases in Shido’s fight. Refresh healing between bursts and reassess when the boss changes forms.\n3. Once the story sends you deeper into Mementos, follow the final route through the Depths and the following story battles. Read the offers carefully before deciding.\n\n### Sources\n\n- [Quest and progression reference](https://ntgame.com/en/persona5royal/palaces/)\n\n",
+    "stage": 5
+  },
+  {
+    "id": "persona-5-royal-6",
+    "url": "/games/persona-5-royal/stage/6/",
+    "title": "January and February: the third semester",
+    "game": "persona-5-royal",
+    "text": "## January and February: the third semester\n\nOn a save that qualified for Royal’s extra term, finish the research facility and its Mementos barrier.\n\n### Walkthrough\n\n1. Follow January’s story events until you can freely explore the new Palace. Keep enough days for its mandatory detours and avoid spending the entire calendar on optional tasks.\n2. When a barrier requires going back into Mementos, progress the additional area there and check the updated objective before returning to the Palace.\n3. Complete the facility puzzles and secure the route before the final date. Prepare elemental coverage and healing for the multi-phase final encounter.\n\n### Sources\n\n- [Quest and progression reference](https://ntgame.com/en/persona5royal/palaces/)\n",
+    "stage": 6
   },
   {
     "id": "persona-3-reload-0",
@@ -1228,56 +1636,360 @@
     "url": "/games/metaphor-refantazio/stage/0/",
     "title": "Metaphor: ReFantazio: region-by-region walkthrough (text draft)",
     "game": "metaphor-refantazio",
-    "text": "# Metaphor: ReFantazio: region-by-region walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Location ⚠ | Main goal | Main boss ⚠ |\n|---|---|---|---|\n| Prologue | Grand Trad / Royal Capital | The king's death; the tournament announced | Human ⚠ |\n| 1 | Grand Trad | Join the race; Louis Guiabern | ⚠ |\n| 2 | Martira | ⚠ | ⚠ |\n| 3 | Brilehaven | ⚠ | ⚠ |\n| 4 | Altabury | ⚠ | ⚠ |\n| 5 | Virga Island / Grand Cathedral ⚠ | ⚠ | ⚠ |\n| Final | ⚠ | Louis | Louis |\n\n**Checked 9 Dec 2026 ✅:** the first dungeon is the Grand Cathedral; later arcs include Virga Island, Altabury Heights (Opera House) and the Royal Academy Ruins / Ancient Eldan Sanctum; the penultimate dungeon is Skybound Avatar (bosses Helmsman Cabio, Grand Chief Salva); the final boss is Destroyer Charadrius (Louis), fought by breaking three masks.\n\n⚠ Most regions and bosses still need confirming. Treat this file as an outline.\n\n**Systems pages:** Archetypes (inheritance), Followers, the calendar, the Gauntlet Runner.\n\n**Map data:** a world map of towns and dungeons. Make your own.\n",
+    "text": "# Metaphor: ReFantazio: region-by-region walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Location ⚠ | Main goal | Main boss ⚠ |\n|---|---|---|---|\n| Prologue | Grand Trad / Royal Capital | The king's death; the tournament announced | Human ⚠ |\n| 1 | Grand Trad | Join the race; Louis Guiabern | ⚠ |\n| 2 | Martira | ⚠ | ⚠ |\n| 3 | Brilehaven | ⚠ | ⚠ |\n| 4 | Altabury | ⚠ | ⚠ |\n| 5 | Virga Island / Grand Cathedral ⚠ | ⚠ | ⚠ |\n| Final | ⚠ | Louis | Louis |\n\n**Checked 9 Dec 2026 ✅:** the first dungeon is the Grand Cathedral; later arcs include Virga Island, Altabury Heights (Opera House) and the Royal Academy Ruins / Ancient Eldan Sanctum; the penultimate dungeon is Skybound Avatar (bosses Helmsman Cabio, Grand Chief Salva); the final boss is Destroyer Charadrius (Louis), fought by breaking three masks.\n\n⚠ Most regions and bosses still need confirming. Treat this file as an outline.\n\n**Systems pages:** Archetypes (inheritance), Followers, the calendar, the Gauntlet Runner.\n\n**Map data:** a world map of towns and dungeons. Make your own.\n\n",
     "stage": 0
+  },
+  {
+    "id": "metaphor-refantazio-1",
+    "url": "/games/metaphor-refantazio/stage/1/",
+    "title": "Grand Trad and the Regalith Grand Cathedral",
+    "game": "metaphor-refantazio",
+    "text": "## Grand Trad and the Regalith Grand Cathedral\n\nClear the opening missions and resolve the cathedral crisis before its deadline.\n\n### Walkthrough\n\n1. Follow the Grand Trad story to the fort, then return to the capital as the royal tournament opens. Use More’s room to check Archetype requirements before spending MAG.\n2. Enter the cathedral after the required story visits. Activate Magla Hollows and conserve MP by using weaknesses or field attacks where safe. If you leave, count the day cost before returning.\n3. Advance through the cathedral’s marked doors and defeat the main encounter. Rotate actions with the Press Turn system by targeting weaknesses and finish with enough days left for the story appointment.\n\n### Sources\n\n- [Quest and progression reference](https://metaphor.mtwildwood.net/places/)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "metaphor-refantazio-2",
+    "url": "/games/metaphor-refantazio/stage/2/",
+    "title": "Martira and Kriegante Castle",
+    "game": "metaphor-refantazio",
+    "text": "## Martira and Kriegante Castle\n\nFollow the kidnapping investigation into the castle dungeons.\n\n### Walkthrough\n\n1. Use Martira’s town conversations to follow the investigation before entering Kriegante Castle. Buy healing and establish an Archetype lineup with different attack types.\n2. In the dungeon, use the marked mechanisms and side corridors to open blocked gates. Check your save point before following a chase or narrow passage.\n3. At the final encounter, read the enemy’s resistance and avoid wasting turns on ineffective attacks. Return to the town objective once the case has advanced.\n\n### Sources\n\n- [Quest and progression reference](https://metaphor.mtwildwood.net/places/)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "metaphor-refantazio-3",
+    "url": "/games/metaphor-refantazio/stage/3/",
+    "title": "Brilehaven and the Skyrunner Charadrius",
+    "game": "metaphor-refantazio",
+    "text": "## Brilehaven and the Skyrunner Charadrius\n\nInfiltrate the skyrunner and leave before the mission’s pressure overwhelms the party.\n\n### Walkthrough\n\n1. Use the Brilehaven story visits to open the Charadrius operation. Make sure each party member can contribute an element or damage type your other characters lack.\n2. The infiltration contains constrained battles. Check the turn limit before choosing a strategy, and prioritise a weakness or armour-breaking opening instead of starting every fight with support actions.\n3. Follow the targets in order and leave time before the deadline for the last story sequence. Refit the party at the runner before sailing onward.\n\n### Sources\n\n- [Quest and progression reference](https://metaphor.mtwildwood.net/places/)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "metaphor-refantazio-4",
+    "url": "/games/metaphor-refantazio/stage/4/",
+    "title": "Virga Island and the Dragon Temple",
+    "game": "metaphor-refantazio",
+    "text": "## Virga Island and the Dragon Temple\n\nReach the sanctuary, traverse the temple and resolve the island objective.\n\n### Walkthrough\n\n1. Speak with the island contacts and follow the opening tests before entering the Dragon Temple. Use a dedicated healing option if you have been relying entirely on items.\n2. Check the floor map and use opened routes to return to Magla Hollows. In longer corridors, preserve MP for strong foes and avoid taking every optional fight while underprepared.\n3. Work through the temple objectives and return to the town when the quest directs. Use remaining days on expedition tasks, followers or optional dungeons only after the main objective is secure.\n\n### Sources\n\n- [Quest and progression reference](https://metaphor.mtwildwood.net/places/)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "metaphor-refantazio-5",
+    "url": "/games/metaphor-refantazio/stage/5/",
+    "title": "Late campaign: Altabury to Skybound Avatar",
+    "game": "metaphor-refantazio",
+    "text": "## Late campaign: Altabury to Skybound Avatar\n\nResolve the required late-story encounters and prepare for the final operation.\n\n### Walkthrough\n\n1. Follow the story to Altabury and use the available dungeon routes as the tournament reaches its final stretch. Keep an eye on the in-game deadline after long runner trips.\n2. Clear the marked encounters on Skybound Avatar. Build a party that can function when some attacks are blocked and carry status recovery for fights that disable key actions.\n3. Use the final stretch of free days to train, restock or complete the optional trials you want. Keep a separate save before committing to the closing operation.\n\n### Sources\n\n- [Quest and progression reference](https://metaphor.mtwildwood.net/places/)\n\n",
+    "stage": 5
+  },
+  {
+    "id": "metaphor-refantazio-6",
+    "url": "/games/metaphor-refantazio/stage/6/",
+    "title": "Tyrant’s Star and the ending",
+    "game": "metaphor-refantazio",
+    "text": "## Tyrant’s Star and the ending\n\nComplete the endgame dungeon and choose when to commit to the final battle.\n\n### Walkthrough\n\n1. Enter Tyrant’s Star after the story enables it. Use its encounters to check whether your setup covers damage, healing and status recovery without relying on a single character.\n2. Explore the optional boss encounters if you want to weaken the version of the final fight you face. Read the game’s cues before you commit if pursuing a specific challenge or achievement.\n3. For the finale, plan actions around Press Turns. Maintain defence and healing during unfamiliar phases, then commit your highest-damage actions when the boss gives you an opening.\n\n### Sources\n\n- [Quest and progression reference](https://metaphor.mtwildwood.net/places/)\n",
+    "stage": 6
   },
   {
     "id": "dragon-quest-xi-s-0",
     "url": "/games/dragon-quest-xi-s/stage/0/",
     "title": "Dragon Quest XI S: chapter-by-chapter walkthrough (text draft)",
     "game": "dragon-quest-xi-s",
-    "text": "# Dragon Quest XI S: chapter-by-chapter walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Area | Main goal | Main boss ⚠ |\n|---|---|---|---|\n| 1 | Cobblestone → Heliodor | Revealed as the Luminary; jailed | — |\n| 2 | Heliodor escape → Hotto | Meet Erik, Veronica, Serena | ⚠ |\n| 3 | Gallopolis (horse race) | Sylvando joins | Jasper? ⚠ |\n| 4 | Gondolia, Puerto Valor | Rab joins | ⚠ |\n| 5 | Arboria / World Tree | Jade joins; Yggdrasil | Jasper; Mordegon steals the Sword of Light |\n| Act 2 | The world after the fall | Regroup the party | Mordegon |\n| Act 3 (post-game) | Turn back time | True ending | Calasmos |\n\n**Missables:** many quests are lost after the World Tree event ⚠. Make a missables page.\n\n**Map data:** world map with towns. Make your own region maps.\n",
+    "text": "# Dragon Quest XI S: chapter-by-chapter walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Area | Main goal | Main boss ⚠ |\n|---|---|---|---|\n| 1 | Cobblestone → Heliodor | Revealed as the Luminary; jailed | — |\n| 2 | Heliodor escape → Hotto | Meet Erik, Veronica, Serena | ⚠ |\n| 3 | Gallopolis (horse race) | Sylvando joins | Jasper? ⚠ |\n| 4 | Gondolia, Puerto Valor | Rab joins | ⚠ |\n| 5 | Arboria / World Tree | Jade joins; Yggdrasil | Jasper; Mordegon steals the Sword of Light |\n| Act 2 | The world after the fall | Regroup the party | Mordegon |\n| Act 3 (post-game) | Turn back time | True ending | Calasmos |\n\n**Missables:** many quests are lost after the World Tree event ⚠. Make a missables page.\n\n**Map data:** world map with towns. Make your own region maps.\n\n",
     "stage": 0
+  },
+  {
+    "id": "dragon-quest-xi-s-1",
+    "url": "/games/dragon-quest-xi-s/stage/1/",
+    "title": "Cobblestone, Heliodor and Hotto",
+    "game": "dragon-quest-xi-s",
+    "text": "## Cobblestone, Heliodor and Hotto\n\nLeave home, escape Heliodor and assemble the first party members.\n\n### Walkthrough\n\n1. Climb Cobblestone Tor with Gemma and return to the village. Follow the road to Heliodor and go to the castle when the story asks.\n2. After the castle sequence, escape with Erik through the underground route and follow his objectives around the city. Save at available camps while travelling through the next regions.\n3. In Hotto, follow Veronica and Serena’s introduction through the Cryptic Crypt. Bring healing for the descent and make sure new party members have equipment and usable abilities.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/dragon-quest-xi/walkthrough)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "dragon-quest-xi-s-2",
+    "url": "/games/dragon-quest-xi-s/stage/2/",
+    "title": "Gallopolis, Gondolia and the sea route",
+    "game": "dragon-quest-xi-s",
+    "text": "## Gallopolis, Gondolia and the sea route\n\nHelp Prince Faris and obtain transport beyond the southern coast.\n\n### Walkthrough\n\n1. In Gallopolis, complete the story events at the racecourse and follow Faris into the desert. Use the party’s support abilities to keep the Scorpion fight manageable.\n2. Continue with Sylvando to Gondolia. Follow the city’s objectives and look for a route that avoids unnecessary guards during the escape sequence.\n3. Once the ship opens the map, use the story markers to visit the relevant ports. Save before sailing if you are about to enter a new region with low MP.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/dragon-quest-xi/walkthrough)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "dragon-quest-xi-s-3",
+    "url": "/games/dragon-quest-xi-s/stage/3/",
+    "title": "The orbs and Arboria",
+    "game": "dragon-quest-xi-s",
+    "text": "## The orbs and Arboria\n\nFinish the regional orb leads and reach the First Forest.\n\n### Walkthrough\n\n1. Track the orbs separately after the branch opens. Follow the regional stories through places such as Octagonia, Phnom Nonh, Sniflheim, Lonalulu and the Eerie Eyrie as their objectives become available.\n2. Check equipment and magic between regions. Some encounters punish a party loaded entirely for physical attacks, so keep healing and alternate damage options in reserve.\n3. When the orbs are assembled, head through Arboria and the First Forest. Finish any errands you want to clear beforehand and save separately before the Yggdrasil sequence.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/dragon-quest-xi/walkthrough)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "dragon-quest-xi-s-4",
+    "url": "/games/dragon-quest-xi-s/stage/4/",
+    "title": "Act 2: Last Bastion and the scattered party",
+    "game": "dragon-quest-xi-s",
+    "text": "## Act 2: Last Bastion and the scattered party\n\nDefend the settlement and reunite the party through the changed world.\n\n### Walkthrough\n\n1. Once the story returns control, follow the Last Bastion defence and the Heliodor operations with Hendrik. Re-equip characters after any party or story transition.\n2. Follow the reunion leads across the reopened regions. Use the journal to locate missing party members and finish local ordeals that block the route onward.\n3. In the S edition, interludes temporarily follow individual companions. Complete each character’s assigned objectives before the main party sequence resumes.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/dragon-quest-xi/walkthrough)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "dragon-quest-xi-s-5",
+    "url": "/games/dragon-quest-xi-s/stage/5/",
+    "title": "Sword of Light and the Fortress of Fear",
+    "game": "dragon-quest-xi-s",
+    "text": "## Sword of Light and the Fortress of Fear\n\nForge the story weapon and open the route to Mordegon.\n\n### Walkthrough\n\n1. Use the late-game travel unlocks to investigate the Sword of Light requirements. Gather the relevant components and follow the prompt to the forge when the story enables it.\n2. Enter the Fortress of Fear with revival and group healing options available. Use the fortress routes and devices to open blocked paths and check your directions before leaving each floor.\n3. Prepare for the final sequence against Mordegon and complete the ending. Keep a clear-data save for the story that opens after the credits.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/dragon-quest-xi/walkthrough)\n\n",
+    "stage": 5
+  },
+  {
+    "id": "dragon-quest-xi-s-6",
+    "url": "/games/dragon-quest-xi-s/stage/6/",
+    "title": "Act 3: Tower of Lost Time and Calasmos",
+    "game": "dragon-quest-xi-s",
+    "text": "## Act 3: Tower of Lost Time and Calasmos\n\nContinue from clear data and prepare for the post-credits story boss.\n\n### Walkthrough\n\n1. Load the completed save and investigate the new objective that leads toward the Tower of Lost Time. Save separately before accepting the decision there.\n2. Follow the revised story and strengthen your party through available trials and region quests. This is also where you can prepare the Sword of Light strategy needed for the final encounter.\n3. In the Calasmos fight, use the Super Sword of Light as an item to dispel his dark aura if you have it. Bring revival, group healing and enough resources for a prolonged fight.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/dragon-quest-xi/walkthrough)\n",
+    "stage": 6
   },
   {
     "id": "clair-obscur-expedition-33-0",
     "url": "/games/clair-obscur-expedition-33/stage/0/",
     "title": "Clair Obscur: Expedition 33: act-by-act walkthrough (text draft)",
     "game": "clair-obscur-expedition-33",
-    "text": "# Clair Obscur: Expedition 33: act-by-act walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** Area list confirmed against guides on 9 Dec 2026; bosses not yet checked. ⚠ = check first.\n\n| Act | Areas (confirmed) | Main boss ⚠ |\n|---|---|---|\n| Prologue | Lumière | — |\n| Act I | Spring Meadows, Flying Waters, Ancient Sanctuary, Gestral Village | Eveque ⚠, Goblu ⚠, Sakapatate ⚠ |\n| Act II | Path to Forgotten Battlefield, Monolith Peak, Path to Old Lumière, Old Lumière | Renoir ⚠, The Paintress ⚠ |\n| Act III | Sacred River, The Reacher, Endless Night Sanctuary, Painting Workshop, Flying Manor, Renoir's Drafts | ⚠ |\n\n**Optional areas:** Root of All Evil (via Verso's Drafts), the Hidden Gestral Arena (Act I), Stone Wave Cliffs Cave and Crushing Cavern (Act II).\n\n**Endings:** two ⚠, chosen in the final chapter.\n\n**Map data:** a world map linking each area. Make your own.\n",
+    "text": "# Clair Obscur: Expedition 33: act-by-act walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** Area list confirmed against guides on 9 Dec 2026; bosses not yet checked. ⚠ = check first.\n\n| Act | Areas (confirmed) | Main boss ⚠ |\n|---|---|---|\n| Prologue | Lumière | — |\n| Act I | Spring Meadows, Flying Waters, Ancient Sanctuary, Gestral Village | Eveque ⚠, Goblu ⚠, Sakapatate ⚠ |\n| Act II | Path to Forgotten Battlefield, Monolith Peak, Path to Old Lumière, Old Lumière | Renoir ⚠, The Paintress ⚠ |\n| Act III | Sacred River, The Reacher, Endless Night Sanctuary, Painting Workshop, Flying Manor, Renoir's Drafts | ⚠ |\n\n**Optional areas:** Root of All Evil (via Verso's Drafts), the Hidden Gestral Arena (Act I), Stone Wave Cliffs Cave and Crushing Cavern (Act II).\n\n**Endings:** two ⚠, chosen in the final chapter.\n\n**Map data:** a world map linking each area. Make your own.\n\n",
     "stage": 0
+  },
+  {
+    "id": "clair-obscur-expedition-33-1",
+    "url": "/games/clair-obscur-expedition-33/stage/1/",
+    "title": "Lumière and Spring Meadows",
+    "game": "clair-obscur-expedition-33",
+    "text": "## Lumière and Spring Meadows\n\nComplete the departure and establish the first expedition camp.\n\n### Walkthrough\n\n1. Follow the promenade objectives and the departure event in Lumière. If collecting festival rewards matters to you, finish the token activities before departing.\n2. In Spring Meadows, activate expedition flags and learn the dodge timing on ordinary enemies. Use parries when you recognize the impact rather than attempting every unfamiliar sequence.\n3. Follow the main exits through Spring Meadows. Equip new Pictos in safer encounters so the party can start learning their Luminas before tougher fights.\n\n### Sources\n\n- [Quest and progression reference](https://www.pushsquare.com/guides/clair-obscur-expedition-33-guide-a-100percent-collectibles-walkthrough)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "clair-obscur-expedition-33-2",
+    "url": "/games/clair-obscur-expedition-33/stage/2/",
+    "title": "Flying Waters, Ancient Sanctuary and Gestral Village",
+    "game": "clair-obscur-expedition-33",
+    "text": "## Flying Waters, Ancient Sanctuary and Gestral Village\n\nRecover the party’s momentum and earn the way through the Gestral route.\n\n### Walkthrough\n\n1. In Flying Waters, follow the main path and look for grapple points when the terrain curls back on itself. Use flags to restore resources before moving into longer encounter chains.\n2. Pass through Ancient Sanctuary to reach the village. Follow the local story and tournament activities to advance the Gestral requirements.\n3. Continue to Esquie’s Nest and Stone Wave Cliffs. Once the route opens, use the required traversal ability and finish the cliffs before stepping into the next act.\n\n### Sources\n\n- [Quest and progression reference](https://www.pushsquare.com/guides/clair-obscur-expedition-33-guide-a-100percent-collectibles-walkthrough)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "clair-obscur-expedition-33-3",
+    "url": "/games/clair-obscur-expedition-33/stage/3/",
+    "title": "Forgotten Battlefield, Monoco’s Station and Old Lumière",
+    "game": "clair-obscur-expedition-33",
+    "text": "## Forgotten Battlefield, Monoco’s Station and Old Lumière\n\nBuild up the Act II party and follow the ruined-city route.\n\n### Walkthrough\n\n1. Follow the battlefield markers and use flags before committing to encounters where multiple enemies can act in a row. Have a character ready to heal or revive.\n2. Complete the meeting at Monoco’s Station and equip the party after the roster change. Keep allies’ Pictos and Luminas paired with actions they can trigger regularly.\n3. Traverse the Path to Old Lumière and continue through the city. Recheck the loadout when the party splits, because the active members need their own reliable abilities.\n\n### Sources\n\n- [Quest and progression reference](https://www.pushsquare.com/guides/clair-obscur-expedition-33-guide-a-100percent-collectibles-walkthrough)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "clair-obscur-expedition-33-4",
+    "url": "/games/clair-obscur-expedition-33/stage/4/",
+    "title": "The Axons and the Monolith",
+    "game": "clair-obscur-expedition-33",
+    "text": "## The Axons and the Monolith\n\nClear the required island targets and open the way to the Paintress.\n\n### Walkthrough\n\n1. From the world map, complete the main expeditions to Visages and Sirène. When a side path teaches a mechanic or removes a hazard, consider finishing it before the stage boss.\n2. Return to camp between objectives to review weapon upgrades and defensive tools. When using parries, learn one point in a long enemy chain at a time.\n3. After the two objectives converge, head to the Monolith. Follow flags through the interior and save before the closing confrontation of Act II.\n\n### Sources\n\n- [Quest and progression reference](https://www.pushsquare.com/guides/clair-obscur-expedition-33-guide-a-100percent-collectibles-walkthrough)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "clair-obscur-expedition-33-5",
+    "url": "/games/clair-obscur-expedition-33/stage/5/",
+    "title": "Act III: return to Lumière",
+    "game": "clair-obscur-expedition-33",
+    "text": "## Act III: return to Lumière\n\nUse the new traversal options to prepare for the finale.\n\n### Walkthrough\n\n1. Check the map when flight is available. Optional high-end areas can outscale the main objectives, so distinguish the destination needed for the story from side challenges.\n2. Complete camp conversations or companion objectives you want to see before returning to Lumière. Choose a balanced party that can Break an enemy and still recover from a mistake.\n3. Work through the final Lumière encounters and make a separate save before the ending sequence if you want to explore other endgame content or compare outcomes.\n\n### Sources\n\n- [Quest and progression reference](https://www.pushsquare.com/guides/clair-obscur-expedition-33-guide-a-100percent-collectibles-walkthrough)\n",
+    "stage": 5
   },
   {
     "id": "ffxiv-0",
     "url": "/games/ffxiv/stage/0/",
     "title": "Final Fantasy XIV Online: Main Scenario Quest (MSQ) walkthrough by expansion (text draft)",
     "game": "ffxiv",
-    "text": "# Final Fantasy XIV Online: Main Scenario Quest (MSQ) walkthrough by expansion (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. 🔒 Online game: no cheat section. ⚠ = check first.\n\n| Stage | Expansion | Levels | Final trial / dungeon of the MSQ |\n|---|---|---|---|\n| 1 | A Realm Reborn (2.0) | 1–50 | The Praetorium, Castrum Meridianum |\n| 2 | ARR patches 2.1–2.55 | 50 | ⚠ (big trial run before Heavensward) |\n| 3 | Heavensward (3.x) | 50–60 | The Aetherial Sea → Thordan (The Singularity Reactor) |\n| 4 | Stormblood (4.x) | 60–70 | Royal City of Rabanastre ⚠; Emperor Zenos |\n| 5 | Shadowbringers (5.x) | 70–80 | The Crystarium; Emet-Selch (Amaurot) |\n| 6 | Endwalker (6.x) | 80–90 | Ultima Thule; Meteion |\n| 7 | Dawntrail (7.x) | 90–100 | Tural; patches 7.1–7.5 |\n| 8 | Evercold (8.0) | ⚠ | Launches 23 Feb 2027 |\n\n**Free trial:** covers the game up to level 70, including Heavensward and Stormblood.\n\n**Pages per job:** 21+ jobs, with a rotation guide for each.\n\n**Map data:** a zone map per region with aether currents (flying unlocks). Make your own aether-current maps.\n",
+    "text": "# Final Fantasy XIV Online: Main Scenario Quest (MSQ) walkthrough by expansion (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. 🔒 Online game: no cheat section. ⚠ = check first.\n\n| Stage | Expansion | Levels | Final trial / dungeon of the MSQ |\n|---|---|---|---|\n| 1 | A Realm Reborn (2.0) | 1–50 | The Praetorium, Castrum Meridianum |\n| 2 | ARR patches 2.1–2.55 | 50 | ⚠ (big trial run before Heavensward) |\n| 3 | Heavensward (3.x) | 50–60 | The Aetherial Sea → Thordan (The Singularity Reactor) |\n| 4 | Stormblood (4.x) | 60–70 | Royal City of Rabanastre ⚠; Emperor Zenos |\n| 5 | Shadowbringers (5.x) | 70–80 | The Crystarium; Emet-Selch (Amaurot) |\n| 6 | Endwalker (6.x) | 80–90 | Ultima Thule; Meteion |\n| 7 | Dawntrail (7.x) | 90–100 | Tural; patches 7.1–7.5 |\n| 8 | Evercold (8.0) | ⚠ | Launches 23 Feb 2027 |\n\n**Free trial:** covers the game up to level 70, including Heavensward and Stormblood.\n\n**Pages per job:** 21+ jobs, with a rotation guide for each.\n\n**Map data:** a zone map per region with aether currents (flying unlocks). Make your own aether-current maps.\n\n",
     "stage": 0
+  },
+  {
+    "id": "ffxiv-1",
+    "url": "/games/ffxiv/stage/1/",
+    "title": "A Realm Reborn: initial city through the Praetorium",
+    "game": "ffxiv",
+    "text": "## A Realm Reborn: initial city through the Praetorium\n\nFollow the Main Scenario through the base-game finale.\n\n### Walkthrough\n\n1. Start with the MSQ banner at the top of the screen and keep up with class quests. At the appropriate point, obtain and equip your job stone before entering higher-level duties.\n2. Complete the quests that introduce the other cities, then join a Grand Company when the story requires it. Use Duty Finder or Duty Support where a dungeon supports it.\n3. Continue through the primal quests and the imperial objectives. Finish Castrum Meridianum, the Praetorium and the remaining finale duties as the journal presents them.\n\n### Sources\n\n- [Quest and progression reference](https://na.finalfantasyxiv.com/lodestone/playguide/db/quest)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "ffxiv-2",
+    "url": "/games/ffxiv/stage/2/",
+    "title": "Seventh Astral Era and Crystal Tower",
+    "game": "ffxiv",
+    "text": "## Seventh Astral Era and Crystal Tower\n\nFinish the level-50 patch quests and satisfy the Crystal Tower requirement before Ishgard.\n\n### Walkthrough\n\n1. Continue the post-ARR quests from the top-left MSQ banner. When blocked if Crystal Tower is unfinished, begin Legacy of Allag in Mor Dhona.\n2. Finish the Crystal Tower required questline through its three alliance raids. Queue for those raids in Duty Finder and turn in the associated quests afterward.\n3. Resume the late ARR patch story. Finish Before the Dawn and follow the next main-scenario quest into Ishgard.\n\n### Sources\n\n- [Quest and progression reference](https://na.finalfantasyxiv.com/lodestone/playguide/db/quest)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "ffxiv-3",
+    "url": "/games/ffxiv/stage/3/",
+    "title": "Heavensward and its patch quests",
+    "game": "ffxiv",
+    "text": "## Heavensward and its patch quests\n\nComplete the Dragonsong War campaign and the transition to Stormblood.\n\n### Walkthrough\n\n1. Enter Ishgard and follow the alliance objectives through Coerthas and Dravania. Complete the scenario duties in the order the game assigns them.\n2. Finish the Vault and subsequent campaign quests until The Singularity Reactor opens. Use job quests and gear rewards each time your available toolkit expands.\n3. Continue the post-Heavensward main scenario beyond the initial credits. Follow The Far Edge of Fate through its closing quests before leaving for Stormblood.\n\n### Sources\n\n- [Quest and progression reference](https://na.finalfantasyxiv.com/lodestone/playguide/db/quest)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "ffxiv-4",
+    "url": "/games/ffxiv/stage/4/",
+    "title": "Stormblood and Shadowbringers",
+    "game": "ffxiv",
+    "text": "## Stormblood and Shadowbringers\n\nFinish both expansion campaigns and the story between them.\n\n### Walkthrough\n\n1. Start Stormblood through the Gyr Abania route and continue east as the story takes you to Kugane and Doma. Complete the Ala Mhigo finale and then the patch main quests.\n2. In Shadowbringers, follow the Crystarium’s role split and the missions across Norvrandt. Complete an appropriate role quest chain before the point where the game requires it.\n3. After the first Shadowbringers finale, continue the patches through the Seat of Sacrifice and the later lead-in quests. Check the MSQ banner rather than relying on your character’s level alone.\n\n### Sources\n\n- [Quest and progression reference](https://na.finalfantasyxiv.com/lodestone/playguide/db/quest)\n\n",
+    "stage": 4
+  },
+  {
+    "id": "ffxiv-5",
+    "url": "/games/ffxiv/stage/5/",
+    "title": "Endwalker and the road to Dawntrail",
+    "game": "ffxiv",
+    "text": "## Endwalker and the road to Dawntrail\n\nComplete the original saga and finish the patch route to Tural.\n\n### Walkthrough\n\n1. Follow the Sharlayan and Thavnair opening branches, then continue through the pointed story duties as they unlock. Bring your job gear up to the minimum requirements before queuing.\n2. Complete the Endwalker final duties, then return for the patch story involving the Thirteenth. When assigned separate dungeon and trial objectives, complete both before leaving the branch.\n3. Finish the late patch sequence and accept the introductory quest for Dawntrail. The game distinguishes main-scenario quest icons from optional blue unlocks.\n\n### Sources\n\n- [Quest and progression reference](https://na.finalfantasyxiv.com/lodestone/playguide/db/quest)\n\n",
+    "stage": 5
+  },
+  {
+    "id": "ffxiv-6",
+    "url": "/games/ffxiv/stage/6/",
+    "title": "Dawntrail and the 7.x main scenario",
+    "game": "ffxiv",
+    "text": "## Dawntrail and the 7.x main scenario\n\nComplete the race in Tural and continue with the released patch story in order.\n\n### Walkthrough\n\n1. Follow the early Tuliyollal branches and the succession objectives around Tural. When both regional threads are offered, finish the outstanding branch before looking for the next main quest.\n2. Continue through the later zones to Alexandria and the final base-expansion duty sequence. Use scenario rewards to keep item level current and queue for an eligible duty from the journal.\n3. After the credits, follow the next patch quest shown by the MSQ banner. Consult the Lodestone’s Dawntrail and post-Dawntrail categories if you need to identify the active chapter.\n\n### Sources\n\n- [Quest and progression reference](https://na.finalfantasyxiv.com/lodestone/playguide/db/quest)\n",
+    "stage": 6
   },
   {
     "id": "genshin-impact-0",
     "url": "/games/genshin-impact/stage/0/",
     "title": "Genshin Impact: Archon Quest walkthrough by region (text draft)",
     "game": "genshin-impact",
-    "text": "# Genshin Impact: Archon Quest walkthrough by region (text draft)\n\n> **Status: DRAFT, verify in-game.** Version 7.2, from knowledge, not fact-checked yet. 🔒 Online game: no cheat section. ⚠ = check first.\n\n| Stage | Region | Archon Quest chapter | Archon |\n|---|---|---|---|\n| Prologue | Mondstadt | Prologue (Acts 1–3) | Venti (Anemo) |\n| 1 | Liyue | Chapter I | Zhongli (Geo) |\n| 2 | Inazuma | Chapter II | Raiden Shogun (Electro) |\n| 3 | Sumeru | Chapter III | Nahida (Dendro) |\n| 4 | Fontaine | Chapter IV | Furina / Focalors (Hydro) |\n| 5 | Natlan | Chapter V | Mavuika (Pyro) |\n| 6 | Nod-Krai | Chapter VI, Song of the Welkin Moon (Luna versions 6.x) ✅ | — |\n| 7 | Snezhnaya (7.0+) | ⚠ | Tsaritsa (Cryo) ⚠ |\n\n**Per-region pages:** Oculi collectibles, Statues of the Seven, Waypoints, world quests, puzzles.\n\n**Endgame:** Spiral Abyss, Imaginarium Theater, Stygian Onslaught ⚠ (updated each cycle).\n\n**Map data:** HoYoverse runs an official interactive map ([act.hoyolab.com](https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us)). Link to it; don't copy.\n",
+    "text": "# Genshin Impact: Archon Quest walkthrough by region (text draft)\n\n> **Status: DRAFT, verify in-game.** Version 7.2, from knowledge, not fact-checked yet. 🔒 Online game: no cheat section. ⚠ = check first.\n\n| Stage | Region | Archon Quest chapter | Archon |\n|---|---|---|---|\n| Prologue | Mondstadt | Prologue (Acts 1–3) | Venti (Anemo) |\n| 1 | Liyue | Chapter I | Zhongli (Geo) |\n| 2 | Inazuma | Chapter II | Raiden Shogun (Electro) |\n| 3 | Sumeru | Chapter III | Nahida (Dendro) |\n| 4 | Fontaine | Chapter IV | Furina / Focalors (Hydro) |\n| 5 | Natlan | Chapter V | Mavuika (Pyro) |\n| 6 | Nod-Krai | Chapter VI, Song of the Welkin Moon (Luna versions 6.x) ✅ | — |\n| 7 | Snezhnaya (7.0+) | ⚠ | Tsaritsa (Cryo) ⚠ |\n\n**Per-region pages:** Oculi collectibles, Statues of the Seven, Waypoints, world quests, puzzles.\n\n**Endgame:** Spiral Abyss, Imaginarium Theater, Stygian Onslaught ⚠ (updated each cycle).\n\n**Map data:** HoYoverse runs an official interactive map ([act.hoyolab.com](https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us)). Link to it; don't copy.\n\n",
     "stage": 0
+  },
+  {
+    "id": "genshin-impact-1",
+    "url": "/games/genshin-impact/stage/1/",
+    "title": "Mondstadt: the Prologue",
+    "game": "genshin-impact",
+    "text": "## Mondstadt: the Prologue\n\nFollow Amber into Mondstadt and finish the Stormterror story.\n\n### Walkthrough\n\n1. Follow Amber and activate Statues of The Seven and teleport waypoints you pass. Complete the required temples as the quest introduces the starter characters.\n2. Continue the Stormterror investigation with the Knights and Venti. Track the Archon Quest in the journal rather than following random domain markers.\n3. When the story opens Stormterror’s Lair, complete the barrier and light-guide objectives. Use the encounter’s traversal cues to move to another platform when the game signals a hazard.\n\n### Sources\n\n- [Quest and progression reference](https://genshinimpact.th.gl/guides/all-archon-quests)\n\nFor the ongoing story, check your installed version and the Archon Quest journal for current act requirements.\n\n",
+    "stage": 1
+  },
+  {
+    "id": "genshin-impact-2",
+    "url": "/games/genshin-impact/stage/2/",
+    "title": "Liyue: the Rite of Descension and the harbour finale",
+    "game": "genshin-impact",
+    "text": "## Liyue: the Rite of Descension and the harbour finale\n\nWork through Chapter I and follow the clues that lead to the harbour’s climax.\n\n### Walkthrough\n\n1. Reach Liyue Harbor and attend the Rite of Descension. Follow the story toward the adepti, then return to the harbour when the main quest points back.\n2. Meet Zhongli and complete the required preparations and errands around the city. Activate closer waypoints as each quest sends you away from the harbour.\n3. Follow the main route through the Golden House and the subsequent defence. Finish the epilogue and any prelude the journal marks as a requirement for the island voyage.\n\n### Sources\n\n- [Quest and progression reference](https://genshinimpact.th.gl/guides/all-archon-quests)\n\nFor the ongoing story, check your installed version and the Archon Quest journal for current act requirements.\n\n",
+    "stage": 2
+  },
+  {
+    "id": "genshin-impact-3",
+    "url": "/games/genshin-impact/stage/3/",
+    "title": "Inazuma: arrival, resistance and the decree",
+    "game": "genshin-impact",
+    "text": "## Inazuma: arrival, resistance and the decree\n\nLeave Ritou and finish the Shogun’s main Archon Quest.\n\n### Walkthrough\n\n1. Take the voyage through the story route and finish the arrival errands on Ritou. Follow the exit quest as directed if the game stops you at the boundary.\n2. Advance the Kamisato and resistance storylines. Prepare enough healing before story fights with special rules, and follow cues for when the objective changes.\n3. Complete the later Inazuma quests through the Tenshukaku sequence. If the next act is locked by a character or story quest, use the listed prerequisite in the journal.\n\n### Sources\n\n- [Quest and progression reference](https://genshinimpact.th.gl/guides/all-archon-quests)\n\nFor the ongoing story, check your installed version and the Archon Quest journal for current act requirements.\n\n",
+    "stage": 3
+  },
+  {
+    "id": "genshin-impact-4",
+    "url": "/games/genshin-impact/stage/4/",
+    "title": "Sumeru: rainforest, the festival and the Akademiya",
+    "game": "genshin-impact",
+    "text": "## Sumeru: rainforest, the festival and the Akademiya\n\nResolve the Sumeru City investigation and the desert leads.\n\n### Walkthrough\n\n1. Enter through the forest story route and follow the main quest to Sumeru City. During the festival loop, advance dialogue deductions and choose evidence the quest has flagged.\n2. Follow the required desert and Aaru Village objectives after the story leaves the city. Keep the quest active so unrelated regional world quests do not pull you off the main route.\n3. Return for the rescue operation. During the final story domain, use the mechanics the game teaches in each phase and complete the conversations afterward.\n\n### Sources\n\n- [Quest and progression reference](https://genshinimpact.th.gl/guides/all-archon-quests)\n\nFor the ongoing story, check your installed version and the Archon Quest journal for current act requirements.\n\n",
+    "stage": 4
+  },
+  {
+    "id": "genshin-impact-5",
+    "url": "/games/genshin-impact/stage/5/",
+    "title": "Fontaine: the Opera Epiclese and Fortress of Meropide",
+    "game": "genshin-impact",
+    "text": "## Fontaine: the Opera Epiclese and Fortress of Meropide\n\nFinish the trials, the prison investigation and the prophecy.\n\n### Walkthrough\n\n1. Ride the aquabus to the Court and follow the early trial. Collect testimony and evidence before choosing the deduction that the facts support.\n2. Continue through the Fortress of Meropide when ordered. Use the daily task and investigation prompts rather than treating its schedule like an open-world wait.\n3. Return for the later court and prophecy chapters. Follow the story domain instructions through the finale, then check the quest journal for the next regional prologue.\n\n### Sources\n\n- [Quest and progression reference](https://genshinimpact.th.gl/guides/all-archon-quests)\n\nFor the ongoing story, check your installed version and the Archon Quest journal for current act requirements.\n\n",
+    "stage": 5
+  },
+  {
+    "id": "genshin-impact-6",
+    "url": "/games/genshin-impact/stage/6/",
+    "title": "Natlan, Nod-Krai and the later Archon Quest",
+    "game": "genshin-impact",
+    "text": "## Natlan, Nod-Krai and the later Archon Quest\n\nFollow the newer chapters in story order even if exploration is already unlocked.\n\n### Walkthrough\n\n1. Take Chapter V through Natlan’s opening pilgrimage and its later regional story. Use the current quest marker for group movement and story fights during the war sequence.\n2. After Natlan, complete the interlude or travel prerequisites the journal lists. Follow Song of the Welkin Moon through Nod-Krai in the order its acts unlock.\n3. Continue into Chapter VII when offered by your installed version. If you used a fast-start option, return to earlier unfinished chapters through the quest journal if you want release-order context.\n\n### Sources\n\n- [Quest and progression reference](https://genshinimpact.th.gl/guides/all-archon-quests)\n\nFor the ongoing story, check your installed version and the Archon Quest journal for current act requirements.\n",
+    "stage": 6
   },
   {
     "id": "honkai-star-rail-0",
     "url": "/games/honkai-star-rail/stage/0/",
     "title": "Honkai: Star Rail: Trailblaze Mission walkthrough by world (text draft)",
     "game": "honkai-star-rail",
-    "text": "# Honkai: Star Rail: Trailblaze Mission walkthrough by world (text draft)\n\n> **Status: DRAFT, verify in-game.** Version 4.7, from knowledge, not fact-checked yet. 🔒 Online game: no cheat section. ⚠ = check first.\n\n| Stage | World | Main story arc |\n|---|---|---|\n| 1 | Herta Space Station | Prologue; Stellaron intro |\n| 2 | Jarilo-VI (Belobog) | Cocolia; the Stellaron |\n| 3 | The Xianzhou Luofu | Dan Heng's past; Phantylia |\n| 4 | Penacony | The Dreamscape; Sunday |\n| 5 | Amphoreus (3.x) | The Flame-Chase journey ⚠ |\n| 6 | Planarcadia (4.0 \"No Aha at Full Moon\", 13 Feb 2026) ✅ | ⚠ |\n\n**Endgame:** Memory of Chaos, Pure Fiction, Apocalyptic Shadow, Simulated Universe / Divergent Universe (updated each cycle).\n\n**Map data:** an in-game map for each world. Make your own chest and treasure maps.\n",
+    "text": "# Honkai: Star Rail: Trailblaze Mission walkthrough by world (text draft)\n\n> **Status: DRAFT, verify in-game.** Version 4.7, from knowledge, not fact-checked yet. 🔒 Online game: no cheat section. ⚠ = check first.\n\n| Stage | World | Main story arc |\n|---|---|---|\n| 1 | Herta Space Station | Prologue; Stellaron intro |\n| 2 | Jarilo-VI (Belobog) | Cocolia; the Stellaron |\n| 3 | The Xianzhou Luofu | Dan Heng's past; Phantylia |\n| 4 | Penacony | The Dreamscape; Sunday |\n| 5 | Amphoreus (3.x) | The Flame-Chase journey ⚠ |\n| 6 | Planarcadia (4.0 \"No Aha at Full Moon\", 13 Feb 2026) ✅ | ⚠ |\n\n**Endgame:** Memory of Chaos, Pure Fiction, Apocalyptic Shadow, Simulated Universe / Divergent Universe (updated each cycle).\n\n**Map data:** an in-game map for each world. Make your own chest and treasure maps.\n\n",
     "stage": 0
+  },
+  {
+    "id": "honkai-star-rail-1",
+    "url": "/games/honkai-star-rail/stage/1/",
+    "title": "Herta Space Station and the Express",
+    "game": "honkai-star-rail",
+    "text": "## Herta Space Station and the Express\n\nComplete the opening emergency and unlock travel with the Astral Express.\n\n### Walkthrough\n\n1. Follow the guided encounters to learn skill points and weakness breaks. After control passes to the Trailblazer, use the early party’s basic attacks when the next character needs to spend a point.\n2. Follow the evacuation and defence objectives to the first major encounter. Use the turn order to heal or shield before a visibly dangerous action.\n3. After the station recovers, finish the mission conversations and board the Express. Upgrade the party’s Light Cones and Traces before the first extended trip.\n\n### Sources\n\n- [Quest and progression reference](https://honkai-star-rail.fandom.com/wiki/Trailblaze_Mission)\n\nThe Trailblaze story continues through version updates. Check the mission journal for requirements on your build.\n\n",
+    "stage": 1
+  },
+  {
+    "id": "honkai-star-rail-2",
+    "url": "/games/honkai-star-rail/stage/2/",
+    "title": "Jarilo-VI: Belobog and the Underworld",
+    "game": "honkai-star-rail",
+    "text": "## Jarilo-VI: Belobog and the Underworld\n\nReach the lower city, resolve its story detour and return to the main Stellaron objective.\n\n### Walkthrough\n\n1. Follow the early Belobog audience and the subsequent route through the city. In the Underworld, follow the Wildfire contacts and keep the active Trailblaze Mission pinned.\n2. Work through the local story fights and regroup before leaving the Underworld. Bring the elements shown by encounter weaknesses when a boss repeatedly blocks your progress.\n3. During the late mountain sequence, read the battle prompts when the story gives you new options. Finish the post-battle conversations before expecting the next Express destination to appear.\n\n### Sources\n\n- [Quest and progression reference](https://honkai-star-rail.fandom.com/wiki/Trailblaze_Mission)\n\nThe Trailblaze story continues through version updates. Check the mission journal for requirements on your build.\n\n",
+    "stage": 2
+  },
+  {
+    "id": "honkai-star-rail-3",
+    "url": "/games/honkai-star-rail/stage/3/",
+    "title": "The Xianzhou Luofu and Phantylia",
+    "game": "honkai-star-rail",
+    "text": "## The Xianzhou Luofu and Phantylia\n\nWork through the Luofu investigation and complete the initial Stellaron crisis.\n\n### Walkthrough\n\n1. After arriving at the harbour, follow the commission’s assignments. Use quest navigation through the container and dock routes, where nearby side missions can lead away from the main chain.\n2. Advance through the Divination Commission and the later Dan Heng story sections. Update the party when control returns after a temporary story lineup.\n3. For the Phantylia battle, watch the additional targets and use the encounter’s offered support action when available. Keep healing or shields for attacks that threaten multiple allies.\n\n### Sources\n\n- [Quest and progression reference](https://honkai-star-rail.fandom.com/wiki/Trailblaze_Mission)\n\nThe Trailblaze story continues through version updates. Check the mission journal for requirements on your build.\n\n",
+    "stage": 3
+  },
+  {
+    "id": "honkai-star-rail-4",
+    "url": "/games/honkai-star-rail/stage/4/",
+    "title": "Penacony: Dreamscape and the main finale",
+    "game": "honkai-star-rail",
+    "text": "## Penacony: Dreamscape and the main finale\n\nFollow the festival investigation through the dream zones and its closing confrontation.\n\n### Walkthrough\n\n1. Check in at the Reverie and follow the invitations into the Dreamscape. Use navigation to switch between dream and waking objectives when they send you to different maps.\n2. Where the quest introduces gravity, dream bubbles or perspectives, complete the local puzzle before searching for another exit. Track the mission marker after story-driven switches of character.\n3. In the late Grand Theater sequence, bring a party that can handle lengthy fights and weakness breaks. Finish the follow-up quests before moving to the next main world in release order.\n\n### Sources\n\n- [Quest and progression reference](https://honkai-star-rail.fandom.com/wiki/Trailblaze_Mission)\n\nThe Trailblaze story continues through version updates. Check the mission journal for requirements on your build.\n\n",
+    "stage": 4
+  },
+  {
+    "id": "honkai-star-rail-5",
+    "url": "/games/honkai-star-rail/stage/5/",
+    "title": "Amphoreus and the later Planarcadia story",
+    "game": "honkai-star-rail",
+    "text": "## Amphoreus and the later Planarcadia story\n\nUse the mission journal to play the newer arcs in release order.\n\n### Walkthrough\n\n1. Continue the Trailblaze Mission when the Express points to Amphoreus. Follow the mapped story route through the city and the game’s local puzzles instead of jumping to advanced event objectives.\n2. Complete the Amphoreus chapters shown in the journal before choosing the Planarcadia story if you want the narrative in release order. Return to the Express when a chapter’s closing sequence asks you to regroup.\n3. Use the Planarcadia Trailblaze Mission chain after the in-game requirements are met. Read the currently available next quest instead of treating a limited-time event or preview as a mandatory story step.\n\n### Sources\n\n- [Quest and progression reference](https://honkai-star-rail.fandom.com/wiki/Trailblaze_Mission)\n\nThe Trailblaze story continues through version updates. Check the mission journal for requirements on your build.\n",
+    "stage": 5
   },
   {
     "id": "elder-scrolls-online-0",
     "url": "/games/elder-scrolls-online/stage/0/",
     "title": "The Elder Scrolls Online: story order by zone and chapter (text draft)",
     "game": "elder-scrolls-online",
-    "text": "# The Elder Scrolls Online: story order by zone and chapter (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. 🔒 Online game: no cheat section. ⚠ = check first.\n\n| Order | Story | Zone(s) |\n|---|---|---|\n| 1 | Tutorial (Coldharbour escape) | Coldharbour |\n| 2 | Main Quest | Across Tamriel → Coldharbour (Molag Bal) |\n| 3 | Alliance zone stories | Ebonheart Pact / Aldmeri Dominion / Daggerfall Covenant zones |\n| 4 | Fighters / Mages Guild | Various |\n| 5 | DLC zones | Orsinium, Thieves Guild, Dark Brotherhood, Clockwork City… |\n| 6 | Chapters | Morrowind, Summerset, Elsweyr, Greymoor, Blackwood, High Isle, Necrom, Gold Road |\n| 7 | Seasons (from 2 Apr 2026) | Season Zero: Dawn and Dusk; later seasons ⚠ |\n\n**Page per zone:** skyshards, delves, world bosses, and the zone story recap.\n\n**Map data:** in-game maps with wayshrines. Make your own skyshard maps.\n",
+    "text": "# The Elder Scrolls Online: story order by zone and chapter (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. 🔒 Online game: no cheat section. ⚠ = check first.\n\n| Order | Story | Zone(s) |\n|---|---|---|\n| 1 | Tutorial (Coldharbour escape) | Coldharbour |\n| 2 | Main Quest | Across Tamriel → Coldharbour (Molag Bal) |\n| 3 | Alliance zone stories | Ebonheart Pact / Aldmeri Dominion / Daggerfall Covenant zones |\n| 4 | Fighters / Mages Guild | Various |\n| 5 | DLC zones | Orsinium, Thieves Guild, Dark Brotherhood, Clockwork City… |\n| 6 | Chapters | Morrowind, Summerset, Elsweyr, Greymoor, Blackwood, High Isle, Necrom, Gold Road |\n| 7 | Seasons (from 2 Apr 2026) | Season Zero: Dawn and Dusk; later seasons ⚠ |\n\n**Page per zone:** skyshards, delves, world bosses, and the zone story recap.\n\n**Map data:** in-game maps with wayshrines. Make your own skyshard maps.\n\n",
     "stage": 0
+  },
+  {
+    "id": "elder-scrolls-online-1",
+    "url": "/games/elder-scrolls-online/stage/1/",
+    "title": "Coldharbour, your alliance and the Harborage",
+    "game": "elder-scrolls-online",
+    "text": "## Coldharbour, your alliance and the Harborage\n\nFind the base-game Main Quest regardless of your character’s starting tutorial.\n\n### Walkthrough\n\n1. Finish or skip the tutorial offered to your character, then travel to a starter city for your alliance. Follow the Hooded Figure’s Soul Shriven in Coldharbour objective if it is offered.\n2. After the prison escape, look for The Harborage and meet the Prophet. Track the Main Quest from the journal to distinguish it from nearby zone stories.\n3. For the alliance narrative, use Zone Guide from the map and select its story option. Alliance quests provide context and gear while the Prophet’s next objective becomes available.\n\n### Sources\n\n- [Quest and progression reference](https://slashkeys.com/guides/the-elder-scrolls-online/walkthrough)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "elder-scrolls-online-2",
+    "url": "/games/elder-scrolls-online/stage/2/",
+    "title": "The Five Companions and the road to Coldharbour",
+    "game": "elder-scrolls-online",
+    "text": "## The Five Companions and the road to Coldharbour\n\nFollow the Prophet’s assignments and prepare the coalition for the assault.\n\n### Walkthrough\n\n1. Return to the Harborage as the companion quests open. Complete the rescue, confrontation and council objectives in the order they appear in the quest log.\n2. When Messages Across Tamriel starts, follow the diplomatic visits, then complete The Weight of Three Crowns as directed.\n3. Use the story portal to Coldharbour. Activate the wayshrine when you arrive so you can return to the region after other activities.\n\n### Sources\n\n- [Quest and progression reference](https://slashkeys.com/guides/the-elder-scrolls-online/walkthrough)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "elder-scrolls-online-3",
+    "url": "/games/elder-scrolls-online/stage/3/",
+    "title": "The Hollow City, the Planar Vortex and the finale",
+    "game": "elder-scrolls-online",
+    "text": "## The Hollow City, the Planar Vortex and the finale\n\nAdvance the Coldharbour zone story to unlock the last main quest.\n\n### Walkthrough\n\n1. In the Hollow City, check the Groundskeeper’s objectives. Follow the rescue branches that gather allies from the east and west before the final assault.\n2. Once the assault opens, follow the main route through the zone and complete The Final Assault. Use the quest’s instructions during the Planar Vortex sequence instead of treating it as an ordinary public dungeon.\n3. Return to the Prophet’s story and undertake God of Schemes. Bring a reliable self-heal and read the encounter prompts before committing your actions.\n\n### Sources\n\n- [Quest and progression reference](https://slashkeys.com/guides/the-elder-scrolls-online/walkthrough)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "elder-scrolls-online-4",
+    "url": "/games/elder-scrolls-online/stage/4/",
+    "title": "Cadwell and later chapter arcs",
+    "game": "elder-scrolls-online",
+    "text": "## Cadwell and later chapter arcs\n\nContinue with other alliances or begin a separate chapter story.\n\n### Walkthrough\n\n1. After finishing the base Main Quest, check Cadwell’s journal objectives if you want the other alliance stories. Use each alliance zone’s story marker and verify progress in Cadwell’s Almanac.\n2. If exploring later chapter stories instead, use Zone Guide in the chosen region. Read the prologue title and its related zone story so you do not accidentally start a different arc.\n3. Keep the main thread pinned while taking optional delves and guild quests. These can run in parallel without being requirements for completing the base Planemeld story.\n\n### Sources\n\n- [Quest and progression reference](https://slashkeys.com/guides/the-elder-scrolls-online/walkthrough)\n",
+    "stage": 4
   },
   {
     "id": "fire-emblem-three-houses-0",
@@ -1308,24 +2020,128 @@
     "url": "/games/triangle-strategy/stage/0/",
     "title": "Triangle Strategy: chapter walkthrough and route guide (text draft)",
     "game": "triangle-strategy",
-    "text": "# Triangle Strategy: chapter walkthrough and route guide (text draft)\n\n> **Status: DRAFT, verify in-game.** Golden Route rules confirmed; chapters not yet checked. ⚠ = check first.\n\n| Stage | Chapters ⚠ | Main events |\n|---|---|---|\n| Opening | 1–5 | Serenoa's wedding to Frederica; Aesfrost invades |\n| Branch | 6–11 | First Scales of Conviction votes |\n| Route split | 12–17 | Three routes: Roland (Glenbrook), Frederica (Rosellan), Benedict (Aesfrost / Wolffort) |\n| Final | 17–20+ | Route ending |\n\n**Endings:** Roland, Frederica and Benedict routes, plus the **Golden Route** (true ending, confirmed): collect every Golden Route flag through fixed choices, decided in Chapter 17. It's possible on a first playthrough, and Avlora joins. New Game+ shows Conviction values.\n\n**Map data:** a battle map for each chapter. Make your own diagrams.\n",
+    "text": "# Triangle Strategy: chapter walkthrough and route guide (text draft)\n\n> **Status: DRAFT, verify in-game.** Golden Route rules confirmed; chapters not yet checked. ⚠ = check first.\n\n| Stage | Chapters ⚠ | Main events |\n|---|---|---|\n| Opening | 1–5 | Serenoa's wedding to Frederica; Aesfrost invades |\n| Branch | 6–11 | First Scales of Conviction votes |\n| Route split | 12–17 | Three routes: Roland (Glenbrook), Frederica (Rosellan), Benedict (Aesfrost / Wolffort) |\n| Final | 17–20+ | Route ending |\n\n**Endings:** Roland, Frederica and Benedict routes, plus the **Golden Route** (true ending, confirmed): collect every Golden Route flag through fixed choices, decided in Chapter 17. It's possible on a first playthrough, and Avlora joins. New Game+ shows Conviction values.\n\n**Map data:** a battle map for each chapter. Make your own diagrams.\n\n",
     "stage": 0
+  },
+  {
+    "id": "triangle-strategy-1",
+    "url": "/games/triangle-strategy/stage/1/",
+    "title": "Opening chapters: Wolffort and the first invasion",
+    "game": "triangle-strategy",
+    "text": "## Opening chapters: Wolffort and the first invasion\n\nLearn the battle system and prepare the core roster for the war.\n\n### Walkthrough\n\n1. In Chapter 1, use Serenoa and the opening allies to cover vulnerable units during the port battle. Position units so follow-up attacks work in your favour and enemies cannot easily get behind you.\n2. When the game opens the Encampment, spend resources on the units you actually field. Use mental mock battles to learn an ability or raise a recruit before an important mission.\n3. During exploration segments, speak to NPCs and collect information. Some later persuasion choices use clues gathered outside combat.\n\n### Sources\n\n- [Quest and progression reference](https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/79871/the-golden-path)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "triangle-strategy-2",
+    "url": "/games/triangle-strategy/stage/2/",
+    "title": "Midgame votes, Wolffort’s defence and Roselle",
+    "game": "triangle-strategy",
+    "text": "## Midgame votes, Wolffort’s defence and Roselle\n\nKeep a branch save and learn what each vote commits you to.\n\n### Walkthrough\n\n1. Before every Scales of Conviction vote, speak to undecided or opposed party members and review the location intelligence you gathered. Your dialogue options depend on what Serenoa has heard.\n2. If defending Roland at Wolffort, decide before the battle whether to use the fire traps. Keep a separate save if protecting a later route matters to you.\n3. At the Roselle decision, follow the village investigation when you choose to protect them. Explore and question the villagers thoroughly for the evidence the route requires.\n\n### Sources\n\n- [Quest and progression reference](https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/79871/the-golden-path)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "triangle-strategy-3",
+    "url": "/games/triangle-strategy/stage/3/",
+    "title": "Later strategy votes and Chapter 17",
+    "game": "triangle-strategy",
+    "text": "## Later strategy votes and Chapter 17\n\nChoose which plan to support, or meet the conditions for Serenoa’s alternate route.\n\n### Walkthrough\n\n1. Continue through the midgame operation reflecting your prior choices. Write down the decisions your save made before seeking a particular ending, because the branch names alone are insufficient.\n2. On the investigation in Chapter 15, choose the Wolffort visit if you are pursuing Serenoa’s alternate route. If that is your goal, confirm the earlier requirements in the linked route reference before the final vote.\n3. At Chapter 17, make a new save. Compare Benedict’s, Roland’s and Frederica’s plans. If you qualified for Serenoa’s route, enter its argument sequence and use the evidence gathered on your path.\n\n### Sources\n\n- [Quest and progression reference](https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/79871/the-golden-path)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "triangle-strategy-4",
+    "url": "/games/triangle-strategy/stage/4/",
+    "title": "Ending routes and the final battles",
+    "game": "triangle-strategy",
+    "text": "## Ending routes and the final battles\n\nComplete the maps for your chosen ending and prepare all squads for Serenoa’s route.\n\n### Walkthrough\n\n1. For a standard ending, follow the chapter objectives for the faction or ally you backed. Review victory conditions before battle, as protecting or reaching a target can matter more than clearing enemies.\n2. Serenoa’s route requires splitting the roster for separate battles. Allocate healing, damage and frontline units across the squads instead of assigning everyone strong to the first group.\n3. Finish the concluding fights and save clear data if you want another route in New Game Plus. Revisit the earlier branch save only if you want to replay from that decision.\n\n### Sources\n\n- [Quest and progression reference](https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/79871/the-golden-path)\n",
+    "stage": 4
   },
   {
     "id": "unicorn-overlord-0",
     "url": "/games/unicorn-overlord/stage/0/",
     "title": "Unicorn Overlord: region-by-region walkthrough (text draft)",
     "game": "unicorn-overlord",
-    "text": "# Unicorn Overlord: region-by-region walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Region | Main goal |\n|---|---|---|\n| Prologue | Palevia (Cornia) | Alain's escape; the liberation army forms |\n| 1 | Cornia | Free Cornia's towns and forts |\n| 2 | Drakenhold | Dragon knights; Scarlett ⚠ |\n| 3 | Elheim | Elves; Rosalinde ⚠ |\n| 4 | Bastorias | Beastmen; Gilbert ⚠ |\n| 5 | Albion | Angels; the floating city ⚠ |\n| Final | Fevrith / Zenoira | Emperor Galerius |\n\n**Systems pages:** tactics (if/then rules), class promotions, Rapport, Valor skills.\n\n**Map data:** world map with towns and forts. Make your own region maps.\n",
+    "text": "# Unicorn Overlord: region-by-region walkthrough (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Region | Main goal |\n|---|---|---|\n| Prologue | Palevia (Cornia) | Alain's escape; the liberation army forms |\n| 1 | Cornia | Free Cornia's towns and forts |\n| 2 | Drakenhold | Dragon knights; Scarlett ⚠ |\n| 3 | Elheim | Elves; Rosalinde ⚠ |\n| 4 | Bastorias | Beastmen; Gilbert ⚠ |\n| 5 | Albion | Angels; the floating city ⚠ |\n| Final | Fevrith / Zenoira | Emperor Galerius |\n\n**Systems pages:** tactics (if/then rules), class promotions, Rapport, Valor skills.\n\n**Map data:** world map with towns and forts. Make your own region maps.\n\n",
     "stage": 0
+  },
+  {
+    "id": "unicorn-overlord-1",
+    "url": "/games/unicorn-overlord/stage/1/",
+    "title": "Palevia and the Cornia liberation route",
+    "game": "unicorn-overlord",
+    "text": "## Palevia and the Cornia liberation route\n\nForm the Liberation Army and open the first kingdom’s progression.\n\n### Walkthrough\n\n1. Finish Alain’s tutorial on Palevia and the early Cornia missions. Use the battle forecast to compare unit matchups before committing to a clash.\n2. Liberate the towns and forts on the lower-level Cornia route. Turn in restoration materials at towns and use guarded settlements as useful points along your travel path.\n3. Before the campaign branches, restore and reorganize units so several groups can fight independently. Follow the story to the choice of heading toward Drakenhold or Elheim.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/unicorn-overlord/walkthrough)\n\n",
+    "stage": 1
+  },
+  {
+    "id": "unicorn-overlord-2",
+    "url": "/games/unicorn-overlord/stage/2/",
+    "title": "Drakenhold and Elheim",
+    "game": "unicorn-overlord",
+    "text": "## Drakenhold and Elheim\n\nComplete the two neighboring campaigns in the order suited to your roster.\n\n### Walkthrough\n\n1. Use the mission levels as a guide when deciding which kingdom to tackle first. Drakenhold is one early option after Cornia, and the alternative branch is Elheim.\n2. In Drakenhold, check the deployment point and approach routes before assaulting a fortified position. Prioritize opposing fliers or cavalry with units the forecast shows can win.\n3. In Elheim, review barriers and enemy support. Bring enough damage variation to avoid stalling against a group whose defenses negate your usual opening. Finish its lead mission before committing to the next kingdom.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/unicorn-overlord/walkthrough)\n\n",
+    "stage": 2
+  },
+  {
+    "id": "unicorn-overlord-3",
+    "url": "/games/unicorn-overlord/stage/3/",
+    "title": "Bastorias and Albion",
+    "game": "unicorn-overlord",
+    "text": "## Bastorias and Albion\n\nPrepare for new enemy types and finish the campaign’s remaining kingdom routes.\n\n### Walkthrough\n\n1. Follow the marked route to Bastorias. Pay attention to enemy formations and whether one unit’s support range exposes another group to an unexpected battle.\n2. In Albion, inspect enemy fliers and ranged assists before deployment. Bring units that can deal with evasive enemies and stop strong assist positions from affecting multiple fights.\n3. Use each liberation mission to reinforce the roster. When you have access to promotions, review whether improved class options or another unit slot would help your weakest group more.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/unicorn-overlord/walkthrough)\n\n",
+    "stage": 3
+  },
+  {
+    "id": "unicorn-overlord-4",
+    "url": "/games/unicorn-overlord/stage/4/",
+    "title": "Sanctuaries and the final liberation",
+    "game": "unicorn-overlord",
+    "text": "## Sanctuaries and the final liberation\n\nFinish the ring-related objectives you want and prepare for the last Cornia battle.\n\n### Walkthrough\n\n1. Follow the Ring of the Maiden and sanctuary objectives if pursuing the broader resolution. Check the shrine map markers as the relevant quest opens before returning to central Cornia.\n2. Complete To the Sanctuaries and the regional sanctuary visits your journal still lists. Make a separate save before the final liberation mission if you want to compare decisions.\n3. Prepare more than one strong unit, a mobile reserve and sufficient support to capture and retain objectives. Recheck the mission’s victory condition before committing Alain to the last fight.\n\n### Sources\n\n- [Quest and progression reference](https://www.neoseeker.com/unicorn-overlord/walkthrough)\n",
+    "stage": 4
   },
   {
     "id": "stardew-valley-0",
     "url": "/games/stardew-valley/stage/0/",
     "title": "Stardew Valley (v1.6): year-one walkthrough by season (text draft)",
     "game": "stardew-valley",
-    "text": "# Stardew Valley (v1.6): year-one walkthrough by season (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Season | Main goals |\n|---|---|---|\n| 1 | Spring, Year 1 | Parsnips on day 1; Community Center Spring bundles; the Mines to floor 40; Egg Festival (13th) |\n| 2 | Summer, Year 1 | Blueberries / melons; Summer bundles; Luau (11th); Mines to 80 |\n| 3 | Fall, Year 1 | Cranberries / pumpkins; Fall bundles; Stardew Valley Fair (16th); Mines to 120 |\n| 4 | Winter, Year 1 | Fishing; Winter bundles; Feast of the Winter Star (25th) |\n| 5 | Year 2+ | Skull Cavern, Ginger Island, Qi's challenges, perfection tracker |\n\n**Community Center vs JojaMart:** both routes, with a bundle checklist.\n\n**Villagers:** a page for each, with loved gifts, heart events and the 12 marriage candidates.\n\n**Map data:** a fixed valley map. Make your own maps: forage spots, fishing spots, artifact spots.\n\n**Cheats:** only single-player mods via SMAPI (e.g. CJB Cheats Menu). Don't publish the old item-name tricks; they don't work in current versions.\n",
+    "text": "# Stardew Valley (v1.6): year-one walkthrough by season (text draft)\n\n> **Status: DRAFT, verify in-game.** From knowledge, not fact-checked yet. ⚠ = check first.\n\n| Stage | Season | Main goals |\n|---|---|---|\n| 1 | Spring, Year 1 | Parsnips on day 1; Community Center Spring bundles; the Mines to floor 40; Egg Festival (13th) |\n| 2 | Summer, Year 1 | Blueberries / melons; Summer bundles; Luau (11th); Mines to 80 |\n| 3 | Fall, Year 1 | Cranberries / pumpkins; Fall bundles; Stardew Valley Fair (16th); Mines to 120 |\n| 4 | Winter, Year 1 | Fishing; Winter bundles; Feast of the Winter Star (25th) |\n| 5 | Year 2+ | Skull Cavern, Ginger Island, Qi's challenges, perfection tracker |\n\n**Community Center vs JojaMart:** both routes, with a bundle checklist.\n\n**Villagers:** a page for each, with loved gifts, heart events and the 12 marriage candidates.\n\n**Map data:** a fixed valley map. Make your own maps: forage spots, fishing spots, artifact spots.\n\n**Cheats:** only single-player mods via SMAPI (e.g. CJB Cheats Menu). Don't publish the old item-name tricks; they don't work in current versions.\n\n",
     "stage": 0
+  },
+  {
+    "id": "stardew-valley-1",
+    "url": "/games/stardew-valley/stage/1/",
+    "title": "Year 1 Spring: farm setup and the Community Center",
+    "game": "stardew-valley",
+    "text": "## Year 1 Spring: farm setup and the Community Center\n\nMake early steady income and open the donation route if you want it.\n\n### Walkthrough\n\n1. Plant and water the starter parsnips, but keep your first field small enough to finish farm chores while still having time to fish, forage or visit town.\n2. From Spring 5, enter Pelican Town from the Bus Stop on a dry morning between 8 a.m. and 1 p.m. Follow the Community Center scroll and Wizard sequence before tracking donations.\n3. Save the items listed for your actual bundle set. When the Mines open, use the elevator checkpoints to build a supply of ore on days when you have time and energy.\n\n### Sources\n\n- [Quest and progression reference](https://stardewvalleywiki.com/Bundles)\n\nCrop and donation examples depend on your bundle setup and chosen town route.\n\n",
+    "stage": 1
+  },
+  {
+    "id": "stardew-valley-2",
+    "url": "/games/stardew-valley/stage/2/",
+    "title": "Year 1 Summer: crops, fishing and iron",
+    "game": "stardew-valley",
+    "text": "## Year 1 Summer: crops, fishing and iron\n\nPlan your summer crop calendar and keep one of each item you need for donations.\n\n### Walkthrough\n\n1. Buy seeds early and calculate their growing time from the day you will actually plant. Keep room to walk through the field and save any listed bundle crops before shipping the harvest.\n2. Check the fishing bundles against season, time, weather and location. Equip a rod you can use reliably and pick one target fish at a time rather than treating all fishing spots as interchangeable.\n3. Return to the Mines when farm chores allow. Work toward iron and ores for sprinklers or tools, using the elevator every five floors to retain progress.\n\n### Sources\n\n- [Quest and progression reference](https://stardewvalleywiki.com/Bundles)\n\nCrop and donation examples depend on your bundle setup and chosen town route.\n\n",
+    "stage": 2
+  },
+  {
+    "id": "stardew-valley-3",
+    "url": "/games/stardew-valley/stage/3/",
+    "title": "Year 1 Fall: finish seasonal donations and deepen the Mines",
+    "game": "stardew-valley",
+    "text": "## Year 1 Fall: finish seasonal donations and deepen the Mines\n\nHarvest fall items in time and reach the Skull Key when your equipment allows.\n\n### Walkthrough\n\n1. Check the calendar before planting longer crops and save pumpkins and other required fall items for your bundles. Leave some income available for animal buildings or a tool upgrade if they advance your goals.\n2. Work down the Mines in five-floor trips. Bring food and leave enough time to get home. Use the lower floors to gather gold ore while pursuing the floor 120 chest.\n3. The Skull Key opens Skull Cavern once you can reach the desert. If still working on the Community Center, check the Vault bundles for the bus repair or follow your chosen development route.\n\n### Sources\n\n- [Quest and progression reference](https://stardewvalleywiki.com/Bundles)\n\nCrop and donation examples depend on your bundle setup and chosen town route.\n\n",
+    "stage": 3
+  },
+  {
+    "id": "stardew-valley-4",
+    "url": "/games/stardew-valley/stage/4/",
+    "title": "Winter and Year 2: finish the town route",
+    "game": "stardew-valley",
+    "text": "## Winter and Year 2: finish the town route\n\nUse the winter slowdown to finish mining, buildings and remaining donations.\n\n### Walkthrough\n\n1. Collect winter forage for any required bundle and check whether a missing fish can be caught now. Use lighter farm days for mining or tool upgrades.\n2. Review the bundles or community development tasks you still need before spring. If the greenhouse is already repaired, use it to grow crops outside their outdoor seasons.\n3. After the Community Center or Joja development is completed, watch for Willy’s boat access. Gather the listed materials and repair the boat to open Ginger Island.\n\n### Sources\n\n- [Quest and progression reference](https://stardewvalleywiki.com/Bundles)\n\nCrop and donation examples depend on your bundle setup and chosen town route.\n\n",
+    "stage": 4
+  },
+  {
+    "id": "stardew-valley-5",
+    "url": "/games/stardew-valley/stage/5/",
+    "title": "Ginger Island and the long game",
+    "game": "stardew-valley",
+    "text": "## Ginger Island and the long game\n\nBuild an island route and work toward the optional Perfection goal.\n\n### Walkthrough\n\n1. Take Willy’s boat to Ginger Island and collect Golden Walnuts from surface exploration, puzzles and island activities. Spend them on access routes or facilities that support what you want to do next.\n2. Use the Volcano Dungeon for its upgrade route when you can reliably protect your health and get through its floors. Bring a watering can for the lava paths and enough supplies for the trip.\n3. Once enough walnuts have been found, use Qi’s Walnut Room and its tracker if pursuing Perfection. Review the actual categories it lists and work through one missing goal at a time.\n\n### Sources\n\n- [Quest and progression reference](https://stardewvalleywiki.com/Bundles)\n\nCrop and donation examples depend on your bundle setup and chosen town route.\n",
+    "stage": 5
   },
   {
     "id": "undertale-0",

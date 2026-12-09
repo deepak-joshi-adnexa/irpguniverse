@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { gameArt } from '../lib/game-art';
+
+const codex = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data.name]));
+const games = (await getCollection('games')).map(({ data }) => ({
+  slug: data.slug, name: codex.get(data.slug) ?? data.title,
+  image: gameArt(data.slug).image,
+  stages: data.sections.filter(section => section.number > 0).length,
+})).sort((a, b) => a.name.localeCompare(b.name));
+---
+<Base title="RPG Walkthroughs by Game" description="Choose from 30 RPG walkthroughs with chapter routes, practical steps and progression tracking." styles={['/pages.css','/polish.css']}>
+  <main class="wrap runtime-section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › Walkthroughs</nav>
+    <h1>Game walkthroughs</h1>
+    <p>Pick a game, then jump to the part you’re playing. Each walkthrough keeps later chapters a click away.</p>
+    <div class="publisher-shelf-grid">
+      {games.map(game => <a class="card publisher-pick" href={'/games/' + game.slug + '/#walkthrough'}>
+        {game.image && <img class="publisher-archive-thumb" src={game.image} alt="" loading="lazy" decoding="async" />}
+        <h2>{game.name}</h2>
+        <p>{game.stages} {game.stages === 1 ? 'section' : 'sections'}</p>
+      </a>)}
+    </div>
+  </main>
+</Base>

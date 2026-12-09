@@ -158,7 +158,10 @@ for (const file of stageFiles) {
   const chunks = markdown.split(/(?=^##\s+)/m);
   const sections = chunks.map((text, index) => {
     const heading = index === 0 ? title : text.split('\n')[0].replace(/^##\s+/, '');
-    return { number: index, title: heading, text, html: marked.parse(text, { async: false }) };
+    const sourceBlock = text.split(/^### Sources\s*$/m)[1] ?? '';
+    const sources = [...sourceBlock.matchAll(/^[-*] \[[^\]]+\]\((https:\/\/[^\s)]+)\)/gm)].map(match => match[1]);
+    return { number: index, title: heading, text, html: marked.parse(text, { async: false }),
+      ...(sources.length ? { sources } : {}) };
   });
   games.push({ id: slug, slug, title, sections });
   for (const section of sections) {

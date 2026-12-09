@@ -6,7 +6,7 @@ const archive: { slug: string; title: string; image: string; wpId: number }[] = 
 
 const samples = ['/', '/games/', '/games/elden-ring/', '/games/elden-ring/stage/1/',
   '/games/elden-ring/boss/', '/games/elden-ring/build/', '/games/elden-ring/endings/',
-  '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/guides/', '/guides/elden-ring-first-hour/', '/tools/'];
+  '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/walkthroughs/', '/guides/', '/guides/elden-ring-first-hour/', '/tools/'];
 
 for (const url of samples) {
   test('serves ' + url, async ({ page }) => {
@@ -214,6 +214,19 @@ test('guide tools link to the game and keep progress in the browser', async ({ p
   await page.getByRole('link', { name: 'Resume last section' }).click();
   await expect(page).toHaveURL(/\/stage\/2\/$/);
   await expect(page.getByRole('checkbox', { name: 'Mark this section complete' })).toBeChecked();
+});
+
+test('walkthrough directory opens a referenced route and advances to the next stage', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
+  await page.goto('/');
+  await page.getByRole('link', { name: /Browse walkthroughs/ }).click();
+  await expect(page.getByRole('heading', { name: 'Game walkthroughs' })).toBeVisible();
+  await page.getByRole('link', { name: /Stardew Valley/ }).click();
+  await page.getByRole('link', { name: 'Start walkthrough' }).click();
+  await expect(page.getByRole('heading', { name: /Year 1 Spring/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Sources' })).toBeVisible();
+  await page.getByRole('link', { name: /Next section/ }).click();
+  await expect(page.getByRole('heading', { name: /Year 1 Summer/ })).toBeVisible();
 });
 
 test('homepage supports compressed responses and safe identity requests', async ({ request }) => {

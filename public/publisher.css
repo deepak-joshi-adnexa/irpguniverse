@@ -221,3 +221,11 @@ body:has(.publisher-home) header {
 .publisher-tool-card[hidden] { display: none; }
 .publisher-tool-step a:hover { text-decoration: underline; }
 .publisher-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.publisher-walkthrough-content { max-width: 76ch; }
+.publisher-walkthrough-content > h2 { margin-top: 24px; font-size: 1.35rem; }
+.publisher-walkthrough-content > p, .publisher-walkthrough-content > ol,
+.publisher-walkthrough-content > ul { margin-block: 12px; }
+.publisher-walkthrough-content > ol { padding-inline-start: 1.5em; }
+.publisher-walkthrough-content > ol > li { padding-inline-start: .35em; margin-block: .85em; }
+.publisher-walkthrough-content > ul a { color: var(--gold); text-decoration: underline; text-underline-offset: .2em; }

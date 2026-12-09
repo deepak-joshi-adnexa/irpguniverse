@@ -80,7 +80,7 @@ export function publisherLayout(route: string, body: string) {
       if (slug) addImage(card.find('.cv'), slug);
     });
     const shelf = $('<section id="featured-guides" class="wrap publisher-shelf"></section>');
-    shelf.append('<div class="row"><h2>Pick a game to start</h2><a class="chip" href="/news/">Gaming news →</a></div>');
+    shelf.append('<div class="row"><h2>Pick a game to start</h2><a class="chip" href="/walkthroughs/">Browse walkthroughs →</a></div>');
     const cards = $('<div class="publisher-shelf-grid"></div>').appendTo(shelf);
     for (const [slug, title, label] of featuredGames) {
       const card = $('<a class="card publisher-pick"></a>').attr('href', '/games/' + slug + '/');

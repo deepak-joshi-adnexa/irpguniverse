@@ -24,6 +24,21 @@ describe('source parity', () => {
       }
     }
   });
+  it('has sourced walkthrough routes for every formerly overview-only game', () => {
+    const withReferences = games.filter(game => game.sections.some(section => section.sources));
+    expect(withReferences).toHaveLength(20);
+    for (const game of games) {
+      expect(game.sections.length).toBeGreaterThan(1);
+      const stages = game.sections.slice(1);
+      if (!withReferences.includes(game)) continue;
+      expect(stages.length).toBeGreaterThanOrEqual(4);
+      stages.forEach((stage, index) => {
+        expect(stage.number).toBe(index + 1);
+        expect(stage.sources?.every(url => url.startsWith('https://'))).toBe(true);
+        expect(stage.text.match(/^\d+\. /gm)?.length ?? 0).toBeGreaterThanOrEqual(3);
+      });
+    }
+  });
   it('preserves the news inventory and public company contacts', () => {
     expect(news.length).toBeGreaterThan(0);
     const contact = pages.find(page => page.route === '/legal/contact/')?.body;
