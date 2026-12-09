@@ -5,7 +5,7 @@ import { newsletterSchema } from '../../lib/schemas';
 import { input, response } from '../../lib/http';
 import { database } from '../../lib/db';
 import { newsletterSignups } from '../../lib/db-schema';
-import { sendMail } from '../../lib/mail';
+import { mailConfigured, sendMail } from '../../lib/mail';
 import { withinLimit } from '../../lib/ratelimit';
 import { forwardConfirmedSubscriber } from '../../lib/newsletter-provider';
 export const prerender = false;
@@ -14,6 +14,7 @@ const hash = (token: string) => createHash('sha256').update(token).digest('hex')
 export const POST: APIRoute = async ({ request, clientAddress, site }) => {
   const parsed = newsletterSchema.safeParse(await input(request));
   if (!parsed.success) return response({ ok: false, error: 'Enter a valid email and confirm consent.' }, 400);
+  if (!mailConfigured()) return response({ ok: false, error: 'Newsletter sign-up opens when confirmation email is available.' }, 503);
   const { email } = parsed.data;
   const token = randomBytes(32).toString('hex');
   const storedToken = hash(token);

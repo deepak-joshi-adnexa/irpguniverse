@@ -139,6 +139,12 @@ body:has(.publisher-home) header {
 .ntop .publisher-art { color: #fff; --muted: #e3dfea; }
 .publisher-nav > .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .publisher-nav nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.publisher-tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(275px, 100%), 1fr)); align-items: start; gap: 12px; }
+.publisher-tool-card { padding: 14px 17px; }
+.publisher-tool-card > summary { font-weight: 650; cursor: pointer; }
+.publisher-tool-card .runtime-nav { margin-block: 12px; }
+.publisher-tool-step { display: flex; align-items: start; gap: 9px; padding-block: 5px; }
+.publisher-tool-step input { margin-block-start: 4px; }
 .publisher-menu { position: relative; flex: none; z-index: 4; }
 .publisher-nav > .wrap > .publisher-menu { margin-inline-start: auto; }
 .publisher-menu > summary {

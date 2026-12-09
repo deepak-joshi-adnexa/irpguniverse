@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { contactSchema, askSchema, newsletterSchema } from '../../src/lib/schemas';
-import { selectSections } from '../../src/lib/ask';
+import { guideMatches, selectSections } from '../../src/lib/ask';
 import pages from '../../src/content/templates.json';
 import games from '../../src/content/games.json';
 import codex from '../../src/content/codex.json';
@@ -50,5 +50,12 @@ describe('API input', () => {
     const allowed = selectSections('Where do I start?', 'elden-ring', 0);
     expect(allowed.length).toBeGreaterThan(0);
     expect(allowed.every(item => item.stage === 0)).toBe(true);
+  });
+  it('returns only guide links that fit the question and selected stage', () => {
+    const allowed = selectSections('Limgrave', 'elden-ring', 4);
+    const matches = guideMatches('Limgrave', 'elden-ring', 4);
+    expect(matches.length).toBeGreaterThan(0);
+    expect(matches.every(match => allowed.some(section => section.url === match.url))).toBe(true);
+    expect(guideMatches('zzzinventedqueryzz')).toEqual([]);
   });
 });

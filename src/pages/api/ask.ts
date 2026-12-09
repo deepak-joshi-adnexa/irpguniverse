@@ -24,6 +24,14 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
           controller.close();
           return;
         }
+        if (result.matches) {
+          emit('text', result.matches.length
+            ? 'Guide matches for your question. Open a section for the full details.'
+            : "That isn't in our guides yet. Try searching by game, boss, or location.");
+          emit('citations', result.matches.length ? result.matches : [{ title: 'Search guides', url: '/search/' }]);
+          controller.close();
+          return;
+        }
         try {
           for (let event = result.first; !event.done; event = await result.iterator.next()) {
             if (event.value.type === 'content_block_delta' && event.value.delta.type === 'text_delta') {
@@ -47,7 +55,7 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
         } catch { emit('fallback', 'The Codex is temporarily unavailable.'); }
         finally { controller.close(); }
       },
-      cancel() { result?.stream.abort(); },
+      cancel() { result?.stream?.abort(); },
     });
     return new Response(stream, { headers: { 'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store' } });
   } catch (error) {

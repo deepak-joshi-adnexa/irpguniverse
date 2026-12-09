@@ -2,10 +2,10 @@ import type { APIContext } from 'astro';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const fixture = vi.hoisted(() => ({
-  limit: vi.fn(), send: vi.fn(), insert: vi.fn(), query: vi.fn(), update: vi.fn(), ask: vi.fn(),
+  limit: vi.fn(), send: vi.fn(), insert: vi.fn(), query: vi.fn(), update: vi.fn(), ask: vi.fn(), mailConfigured: vi.fn(),
 }));
 vi.mock('../../src/lib/ratelimit', () => ({ withinLimit: fixture.limit }));
-vi.mock('../../src/lib/mail', () => ({ sendMail: fixture.send }));
+vi.mock('../../src/lib/mail', () => ({ sendMail: fixture.send, mailConfigured: fixture.mailConfigured }));
 vi.mock('../../src/lib/ask', () => ({ ask: fixture.ask }));
 vi.mock('../../src/lib/db', () => ({ database: () => ({
   orm: {
@@ -37,6 +37,7 @@ beforeEach(() => {
   vi.resetAllMocks();
   fixture.limit.mockResolvedValue(true);
   fixture.send.mockResolvedValue(undefined);
+  fixture.mailConfigured.mockReturnValue(true);
   fixture.insert.mockResolvedValue(undefined);
   fixture.update.mockResolvedValue([{ affectedRows:1 }]);
   fixture.query.mockResolvedValue(undefined);
@@ -60,6 +61,11 @@ describe('newsletter route', () => {
   it('queues a confirmation email for a valid signup', async () => {
     expect((await newsletter(context('newsletter', signup))).status).toBe(202);
     expect(fixture.send.mock.calls[0][2]).toContain('/api/newsletter?token=');
+  });
+  it('does not store an address when confirmation email is unconfigured', async () => {
+    fixture.mailConfigured.mockReturnValueOnce(false);
+    expect((await newsletter(context('newsletter', signup))).status).toBe(503);
+    expect(fixture.insert).not.toHaveBeenCalled();
   });
   it('handles invalid input, a limit, and an unavailable database', async () => {
     expect((await newsletter(context('newsletter', {}))).status).toBe(400);

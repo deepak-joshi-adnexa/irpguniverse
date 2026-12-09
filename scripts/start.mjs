@@ -1,10 +1,13 @@
 import { createServer } from 'node:http';
 import { randomBytes } from 'node:crypto';
 import { readFileSync } from 'node:fs';
+import { brotliCompressSync, gzipSync } from 'node:zlib';
 
 process.env.ASTRO_NODE_AUTOSTART = 'disabled';
 process.env.APP_VERSION ||= JSON.parse(readFileSync(new URL('../dist/server/version.json', import.meta.url), 'utf8')).version;
 const { handler } = await import('../dist/server/entry.mjs');
+const home = readFileSync(new URL('../dist/client/index.html', import.meta.url));
+const homeVariants = { br: brotliCompressSync(home), gzip: gzipSync(home) };
 const templates = JSON.parse(readFileSync(new URL('../src/content/templates.json', import.meta.url), 'utf8'));
 const redirects = new Map(templates.map(({ original, route }) => [original, route]));
 const archivePosts = JSON.parse(readFileSync(new URL('../src/content/wordpress-posts.json', import.meta.url), 'utf8'));
@@ -43,6 +46,22 @@ const server = createServer((request, response) => {
     if (oldPost) url.searchParams.delete('p');
     response.writeHead(301, { Location: target + url.search });
     response.end();
+    return;
+  }
+  if (url.pathname === '/' && (request.method === 'GET' || request.method === 'HEAD')) {
+    const accepted = new Map((request.headers['accept-encoding'] ?? '').split(',').map(field => {
+      const [encoding, ...parameters] = field.trim().toLowerCase().split(';');
+      const quality = parameters.map(value => value.trim()).find(value => value.startsWith('q='));
+      return [encoding, quality ? Number(quality.slice(2)) : 1];
+    }));
+    const quality = encoding => accepted.get(encoding) ?? accepted.get('*') ?? 0;
+    const encoding = quality('br') > 0 && quality('br') >= quality('gzip') ? 'br' : quality('gzip') > 0 ? 'gzip' : undefined;
+    const payload = encoding ? homeVariants[encoding] : home;
+    response.setHeader('Vary', 'Accept-Encoding');
+    response.setHeader('Content-Type', 'text/html; charset=utf-8');
+    response.setHeader('Content-Length', payload.length);
+    if (encoding) response.setHeader('Content-Encoding', encoding);
+    response.end(request.method === 'HEAD' ? undefined : payload);
     return;
   }
   if (/^\/api\/(?:health|contact|newsletter|ask)$/.test(url.pathname)) request.url = url.pathname + '/' + url.search;

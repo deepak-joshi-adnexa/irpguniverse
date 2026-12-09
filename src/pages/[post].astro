@@ -7,6 +7,8 @@ export async function getStaticPaths() {
 }
 
 const { title, answer, html, image, date } = Astro.props;
+const placeholder = /lorem ipsum/i.test(html);
+const archiveNotice = 'The restored backup contains a draft for this URL. Its original image and publication date are preserved.';
 const schema = {
   '@context': 'https://schema.org', '@type': 'Article', headline: title, datePublished: date,
   mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
@@ -14,14 +16,14 @@ const schema = {
   publisher: { '@type': 'Organization', name: 'IRPGUniverse' },
 };
 ---
-<Base {title} description={answer} styles={['/pages.css','/polish.css']} schema={[schema]} article>
+<Base {title} description={placeholder ? archiveNotice : answer} noindex={placeholder} styles={['/pages.css','/polish.css']} schema={placeholder ? [] : [schema]} article={!placeholder}>
   <main class="wrap runtime-section">
     <article class="publisher-field-note publisher-archive-post">
       <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/archive/">Archive</a></nav>
       <h1>{title}</h1>
       <p class="muted">From the archive · <time datetime={date}>{new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date))}</time></p>
       {image && <img class="publisher-archive-cover" src={image} alt="" decoding="async" fetchpriority="high" />}
-      <Fragment set:html={html} />
+      {placeholder ? <p>{archiveNotice} <a href="/news/">Browse the gaming news desk</a>.</p> : <Fragment set:html={html} />}
     </article>
   </main>
 </Base>

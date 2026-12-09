@@ -12,7 +12,7 @@ const posts = (await getCollection('archive')).map(({ data }) => data)
       {posts.map(post => <a class="card publisher-pick" href={'/' + post.slug + '/'}>
         {post.image && <img class="publisher-archive-thumb" src={post.image} alt="" loading="lazy" decoding="async" />}
         <h2>{post.title}</h2>
-        <p>{post.answer}</p>
+        <p>{/lorem ipsum/i.test(post.html) ? "Archived draft" : post.answer}</p>
       </a>)}
     </div>
   </main>

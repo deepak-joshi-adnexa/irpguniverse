@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+const names = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data.name]));
+const games = (await getCollection('games')).map(({ data }) => data)
+  .sort((a, b) => (names.get(a.slug) ?? a.title).localeCompare(names.get(b.slug) ?? b.title));
+---
+<Base title="RPG Guide Tools and Progress Tracker" description="Open a game’s builds, bosses, and endings and track walkthrough progress on this device." styles={['/pages.css','/polish.css']}>
+  <main class="wrap runtime-section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › Tools</nav>
+    <h1>RPG tools</h1>
+    <p>Jump to a boss, build, or ending guide. Open a game to track your walkthrough progress in this browser.</p>
+    <div class="publisher-tool-grid">
+      {games.map(game => <details class="card publisher-tool-card">
+        <summary>{names.get(game.slug) ?? game.title}</summary>
+        <nav class="runtime-nav" aria-label={'Guides for ' + (names.get(game.slug) ?? game.title)}>
+          <a href={'/games/' + game.slug + '/'}>Walkthrough</a>
+          <a href={'/games/' + game.slug + '/boss/'}>Bosses</a>
+          <a href={'/games/' + game.slug + '/build/'}>Builds</a>
+          <a href={'/games/' + game.slug + '/endings/'}>Endings</a>
+        </nav>
+        {game.sections.filter(part => part.number > 0).map(part => <label class="publisher-tool-step">
+          <input type="checkbox" data-guide-progress={game.slug + ':' + part.number} />
+          <span>{part.title}</span>
+        </label>)}
+      </details>)}
+    </div>
+  </main>
+</Base>

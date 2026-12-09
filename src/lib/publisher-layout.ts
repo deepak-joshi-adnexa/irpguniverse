@@ -4,7 +4,7 @@ import fieldNotes from '../content/field-notes.json';
 import archivePosts from '../content/wordpress-posts.json';
 import publisherMenu from '../components/publisher-menu.html?raw';
 
-const archiveSpotlights = ['cutting-edge-gaming-gadgets', 'the-evolution-of-headphones', 'the-latest-breakthroughs-in-ai-technology'];
+const archiveSpotlights = ['ai-innovations-unveiled-what-you-should-know-about-the-latest-tech', 'extreme-weather-surge-what-you-need-to-know-about-climate-change', 'global-economic-shifts-what-current-trends-mean-for-the-future'];
 const dispatchSection = '<section class="wrap publisher-shelf" aria-labelledby="dispatch-heading"><div class="row"><h2 id="dispatch-heading">Studio dispatches</h2><a class="chip" href="/news/dispatch/">All dispatches →</a></div><div class="publisher-shelf-grid publisher-note-grid" data-newsroom></div></section>';
 
 const featuredGames = [
@@ -20,6 +20,7 @@ export function publisherLayout(route: string, body: string) {
   const $ = load(body, undefined, false);
   const topbar = $('header .hr').first();
   (topbar.length ? topbar : $('header > .wrap').first()).append(publisherMenu);
+  $('a[href="/#tools"], a[href="#tools"]').attr('href', '/tools/');
   $('header .logo .mark, .site-footer .logo .mark').replaceWith(
     '<img class="publisher-brand-mark" src="/brand/mark.png" width="28" height="28" alt="">',
   );
@@ -110,7 +111,7 @@ export function publisherLayout(route: string, body: string) {
       if (!post) continue;
       const card = $('<a class="card publisher-pick"></a>').attr('href', '/' + post.slug + '/');
       card.append($('<img class="publisher-archive-thumb" alt="" loading="lazy" decoding="async">')
-        .attr('src', '/archive-art/' + slug + '.webp'), $('<h3>').text(post.title));
+        .attr('src', post.image), $('<h3>').text(post.title));
       restoredCards.append(card);
     }
     notes.after(archive);

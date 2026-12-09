@@ -2,6 +2,17 @@ const jsonOptions = (data: object) => ({
   method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data),
 });
 
+for (const checkbox of document.querySelectorAll<HTMLInputElement>('input[data-guide-progress]')) {
+  const key = 'irpg-progress:' + checkbox.dataset.guideProgress;
+  try { checkbox.checked = localStorage.getItem(key) === '1'; } catch { /* storage blocked */ }
+  checkbox.addEventListener('change', () => {
+    try {
+      if (checkbox.checked) localStorage.setItem(key, '1');
+      else localStorage.removeItem(key);
+    } catch { /* storage blocked */ }
+  });
+}
+
 const publisherMenu = document.querySelector<HTMLDetailsElement>('[data-publisher-menu]');
 if (publisherMenu) {
   document.addEventListener('click', event => {
@@ -29,6 +40,13 @@ for (const form of document.querySelectorAll<HTMLFormElement>('form[data-contact
       const response = await fetch(contact ? '/api/contact' : '/api/newsletter', jsonOptions(data));
       const result = await response.json();
       status.textContent = !response.ok ? result.error : contact ? 'Message received.' : 'Check your inbox to confirm your subscription.';
+      if (contact && response.ok && result.delivered === false) {
+        status.textContent = 'Message saved. For a direct reply, email ';
+        const link = document.createElement('a');
+        link.href = 'mailto:support@adnexatech.in';
+        link.textContent = 'support@adnexatech.in';
+        status.append(link, ' and include reference ' + result.reference + '.');
+      }
       if (response.ok) form.reset();
     } catch { status.textContent = 'The service is temporarily unavailable.'; }
   });

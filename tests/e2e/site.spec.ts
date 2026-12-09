@@ -6,7 +6,7 @@ const archive: { slug: string; title: string; image: string; wpId: number }[] = 
 
 const samples = ['/', '/games/', '/games/elden-ring/', '/games/elden-ring/stage/1/',
   '/games/elden-ring/boss/', '/games/elden-ring/build/', '/games/elden-ring/endings/',
-  '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/guides/elden-ring-first-hour/'];
+  '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/guides/elden-ring-first-hour/', '/tools/'];
 
 for (const url of samples) {
   test('serves ' + url, async ({ page }) => {
@@ -34,8 +34,8 @@ test('all recovered WordPress posts and their covers serve at their original pat
   expect(redirect.headers().location).toBe('/' + representative.slug + '/');
   await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
   await page.goto('/');
-  await page.locator('#restored-stories a[href="/cutting-edge-gaming-gadgets/"]').click();
-  await expect(page.getByRole('heading', { name: representative.title, level: 1 })).toBeVisible();
+  await page.locator('#restored-stories a[href="/ai-innovations-unveiled-what-you-should-know-about-the-latest-tech/"]').click();
+  await expect(page.getByRole('heading', { name: /AI innovations unveiled/i, level: 1 })).toBeVisible();
 });
 test('rejects invalid contact, newsletter and Ask input', async ({ request }) => {
   for (const endpoint of ['contact', 'newsletter', 'ask']) {
@@ -186,5 +186,29 @@ test('Publisher navbar opens on mobile and by keyboard across site layouts', asy
   await page.locator('header [data-publisher-menu] summary').click();
   await page.locator('header [data-publisher-menu]').getByRole('link', { name: 'Terms & Conditions' }).click();
   await expect(page).toHaveURL(/\/legal\/terms\/$/);
+});
+
+test('guide tools link to the game and keep progress in the browser', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
+  await page.goto('/tools/');
+  const game = page.locator('.publisher-tool-card').filter({ has: page.getByText('Elden Ring', { exact: true }) }).first();
+  await game.locator('summary').click();
+  await expect(game.getByRole('link', { name: 'Bosses' })).toHaveAttribute('href', '/games/elden-ring/boss/');
+  const progress = game.getByRole('checkbox').first();
+  await progress.check();
+  await page.reload();
+  if (!(await progress.isVisible())) await game.locator('summary').click();
+  await expect(progress).toBeChecked();
+  await progress.uncheck();
+});
+
+test('homepage supports compressed responses and safe identity requests', async ({ request }) => {
+  const compressed = await request.get('/', { headers: { 'Accept-Encoding': 'br, gzip' } });
+  expect(compressed.ok()).toBe(true);
+  expect(compressed.headers()['content-encoding']).toBe('br');
+  expect(compressed.headers().vary).toContain('Accept-Encoding');
+  const identity = await request.get('/', { headers: { 'Accept-Encoding': 'gzip;q=0, br;q=0' } });
+  expect(identity.headers()['content-encoding']).toBeUndefined();
+  expect(await identity.text()).toBe(await compressed.text());
 });
 
