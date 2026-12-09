@@ -27,7 +27,7 @@ const css = stylesheets.map(file => readFileSync('public' + file, 'utf8')
   <style is:inline set:html={css}></style>
   {schema.map(item => <script type="application/ld+json" set:html={JSON.stringify(item).replaceAll('<', '\\u003c')} />)}
 </head>
-<body data-ga={process.env.GA4_ID} data-ads={process.env.ADSENSE_CLIENT}>
+<body data-ga={process.env.GA4_ID}>
   <a class="skip-link" href="#content">Skip to content</a>
   {chrome && <Navbar />}<div id="content" data-pagefind-body><slot /></div>{chrome && <Footer />}
   {scripts.map(src => <script is:inline defer src={src}></script>)}

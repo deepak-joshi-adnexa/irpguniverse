@@ -15,15 +15,16 @@ const server = createServer((request, response) => {
   response.setHeader('X-Content-Type-Options', 'nosniff');
   response.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
   response.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+  if (process.env.STAGING === '1') response.setHeader('X-Robots-Tag', 'noindex, nofollow');
   response.setHeader('Content-Security-Policy', [
     "default-src 'self'",
-    "script-src 'self' 'nonce-" + nonce + "' https://www.googletagmanager.com https://pagead2.googlesyndication.com" +
+    "script-src 'self' 'nonce-" + nonce + "' https://www.googletagmanager.com" +
       (url.pathname === '/search/' || url.pathname === '/pagefind/pagefind-worker.js' ? " 'wasm-unsafe-eval'" : ''),
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
     "font-src 'self' https://fonts.gstatic.com",
     "img-src 'self' data: https://www.google-analytics.com",
     "connect-src 'self' https://*.google-analytics.com",
-    "frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com",
+    "frame-src 'none'",
     "form-action 'self'", "base-uri 'self'", "frame-ancestors 'none'",
   ].join('; '));
   response.once('finish', () => console.info(JSON.stringify({

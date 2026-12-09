@@ -1,6 +1,6 @@
 import { z } from 'zod';
 const consent = z.literal(true);
-const email = z.string().trim().email().max(254).transform(value => value.toLowerCase());
+const email = z.string().trim().max(254).pipe(z.email()).transform(value => value.toLowerCase());
 export const contactSchema = z.object({
   name: z.string().trim().min(1).max(120),
   email, topic: z.enum(['General', 'Correction', 'Advertising', 'Privacy request', 'Copyright', 'Press']),

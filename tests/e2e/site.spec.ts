@@ -74,6 +74,28 @@ test('the stage Ask box displays streamed text and a citation', async ({ page })
   await expect(page.getByRole('link',{name:'Stage guide'})).toHaveAttribute('href','/games/elden-ring/stage/1/');
 });
 
+test('ads remain disabled with a stale opt-in and after accepting cookies', async ({ page, request }) => {
+  await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":true}'));
+  const adRequests: string[] = [];
+  page.on('request', request => {
+    if (/googlesyndication\.com|doubleclick\.net/.test(new URL(request.url()).hostname)) adRequests.push(request.url());
+  });
+  await page.route(/^https:\/\/[^/]*(?:googlesyndication\.com|doubleclick\.net)\//, route => route.abort());
+  const home = await page.goto('/');
+  expect(home?.headers()['content-security-policy']).not.toContain('googlesyndication.com');
+  await page.getByRole('button', { name: 'Cookie settings' }).first().click();
+  await expect(page.getByRole('checkbox',{name:'Advertising'})).toBeDisabled();
+  await page.getByRole('button',{name:'Accept all'}).click();
+  const state = await page.evaluate(() => JSON.parse(localStorage.getItem('irpg-consent') || '{}'));
+  expect(state.ads).toBe(false);
+  expect(adRequests).toEqual([]);
+  const ads = await request.get('/ads.txt');
+  expect(ads.ok()).toBe(true);
+  expect(ads.headers()['content-type']).toContain('text/plain');
+  expect((await ads.text()).split(/\r?\n/).filter(line => line.includes(',')).map(line => line.trim()))
+    .toEqual(['placeholder.example.com, placeholder, DIRECT, placeholder']);
+});
+
 test('homepage supports a narrow screen and routes the hero Ask mode to the Codex', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 900 });
   await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":false}'));

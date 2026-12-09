@@ -1,1 +1,3 @@
-# Add the approved publisher record before enabling advertising.
+OWNERDOMAIN=adnexatech.in
+# No advertising systems are authorized for this release.
+placeholder.example.com, placeholder, DIRECT, placeholder

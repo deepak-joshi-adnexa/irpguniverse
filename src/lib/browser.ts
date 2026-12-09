@@ -73,7 +73,7 @@ for (const form of document.querySelectorAll<HTMLFormElement>('form[data-ask]'))
 const dialog = document.createElement('dialog');
 dialog.className = 'consent-dialog';
 dialog.setAttribute('aria-labelledby', 'cookie-settings-title');
-dialog.innerHTML = '<form method="dialog"><h2 id="cookie-settings-title">Cookie settings</h2><p>Essential storage is always on. Choose whether to allow analytics and advertising.</p><label><input name="analytics" type="checkbox"> Analytics</label><label><input name="ads" type="checkbox"> Advertising</label><div><button value="reject">Reject optional</button> <button value="save">Save choices</button> <button value="accept">Accept all</button></div></form>';
+dialog.innerHTML = '<form method="dialog"><h2 id="cookie-settings-title">Cookie settings</h2><p>Essential storage is always on. You can choose whether to allow analytics. Advertising is disabled.</p><label><input name="analytics" type="checkbox"> Analytics</label><label><input name="ads" type="checkbox" disabled> Advertising</label><div><button value="reject">Reject optional</button> <button value="save">Save choices</button> <button value="accept">Accept all</button></div></form>';
 document.body.append(dialog);
 const gpc = (navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl === true;
 const consentForm = dialog.querySelector('form')!;
@@ -81,7 +81,6 @@ const boxes = [...dialog.querySelectorAll<HTMLInputElement>('input')];
 let saved: { analytics: boolean; ads: boolean } | undefined;
 try { saved = JSON.parse(localStorage.getItem('irpg-consent') || 'null') || undefined; } catch { /* storage blocked */ }
 let activeAnalytics = false;
-let activeAds = false;
 const tracking = window as Window & { dataLayer?: unknown[] };
 tracking.dataLayer ??= [];
 function tagCommand(...args: unknown[]) {
@@ -94,42 +93,34 @@ function loadScript(src: string) {
   script.src = src;
   document.head.append(script);
 }
-function applyConsent(analyticsAllowed: boolean, adsAllowed: boolean) {
+function applyConsent(analyticsAllowed: boolean) {
   const analytics = analyticsAllowed && !gpc;
-  const ads = adsAllowed && !gpc;
   const ga = document.body.dataset.ga;
-  const ad = document.body.dataset.ads;
   tagCommand('consent', 'update', { analytics_storage: analytics ? 'granted' : 'denied',
-    ad_storage: ads ? 'granted' : 'denied', ad_user_data: ads ? 'granted' : 'denied', ad_personalization: ads ? 'granted' : 'denied' });
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
   if (analytics && !activeAnalytics && ga && /^G-[A-Z0-9]+$/.test(ga)) {
     activeAnalytics = true;
     tagCommand('js', new Date());
     tagCommand('config', ga);
     loadScript('https://www.googletagmanager.com/gtag/js?id=' + ga);
   }
-  if (ads && !activeAds && ad && /^ca-pub-\d+$/.test(ad)) {
-    activeAds = true;
-    loadScript('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ad);
-  }
 }
-if (saved) applyConsent(saved.analytics, saved.ads);
+if (saved) applyConsent(saved.analytics);
 const settings = [...document.querySelectorAll<HTMLElement>('[data-cookie-settings]')];
 for (const button of settings) button.addEventListener('click', event => {
   event.preventDefault();
   boxes[0].checked = Boolean(saved?.analytics) && !gpc;
-  boxes[1].checked = Boolean(saved?.ads) && !gpc;
-  for (const box of boxes) box.disabled = gpc;
+  boxes[0].disabled = gpc;
   dialog.showModal();
 });
 if (!saved && !gpc) dialog.showModal();
 consentForm.addEventListener('submit', event => {
   const value = (event.submitter as HTMLButtonElement | null)?.value;
-  const next = { analytics: !gpc && (value === 'accept' || (value === 'save' && boxes[0].checked)),
-    ads: !gpc && (value === 'accept' || (value === 'save' && boxes[1].checked)) };
+  const next = { analytics: !gpc && (value === 'accept' || (value === 'save' && boxes[0].checked)), ads: false };
   try { localStorage.setItem('irpg-consent', JSON.stringify(next)); } catch { /* storage blocked */ }
   saved = next;
-  if ((activeAnalytics && !next.analytics) || (activeAds && !next.ads)) location.reload();
-  else applyConsent(next.analytics, next.ads);
+  if (activeAnalytics && !next.analytics) location.reload();
+  else applyConsent(next.analytics);
 });
 
 const filterGroup = document.querySelector('#filters');

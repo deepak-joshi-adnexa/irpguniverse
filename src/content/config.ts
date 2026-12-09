@@ -19,7 +19,7 @@ export const codexSchema = z.object({
   id: text, slug: text, name: text, genre: text, art: text,
   bosses: z.array(z.tuple([text,text,text,text,z.array(text)])),
   build: z.object({
-    name: text, style: text, stats: z.record(z.tuple([z.number(),z.number(),z.number()])).nullable(),
+    name: text, style: text, stats: z.record(z.string(), z.tuple([z.number(),z.number(),z.number()])).nullable(),
     gear: z.array(tuple3), tips: z.array(text), weak: z.array(text),
   }).strict(),
   endings: z.array(z.tuple([text,text])),
