@@ -7,11 +7,11 @@ import { gameArt } from '../../../lib/game-art';
 export async function getStaticPaths() {
   return (await getCollection('briefings')).map(({ data }) => ({ params: { slug: data.id }, props: data }));
 }
-const { title, date, game, answer, sections, links, sources } = Astro.props;
-const image = gameArt(game).image;
+const { title, date, game, answer, sections, links, sources, kind, publishedAt, image: illustration } = Astro.props;
+const image = illustration?.src ?? gameArt(game).image;
 const schema = {
-  '@context': 'https://schema.org', '@type': 'NewsArticle', headline: title, description: answer,
-  datePublished: date, citation: sources.map(source => source.url),
+  '@context': 'https://schema.org', '@type': kind === 'Explainer' ? 'Article' : 'NewsArticle', headline: title, description: answer,
+  datePublished: publishedAt ?? date, citation: sources.map(source => source.url),
   image: image && new URL(image, Astro.site).href,
   mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
   author: { '@type': 'Organization', name: 'IRPGUniverse', url: new URL('/legal/about/', Astro.site).href },
@@ -20,11 +20,15 @@ const schema = {
 <Base {title} description={answer} article schema={[schema]} styles={['/pages.css','/polish.css']}>
   <main class="wrap runtime-section">
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/news/">News</a> › Briefing</nav>
-    <GameBanner slug={game} {title} />
+    {!illustration && <GameBanner slug={game} {title} />}
     <article class="publisher-field-note">
-      <p class="eyebrow">Release briefing · <time datetime={date}>{date}</time></p>
+      <p class="eyebrow">{kind ?? 'Release briefing'} · <time datetime={publishedAt ?? date}>{date}</time></p>
       <h1>{title}</h1>
       <p class="publisher-answer">{answer}</p>
+      {illustration && <figure class="publisher-editorial-figure">
+        <img src={illustration.src} alt={illustration.alt} width="1200" height="630" fetchpriority="high" />
+        <figcaption>{illustration.source} by {illustration.credit}</figcaption>
+      </figure>}
       {sections.map(section => <section><h2>{section.heading}</h2><p>{section.text}</p></section>)}
       <section><h2>Sources</h2><ul>{sources.map(source => <li><a href={source.url}>{source.label}</a></li>)}</ul></section>
       <nav aria-label="Related guide paths"><h2>Keep playing</h2><ul>{links.map(link => <li><a href={link.url}>{link.label}</a></li>)}</ul></nav>

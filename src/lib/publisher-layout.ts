@@ -40,6 +40,8 @@ const readingRoutes = [
 ] as const;
 
 const seedPreviews = newsroomIndex.parse(newsroomSeed).slice(0, 4).map(previewStory);
+const latestEditorial = newsBriefings.filter(story => story.image && story.publishedAt)
+  .sort((a, b) => Date.parse(b.publishedAt!) - Date.parse(a.publishedAt!));
 
 const featuredGames = [
   ['elden-ring', 'Elden Ring', 'Explore the Lands Between'],
@@ -85,6 +87,25 @@ export function publisherLayout(route: string, body: string) {
         $('<h3>').text(story.title),
         $('<p>').text(story.summary),
         $('<span aria-hidden="true">Read the dispatch →</span>'),
+      );
+    }
+    return section;
+  };
+  const editorialShelf = (limit: number, home = false) => {
+    const section = $('<section class="publisher-briefing-shelf" aria-labelledby="editorial-title"><div class="row"><h2 id="editorial-title">Latest news and explainers</h2></div><div class="publisher-briefing-grid"></div></section>');
+    if (home) section.addClass('wrap publisher-shelf').find('.row')
+      .append('<a class="chip" href="/news/">Open the news desk →</a>');
+    const list = section.find('.publisher-briefing-grid');
+    for (const story of latestEditorial.slice(0, limit)) {
+      if (!story.image) continue;
+      const card = $('<a class="card publisher-pick"></a>').attr('href', '/news/briefings/' + story.id + '/').appendTo(list);
+      card.append(
+        $('<img class="publisher-editorial-thumb" width="1200" height="630" loading="lazy" decoding="async">')
+          .attr({ src: story.image.src, alt: story.image.alt }),
+        $('<p class="publisher-editorial-meta"></p>').text(story.kind + ' · ')
+          .append($('<time>').attr('datetime', story.publishedAt!).text(story.date)),
+        $('<h3>').text(story.title),
+        $('<p>').text(story.answer),
       );
     }
     return section;
@@ -158,7 +179,8 @@ export function publisherLayout(route: string, body: string) {
       for (const [label, href] of route.stops) list.append($('<li>').append($('<a>').attr('href', href).text(label)));
     }
     const dispatch = studioDispatches();
-    shelf.after(dispatch);
+    shelf.after(editorialShelf(4, true), dispatch);
+    jumps.find('a[href="#dispatch-heading"]').attr('href', '#editorial-title');
     dispatch.after(routes);
     const notes = $('<section id="field-notes" class="wrap publisher-shelf"></section>');
     notes.append('<div class="row"><h2>Field notes</h2><a class="chip" href="/guides/">All field notes →</a></div>');
@@ -206,14 +228,14 @@ export function publisherLayout(route: string, body: string) {
     });
   } else if (route === '/news/') {
     const newsDesk = $('<section class="publisher-briefing-shelf" aria-labelledby="briefing-title"><div class="row"><h2 id="briefing-title">Patch &amp; release briefings</h2></div><div class="publisher-briefing-grid"></div></section>');
-    for (const story of newsBriefings) {
+    for (const story of newsBriefings.filter(story => !story.kind)) {
       const card = $('<a class="card publisher-pick"></a>').attr('href', '/news/briefings/' + story.id + '/');
       const art = $('<div class="publisher-pick-art"></div>').appendTo(card);
       addImage(art, story.game);
       card.append($('<h3>').text(story.title), $('<p>').text(story.answer));
       newsDesk.find('.publisher-briefing-grid').append(card);
     }
-    $('.nhero').after(newsDesk);
+    $('.nhero').after(editorialShelf(latestEditorial.length), newsDesk);
     newsDesk.after(studioDispatches());
     $('.ntop .lead ul').html('<li>Grinding Gear Games has announced two new campaign acts.</li><li>Check the version in your client before using a campaign route.</li>');
     $('.ntop .lead .btn').attr('href', '/news/briefings/path-of-exile-2-1-0-before-launch/').text('Read our launch briefing');

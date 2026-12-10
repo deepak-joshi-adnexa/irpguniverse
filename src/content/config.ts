@@ -57,7 +57,21 @@ export const fieldNoteSchema = z.object({
   links: z.array(z.object({ label: text, url: path }).strict()).min(1),
   sources: z.array(z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict()).min(1).optional(),
 }).strict();
-export const newsBriefingSchema = fieldNoteSchema.extend({ date: z.iso.date(), sources: z.array(z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict()).min(1) });
+export const newsBriefingSchema = fieldNoteSchema.extend({
+  date: z.iso.date(),
+  sources: z.array(z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict()).min(1),
+  kind: z.enum(['News', 'Explainer']).optional(),
+  publishedAt: z.iso.datetime({ offset: true }).optional(),
+  image: z.object({
+    src: z.string().regex(/^\/editorial\/[a-z0-9-]+\.webp$/),
+    alt: text, credit: text, source: text,
+  }).strict().optional(),
+}).refine(
+  story => story.kind
+    ? Boolean(story.publishedAt?.startsWith(story.date + 'T') && story.image)
+    : !story.publishedAt && !story.image,
+  'Editorial stories require a type, publication time and credited image',
+);
 export const archivePostSchema = z.object({
   id: text, wpId: z.number().int().positive(), slug: z.string().regex(/^[a-z0-9-]+$/),
   topic: text, title: text, answer: text, html: text, date: z.iso.datetime({ offset: true }),

@@ -397,6 +397,11 @@ body:has(.publisher-home) header {
 .publisher-briefing-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(12px, 2vw, 20px); }
 .publisher-briefing-grid .publisher-pick-art { aspect-ratio: 2.25 / 1; }
 .publisher-briefing-grid .publisher-pick h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.24; margin-bottom: 8px; }
+.publisher-editorial-thumb, .publisher-editorial-figure img { display: block; width: 100%; height: auto; }
+.publisher-pick p.publisher-editorial-meta { margin-top: 12px; margin-bottom: 4px; font-size: .82rem; }
+.publisher-editorial-figure { margin: 24px 0 8px; }
+.publisher-editorial-figure img { border-radius: 12px; }
+.publisher-editorial-figure figcaption { color: var(--muted); font-size: .85rem; margin-top: 8px; }
 
 .publisher-tools-page > nav a { padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; }
 .publisher-tools-page :is(#boss-finder, #walkthrough-progress) { scroll-margin-top: 85px; }

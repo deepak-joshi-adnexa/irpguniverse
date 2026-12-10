@@ -1,5 +1,107 @@
 [
   {
+    "id": "steam-client-beta-controller-recovery",
+    "game": "pc-gaming",
+    "kind": "News",
+    "title": "Steam’s December 8 beta fixes a controller issue after game crashes",
+    "answer": "Valve says its December 8 Steam Client Beta fixes a Steam Input issue that could leave a controller unresponsive until the Steam session ended after a game crashed.",
+    "date": "2026-12-10",
+    "publishedAt": "2026-12-10T06:14:16Z",
+    "image": {
+      "src": "/editorial/steam-client-beta-controller-recovery.webp",
+      "alt": "Illustration of a charcoal game controller below a glowing signal",
+      "credit": "IRPGUniverse",
+      "source": "Original editorial illustration"
+    },
+    "sections": [
+      {
+        "heading": "What Valve fixed",
+        "text": "The failure Valve describes can outlast the game that triggered it. Once the game has crashed, controller input can stay broken for the rest of the Steam session. The fix appeared in the December 8 client beta, which Valve reissued later that day with additional changes. If you already use the beta and updated early on December 8, let Steam finish updating before you check whether the problem is gone."
+      },
+      {
+        "heading": "Check whether your symptoms match",
+        "text": "If a crash leaves your controller unresponsive, test it in another Steam game that normally works with the same controller. Then completely exit and reopen Steam and repeat the test. If input comes back after restarting Steam, that fits the pattern Valve described. If the controller stays unresponsive outside Steam, or input drops before any crash, troubleshoot those symptoms separately. Keep the game crash as a separate issue when you report it."
+      },
+      {
+        "heading": "How to test the beta",
+        "text": "On desktop Steam, open Settings, choose Interface, then select Steam Beta Update from Client Beta Participation. Restart when prompted. On SteamOS, Valve directs players to Settings, System, Beta Participation, then the Beta system update channel. If you use the standard client and your controller is working, you can stay on that channel and watch for the fix in the public release notes."
+      }
+    ],
+    "links": [
+      {
+        "label": "Read the frame-pacing explainer",
+        "url": "/news/briefings/why-games-stutter-at-60-fps/"
+      },
+      {
+        "label": "Browse the game library",
+        "url": "/games/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve’s December 8 Steam Client Beta notes",
+        "url": "https://steamcommunity.com/groups/SteamClientBeta/announcements/detail/713419836693155110"
+      },
+      {
+        "label": "Steam Support’s beta participation instructions",
+        "url": "https://help.steampowered.com/en/faqs/view/276C-85A0-C531-AFA3"
+      }
+    ]
+  },
+  {
+    "id": "why-games-stutter-at-60-fps",
+    "game": "pc-gaming",
+    "kind": "Explainer",
+    "title": "Why does a game stutter when the counter says 60 FPS?",
+    "answer": "A game can average 60 frames per second even when frames arrive unevenly. Check a frame-time graph for long gaps that line up with the hitches you feel.",
+    "date": "2026-12-10",
+    "publishedAt": "2026-12-10T06:14:15Z",
+    "image": {
+      "src": "/editorial/why-games-stutter-at-60-fps.webp",
+      "alt": "Two frame-time charts with the same average. One has four near-17 ms frames and the other has three 8 ms frames followed by a 43 ms spike.",
+      "credit": "IRPGUniverse",
+      "source": "Original editorial diagram"
+    },
+    "sections": [
+      {
+        "heading": "What the FPS counter can hide",
+        "text": "At a steady 60 FPS, a new frame arrives about every 16.7 milliseconds. Four frames can also arrive at intervals of 8, 8, 8 and 42.7 milliseconds. Both sequences take about 67 milliseconds and work out to roughly 60 FPS, but the long gap in the second sequence can feel like a hitch. These invented numbers show how an average can miss the thing you notice while playing."
+      },
+      {
+        "heading": "Record the same short route twice",
+        "text": "Pick a repeatable camera pan, checkpoint or stretch of road where you can feel the stutter. Use a supported overlay or a capture tool such as PresentMon to watch the frame-time graph, then repeat the same movement. If you are testing the game’s native frame delivery, turn frame generation off for the baseline. Some tools count generated frames in the display rate, so compare runs with the same measurement and settings."
+      },
+      {
+        "heading": "Use the timing to pick your next test",
+        "text": "If the hitches coincide with repeatable spikes, change one setting and run the route again. Lowering render resolution is a useful first test if you suspect graphics load. If it changes the average but leaves the spikes in place, note where they happen. A spike when crossing an area boundary and one during a busy combat encounter give you different leads. A trace shows when a frame took longer. Pinning down the cause takes another test."
+      },
+      {
+        "heading": "Try a cap your system can hold",
+        "text": "If performance fluctuates during demanding scenes, try an in-game frame cap below the rate your system can sustain in that section. Repeat the route and compare the worst hitches and the feel of camera movement. A stable cap can help with frequent swings, while a long pause caused by another part of the game can still get through."
+      }
+    ],
+    "links": [
+      {
+        "label": "Explore Cyberpunk 2077 guides",
+        "url": "/games/cyberpunk-2077/"
+      },
+      {
+        "label": "Browse PC gaming news",
+        "url": "/news/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve’s guide to the Steam performance monitor",
+        "url": "https://help.steampowered.com/en/faqs/view/3462-CD4C-36BD-5767"
+      },
+      {
+        "label": "Intel PresentMon’s frame-time and capture metric definitions",
+        "url": "https://github.com/GameTechDev/PresentMon/blob/main/README-CaptureApplication.md#metric-and-csv-column-definitions"
+      }
+    ]
+  },
+  {
     "id": "path-of-exile-2-1-0-before-launch",
     "game": "path-of-exile-2",
     "title": "Path of Exile 2 1.0: what to check before the new campaign opens",
