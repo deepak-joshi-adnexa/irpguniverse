@@ -9,6 +9,7 @@ import codex from '../../src/content/codex.json';
 import specialist from '../../src/content/combat-guides.json';
 import askIndex from '../../src/content/ask-index.json';
 import news from '../../src/content/news.json';
+import fieldNotes from '../../src/content/field-notes.json';
 
 describe('source parity', () => {
   it('contains every mockup route and original redirect', () => {
@@ -78,6 +79,15 @@ describe('source parity', () => {
         expect(stage.text.match(/^\d+\. /gm)?.length ?? 0, label).toBeGreaterThanOrEqual(3);
         expect(stage.text.split('### Sources')[0].trim().split(/\s+/).length, label).toBeGreaterThanOrEqual(125);
       });
+    }
+  });
+  it('publishes referenced field notes for all game hubs', () => {
+    expect([...new Set(fieldNotes.map(note => note.game))].sort()).toEqual(games.map(game => game.slug).sort());
+    expect(new Set(fieldNotes.map(note => note.id)).size).toBe(fieldNotes.length);
+    for (const note of fieldNotes) {
+      expect(note.sections.length, note.id).toBeGreaterThanOrEqual(3);
+      expect(note.sources.length, note.id).toBeGreaterThan(0);
+      expect(note.links.some(link => link.url.startsWith('/games/' + note.game + '/')), note.id).toBe(true);
     }
   });
   it('preserves the news inventory and public company contacts', () => {

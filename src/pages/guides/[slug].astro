@@ -11,7 +11,7 @@ const image = gameArt(game).image;
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const schema = {
   '@context': 'https://schema.org', '@type': 'Article', headline: title, description: answer,
-  mainEntityOfPage: url, citation: sources?.map(source => source.url), image: image && new URL(image, Astro.site).href, inLanguage: 'en',
+  mainEntityOfPage: url, citation: sources.map(source => source.url), image: image && new URL(image, Astro.site).href, inLanguage: 'en',
   author: { '@type': 'Organization', name: 'IRPGUniverse', url: new URL('/legal/about/', Astro.site).href },
   publisher: { '@type': 'Organization', name: 'AdNexa Tech', logo: { '@type': 'ImageObject', url: new URL('/brand/mark.png', Astro.site).href } },
 };
@@ -26,7 +26,7 @@ const schema = {
       <p class="publisher-answer">{answer}</p>
       <p class="muted">By IRPGUniverse</p>
       {sections.map(section => <section><h2>{section.heading}</h2><p>{section.text}</p></section>)}
-      {sources && <section><h2>Sources</h2><ul>{sources.map(source => <li><a href={source.url}>{source.label}</a></li>)}</ul></section>}
+      <section><h2>Sources</h2><ul>{sources.map(source => <li><a href={source.url}>{source.label}</a></li>)}</ul></section>
       <nav aria-label="Related guides"><h2>Keep playing</h2><ul>{links.map(link => <li><a href={link.url}>{link.label}</a></li>)}</ul></nav>
     </article>
   </main>

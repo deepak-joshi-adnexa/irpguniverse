@@ -55,11 +55,10 @@ export const fieldNoteSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/), game: z.string().regex(/^[a-z0-9-]+$/), title: text, answer: text,
   sections: z.array(z.object({ heading: text, text }).strict()).min(1),
   links: z.array(z.object({ label: text, url: path }).strict()).min(1),
-  sources: z.array(z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict()).min(1).optional(),
+  sources: z.array(z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict()).min(1),
 }).strict();
 export const newsBriefingSchema = fieldNoteSchema.extend({
   date: z.iso.date(),
-  sources: z.array(z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict()).min(1),
   kind: z.enum(['News', 'Explainer']).optional(),
   publishedAt: z.iso.datetime({ offset: true }).optional(),
   image: z.object({
@@ -74,6 +73,10 @@ export const newsBriefingSchema = fieldNoteSchema.extend({
 );
 export const archivePostSchema = z.object({
   id: text, wpId: z.number().int().positive(), slug: z.string().regex(/^[a-z0-9-]+$/),
-  topic: text, title: text, answer: text, html: text, date: z.iso.datetime({ offset: true }),
+  topic: text, title: text, answer: text, date: z.iso.datetime({ offset: true }),
+  published: z.iso.date(),
+  sections: z.array(z.object({ heading: text, text }).strict()).min(3),
+  sources: z.array(z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict()),
+  links: z.array(z.object({ label: text, url: path }).strict()),
   image: z.string().regex(/^\/wp-content\/uploads\/[\w./%()-]+$/).or(z.literal('')),
 }).strict();

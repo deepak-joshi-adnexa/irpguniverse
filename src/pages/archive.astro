@@ -3,17 +3,23 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 const posts = (await getCollection('archive')).map(({ data }) => data)
   .sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
+const topics = [...new Set(posts.map(post => post.topic))].sort();
+const anchor = (topic: string) => topic.toLowerCase().replaceAll(' ', '-');
 ---
-<Base title="Original Stories and News Archive" description="Read the original IRPGUniverse articles on technology, science, mobility, and everyday life." styles={['/pages.css','/polish.css']}>
+<Base title="IRPGUniverse Stories and News Archive" description="Browse IRPGUniverse explainers and stories on technology, gaming, science, motoring, travel, and everyday life." styles={['/pages.css','/polish.css']}>
   <main class="wrap runtime-section">
     <h1>News archive</h1>
-    <p class="muted">Original IRPGUniverse stories, restored at their original URLs.</p>
-    <div class="publisher-shelf-grid publisher-note-grid">
-      {posts.map(post => <a class="card publisher-pick" href={'/' + post.slug + '/'}>
-        {post.image && <img class="publisher-archive-thumb" src={post.image} alt="" loading="lazy" decoding="async" />}
-        <h2>{post.title}</h2>
-        <p>{/lorem ipsum/i.test(post.html) ? "Archived draft" : post.answer}</p>
-      </a>)}
-    </div>
+    <p class="publisher-page-lead">Articles and explainers at the site’s original article addresses.</p>
+    <nav class="runtime-nav" aria-label="Archive topics">{topics.map(topic => <a href={'#' + anchor(topic)}>{topic}</a>)}</nav>
+    {topics.map(topic => <section class="publisher-shelf" aria-labelledby={anchor(topic)}>
+      <div class="row"><h2 id={anchor(topic)}>{topic}</h2></div>
+      <div class="publisher-shelf-grid publisher-note-grid">
+        {posts.filter(post => post.topic === topic).map(post => <a class="card publisher-pick" href={'/' + post.slug + '/'}>
+          {post.image && <img class="publisher-archive-thumb" src={post.image} alt="" loading="lazy" decoding="async" />}
+          <h3>{post.title}</h3>
+          <p>{post.answer}</p>
+        </a>)}
+      </div>
+    </section>)}
   </main>
 </Base>

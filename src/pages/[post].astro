@@ -3,27 +3,44 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 
 export async function getStaticPaths() {
-  return (await getCollection('archive')).map(({ data }) => ({ params: { post: data.slug }, props: data }));
+  const posts = (await getCollection('archive')).map(({ data }) => data);
+  return posts.map(post => ({
+    params: { post: post.slug },
+    props: { ...post, related: posts.filter(other => other.slug !== post.slug && other.topic === post.topic).slice(0, 3) },
+  }));
 }
 
-const { title, answer, html, image, date } = Astro.props;
-const placeholder = /lorem ipsum/i.test(html);
-const archiveNotice = 'The restored backup contains a draft for this URL. Its original image and publication date are preserved.';
+const { title, answer, image, published, topic, sections, sources, links, related } = Astro.props;
+const displayDate = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(published));
 const schema = {
-  '@context': 'https://schema.org', '@type': 'Article', headline: title, datePublished: date,
+  '@context': 'https://schema.org', '@type': 'Article', headline: title, description: answer, datePublished: published,
   mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
   image: image ? new URL(image, Astro.site).href : undefined,
+  articleSection: topic,
+  citation: sources.length ? sources.map(source => source.url) : undefined,
+  author: { '@type': 'Organization', name: 'IRPGUniverse', url: new URL('/legal/about/', Astro.site).href },
   publisher: { '@type': 'Organization', name: 'IRPGUniverse' },
 };
 ---
-<Base {title} description={placeholder ? archiveNotice : answer} noindex={placeholder} styles={['/pages.css','/polish.css']} schema={placeholder ? [] : [schema]} article={!placeholder}>
+<Base {title} description={answer} styles={['/pages.css','/polish.css']} schema={[schema]} article>
   <main class="wrap runtime-section">
     <article class="publisher-field-note publisher-archive-post">
       <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/archive/">Archive</a></nav>
+      <p class="eyebrow">{topic} · Archive edition</p>
       <h1>{title}</h1>
-      <p class="muted">From the archive · <time datetime={date}>{new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date))}</time></p>
+      <p class="muted">Published <time datetime={published}>{displayDate}</time></p>
+      <p class="publisher-answer">{answer}</p>
       {image && <img class="publisher-archive-cover" src={image} alt="" decoding="async" fetchpriority="high" />}
-      {placeholder ? <p>{archiveNotice} <a href="/news/">Browse the gaming news desk</a>.</p> : <Fragment set:html={html} />}
+      {sections.map(section => <section><h2>{section.heading}</h2><p>{section.text}</p></section>)}
+      {sources.length > 0 && <section aria-labelledby="archive-sources"><h2 id="archive-sources">Sources</h2>
+        <ul>{sources.map(source => <li><a href={source.url}>{source.label}</a></li>)}</ul>
+      </section>}
+      {(links.length > 0 || related.length > 0) && <nav aria-labelledby="archive-related">
+        <h2 id="archive-related">Keep reading</h2>
+        <ul>{links.map(link => <li><a href={link.url}>{link.label}</a></li>)}
+          {related.map(post => <li><a href={'/' + post.slug + '/'}>{post.title}</a></li>)}
+        </ul>
+      </nav>}
     </article>
   </main>
 </Base>

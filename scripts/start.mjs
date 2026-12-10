@@ -2,6 +2,7 @@ import { createServer } from 'node:http';
 import { randomBytes } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { brotliCompressSync, gzipSync } from 'node:zlib';
+import { legacyGuideRedirects } from '../src/lib/crawl-paths.mjs';
 
 process.env.ASTRO_NODE_AUTOSTART = 'disabled';
 process.env.APP_VERSION ||= JSON.parse(readFileSync(new URL('../dist/server/version.json', import.meta.url), 'utf8')).version;
@@ -9,7 +10,7 @@ const { handler } = await import('../dist/server/entry.mjs');
 const home = readFileSync(new URL('../dist/client/index.html', import.meta.url));
 const homeVariants = { br: brotliCompressSync(home), gzip: gzipSync(home) };
 const templates = JSON.parse(readFileSync(new URL('../src/content/templates.json', import.meta.url), 'utf8'));
-const redirects = new Map(templates.map(({ original, route }) => [original, route]));
+const redirects = new Map([...templates.map(({ original, route }) => [original, route]), ...legacyGuideRedirects]);
 redirects.set('/sitemap.xml', '/sitemap-index.xml');
 const archivePosts = JSON.parse(readFileSync(new URL('../src/content/wordpress-posts.json', import.meta.url), 'utf8'));
 const postPaths = new Map(archivePosts.map(({ wpId, slug }) => [String(wpId), '/' + slug + '/']));

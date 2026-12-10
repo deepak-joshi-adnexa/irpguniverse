@@ -1,12 +1,14 @@
 import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
+import { load } from 'cheerio';
 const pages: { original: string; route: string }[] = JSON.parse(readFileSync('src/content/templates.json','utf8'));
 const archive: { slug: string; title: string; image: string; wpId: number }[] = JSON.parse(readFileSync('src/content/wordpress-posts.json', 'utf8'));
 
 const samples = ['/', '/games/', '/games/elden-ring/', '/games/elden-ring/stage/1/',
   '/games/elden-ring/boss/', '/games/elden-ring/build/', '/games/elden-ring/endings/',
-  '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/walkthroughs/', '/guides/', '/guides/elden-ring-first-hour/', '/tools/'];
+  '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/walkthroughs/', '/guides/', '/guides/elden-ring-first-hour/', '/tools/',
+  '/archive/', '/how-edge-computing-is-redefining-data-processing/'];
 
 for (const url of samples) {
   test('serves ' + url, async ({ page }) => {
@@ -26,6 +28,11 @@ test('all recovered WordPress posts and their covers serve at their original pat
   for (const post of archive) {
     const article = await request.get('/' + post.slug + '/');
     expect(article.status(), post.slug).toBe(200);
+    const $ = load(await article.text());
+    expect($('article h1').text(), post.slug).toBe(post.title);
+    expect($('article > section > p').length, post.slug).toBeGreaterThanOrEqual(3);
+    expect($('article').text(), post.slug).not.toMatch(/lorem ipsum|welcome to wordpress|templatespare/i);
+    expect($('meta[name="robots"]').attr('content') ?? '', post.slug).not.toContain('noindex');
     if (post.image) expect((await request.get(post.image)).status(), post.image).toBe(200);
   }
   const representative = archive.find(post => post.slug === 'cutting-edge-gaming-gadgets')!;
@@ -35,7 +42,8 @@ test('all recovered WordPress posts and their covers serve at their original pat
   await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
   await page.goto('/');
   await page.locator('#restored-stories a[href="/ai-innovations-unveiled-what-you-should-know-about-the-latest-tech/"]').click();
-  await expect(page.getByRole('heading', { name: /AI innovations unveiled/i, level: 1 })).toBeVisible();
+  const featured = archive.find(post => post.slug === 'ai-innovations-unveiled-what-you-should-know-about-the-latest-tech')!;
+  await expect(page.getByRole('heading', { name: featured.title, level: 1 })).toBeVisible();
 });
 test('rejects invalid contact, newsletter and Ask input', async ({ request }) => {
   for (const endpoint of ['contact', 'newsletter', 'ask']) {
@@ -271,6 +279,17 @@ test('game hubs, release briefings and tools link to useful playing routes', asy
   await game.locator('summary').click();
   await game.getByRole('checkbox').first().check();
   await expect(game.locator('[data-completion]')).toHaveText('1 of 6 sections complete');
+});
+
+test('the news countdown uses the announced release time and hides after it', async ({ page }) => {
+  await page.clock.install({ time: new Date('2026-12-11T18:30:00Z') });
+  await page.goto('/news/');
+  const timer = page.locator('[data-release-time]');
+  await expect(timer).toBeVisible();
+  await expect(timer.locator('div').last()).toContainText(/^(29|30)\s*min$/);
+  await page.clock.fastForward(31 * 60 * 1000);
+  await expect(timer).toBeHidden();
+  await expect(page.locator('time[datetime="2026-12-11T19:00:00Z"]')).toBeVisible();
 });
 
 test('specialist guides show sources and keep ending details closed by default', async ({ page, request }) => {

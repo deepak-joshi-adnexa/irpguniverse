@@ -295,17 +295,20 @@ if (filterGroup) {
     });
   }
 }
-const homeCountdown = document.querySelector<HTMLElement>('#cd:not([data-d])');
-if (homeCountdown) {
+const releaseCountdown = document.querySelector<HTMLElement>('[data-release-time]');
+if (releaseCountdown) {
+  const releaseTime = Date.parse(releaseCountdown.dataset.releaseTime ?? '');
   const update = () => {
-    const remaining = Math.max(0, Date.parse('2026-12-11T00:00:00Z') - Date.now());
+    const remaining = releaseTime - Date.now();
+    releaseCountdown.hidden = !(remaining > 0);
+    if (releaseCountdown.hidden) return;
     const values = [Math.floor(remaining / 86400000), Math.floor(remaining / 3600000) % 24, Math.floor(remaining / 60000) % 60];
-    homeCountdown.querySelectorAll('div').forEach((item, index) => {
+    releaseCountdown.querySelectorAll('div').forEach((item, index) => {
       if (item.firstChild?.nodeType === Node.TEXT_NODE) item.firstChild.nodeValue = String(values[index]);
     });
   };
   update();
-  window.setInterval(update, 30000);
+  if (!releaseCountdown.hidden) window.setInterval(update, 30000);
 }
 if (!document.querySelector('script[src="/pages.js"]')) {
   document.getElementById('theme')?.addEventListener('click', () => {

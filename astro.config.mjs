@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import node from '@astrojs/node';
 import sitemap from '@astrojs/sitemap';
 import { existsSync, readFileSync } from 'node:fs';
-import { legacyDemoPaths } from './src/lib/crawl-paths.mjs';
+import { legacyGuideRedirects } from './src/lib/crawl-paths.mjs';
 
 const site = new URL(process.env.SITE_URL || 'https://irpguniverse.com');
 const readContent = name => JSON.parse(readFileSync(new URL('./src/content/' + name + '.json', import.meta.url), 'utf8'));
@@ -11,8 +11,7 @@ const notes = new Map([...readContent('field-notes'), ...readContent('news-brief
 const archiveImages = new Map(archive.map(post => [post.slug, post.image]));
 const excluded = new Set([
   '/search/',
-  ...legacyDemoPaths,
-  ...archive.filter(post => /lorem ipsum/i.test(post.html)).map(post => '/' + post.slug + '/'),
+  ...legacyGuideRedirects.keys(),
 ]);
 
 export default defineConfig({

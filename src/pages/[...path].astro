@@ -3,9 +3,10 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { publisherLayout } from '../lib/publisher-layout';
 import { specialistRoute } from '../lib/game-guide-topics';
-import { legacyDemoPaths } from '../lib/crawl-paths.mjs';
+import { legacyGuideRedirects } from '../lib/crawl-paths.mjs';
 export async function getStaticPaths() {
-  return (await getCollection('templates')).filter(({ data }) => !specialistRoute.test(data.route)).map(({ data }) => ({
+  return (await getCollection('templates')).filter(({ data }) => !specialistRoute.test(data.route)
+    && !legacyGuideRedirects.has(data.route)).map(({ data }) => ({
     params: { path: data.route.slice(1, -1) || undefined }, props: data,
   }));
 }
@@ -34,7 +35,7 @@ const homeSchema = [
 ];
 const schema = segments.length ? [breadcrumbs] : homeSchema;
 ---
-<Base chrome={false} {title} {description} {styles} {scripts} {schema} noindex={legacyDemoPaths.has(route)}>
+<Base chrome={false} {title} {description} {styles} {scripts} {schema}>
   <Fragment set:html={publisherLayout(route, body)} />
 </Base>
 

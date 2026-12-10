@@ -10,7 +10,7 @@ Hostinger provisioned a dedicated MySQL database for the live Node.js app on Dec
 
 ## Archive and newsroom
 
-The WordPress archive contains the 44 published posts extracted from the pre-cutover SQL backup. Only the public article records and image files are in Git. The app serves the posts and uploads at their original paths, redirects WordPress post-ID queries and old page aliases, and provides a browsable archive at `/archive/`.
+The WordPress archive preserves the 44 public article paths, post IDs and image paths recovered from the pre-cutover SQL backup. Every original path now serves an editorial article with the date of the new edition. The original records are available in Git history. The app redirects WordPress post-ID queries and old page aliases and provides a topic index at `/archive/`.
 
 Run `npm run newsroom:publish` from the active release directory. The job checks official Steam studio feeds for covered games and publishes up to one dispatch per UTC day, skipping days with no qualifying new source. The homepage and news desk fetch the same validated edition file. The initial edition ships with the release and subsequent editions are written atomically to `~/.irpguniverse/newsroom.json` outside the public directory. The deployment account runs the job daily through Hostinger Cron Jobs. For local testing, point `IRPG_NEWSROOM_FILE` to a scratch JSON path and use `npm run newsroom:publish -- --dry-run`.
 

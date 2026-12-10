@@ -397,6 +397,7 @@ body:has(.publisher-home) header {
 .publisher-briefing-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(12px, 2vw, 20px); }
 .publisher-briefing-grid .publisher-pick-art { aspect-ratio: 2.25 / 1; }
 .publisher-briefing-grid .publisher-pick h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.24; margin-bottom: 8px; }
+[data-release-time][hidden] { display: none; }
 .publisher-editorial-thumb, .publisher-editorial-figure img { display: block; width: 100%; height: auto; }
 .publisher-pick p.publisher-editorial-meta { margin-top: 12px; margin-bottom: 4px; font-size: .82rem; }
 .publisher-editorial-figure { margin: 24px 0 8px; }

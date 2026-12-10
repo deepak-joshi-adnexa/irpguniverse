@@ -42,6 +42,15 @@ const readingRoutes = [
 const seedPreviews = newsroomIndex.parse(newsroomSeed).slice(0, 4).map(previewStory);
 const latestEditorial = newsBriefings.filter(story => story.image && story.publishedAt)
   .sort((a, b) => Date.parse(b.publishedAt!) - Date.parse(a.publishedAt!));
+const releaseReferences = [
+  ['Expansion', 'Final Fantasy XIV', 'The Lodestone', 'https://na.finalfantasyxiv.com/lodestone/topics/detail/8874f1c53cc82ba16ae400053034af16e65dbe3f'],
+  ['Version', 'Genshin Impact', 'Genshin Impact preview', 'https://www.youtube.com/watch?v=OCC5F4cqTdc'],
+  ['Port', 'Elden Ring', 'Nintendo announcement', 'https://www.nintendo.com/us/whatsnew/rise-with-elden-ring-tarnished-edition-launching-aug-28-on-nintendo-switch-2/'],
+  ['Expansion', 'Diablo IV', 'Blizzard announcement', 'https://news.blizzard.com/en-us/article/24267729/prepare-for-the-reckoning-lord-of-hatred-draws-near'],
+  ['Port', 'Hades II', 'Supergiant Games announcement', 'https://www.supergiantgames.com/blog/hades-ii-now-on-xbox-and-playstation/'],
+  ['Season', 'The Elder Scrolls Online', 'ZeniMax announcement', 'https://forums.elderscrollsonline.com/en/discussion/690461/season-zero-dawn-and-dusk-is-now-live'],
+  ['DLC', 'Elden Ring Nightreign', 'Bandai Namco expansion guide', 'https://en.bandainamcoent.eu/elden-ring-nightreign-dlc-the-forsaken-hollows'],
+] as const;
 
 const featuredGames = [
   ['elden-ring', 'Elden Ring', 'Explore the Lands Between'],
@@ -57,6 +66,7 @@ export function publisherLayout(route: string, body: string) {
   const topbar = $('header .hr').first();
   (topbar.length ? topbar : $('header > .wrap').first()).append(publisherMenu);
   $('a[href="/#tools"], a[href="#tools"]').attr('href', '/tools/');
+  $('.site-footer .fnote').text('Independent guides with linked references. Ask the Codex answers from our guide library.');
   $('.ad').remove();
   $('header .logo .mark, .site-footer .logo .mark').replaceWith(
     '<img class="publisher-brand-mark" src="/brand/mark.png" width="28" height="28" alt="">',
@@ -237,13 +247,28 @@ export function publisherLayout(route: string, body: string) {
     }
     $('.nhero').after(editorialShelf(latestEditorial.length), newsDesk);
     newsDesk.after(studioDispatches());
-    $('.ntop .lead ul').html('<li>Grinding Gear Games has announced two new campaign acts.</li><li>Check the version in your client before using a campaign route.</li>');
+    $('.nhero p').text('Publisher announcements, release briefings and practical guides for your next session.');
+    $('.ntop .lead .eyebrow').text('Release briefing');
+    $('.ntop .lead #cd').removeAttr('data-d').attr({ 'data-release-time': '2026-12-11T19:00:00Z', hidden: 'hidden', 'aria-label': 'Time until the scheduled release' });
+    $('.ntop .lead ul').html('<li>Scheduled for <time datetime="2026-12-11T19:00:00Z">11 December, 11 a.m. PST</time>.</li><li>Check the version in your client before using a campaign route.</li>');
     $('.ntop .lead .btn').attr('href', '/news/briefings/path-of-exile-2-1-0-before-launch/').text('Read our launch briefing');
-    $('.ntop .upc .eyebrow').text('Two releases to watch');
-    $('.ntop .upc ul').html('<li><span class="mono">11 Dec 2026</span><a href="/news/briefings/path-of-exile-2-1-0-before-launch/">Path of Exile 2 version 1.0</a></li><li><span class="mono">16 Dec 2026</span><a href="/news/briefings/genshin-impact-7-3-story-preparation/">Genshin Impact version 7.3</a></li>');
-    $('#list article[data-g="IRPGUniverse"] h3').text('Walkthrough coverage expanded');
-    $('#list article[data-g="IRPGUniverse"] .badge').remove();
-    $('#list article[data-g="IRPGUniverse"] .what ul').html('<li>All 30 game hubs have chapter routes.</li><li>Newly sourced sections have linked references. Draft notes are marked on their pages.</li>');
+    $('.ntop .upc .eyebrow').text('Release calendar');
+    $('.ntop .upc ul').html('<li><span class="mono">11 Dec 2026</span><a href="/news/briefings/path-of-exile-2-1-0-before-launch/">Path of Exile 2 version 1.0</a></li><li><span class="mono">16 Dec 2026</span><a href="/news/briefings/genshin-impact-7-3-story-preparation/">Genshin Impact version 7.3</a></li><li><span class="mono">23 Feb 2027</span><a href="https://na.finalfantasyxiv.com/lodestone/topics/detail/8874f1c53cc82ba16ae400053034af16e65dbe3f">Final Fantasy XIV: Evercold</a></li>');
+    $('#list .soon, #list .badge').remove();
+    const honkai = $('#list article[data-g="Honkai: Star Rail"]');
+    honkai.filter((_, el) => $(el).find('h3').text().includes('4.8')).remove();
+    honkai.filter((_, el) => $(el).find('h3').text().includes('4.0')).find('.nfoot .muted')
+      .replaceWith('<a href="https://www.hoyoverse.com/en-us/news/162682">HoYoverse announcement</a>');
+    for (const [type, game, label, url] of releaseReferences) {
+      $('#list article[data-t="' + type + '"][data-g="' + game + '"] .nfoot .muted')
+        .replaceWith($('<a>').attr('href', url).text(label));
+    }
+    $('#list article[data-g="Elden Ring"] .what li').last().text('Check the Tarnished Edition changes when using an older guide.');
+    const coverage = $('#list article[data-g="IRPGUniverse"]');
+    coverage.find('h3').text('New field notes for every game hub');
+    coverage.find('.ndate .mono').text('10 Dec 2026');
+    coverage.find('.what ul').html('<li>Read a source-linked guide to a specific playing problem in every covered game.</li><li>New topics include Persona 3 Reload’s Monad Doors, the ESO Armory and Undertale’s Papyrus fight.</li>');
+    coverage.find('.nfoot a').attr('href', '/guides/').text('Open the field notes →');
     addImage($('.ntop .lead'), 'path-of-exile-2');
     $('article').each((_, el) => {
       const slug = $(el).find('a[href^="/games/"]').first().attr('href')?.split('/')[2];

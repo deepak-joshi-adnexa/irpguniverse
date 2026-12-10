@@ -175,7 +175,7 @@
       }
     ]
   },
-{
+  {
     "id": "stardew-valley-community-center-spring",
     "game": "stardew-valley",
     "title": "How to start the Community Center in Stardew Valley",
@@ -415,6 +415,16 @@
         "label": "Elden Ring boss strategies",
         "url": "/games/elden-ring/boss/"
       }
+    ],
+    "sources": [
+      {
+        "label": "Elden Ring Wiki’s Limgrave progression route",
+        "url": "https://eldenring.wiki.gg/wiki/Game_Progress_Route"
+      },
+      {
+        "label": "PowerPyx Elden Ring area walkthrough",
+        "url": "https://www.powerpyx.com/elden-ring-walkthrough-all-areas/"
+      }
     ]
   },
   {
@@ -445,6 +455,16 @@
         "label": "Baldur’s Gate 3 builds",
         "url": "/games/baldurs-gate-3/build/"
       }
+    ],
+    "sources": [
+      {
+        "label": "Baldur’s Gate 3 Wiki companion roster",
+        "url": "https://bg3.wiki/wiki/Companion"
+      },
+      {
+        "label": "Baldur’s Gate 3 Wiki Withers and respec reference",
+        "url": "https://bg3.wiki/wiki/Respec"
+      }
     ]
   },
   {
@@ -474,6 +494,12 @@
       {
         "label": "Hades II boss strategies",
         "url": "/games/hades-ii/boss/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hades II guide’s reference for the surface and Underworld regions",
+        "url": "https://hades2.guide.neonspace.dev/knowledge/regions/"
       }
     ]
   },
@@ -550,6 +576,742 @@
       {
         "label": "Square Enix’s Duty Support manual and supported duty list",
         "url": "https://na.finalfantasyxiv.com/game_manual/dutysupport/"
+      }
+    ]
+  },
+  {
+    "id": "elden-ring-nightreign-day-one-map",
+    "game": "elden-ring-nightreign",
+    "title": "How to plan Day 1 in Elden Ring Nightreign",
+    "answer": "Pick a short chain of targets from the landing site. Level early, plan a flask upgrade on the way, and leave time to reach the safe area before night.",
+    "sections": [
+      {
+        "heading": "Pick a camp you can clear quickly",
+        "text": "Use the map to mark a nearby camp so the group starts in the same direction. Defeat manageable enemies, collect runes and level at a Site of Grace. Compare the time it takes to finish a camp with your current route and leave fights that are holding the group in place."
+      },
+      {
+        "heading": "Route through a church",
+        "text": "A church can add a flask use when you interact with the altar. Mark one that fits the route toward the closing circle. If you have time after the church, look for another short target or a weapon that helps in the match-up your group expects."
+      },
+      {
+        "heading": "Spend runes before the night fight",
+        "text": "Check the circle while leaving each stop. Set a time to abandon the current target if it pulls you away from the safe area. Use the next Grace before the boss if possible. For a repeat run, note which stop cost more time than it was worth."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/elden-ring-nightreign/stage/2/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/elden-ring-nightreign/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/elden-ring-nightreign/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bandai Namco beginner tips",
+        "url": "https://en.bandainamcoent.eu/elden-ring/news/beginner-tips-elden-ring-nightreign"
+      },
+      {
+        "label": "Bandai Namco gameplay guide",
+        "url": "https://en.bandainamcoent.eu/elden-ring/news/elden-ring-nightreign-gameplay-guide"
+      }
+    ]
+  },
+  {
+    "id": "dark-souls-iii-vordt-second-phase",
+    "game": "dark-souls-iii",
+    "title": "How to dodge Vordt’s charges in Dark Souls III",
+    "answer": "Save stamina for Vordt’s rushes and stay close to his flank once he settles into the frost breath. The breath animation is a good time for a short punish.",
+    "sections": [
+      {
+        "heading": "Learn the safe side in the first phase",
+        "text": "On the High Wall of Lothric, enter Vordt’s room ready to move past his front. Watch the mace from his side and use one or two attacks when it misses. Keep enough stamina to roll away if he turns to face you."
+      },
+      {
+        "heading": "Spend your stamina on the whole charge sequence",
+        "text": "When Vordt backs away in phase two, stop swinging and get the camera on him. Roll across the path of each rush late enough to avoid the body. Track where he ends up before committing to another roll or a heal."
+      },
+      {
+        "heading": "Move to the flank during the breath",
+        "text": "When he pauses and lines up the frost breath, move around his side and strike during the animation. Leave the recovery with some stamina. If you keep dying during the approach, dedicate an attempt to surviving the rushes without trying to hit him."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/dark-souls-iii/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/dark-souls-iii/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/dark-souls-iii/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gamer Guides’ Vordt fight walkthrough",
+        "url": "https://www.gamerguides.com/dark-souls-iii/guide/walkthrough/the-lords-of-cinder/vordt-of-the-boreal-valley/dark-souls-iii/199"
+      },
+      {
+        "label": "Dark Souls Wiki attack reference",
+        "url": "https://darksouls.fandom.com/wiki/Vordt_of_the_Boreal_Valley"
+      }
+    ]
+  },
+  {
+    "id": "lies-of-p-white-stagger-bar",
+    "game": "lies-of-p",
+    "title": "What the flashing white health bar means in Lies of P",
+    "answer": "A white outline marks a chance to stagger an enemy. Land a charged heavy attack during the window, then use the Fatal Attack prompt when the enemy goes down.",
+    "sections": [
+      {
+        "heading": "Build opportunities during safe attacks",
+        "text": "Watch which attacks you can defend against reliably and where your weapon has time to recover. Perfect Guards and hits can bring a foe to the staggerable state. Aim for repeatable openings so you arrive at the white-outline window with health and stamina to use it."
+      },
+      {
+        "heading": "Pick a recovery that fits your charge",
+        "text": "When the bar flashes, judge whether your charged attack will finish before the foe’s next swing. Start the charge after a clear recovery and move into range first. Give up the window if the only available attempt would require trading into a dangerous attack."
+      },
+      {
+        "heading": "Use the Fatal Attack position",
+        "text": "After a successful stagger, look for the marked position by the enemy. Move there and use the Fatal Attack input before it gets up. If a particular enemy keeps recovering before you arrive, approach from a side that leaves a shorter path to the marker."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/lies-of-p/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/lies-of-p/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/lies-of-p/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PowerPyx Lies of P strategy guide",
+        "url": "https://www.powerpyx.com/lies-of-p-wiki-strategy-guide/"
+      },
+      {
+        "label": "ApolloTrail guide to Perfect Guard and stagger",
+        "url": "https://apollotrail.com/blog/how-to-master-perfect-guard-lies-of-p"
+      }
+    ]
+  },
+  {
+    "id": "divinity-original-sin-2-fort-joy-armour",
+    "game": "divinity-original-sin-2",
+    "title": "How armour changes crowd control in Divinity: Original Sin 2",
+    "answer": "Strip the right armour before spending a crowd-control skill. Knockdown is blocked by physical armour, so inspect targets and send compatible attacks into the same opening.",
+    "sections": [
+      {
+        "heading": "Read both armour bars before choosing a target",
+        "text": "Compare physical and magical armour with the types of damage your party can deliver in one round. Give your physical attackers an enemy they can break quickly. In a mixed party, let elemental casters choose a different target if its magic armour offers a clearer opening."
+      },
+      {
+        "heading": "Order attacks so the control can stick",
+        "text": "On a melee opening, use early attacks to break physical armour. Follow with a knockdown such as Battle Stomp while the target is exposed. If the opportunity fails, save the control skill for the next round or use movement to avoid the enemy’s next action."
+      },
+      {
+        "heading": "Keep the team able to act",
+        "text": "Place ranged characters where they can see the targets before combat begins. Avoid spending every action to reach one opponent. In Fort Joy, compare the armour bars and the initiative order again after each round so you can finish a key enemy or deny an important turn."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/divinity-original-sin-2/stage/2/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/divinity-original-sin-2/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/divinity-original-sin-2/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Neoseeker combat tips and armour overview",
+        "url": "https://www.neoseeker.com/divinity-original-sin-ii/walkthrough/Tips_and_Tricks"
+      }
+    ]
+  },
+  {
+    "id": "pillars-of-eternity-2-port-maje-departure",
+    "game": "pillars-of-eternity-2",
+    "title": "How to leave Port Maje in Pillars of Eternity II: Deadfire",
+    "answer": "Follow the main quest to the Engwithan Digsite, recover Oderisi’s notes, and return to Governor Clario before heading back to the Defiant.",
+    "sections": [
+      {
+        "heading": "Get the digsite lead",
+        "text": "After the wreck and the opening shoreline, speak with Governor Clario in Port Maje and check the objective for The Veins of Eora. Resolve any companion or supply decisions you want to make in town before crossing the island."
+      },
+      {
+        "heading": "Recover the notes in the digsite",
+        "text": "Travel to the Engwithan Digsite and investigate the lower ruins. Follow the main quest’s markers and find Oderisi’s notes. Use the map to orient between the exterior excavations and the interior rooms. Finishing an optional rescue can leave the main objective open."
+      },
+      {
+        "heading": "Report back and check the next objective",
+        "text": "Return to Clario after investigating the digsite. Follow the updated journal prompt toward the repaired Defiant. Before sailing, confirm the party and equipment you want to bring and save separately if you plan to revisit your opening choices."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/pillars-of-eternity-2/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/pillars-of-eternity-2/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/pillars-of-eternity-2/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Deadfire quest reference for The Veins of Eora",
+        "url": "https://pillarsofeternity.fandom.com/wiki/The_Veins_of_Eora"
+      },
+      {
+        "label": "Deadfire Port Maje reference",
+        "url": "https://pillarsofeternity.fandom.com/wiki/Port_Maje"
+      }
+    ]
+  },
+  {
+    "id": "path-of-exile-2-salvage-bench",
+    "game": "path-of-exile-2",
+    "title": "How to unlock and use the Salvage Bench in Path of Exile 2",
+    "answer": "Find Renly’s tools during the Act 1 quest Finding the Forge. The Salvage Bench breaks eligible equipment into upgrade components, so compare the output with selling or using the item.",
+    "sections": [
+      {
+        "heading": "Follow the Finding the Forge objective",
+        "text": "Speak to Renly and check the Act 1 journal. Look for his workshop in Ogham Village and return the tools to unlock the bench. If a campaign update changes the route, use the quest name in your current client before following a pre-update map."
+      },
+      {
+        "heading": "Read the output before salvaging",
+        "text": "Open the bench and inspect socketed and quality items you would otherwise sell. Eligible items can produce components associated with sockets or quality. Compare the result shown in the interface with any useful base or affixes on the equipment, and keep the pieces you intend to wear."
+      },
+      {
+        "heading": "Turn the components into a specific upgrade",
+        "text": "Decide what holds back your character in the next area. A promising weapon is worth comparing with your current base before you invest. Retain components for gear you will keep and recheck your character after equipping the item so you can tell what changed."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/path-of-exile-2/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/path-of-exile-2/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/path-of-exile-2/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Path of Exile 2 Wiki reference for salvaging",
+        "url": "https://www.poe2wiki.net/wiki/Salvaging"
+      },
+      {
+        "label": "Exile Companion’s campaign route",
+        "url": "https://exilecompanion.com/poe2-campaign-guide/"
+      }
+    ]
+  },
+  {
+    "id": "ff16-arete-stone-practice",
+    "game": "ff16",
+    "title": "How to practise combat at the Arete Stone in Final Fantasy XVI",
+    "answer": "Use the Hall of Virtue in the Hideaway to test one dodge, stagger setup or Eikonic ability sequence at a time.",
+    "sections": [
+      {
+        "heading": "Choose the move that needs practice",
+        "text": "Open the Arete Stone in the Hideaway and select the Hall of Virtue. Pick an available enemy and practise reading its first attack. If you are learning a precision dodge, start with that action before adding a response or another ability."
+      },
+      {
+        "heading": "Rehearse how you create the stagger",
+        "text": "Try the same Eikonic loadout several times. Note which attacks drain the Will gauge and which you want available when the enemy is staggered. Practise arriving at the stagger with a damaging ability ready instead of using every ability on cooldown immediately."
+      },
+      {
+        "heading": "Carry a small sequence into a real fight",
+        "text": "Use your practiced opening against an ordinary encounter on your next quest. Give yourself room to learn the different tells before committing to the full sequence. If the real fight interrupts it, return to practice and test a shorter punish."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/ff16/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/ff16/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/ff16/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Square Enix Arete Stone training update notes",
+        "url": "https://www.square-enix-games.com/en_GB/documents/update-final-fantasy-xvi"
+      }
+    ]
+  },
+  {
+    "id": "persona-3-reload-tartarus-monad-doors",
+    "game": "persona-3-reload",
+    "title": "Should you enter a Monad Door in Persona 3 Reload?",
+    "answer": "Treat Monad Doors as optional Tartarus challenges. Check your HP, SP and weakness coverage before entering, especially if you still need to reach the next teleporter.",
+    "sections": [
+      {
+        "heading": "Decide what the night needs to accomplish",
+        "text": "If your goal is a new checkpoint, finish that route while the party has enough resources. A Monad Door offers an optional fight, while a Monad Passage is a separate sequence found at designated floors. Read the prompt so you know which kind of challenge you’ve found."
+      },
+      {
+        "heading": "Bring a way to recover from an opening turn",
+        "text": "Keep healing, useful elemental coverage and defensive options available. If a foe punishes the weakness of a particular teammate, consider a different roster before committing resources. Record a resistance when you learn it so the next attempt begins with information."
+      },
+      {
+        "heading": "Bank progress before chasing a reward",
+        "text": "Use an available checkpoint, then decide whether you have enough stamina for another fight. If you skip an optional door, keep climbing or end the session according to your plan. Return with a party ready for a longer fight when you have a safe opportunity."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/persona-3-reload/stage/2/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/persona-3-reload/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/persona-3-reload/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tartarus block guide",
+        "url": "https://samurai-gamers.com/persona-3-reload/p3re-tartarus-dungeon-list-and-guide/"
+      },
+      {
+        "label": "Guide to Monad Doors and Passages",
+        "url": "https://allthings.how/persona-3-reload-monad-doors-and-passages-locations-and-rewards/"
+      }
+    ]
+  },
+  {
+    "id": "metaphor-refantazio-skill-inheritance",
+    "game": "metaphor-refantazio",
+    "title": "How to use skill inheritance in Metaphor: ReFantazio",
+    "answer": "Learn a skill on an Archetype first, then equip it in an available inheritance slot on another Archetype for the same character.",
+    "sections": [
+      {
+        "heading": "Solve a clear gap in the party",
+        "text": "Before a dungeon, check which character can heal, hit common weaknesses or spend a turn defending safely. Pick one missing action to inherit. Distributing a useful role to another character can give you a fallback when the usual party member is busy."
+      },
+      {
+        "heading": "Unlock the skill in the source Archetype",
+        "text": "Visit Akademeia and inspect the Archetype that teaches the skill you want. A character needs access to the source skill before putting it into an available slot. Check the costs and the required rank in your current save before spending Magla on the plan."
+      },
+      {
+        "heading": "Test it before changing the whole party",
+        "text": "Equip the inherited skill and try it against a manageable group. Check the MP cost and the number of turns it saves or frees for another character. If the party already covers that need, use the slot for a different element or emergency option."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/metaphor-refantazio/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/metaphor-refantazio/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/metaphor-refantazio/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Metaphor ReFantazio Akademeia dialogue reference",
+        "url": "https://metaphor.mtwildwood.net/text/field/more-protagonist-normal-welcome-to-akademeia/"
+      },
+      {
+        "label": "Atlus Metaphor ReFantazio official site",
+        "url": "https://metaphor.atlus.com/"
+      }
+    ]
+  },
+  {
+    "id": "dragon-quest-xi-s-fun-size-forge",
+    "game": "dragon-quest-xi-s",
+    "title": "How to rework equipment with the Fun-Size Forge in Dragon Quest XI S",
+    "answer": "Craft from recipes, then use Perfectionist’s Pearls to rework eligible gear you want to keep. Save upgrades for pieces that help with your next difficult fight.",
+    "sections": [
+      {
+        "heading": "Start from a recipe you can finish",
+        "text": "Open the forge menu and check the materials for the piece you want. Compare the finished equipment with what your party is using. Look at both the primary stat and a passive benefit or resistance when the next area is giving you trouble."
+      },
+      {
+        "heading": "Aim for the target as you work the piece",
+        "text": "Watch the progress boxes as you strike the item. Use finer control when a section is near its target and keep some focus for harder spots. Begin with a recipe whose materials you can replace so you can learn how your current techniques affect the result."
+      },
+      {
+        "heading": "Rework a piece you actually use",
+        "text": "Choose the rework option for eligible gear and check the Pearl cost. Use it on a long-serving weapon or a defensive piece that protects a vulnerable party member. Equip the result and review both the stat difference and any available alternative before spending more."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/dragon-quest-xi-s/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/dragon-quest-xi-s/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/dragon-quest-xi-s/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Dragon Quest Wiki Perfectionist’s Pearl reference",
+        "url": "https://dragonquest.fandom.com/wiki/Perfectionist%27s_pearl"
+      },
+      {
+        "label": "Neoseeker’s Dragon Quest XI walkthrough",
+        "url": "https://www.neoseeker.com/dragon-quest-xi/walkthrough"
+      }
+    ]
+  },
+  {
+    "id": "genshin-impact-vaporize-order",
+    "game": "genshin-impact",
+    "title": "Which element should you apply first for Vaporize in Genshin Impact?",
+    "answer": "Vaporize needs Hydro and Pyro. Applying Hydro to a Pyro aura has a higher base multiplier, but many teams keep Hydro on the enemy so a Pyro attacker can trigger repeated Vaporizes.",
+    "sections": [
+      {
+        "heading": "Decide who should trigger the reaction",
+        "text": "Start with the damage dealer whose hits you want to amplify. If the attacker uses Pyro, apply Hydro before the attack and watch for Vaporize. If a Hydro damage dealer should trigger it, begin with a Pyro aura. Their hits and rotations determine which order you can maintain."
+      },
+      {
+        "heading": "Watch the icons while you test",
+        "text": "Try one elemental application and one attack on an enemy without a built-in aura. Check what icon remains before repeating the sequence. A teammate whose skill applies a different element can change the aura or trigger a reaction earlier than you intended."
+      },
+      {
+        "heading": "Tune the team around consistent triggers",
+        "text": "Use an off-field teammate or a different timing when the aura runs out too soon. Compare a short sequence you can actually repeat in a fight. If one hit triggers Vaporize and the next does not, check application order and timing before changing all of the equipment."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/genshin-impact/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/genshin-impact/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/genshin-impact/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KeqingMains theorycrafting reference on amplifying reactions",
+        "url": "https://library.keqingmains.com/combat-mechanics/elemental-effects/amplifying-reactions"
+      },
+      {
+        "label": "KeqingMains beginner guide",
+        "url": "https://keqingmains.com/misc/newbie-guide/"
+      }
+    ]
+  },
+  {
+    "id": "honkai-star-rail-skill-points-break",
+    "game": "honkai-star-rail",
+    "title": "How to manage Skill Points and Weakness Break in Honkai: Star Rail",
+    "answer": "Use Basic ATKs to build Skill Points when appropriate. Reserve points for the Skill you need and have eligible attacks ready to reduce the enemy’s Toughness.",
+    "sections": [
+      {
+        "heading": "Read the weakness icons and turn order",
+        "text": "Before spending a point, look at an enemy’s weaknesses and who acts next. An ordinary attack that matches a weakness can help deplete Toughness even while you are saving resources. Pick the target that threatens your party or is close to taking a dangerous turn."
+      },
+      {
+        "heading": "Give the expensive turns a purpose",
+        "text": "If your damage dealer needs their Skill on the next turn, set aside a point for it. A support or sustain character may be able to use Basic ATK on a turn when their buff or defensive action is already in place. Read the character’s own abilities for exceptions."
+      },
+      {
+        "heading": "Coordinate around a break",
+        "text": "Check who is likely to deplete the last of the Toughness bar and what that does for your plan. Save the main damage sequence for the right window when feasible. If your team often reaches its key turn with no points, review which earlier action can become a Basic ATK."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/honkai-star-rail/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/honkai-star-rail/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/honkai-star-rail/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "HoYoWiki reference for combat basics",
+        "url": "https://wiki.hoyolab.com/pc/hsr/entry/1618?lang=en-us"
+      },
+      {
+        "label": "HoYoLAB early progression tips",
+        "url": "https://www.hoyolab.com/article/18896381"
+      }
+    ]
+  },
+  {
+    "id": "elder-scrolls-online-armory-build-slots",
+    "game": "elder-scrolls-online",
+    "title": "How to save separate builds with the Elder Scrolls Online Armory",
+    "answer": "Place the Armory Station in a home, save each build to its own named slot, and keep the gear needed for that setup available when you switch.",
+    "sections": [
+      {
+        "heading": "Save the setup you are wearing first",
+        "text": "Open the Armory interface and save your current setup into an intentionally chosen slot. Name it after its job, such as solo questing or group healing. Equip the items, skills and other choices you want saved before you confirm the slot."
+      },
+      {
+        "heading": "Set up and save the alternative",
+        "text": "Make the changes for the second role and confirm the correct items are available. Save that setup into a separate slot. Review the slot names before either saving or equipping, because those actions change different things."
+      },
+      {
+        "heading": "Verify the swap before joining a group",
+        "text": "Equip the build and check both skill bars, equipment and any choices you rely on for the role. Inspect a missing item and retrieve it if needed. Try the setup in a low-pressure fight before relying on it in group content."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/elder-scrolls-online/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/elder-scrolls-online/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/elder-scrolls-online/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Elder Scrolls Online Update 32 Armory notes",
+        "url": "https://forums.elderscrollsonline.com/en/discussion/586882/pts-patch-notes-v7-2-0"
+      }
+    ]
+  },
+  {
+    "id": "fire-emblem-three-houses-recruiting-students",
+    "game": "fire-emblem-three-houses",
+    "title": "How to recruit students during White Clouds in Fire Emblem: Three Houses",
+    "answer": "Speak to a recruitable student early, learn which skills they value, and build support or train Byleth before the story closes the recruitment window.",
+    "sections": [
+      {
+        "heading": "Choose a few targets at the monastery",
+        "text": "During exploration, use the student’s Recruit dialogue to learn what matters to them. Check that the character is available on your chosen route. If you are filling a role, compare who can perform it against the time you have left to recruit and train them."
+      },
+      {
+        "heading": "Build support and train the relevant skills",
+        "text": "Share activities that raise support and view unlocked conversations. Put faculty training into a skill the prospective recruit values if you still need it. Stronger support can make some recruits easier to convince, but route restrictions and timing still matter."
+      },
+      {
+        "heading": "Try again before crossing into Part II",
+        "text": "Return to the student once you have improved the relevant requirement. If the offer fails, use the remaining monastery time for the biggest available improvement instead of spreading effort across several late targets. Keep a separate save if you want to compare recruitment plans."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/fire-emblem-three-houses/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/fire-emblem-three-houses/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/fire-emblem-three-houses/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fire Emblem Wiki monastery reference",
+        "url": "https://fireemblemwiki.org/wiki/Officers_Academy"
+      },
+      {
+        "label": "Fire Emblem Wiki support conversation reference",
+        "url": "https://fireemblemwiki.org/wiki/Support_conversation"
+      }
+    ]
+  },
+  {
+    "id": "triangle-strategy-persuasion-votes",
+    "game": "triangle-strategy",
+    "title": "How to persuade voters in Triangle Strategy",
+    "answer": "Collect information during exploration, then speak with undecided allies and use an argument that addresses their concern before casting the vote.",
+    "sections": [
+      {
+        "heading": "Investigate before making your case",
+        "text": "Speak to people during exploration and take note when new information becomes available. Different facts can unlock dialogue choices in the persuasion phase. Decide which outcome you want after reading the arguments, especially if you are following a route with specific requirements."
+      },
+      {
+        "heading": "Start with the members you can move",
+        "text": "Check where each voter stands. Talk to undecided voters and look for a concern an option addresses. Conviction also influences persuasion, so watch the result of the conversation rather than treating an unlocked response as an automatic vote."
+      },
+      {
+        "heading": "Keep a save at major forks",
+        "text": "Save before a decisive vote when possible and check the result against the route you want. If you are aiming for the Golden Route, look at its earlier requirements before committing. Some decisions affect later options even if their consequences are unclear in the voting room."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/triangle-strategy/stage/2/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/triangle-strategy/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/triangle-strategy/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GameFAQs guide to conviction and persuasion",
+        "url": "https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/79871/conviction"
+      },
+      {
+        "label": "GameFAQs Golden Route reference",
+        "url": "https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/79871/the-golden-path"
+      }
+    ]
+  },
+  {
+    "id": "unicorn-overlord-tactics-targeting",
+    "game": "unicorn-overlord",
+    "title": "How to fix targeting in Unicorn Overlord’s Tactics menu",
+    "answer": "Order your most specific conditions above general ones. Keep one usable fallback, then watch a battle preview to see which actions the unit chooses.",
+    "sections": [
+      {
+        "heading": "Start with the action that keeps someone alive",
+        "text": "In the unit’s Tactics menu, check defensive and healing reactions and the conditions for using them. Set up a condition that matches the danger you are seeing. A heal that spends its resources too early can leave the actual vulnerable ally without help later in combat."
+      },
+      {
+        "heading": "Give specialised attacks a target rule",
+        "text": "Choose a condition that suits the matchup, such as preferring a unit type the attack handles well or striking the row the attack can reach. Put the specialised rule above a broad attack and keep a fallback for formations that do not meet the preferred condition."
+      },
+      {
+        "heading": "Change one rule when the preview looks wrong",
+        "text": "Watch which skill fires first and how many actions are left afterward. Compare the same matchup with a small change to a priority or condition. If changing one unit’s tactic solves the problem, keep the rest of the formation stable while checking a second matchup."
+      }
+    ],
+    "links": [
+      {
+        "label": "Continue the walkthrough",
+        "url": "/games/unicorn-overlord/stage/1/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/unicorn-overlord/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/unicorn-overlord/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Neoseeker army composition guide",
+        "url": "https://www.neoseeker.com/unicorn-overlord/walkthrough/Army_Composition"
+      },
+      {
+        "label": "Neoseeker tactics and battle tips",
+        "url": "https://www.neoseeker.com/unicorn-overlord/walkthrough/Tips"
+      }
+    ]
+  },
+  {
+    "id": "undertale-papyrus-pacifist",
+    "game": "undertale",
+    "title": "How to spare Papyrus in Undertale",
+    "answer": "Survive the Snowdin fight until Papyrus lets you spare him. Choose MERCY when the option is ready and visit him afterward if you are pursuing True Pacifist.",
+    "sections": [
+      {
+        "heading": "Play the blue-soul attacks as jumps",
+        "text": "When the soul turns blue, gravity changes how you avoid the bones. Use short jumps for low obstacles and hold the jump longer when the gap needs it. Start the next move from a stable position when you can so you have time to see where the next bone is coming from."
+      },
+      {
+        "heading": "Carry healing into Snowdin",
+        "text": "Equip gear you are comfortable with and bring healing items before entering the fight. Focus on surviving each attack pattern. When Papyrus offers mercy, choose MERCY and Spare to end the fight without gaining EXP."
+      },
+      {
+        "heading": "Follow up in town",
+        "text": "Return to Papyrus’s house for the hangout or date after saving. If you’re following True Pacifist, keep the no-kills requirement and check the later friendship steps in the ending guide. The Snowdin encounter is one requirement along that route."
+      }
+    ],
+    "links": [
+      {
+        "label": "Read the Snowdin walkthrough",
+        "url": "/games/undertale/stage/3/"
+      },
+      {
+        "label": "Browse the game hub",
+        "url": "/games/undertale/"
+      },
+      {
+        "label": "Compare builds and playstyles",
+        "url": "/games/undertale/build/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Undertale Wiki: Papyrus date and hangout",
+        "url": "https://undertale.wiki/w/Papyrus_date"
+      },
+      {
+        "label": "Undertale Wiki: True Pacifist requirements",
+        "url": "https://undertale.wiki/w/Pacifist_Route"
       }
     ]
   }
