@@ -133,7 +133,7 @@ body:has(.publisher-home) header {
 .runtime-section .publisher-guide-banner { border-radius: 16px; min-height: 155px; margin-bottom: 22px; }
 .runtime-section .publisher-guide-banner > .publisher-wordmark { margin-inline: 22px; }
 .ntop .publisher-art { color: #fff; --muted: #e3dfea; }
-.publisher-nav > .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.publisher-nav > .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; height: auto; min-height: 64px; padding-block: 8px; }
 .publisher-nav nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 .publisher-tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(275px, 100%), 1fr)); align-items: start; gap: 12px; }
 .publisher-tool-card { padding: 14px 17px; }
@@ -184,6 +184,10 @@ body:has(.publisher-home) header {
   header .hr:has(.publisher-menu) { margin-inline-start: auto; }
   .publisher-menu > summary { padding-inline: 8px; }
   .publisher-menu-mark { display: none; }
+  .publisher-nav > .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px 12px; }
+  .publisher-nav > .wrap > .publisher-menu { grid-column: 2; grid-row: 1; }
+  .publisher-nav nav { grid-column: 1 / -1; gap: 4px 12px; font-size: .88rem; }
+  .publisher-nav nav a { display: inline-block; padding-block: 4px; }
 }
 .publisher-guide-links {
   display: grid;

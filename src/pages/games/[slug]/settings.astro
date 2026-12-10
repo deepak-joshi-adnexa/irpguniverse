@@ -1,0 +1,71 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import GameBanner from '../../../components/GameBanner.astro';
+import { gameArt } from '../../../lib/game-art';
+
+export async function getStaticPaths() {
+  const games = await getCollection('codex');
+  const setups = new Map((await getCollection('setupGuides')).map(({ data }) => [data.id, data]));
+  return games.map(({ data }) => {
+    const guide = setups.get(data.slug);
+    if (!guide) throw new Error('Missing settings guide for ' + data.slug);
+    return { params: { slug: data.slug }, props: { game: data, guide } };
+  });
+}
+
+const { game, guide } = Astro.props;
+const slug = game.slug;
+const title = game.name + ' Settings and Accessibility';
+const hub = '/games/' + slug + '/';
+const image = gameArt(slug).image;
+const trail = [['Home', '/'], ['Game settings', '/settings/'], [game.name, hub], ['Settings and accessibility', Astro.url.pathname]];
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'Article', headline: title, description: guide.answer,
+    mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+    image: image && new URL(image, Astro.site).href,
+    about: { '@type': 'VideoGame', name: game.name, url: new URL(hub, Astro.site).href },
+    author: { '@type': 'Organization', name: 'IRPGUniverse', url: new URL('/legal/about/', Astro.site).href },
+    citation: guide.sources.map(source => source.url),
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: trail.map(([name, path], index) => ({
+      '@type': 'ListItem', position: index + 1, name, item: new URL(path, Astro.site).href,
+    })),
+  },
+];
+---
+<Base {title} description={guide.answer} {schema} article styles={['/pages.css', '/polish.css']}>
+  <main class="wrap runtime-section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/settings/">Game settings</a> › <a href={hub}>{game.name}</a></nav>
+    <GameBanner {slug} title={game.name} />
+    <div class="publisher-reading-layout">
+      <article class="publisher-walkthrough-content" aria-labelledby="setup-title">
+        <h1 id="setup-title">{title}</h1>
+        <p class="publisher-answer">{guide.answer}</p>
+        <p class="muted">{guide.scope}</p>
+        {guide.sections.map(section => <section class="publisher-stage-notes" aria-labelledby={section.id}>
+          <h2 id={section.id}>{section.heading}</h2>
+          <p>{section.text}</p>
+        </section>)}
+        <section class="publisher-stage-notes" aria-labelledby="setup-sources">
+          <h2 id="setup-sources">Sources</h2>
+          <ul>{guide.sources.map(source => <li><a href={source.url}>{source.label}</a></li>)}</ul>
+        </section>
+      </article>
+      <aside class="publisher-stage-index">
+        <nav aria-label="On this page">
+          {guide.sections.map(section => <a href={'#' + section.id}>{section.heading}</a>)}
+          <a href="#setup-sources">Sources</a>
+        </nav>
+      </aside>
+    </div>
+    <nav class="publisher-guide-links" aria-label={'More guides for ' + game.name}>
+      <a class="card" href={hub + '#walkthrough'}><b>Walkthrough</b><span>Find your current chapter →</span></a>
+      <a class="card" href={hub + 'build/'}><b>Builds</b><span>Compare gear and playstyles →</span></a>
+      <a class="card" href="/settings/"><b>All game settings</b><span>Browse setup guides →</span></a>
+    </nav>
+  </main>
+</Base>

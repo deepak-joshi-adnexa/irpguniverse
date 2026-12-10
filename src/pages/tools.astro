@@ -18,7 +18,7 @@ const bosses = (await getCollection('combatGuides')).flatMap(({ data }) => data.
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › Tools</nav>
     <h1>RPG tools</h1>
     <p class="publisher-page-lead">Find a fight guide before your next attempt, or mark the chapters you’ve finished and come back to them later.</p>
-    <nav class="runtime-nav" aria-label="Tools on this page"><a href="#boss-finder">Boss finder</a><a href="#walkthrough-progress">Walkthrough progress</a></nav>
+    <nav class="runtime-nav" aria-label="RPG tools and setup"><a href="#boss-finder">Boss finder</a><a href="#walkthrough-progress">Walkthrough progress</a><a href="/settings/">Game settings guides</a></nav>
 
     <section class="publisher-start-panel publisher-boss-finder" id="boss-finder" aria-labelledby="boss-heading">
       <div><h2 id="boss-heading">Boss finder</h2><p>Search for a boss or a game. Jump straight to its tactics and references.</p></div>
@@ -47,6 +47,7 @@ const bosses = (await getCollection('combatGuides')).flatMap(({ data }) => data.
             <a href={'/games/' + game.slug + '/boss/'}>Bosses</a>
             <a href={'/games/' + game.slug + '/build/'}>Builds</a>
             <a href={'/games/' + game.slug + '/endings/'}>Endings</a>
+            <a href={'/games/' + game.slug + '/settings/'}>Settings</a>
           </nav>
           {game.stages.map(part => <div class="publisher-tool-step"><label>
             <input type="checkbox" data-guide-progress={game.slug + ':' + part.number} />

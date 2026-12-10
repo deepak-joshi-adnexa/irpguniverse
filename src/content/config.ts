@@ -46,6 +46,11 @@ const buildGuide = specialistGuide.extend({
 export const combatGuideSchema = z.object({
   id: guideKey, boss: specialistGuide, build: buildGuide, endings: specialistGuide,
 }).strict();
+export const setupGuideSchema = z.object({
+  id: guideKey, answer: text, scope: text,
+  sections: z.array(z.object({ id: guideKey, heading: text, text }).strict()).min(3).refine(uniqueEntries),
+  sources: z.array(guideSource).min(1),
+}).strict();
 export const newsSchema = z.object({
   id: text, date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), game: text, slug: z.string(),
   type: text, title: text, notes: z.array(text).min(1), source: text, checked: z.boolean(),

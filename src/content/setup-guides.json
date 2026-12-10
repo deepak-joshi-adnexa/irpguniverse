@@ -1,0 +1,974 @@
+[
+  {
+    "id": "elden-ring",
+    "answer": "Turn ray tracing off first if combat feels inconsistent. Keep the HUD visible while learning, then compare any visual changes along the same short route.",
+    "scope": "Graphics paths below apply to PC, PS5 and Xbox Series X where indicated.",
+    "sections": [
+      {
+        "id": "ray-tracing",
+        "heading": "Turn off ray tracing before tuning other effects",
+        "text": "On PC, open System → Graphics → Ray Tracing Quality and set it to Off. On PS5 or Xbox Series X, look under Game Options → Ray Tracing. Bandai Namco says ray tracing can affect frame rate and resolution. Revisit the same stretch of Limgrave and compare camera pans and attack timing with the setting changed."
+      },
+      {
+        "id": "heads-up-display",
+        "heading": "Keep resource bars visible while learning",
+        "text": "In System → Sound and Display, set the HUD to On if you prefer a constant readout. Use that view while deciding how many swings you can fit before rolling. Once you know how the bars behave, try Auto and see whether its disappearing HUD suits open-world exploration."
+      },
+      {
+        "id": "target-lock",
+        "heading": "Practise both camera styles",
+        "text": "Lock onto a small enemy to practise single-target spacing. Unlock for a sweep past multiple enemies or when a large target pulls the camera sideways. Test the input on a low-risk enemy before adjusting sensitivity, then choose a value that lets you pan without overshooting."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bandai Namco ray tracing options and platform notes",
+        "url": "https://en.bandainamcoent.eu/elden-ring/news/elden-ring-patch-notes-version-109"
+      },
+      {
+        "label": "Eldenpedia system settings reference",
+        "url": "https://eldenring.wiki.gg/wiki/Settings"
+      }
+    ]
+  },
+  {
+    "id": "elden-ring-nightreign",
+    "answer": "Set matchmaking before you queue, mark a first stop on the map, and learn the lock-on and ping controls at Roundtable Hold.",
+    "scope": "The publisher’s manual shows PlayStation controls. Use your platform’s displayed bindings for the equivalent actions.",
+    "sections": [
+      {
+        "id": "expedition-mode",
+        "heading": "Choose your expedition size and matching rules",
+        "text": "At the expedition table, read the matchmaking panel before starting. For a planned group, agree on the multiplayer password and verify the matching options. Choose the expedition setup that fits the group, including Duo Expeditions if you want to play as a pair."
+      },
+      {
+        "id": "map-markers",
+        "heading": "Practise a map pin before the storm",
+        "text": "Open the map at the start of a run and place a marker on a nearby camp, church or route junction. Check that your group sees the same destination. Use a fresh pin when the circle changes so teammates can follow the route without relying on voice chat."
+      },
+      {
+        "id": "target-and-camera",
+        "heading": "Practise target lock and emergency movement",
+        "text": "At Roundtable Hold, check the control prompts for locking onto an enemy, switching targets and sprinting. During an expedition, use lock-on for attacks that need a single target and release it when you need to watch the terrain, the circle, or an ally’s position."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bandai Namco PS5 starter manual",
+        "url": "https://en.bandainamcoent.eu/elden-ring/news/elden-ring-nightreign-starter-manual-ps5"
+      },
+      {
+        "label": "Bandai Namco guide to Duo Expeditions",
+        "url": "https://en.bandainamcoent.eu/elden-ring/news/how-play-the-new-duo-expeditions-mode-elden-ring-nightreign"
+      }
+    ]
+  },
+  {
+    "id": "dark-souls-iii",
+    "answer": "Choose online or offline startup, check your button layout, and practise a lock-on toggle before leaving the Cemetery of Ash.",
+    "scope": "The PC manual identifies the default bindings. Read the platform-specific prompts if you remap a control or play on console.",
+    "sections": [
+      {
+        "id": "network",
+        "heading": "Choose how the world connects",
+        "text": "Use the system network menu to choose your launch preference. Online play enables multiplayer interactions and the messages and other signals left by players. If you want a solo route without those network features, choose offline startup and return to the title screen for the next launch if the game prompts you."
+      },
+      {
+        "id": "movement",
+        "heading": "Check the roll and sprint input",
+        "text": "Read your platform’s control list. Roll and sprint share an input on the default controller layout, with a tap and a hold serving different purposes. Practise both outside a fight, then repeat after changing a binding. Leave enough stamina for another action when testing a running approach."
+      },
+      {
+        "id": "camera",
+        "heading": "Test target lock near a wall",
+        "text": "Lock onto a Cemetery of Ash enemy and circle it before attacking. Repeat unlocked to check how easily you can turn and look behind you. Tight rooms and large enemies can shift the locked camera quickly. Put the toggle somewhere you can reach while keeping movement steady."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bandai Namco PC starter guide",
+        "url": "https://media-center.namcobandaigames.eu/manuals/darksouls3/starter/pc/index.html"
+      },
+      {
+        "label": "Dark Souls III controls and system options",
+        "url": "https://strategywiki.org/wiki/Dark_Souls_III/Gameplay"
+      }
+    ]
+  },
+  {
+    "id": "lies-of-p",
+    "answer": "Use the difficulty options added with the Overture update and test changes against a familiar puppet. Start by learning one attack’s guard timing.",
+    "scope": "Applies to updated base-game installs with difficulty choices. The publisher notes distinguish the update from paid Overture content.",
+    "sections": [
+      {
+        "id": "difficulty",
+        "heading": "Pick a difficulty for the game you want to learn",
+        "text": "Open Settings and check the difficulty names shown on your installed version. Legendary Stalker corresponds to the original challenge level. Check the lower settings when a boss’s damage leaves too little time to see its patterns. Revisit the same enemy after changing the setting so you can compare."
+      },
+      {
+        "id": "guard-controls",
+        "heading": "Give Guard and Dodge different jobs",
+        "text": "Use an early puppet to learn how Guard, Perfect Guard and Dodge feel with your weapon. Put the inputs where you can reach them without releasing movement. If a wide swing consistently catches your roll, practise its release animation from a safe distance before trying to time a Perfect Guard."
+      },
+      {
+        "id": "timing-check",
+        "heading": "Keep one repeatable test for new settings",
+        "text": "Use a familiar Stargazer, route and weapon. Make one change and repeat the same first exchange. If you are reacting late because a cue blends into the background, check display brightness or seating distance before changing the combat setup. Choose whichever change lets you read the start of the attack more clearly."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lies of P Overture launch patch notes and difficulty changes",
+        "url": "https://www.liesofp.com/en-us/news/launch-patch-notes-lies-of-p-overture"
+      },
+      {
+        "label": "PowerPyx Lies of P strategy guide",
+        "url": "https://www.powerpyx.com/lies-of-p-wiki-strategy-guide/"
+      }
+    ]
+  },
+  {
+    "id": "baldurs-gate-3",
+    "answer": "Adjust subtitle readability first, then pick a difficulty that gives you room to experiment. Custom Mode lets you choose some combat rules at the start of a campaign.",
+    "scope": "Custom rules and interface controls vary by input method. These options refer to a patched retail game.",
+    "sections": [
+      {
+        "id": "subtitles",
+        "heading": "Check dialogue text from your regular seat",
+        "text": "Open the Accessibility settings and review the subtitle and text-background options. Test them in a voiced interaction instead of judging them from a menu. Sit where you normally play and check whether you can read both the speaker and the response choices without leaning in."
+      },
+      {
+        "id": "difficulty-rules",
+        "heading": "Decide before committing to an Honour run",
+        "text": "Choose a standard difficulty if you want a familiar campaign setup. To try Honour combat mechanics on their own, start a Custom Mode game and choose the Honour ruleset in the Ruleset dropdown. Review the separate save rules before starting. A pure Honour run has different consequences for its save."
+      },
+      {
+        "id": "input-and-camera",
+        "heading": "Practise selecting from a crowded scene",
+        "text": "Test object highlighting and camera movement in a room with overlapping items. Compare interface prompts if you switch between controller and keyboard and mouse. Use turn-based mode in an uncomplicated area to learn where the controls sit before you need them under pressure."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Larian Patch 7 notes with Custom Mode rules",
+        "url": "https://baldursgate3.game/news/patch-7-now-live_121"
+      },
+      {
+        "label": "Baldur’s Gate 3 Wiki difficulty reference",
+        "url": "https://bg3.wiki/wiki/Difficulty"
+      }
+    ]
+  },
+  {
+    "id": "divinity-original-sin-2",
+    "answer": "Choose Story Mode if you want combat to give you more room. Confirm the edition and input prompts, then practise inspecting armour in Fort Joy.",
+    "scope": "The Story Mode and input details refer to Divinity: Original Sin 2 Definitive Edition.",
+    "sections": [
+      {
+        "id": "edition",
+        "heading": "Make sure you are choosing Definitive Edition options",
+        "text": "Check the name on the title screen before copying a setting from a guide. Larian describes Story Mode as part of Definitive Edition. Choose it if you want to spend more time exploring dialogue and quests while encountering easier fights. Read each other difficulty’s description before locking in a new save."
+      },
+      {
+        "id": "inspect",
+        "heading": "Set up an easy way to inspect enemies",
+        "text": "In an ordinary fight, practise selecting and inspecting a target from across the room. Note where the game shows physical and magical armour. Keyboard and controller expose actions differently, so use the interface’s visible prompts until you can reach Inspect without accidentally confirming an attack."
+      },
+      {
+        "id": "dialogue-and-log",
+        "heading": "Give crowded scenes time to finish",
+        "text": "Walk into a moment with a conversation, nearby loot and party members around the speaker. Try camera positioning and selection cycling until the chosen interaction is clear. Use the log or journal when you miss an instruction, then verify that the input you just used works in the next comparable room."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Larian’s Definitive Edition support page",
+        "url": "https://larian.com/support/faqs/what-is-the-definitive-edition_8"
+      },
+      {
+        "label": "Bandai Namco Definitive Edition features",
+        "url": "https://en.bandainamcoent.eu/divinity-original-sin-2/divinity-original-sin-2-definitive-edition"
+      }
+    ]
+  },
+  {
+    "id": "pillars-of-eternity-2",
+    "answer": "Choose your combat mode before building the party. For real-time combat, configure useful auto-pause triggers. PC players can use controller support on an updated installation.",
+    "scope": "This guide covers the retail build of Deadfire. Features in the original Pillars of Eternity can differ.",
+    "sections": [
+      {
+        "id": "combat-mode",
+        "heading": "Choose a rhythm before starting the campaign",
+        "text": "Read the new-game choice between real-time with pause and turn-based play. Real-time combat asks you to manage several characters at once. Turn-based play gives you a chance to select orders one turn at a time. Start a short test save if you are unsure which style you can comfortably read."
+      },
+      {
+        "id": "auto-pause",
+        "heading": "Use automatic pauses for decisions you keep missing",
+        "text": "In real-time combat, open the auto-pause options and choose triggers that matter to your party. Start with one around first contact or the completion of an ability. In an easy fight, see whether it gives you time to issue the next order without flooding the encounter with interruptions."
+      },
+      {
+        "id": "controller",
+        "heading": "Check controller support and targeting",
+        "text": "Obsidian added PC controller support in an update. Confirm that the prompts match the connected controller, then try targeting an ability and opening the inventory at a quiet checkpoint. If you swap inputs, repeat a group-movement command because that is where the two control styles can feel most different."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Obsidian Deadfire game manual",
+        "url": "https://s3.amazonaws.com/obsidian-media/deadfire/deadfire-game-manual.pdf"
+      },
+      {
+        "label": "Obsidian PC controller support release",
+        "url": "https://www.obsidian.net/news/pc-controller-support-live"
+      },
+      {
+        "label": "Obsidian turn-based mode overview",
+        "url": "https://eternity.obsidian.net/news/eternity/public-beta-for-turn-based-mode"
+      }
+    ]
+  },
+  {
+    "id": "disco-elysium",
+    "answer": "Set dialogue readability from where you play, choose a narration mode in The Final Cut, and practise highlighting interactive objects before leaving the Whirling-in-Rags.",
+    "scope": "These options refer to The Final Cut. Presentation and input controls differ between PC and consoles.",
+    "sections": [
+      {
+        "id": "text",
+        "heading": "Judge text size using an actual conversation",
+        "text": "Open the settings and check the text-size controls for dialogue and the interface on your platform. Talk to someone in the Whirling-in-Rags and read several responses at your normal viewing distance. Longer choices are a better test than the short labels in the settings screen."
+      },
+      {
+        "id": "voice-over",
+        "heading": "Choose how much narration to hear",
+        "text": "The Final Cut adds voice recordings for dialogue. Check the voice-over modes in your version if you prefer to read internal dialogue at your own pace. Set music and dialogue levels during a scene that uses both. Give internal voices a moment to play if you depend on spoken cues."
+      },
+      {
+        "id": "object-highlighting",
+        "heading": "Find hotspots without moving the character by mistake",
+        "text": "Use the control for highlighting interactive objects, then practise selecting between hotspots close to each other. A controller and a mouse expose different ways to cycle or point. Begin in a familiar room and verify which input opens an interaction versus moving you toward it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official The Final Cut Switch edition overview",
+        "url": "https://switch.discoelysium.com/"
+      },
+      {
+        "label": "The Final Cut interface and accessibility design",
+        "url": "https://redlamp.org/work/disco-elysium/"
+      },
+      {
+        "label": "Disco Elysium accessibility settings reference",
+        "url": "https://www.pcgamingwiki.com/wiki/Disco_Elysium"
+      }
+    ]
+  },
+  {
+    "id": "witcher-3",
+    "answer": "Pick a camera distance you can read in combat, then try Quick Sign Casting on the updated game. Adjust dialogue text using a conversation outside combat.",
+    "scope": "Quick Sign Casting and the alternative camera options described here were added in the next-gen update. Menus differ on earlier versions.",
+    "sections": [
+      {
+        "id": "quick-signs",
+        "heading": "Compare Quick Sign Casting with the sign wheel",
+        "text": "Enable Quick Sign Casting in the gameplay options on the updated edition if you want to cast with direct button combinations. Practise with Quen and a second sign outside a dangerous encounter. Keep the standard sign wheel if it gives you the time and visual confirmation you prefer."
+      },
+      {
+        "id": "camera-distance",
+        "heading": "Set separate distances for the situations you play",
+        "text": "Try the alternative camera when exploring and when fighting on an open path. Compare how easily you can see enemies to either side of Geralt. If close framing helps you read an approach but hides flank attacks, pick the wider combat setting where your edition offers it."
+      },
+      {
+        "id": "readability",
+        "heading": "Tune subtitles before following a long quest",
+        "text": "Check subtitle size and background options in the current release. Use a tavern or a dialogue scene with music and ambient sounds to check how the captions hold up. Read the next quest instruction in the journal and see whether you can find the relevant map marker without leaning closer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CD Projekt Red next-gen changes",
+        "url": "https://www.thewitcher.com/kr/en/news/47105/next-gen-update-list-of-changes"
+      },
+      {
+        "label": "CD Projekt Red trailer and feature summary",
+        "url": "https://www.thewitcher.com/us/en/news/46681/the-witcher-3-wild-hunt%20-next-gen-update-trailer-and-redstreams-summary"
+      }
+    ]
+  },
+  {
+    "id": "cyberpunk-2077",
+    "answer": "Start with the Accessibility menu for subtitles and HUD readability. If camera motion or frame pacing makes combat hard to follow, test changes along a familiar block in Night City.",
+    "scope": "Availability and menu placement can differ by platform and patch. CD Projekt Red documents the accessibility additions in Update 2.1.",
+    "sections": [
+      {
+        "id": "captions",
+        "heading": "Make subtitles usable against bright signage",
+        "text": "Open Accessibility and look at subtitle size, background and colour. Check them during a conversation with a bright wall or signage behind the speaker. Compare the settings for regular dialogue and overhead subtitles so you can distinguish an important line from the crowd."
+      },
+      {
+        "id": "motion",
+        "heading": "Reduce camera effects one at a time",
+        "text": "Turn down supported camera effects that make aiming or turning uncomfortable. Try a fixed route with a short jog and a fast 180-degree turn before testing combat. If a particular setting helps on foot but not in a vehicle, check the vehicle settings separately."
+      },
+      {
+        "id": "graphics-baseline",
+        "heading": "Establish a stable graphics baseline",
+        "text": "On PC, use the same scene to compare your current graphics preset with ray tracing off before changing resolution or several effects together. Time two short runs and compare the feel of camera movement. Watch for occasional long frames as well as the headline FPS counter."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CD Projekt Red Update 2.1 accessibility notes",
+        "url": "https://www.cyberpunk.net/en/news/49591/update-2-1-accessibility-features"
+      },
+      {
+        "label": "CD Projekt Red supported accessibility features",
+        "url": "https://support.cdprojektred.com/en/cyberpunk/mac/gameplay/issue/2939/accessibility-features-5"
+      }
+    ]
+  },
+  {
+    "id": "diablo-iv",
+    "answer": "Make important loot and status signals easier to pick out with Diablo IV’s audio cues, text options and screen reader. Set up a controller layout you can use in a crowded fight.",
+    "scope": "Blizzard’s accessibility guide covers the core options. The screen reader supports eligible interface text.",
+    "sections": [
+      {
+        "id": "audio-cues",
+        "heading": "Set cues by loot rarity",
+        "text": "Use the item-drop audio options to choose the rarity from which a sound should play. Check the result after clearing a pack. If everything makes a sound, raise the threshold so you can learn the distinct cues you find useful without losing track of the rest of the fight."
+      },
+      {
+        "id": "screen-reader",
+        "heading": "Try the screen reader on screens you use most",
+        "text": "Enable the screen reader in Accessibility and start with your inventory or skills screen. Listen to the labels and adjust the reading rate if available. Check your common actions one at a time so you know which parts of the interface provide spoken feedback."
+      },
+      {
+        "id": "controls",
+        "heading": "Map frequent abilities for a class you know",
+        "text": "Review button remapping and the available hold or toggle options. Put a defensive action and your movement skill where you can activate them under pressure. In an ordinary dungeon, try moving while reaching for those controls before committing to a different layout for every ability."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Blizzard Diablo IV accessibility options",
+        "url": "https://news.blizzard.com/en-us/article/23954932/combatting-demons-with-accessibility-in-diablo-iv"
+      }
+    ]
+  },
+  {
+    "id": "path-of-exile-2",
+    "answer": "Tune input and frame delivery in a safe area before taking a map into combat. Check which pause and input behaviour your current client supports before relying on it.",
+    "scope": "The control and pause references include Path of Exile 2’s announced 1.0 changes. Check your installed version before applying a release-specific instruction.",
+    "sections": [
+      {
+        "id": "input",
+        "heading": "Try combat and inventory with both inputs",
+        "text": "If your platform has both controller and mouse support, practise targeting a moving enemy, picking up loot, and selecting the correct skill or item. Check the 1.0 hotswapping notes before assuming you can change inputs mid-session on your current version. Use the key prompts displayed in the current interface."
+      },
+      {
+        "id": "pausing",
+        "heading": "Know when time keeps moving",
+        "text": "Read the pause rules for the activity you are about to enter. Test pause in a safe, private situation and watch whether the game state actually stops. Multiplayer or particular encounters can follow different rules. Make a portal or return to a secure area if you need to step away for a while."
+      },
+      {
+        "id": "graphics",
+        "heading": "Test frame times in the area giving you trouble",
+        "text": "On PC, use the same action and camera path to compare one graphics change at a time. Include a quiet checkpoint and a pack with several effects on screen. If both runs feel smooth until the same spell or first appearance of an enemy, record that case before changing every setting."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Grinding Gear Games 1.0 input hotswapping and pause notes",
+        "url": "https://store.steampowered.com/news/app/2694490/view/698783137904198435"
+      },
+      {
+        "label": "Grinding Gear Games 1.0 release FAQ",
+        "url": "https://store.steampowered.com/news/app/2694490/view/698783137904199598"
+      }
+    ]
+  },
+  {
+    "id": "monster-hunter-wilds",
+    "answer": "Set camera movement and aiming in a low-pressure area, check the Arachnophobia Assistance option if you need it, and measure performance during a hunt.",
+    "scope": "Use Capcom’s manual for your input type. Graphics options and performance differ across PC and consoles.",
+    "sections": [
+      {
+        "id": "aim-and-focus",
+        "heading": "Try Focus Mode on the weapon you will take out",
+        "text": "Use the training area to practise bringing up Focus Mode and following a moving target with the reticle. Test the hold or toggle behaviour offered by your setup. Make sure you can aim, release the mode and reorient without looking down at the controller."
+      },
+      {
+        "id": "arachnophobia",
+        "heading": "Check the scope of Arachnophobia Assistance",
+        "text": "Find Arachnophobia Assistance in the game options if you want to change the appearance of supported small creatures. The option covers selected creatures rather than guaranteeing all spider-like or insect-like designs are altered. If a particular monster is a concern, check its appearance before starting that hunt."
+      },
+      {
+        "id": "hunt-performance",
+        "heading": "Use one repeatable hunt to tune display settings",
+        "text": "Try the same training move and a short real hunt after changing a graphics option. Check what happens when the camera turns quickly and when effects fill the screen. If an upscaler or frame-generation option is available, compare its image and input feel separately instead of changing both at once."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Capcom Monster Hunter Wilds online manual",
+        "url": "https://www.capcom-support.com/hc/en-us/articles/20394941803292-Monster-Hunter-Wilds-Online-Manual"
+      },
+      {
+        "label": "Automaton coverage of Arachnophobia Assistance",
+        "url": "https://automaton-media.com/en/news/monster-hunter-wilds-features-an-accessibility-mode-for-players-who-fear-spiders-and-insects/"
+      }
+    ]
+  },
+  {
+    "id": "ff7-rebirth",
+    "answer": "Choose Classic combat if you want help with routine actions while you select commands. Set difficulty separately, then test each choice in an ordinary fight.",
+    "scope": "Square Enix documents the combat styles across releases. Rendering, controls and assists may vary by platform and patch.",
+    "sections": [
+      {
+        "id": "active-and-classic",
+        "heading": "Separate combat style from difficulty",
+        "text": "In the battle settings, choose Active if you want to drive routine actions directly. Choose Classic to let characters handle basic actions while you concentrate on selecting commands. Try your first change with the difficulty held steady so you can tell what the combat style itself changed."
+      },
+      {
+        "id": "difficulty",
+        "heading": "Pick an encounter pace that matches your goal",
+        "text": "Read the difficulty choices and check what Dynamic does in your release. Compare a familiar encounter after changing difficulty, keeping the same party and equipment. See whether you get enough time to read attacks, assign commands and understand why a stagger attempt succeeds."
+      },
+      {
+        "id": "display-and-timing",
+        "heading": "Check camera movement and text during a real encounter",
+        "text": "Try a display mode on the same route through a crowded area, then repeat one basic fight. Judge how comfortably you can read the enemy, the ATB gauge and command labels together. A choice that looks sharp in a cutscene may feel very different when switching characters."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Square Enix Rebirth battle guide",
+        "url": "https://www.square-enix.com/ffvii/en-gb/games/rebirth/battle/"
+      },
+      {
+        "label": "PlayStation player’s guide to Final Fantasy VII Rebirth",
+        "url": "https://www.playstation.com/en-us/games/final-fantasy-vii-rebirth/everything-you-need-to-know-about-final-fantasy-vii-rebirth/"
+      }
+    ]
+  },
+  {
+    "id": "ff16",
+    "answer": "Choose Story-Focused mode or equip the specific Timely Accessory that helps with a difficult action. Learn each assist separately so you can keep the parts of combat you want to control.",
+    "scope": "The descriptions below use the original Final Fantasy XVI combat assists documented by PlayStation. Read the inventory description for exact behaviour on your copy.",
+    "sections": [
+      {
+        "id": "timely-accessories",
+        "heading": "Choose one Timely Accessory for the action you want help with",
+        "text": "Inspect the Timely Accessories in the equipment menu. The Ring of Timely Focus can give more time to respond to supported incoming attacks, while the Ring of Timely Strikes simplifies combo inputs. Equip one at first and compare the same encounter with and without it."
+      },
+      {
+        "id": "training-room",
+        "heading": "Use the Hall of Virtue to isolate one problem",
+        "text": "Once the Arete Stone is available in the Hideaway, go into the Hall of Virtue. Practise evasion or a single attack sequence with a training enemy before adding multiple assists. If the change leaves enough time to read an attack but removes an input you enjoyed, swap to a more specific accessory."
+      },
+      {
+        "id": "display",
+        "heading": "Check display timing while evading",
+        "text": "Use a known enemy with one well-telegraphed swing to compare the display options offered on your platform. Check how your dodge timing feels, and whether you can see the wind-up against the background. If you are comparing frame stability, keep the accessory and difficulty settings the same."
+      }
+    ],
+    "sources": [
+      {
+        "label": "PlayStation guide to Story-Focused mode and Timely Accessories",
+        "url": "https://www.playstation.com/en-id/games/final-fantasy-xvi/everything-you-need-to-know-about-final-fantasy-xvi/"
+      },
+      {
+        "label": "Square Enix Hall of Virtue notes",
+        "url": "https://www.square-enix-games.com/en_GB/documents/update-final-fantasy-xvi"
+      }
+    ]
+  },
+  {
+    "id": "persona-5-royal",
+    "answer": "Choose Easy instead of Safety if you may want to raise the challenge later. Test dialogue speed, party control and combat readability before committing to a long Palace visit.",
+    "scope": "These difficulty rules apply to Persona 5 Royal, including its choice to lock a save to Safety once selected.",
+    "sections": [
+      {
+        "id": "safety",
+        "heading": "Know what choosing Safety commits you to",
+        "text": "Safety gives the most forgiving combat but locks that save to the setting. If you want an easier first Palace with the option to raise the challenge, choose Easy instead. Keep a separate save before switching to Safety if you are unsure whether you want that permanent choice."
+      },
+      {
+        "id": "battle-commands",
+        "heading": "Choose whether you want direct control of allies",
+        "text": "Open the party’s Tactics menu and check the active instruction for each teammate. Direct Commands gives you control of their individual turns. Try a small fight with a teammate under that setting before using an automated tactic on a difficult encounter where timing or buff choices matter."
+      },
+      {
+        "id": "dialogue",
+        "heading": "Set a reading pace you can sustain",
+        "text": "Try the dialogue Auto advance control in a scene you can follow without a time-sensitive choice. Turn it off if you need time to review a name or a calendar instruction. Check a classroom, a text exchange and a voiced scene because they use different presentations."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Atlus Persona 5 Royal official site",
+        "url": "https://persona.atlus.com/p5r/"
+      },
+      {
+        "label": "Push Square Royal difficulty settings and Safety lock",
+        "url": "https://www.pushsquare.com/guides/persona-5-royal-difficulty-settings-what-does-the-difficulty-level-change"
+      }
+    ]
+  },
+  {
+    "id": "persona-3-reload",
+    "answer": "Use Peaceful if your priority is getting through the story with a revive option. Check the rules for Merciless before lowering it, and start Tartarus with a camera and text setup you can read quickly.",
+    "scope": "Applies to Persona 3 Reload. Difficulty labels and behaviours differ in earlier Persona 3 editions.",
+    "sections": [
+      {
+        "id": "peaceful",
+        "heading": "Choose Peaceful when defeats break the pace you want",
+        "text": "The Peaceful setting allows the party to recover from defeat. Easy gives a gentler combat curve if you want fights to keep their usual consequences. Read the difficulty prompt before moving to another setting, particularly on a Merciless save if you may want to return to its challenge."
+      },
+      {
+        "id": "navigation",
+        "heading": "Set the camera around your usual movement",
+        "text": "In Tartarus, make a slow turn near a floor entrance and practise looking along two corridors. Change sensitivity or the camera axis if you struggle to orient toward a shadow or a staircase. Check the look direction from a standing position before changing how quickly the character moves."
+      },
+      {
+        "id": "combat-reading",
+        "heading": "Test the battle display on an ordinary Shadow",
+        "text": "Wait for a battle where you have time to inspect affinities and the turn sequence. Compare how comfortably you can read the interface, prompts and captions at your regular distance. If you adjust display or text options, repeat the inspection before committing to a longer Tartarus run."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Prima Games Persona 3 Reload difficulty options",
+        "url": "https://primagames.com/tips/which-difficulty-should-you-pick-in-persona-3-reload-all-difficulty-options-explained"
+      },
+      {
+        "label": "Atlus Persona 3 Reload official site",
+        "url": "https://persona.atlus.com/p3r/"
+      }
+    ]
+  },
+  {
+    "id": "metaphor-refantazio",
+    "answer": "Start on Easy or Normal if you want to try a different difficulty later. Check the Storyteller warning before selecting it, and practise switching from field attacks to squad combat.",
+    "scope": "Applies to Metaphor: ReFantazio. Use the warning on your current save to confirm the difficulty rules.",
+    "sections": [
+      {
+        "id": "storyteller",
+        "heading": "Read the Storyteller warning before choosing it",
+        "text": "Storyteller is meant for readers who want to spend their time on the narrative. The settings warn that the difficulty cannot be changed after selecting it. If your priority is more room to learn while retaining the ability to experiment with difficulty, start on Easy."
+      },
+      {
+        "id": "field-combat",
+        "heading": "Practise both attack controls in a safe entrance",
+        "text": "Use a familiar enemy to test field movement and squad combat. Read which prompt switches to turn-based combat before you engage a stronger enemy. Give the camera and attack controls one rehearsal each after remapping so a familiar route does not turn into a new timing problem."
+      },
+      {
+        "id": "text-and-menu",
+        "heading": "Keep dialogue and Archetype screens equally legible",
+        "text": "Check readability in a long voiced scene and in Akademeia, where you need to compare costs and skill descriptions. If you use Auto advance, pause it for instructions that carry dates or names. Adjust any available portrait, text or display options on your platform based on what you actually struggle to read."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Atlus Metaphor: ReFantazio official site",
+        "url": "https://metaphor.atlus.com/"
+      },
+      {
+        "label": "Gfinity Metaphor difficulty guide and Storyteller restriction",
+        "url": "https://www.gfinityesports.com/article/all-difficulty-settings-in-metaphor-refantazio"
+      }
+    ]
+  },
+  {
+    "id": "dragon-quest-xi-s",
+    "answer": "Adjust battle speed for the encounter, and treat switching between 2D and 3D as a progress decision. Keep a separate save before changing presentation modes.",
+    "scope": "These options concern Dragon Quest XI S: Definitive Edition. The original Dragon Quest XI release has different features.",
+    "sections": [
+      {
+        "id": "2d-and-3d",
+        "heading": "Read the chapter selection when switching modes",
+        "text": "When you use the 2D or 3D switch, read which story points are available for resuming. Square Enix notes that most party and inventory information carries over, with exceptions such as progress through Drustan’s Labyrinth. Keep a separate save if you want to continue from precisely where you were."
+      },
+      {
+        "id": "battle-speed",
+        "heading": "Choose a speed that leaves space for important cues",
+        "text": "Try a faster battle-speed setting on a group you already know. Return to a pace that lets you see status changes and enemy actions if you are learning a boss. Use the Tactics choices to decide which characters operate automatically, then compare the outcome with direct commands."
+      },
+      {
+        "id": "draconian-quests",
+        "heading": "Start a separate file for challenge rules you want to try",
+        "text": "Review the Draconian Quest choices at the start of a run. Once you are in a save, read the available options before trying to add or remove a restriction. Keeping an ordinary file alongside a challenge run gives you a reference when a rule changes what equipment or tactics are viable."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Square Enix Dragon Quest XI S FAQ on switching modes and progress",
+        "url": "https://dq11.jp/s/pf/faq/en.html"
+      },
+      {
+        "label": "Neoseeker Dragon Quest XI walkthrough",
+        "url": "https://www.neoseeker.com/dragon-quest-xi/walkthrough"
+      }
+    ]
+  },
+  {
+    "id": "clair-obscur-expedition-33",
+    "answer": "Enable Automatic QTE if attack prompts are a barrier. Then choose a comfortable difficulty and practise defensive cues separately, since the automatic option applies to your attacks.",
+    "scope": "These settings are described in the English-language retail accessibility menu. Look at the game’s current difficulty description after major patches.",
+    "sections": [
+      {
+        "id": "automatic-qte",
+        "heading": "Separate attack prompts from defensive timing",
+        "text": "Go to Accessibility and turn on Automatic QTE to let your attack prompts succeed automatically. Test it with a standard ability. Enemy attacks still have their own dodge, jump or parry cues, so try a familiar foe if defensive timing was the part you wanted to practise."
+      },
+      {
+        "id": "camera-motion",
+        "heading": "Test camera shake and movement independently",
+        "text": "Try the camera shake and camera movement options separately. Compare a routine menu choice and a full enemy attack animation. The calmest camera may make certain choreography less visible for you, so keep the options that still let you recognise the attack’s preparation."
+      },
+      {
+        "id": "story-difficulty",
+        "heading": "Use an early enemy to practise a single response",
+        "text": "On Story difficulty, spend an attempt identifying the first dodge cue without trying to parry every hit. Listen to the audio and watch the attack release, then repeat with the same character. Try the jump and counter cues separately when they are introduced so each response has a familiar signal."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Can I Play That? Expedition 33 accessibility review",
+        "url": "https://caniplaythat.com/2025/12/04/clair-obscur-expedition-33-accessibility-review/"
+      },
+      {
+        "label": "Automaton coverage of Story difficulty changes",
+        "url": "https://automaton-media.com/en/news/clair-obscur-expedition-33-makes-parrying-and-dodging-easier-in-story-mode-allowing-for-a-more-traditional-turn-based-rpg-experience/"
+      }
+    ]
+  },
+  {
+    "id": "ffxiv",
+    "answer": "Move the cast bar and party list where you can see them, then reduce effects from other players. Save the layout and test it in a familiar duty.",
+    "scope": "The menu paths follow the Lodestone’s user interface guide. Pick the HUD and control layout that matches your input.",
+    "sections": [
+      {
+        "id": "hud-layout",
+        "heading": "Move cast bars and important gauges into view",
+        "text": "Open System → HUD Layout. Choose your intended layout, select a HUD element and adjust its position or size. Put an enemy’s cast bar where you can read it while watching your character. Check the edge of the screen so changes made on a monitor still fit on a television."
+      },
+      {
+        "id": "battle-effects",
+        "heading": "Set the level of effects for different groups",
+        "text": "Under Character Configuration → Control Settings → Character, locate Battle Effects Settings. Try Limited for party members if effects hide the floor markers, and check your own effects separately. Use a duty you already know so you can tell when a helpful effect disappears or is still visible."
+      },
+      {
+        "id": "hotbars",
+        "heading": "Arrange actions you need to reach while moving",
+        "text": "Put movement, mitigation, recovery and your most-used attacks where a thumb or finger can reach them without losing direction. Copy the arrangement into another HUD layout if you want a different version for a controller. Test targeting and a defensive action before using the setup in a new duty."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Lodestone HUD layout walkthrough",
+        "url": "https://eu.finalfantasyxiv.com/uiguide/know/know-hud/hud-layout.html"
+      },
+      {
+        "label": "The Lodestone battle graphics effects guide",
+        "url": "https://eu.finalfantasyxiv.com/uiguide/faq/faq-other/setting_bteffect.html"
+      }
+    ]
+  },
+  {
+    "id": "genshin-impact",
+    "answer": "Check which controllers your platform supports and use the game’s input menu. Then tune camera motion and graphics using a repeatable route through a town and a short fight.",
+    "scope": "Controller support differs by operating system and device. The HoYoverse help entry lists supported combinations.",
+    "sections": [
+      {
+        "id": "controller",
+        "heading": "Confirm controller support on your exact device",
+        "text": "Check the official support list for your device, OS and controller. Connect the controller before starting the game, then look for a control-type setting where available. Use the on-screen prompts to try character switching, aiming and opening the inventory before you start a timed activity."
+      },
+      {
+        "id": "camera",
+        "heading": "Practise aiming with a character you know",
+        "text": "Use a safe area and aim at a stationary object with a bow. Change aimed sensitivity separately from the normal camera if the game offers both. Adjust the input slowly so that normal panning and fine reticle movement each feel controllable."
+      },
+      {
+        "id": "graphics",
+        "heading": "Choose a graphics setting you can maintain",
+        "text": "Start from the default preset for your device and try a route with crowded scenery. Change one item such as render resolution or motion blur and compare it in the same place. On a phone, test long enough to see if the device getting warmer changes the experience."
+      }
+    ],
+    "sources": [
+      {
+        "label": "HoYoverse supported controllers and platforms",
+        "url": "https://support.hoyoverse.com/hc/en-us/articles/51005649349017-What-controllers-and-platforms-are-supported-for-the-game"
+      },
+      {
+        "label": "Genshin Impact Wiki settings reference",
+        "url": "https://genshin-impact.fandom.com/wiki/Settings"
+      }
+    ]
+  },
+  {
+    "id": "honkai-star-rail",
+    "answer": "Keep battles on normal speed while learning a new encounter. Use Auto-Battle for repeatable fights once you have seen how it spends resources with your current team.",
+    "scope": "Some battle controls unlock through progression. Check the buttons shown in your current encounter.",
+    "sections": [
+      {
+        "id": "battle-speed",
+        "heading": "Use normal speed to read each turn",
+        "text": "Start a new encounter manually and leave the battle speed at its slower setting. Follow the action order while a support, enemy and damage dealer each take a turn. Switch to the faster setting only when you can still spot what changed in the sequence."
+      },
+      {
+        "id": "auto-battle",
+        "heading": "Watch one full auto-battle before leaving it to run",
+        "text": "In a repeatable stage, enable Auto-Battle if available and watch the first round. Look for the point where it spends Skill Points or uses an Ultimate. Return to manual control for an encounter that depends on holding an action or choosing a specific target."
+      },
+      {
+        "id": "display-and-reading",
+        "heading": "Set up the display around turn order and text",
+        "text": "Make the action bar and enemy weakness icons the first things you check after adjusting graphics, UI or screen size. Open a character’s description and make sure you can read the tooltips on your usual device. Check your chosen input by selecting a skill and cancelling it on purpose."
+      }
+    ],
+    "sources": [
+      {
+        "label": "KQM beginner guide to Honkai: Star Rail",
+        "url": "https://hsr.keqingmains.com/misc/beginner-guide/"
+      },
+      {
+        "label": "KQM action order and speed reference",
+        "url": "https://hsr.keqingmains.com/misc/speed-guide/"
+      },
+      {
+        "label": "Icy Veins combat controls and basics",
+        "url": "https://www.icy-veins.com/honkai-star-rail/combat-basics"
+      }
+    ]
+  },
+  {
+    "id": "elder-scrolls-online",
+    "answer": "Use the Accessibility menu to set the interface and narration you need. On PC, check how Accessibility Mode interacts with the Gamepad UI before choosing how to play.",
+    "scope": "ZeniMax documents Accessibility Mode and chat narration separately. Console menus and PC input behaviour can differ.",
+    "sections": [
+      {
+        "id": "accessibility-mode",
+        "heading": "Choose the right interface before adjusting individual options",
+        "text": "Open Settings → Accessibility and inspect Accessibility Mode. On PC, enabling it changes the UI to the gamepad-style interface. Try the inventory and quest journal after switching. Keep the mode if the prompts and navigation work for your input device."
+      },
+      {
+        "id": "narration",
+        "heading": "Turn on the narration features you will use",
+        "text": "Set screen narration and chat narration separately where the client offers them. Use a quiet character menu to hear navigation feedback and check which chat channels you want read aloud. Try a quest scene as well, because spoken interface feedback and in-world dialogue serve different needs."
+      },
+      {
+        "id": "combat-cues",
+        "heading": "Make hostile areas easier to read",
+        "text": "Review the combat settings and test any available hostile-effect colour and brightness choices in an ordinary encounter. Look for a change you can still see against bright ground, snow or a warm interior. Keep cues readable alongside your buff and health displays."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ESO support for Accessibility Mode",
+        "url": "https://help.elderscrollsonline.com/app/answers/detail/a_id/56111/~/how-do-i-enable%2Fdisable-accessibility-mode-in-the-elder-scrolls-online%3F"
+      },
+      {
+        "label": "ESO support for chat narration",
+        "url": "https://help.elderscrollsonline.com/app/answers/detail/a_id/57505/~/chat-narration---accessibility---the-elder-scrolls-online"
+      }
+    ]
+  },
+  {
+    "id": "fire-emblem-three-houses",
+    "answer": "Choose Casual or Classic separately from combat difficulty. Use Casual if you want fallen units to return after a battle, and learn how to rewind a turn with Divine Pulse.",
+    "scope": "Applies to Fire Emblem: Three Houses on Nintendo Switch.",
+    "sections": [
+      {
+        "id": "casual-and-classic",
+        "heading": "Read what happens to a defeated ally",
+        "text": "Casual mode brings fallen allies back for later battles. Classic makes losing a unit a lasting consequence in normal battles. Read the mode description when starting a campaign. Choose based on whether a single mistake should change the roster you can bring to future maps."
+      },
+      {
+        "id": "divine-pulse",
+        "heading": "Use a rewind to understand the whole enemy turn",
+        "text": "Once Divine Pulse is available, rewind an early mistake and inspect the attack range that led to it. Change a decision made before the damage happened, such as unit placement or a support action. Use the visible remaining uses before deciding whether you can afford another experiment."
+      },
+      {
+        "id": "map-readability",
+        "heading": "Keep danger areas visible while placing units",
+        "text": "Turn on the map’s danger view and check the threatened tiles before ending your turn. Use the forecast to inspect damage and likely retaliation. A zoomed-out view helps when counting paths, while a closer view helps you identify adjacent units before confirming an action."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nintendo Three Houses guide to Divine Pulse and Casual and Classic modes",
+        "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fire-Emblem-Three-Houses-1175482.html"
+      },
+      {
+        "label": "Fire Emblem Wiki difficulty and mode reference",
+        "url": "https://fireemblemwiki.org/wiki/Difficulty"
+      }
+    ]
+  },
+  {
+    "id": "triangle-strategy",
+    "answer": "Use the Options menu to choose difficulty. Practise camera controls and attack previews on a small map before playing a battle with objectives spread across several levels.",
+    "scope": "Applies to the current game’s difficulty choices. Use the control prompts for your platform.",
+    "sections": [
+      {
+        "id": "difficulty",
+        "heading": "Set difficulty when you can plan a fair comparison",
+        "text": "Open the main menu, then Options, and change the difficulty setting. Replay a familiar mock battle or compare two similar encounters. Keep the same frontline and healer so you can tell whether incoming damage and the room to correct a mistake suit your campaign."
+      },
+      {
+        "id": "height-and-camera",
+        "heading": "Rotate the map before committing to a tile",
+        "text": "When an enemy is above you, look at the route from a second angle and check the height difference. Highlight the intended tile before moving and read the reticle or skill preview. Practise this on a small map so you can spot an elevation problem without having to reset a chapter."
+      },
+      {
+        "id": "turn-order",
+        "heading": "Trace the next ally and enemy in order",
+        "text": "Read the turn display before sending a unit forward. Check whether the unit you expect to support them will move before the next enemy action. Use the forecast in the same view you plan to play in, because turning the map can change which unit or walkway is easy to see."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Square Enix support on changing Triangle Strategy difficulty",
+        "url": "https://support.square-enix-games.com/hc/en-gb/articles/5670752113695-How-do-I-change-the-game-s-difficulty-level"
+      },
+      {
+        "label": "Square Enix Triangle Strategy overview",
+        "url": "https://www.square-enix-games.com/en_US/news/triangle-strategy-xbox-playstation"
+      }
+    ]
+  },
+  {
+    "id": "unicorn-overlord",
+    "answer": "Pick the difficulty that leaves you time to read formations. Use the combat preview and Tactics conditions to check whether a unit will spend actions as intended.",
+    "scope": "Difficulty labels include options added by updates. Check the names and change restrictions displayed on your release.",
+    "sections": [
+      {
+        "id": "difficulty",
+        "heading": "Choose the difficulty from a fight you understand",
+        "text": "Compare the difficulty descriptions on a current build, which may include Normal as well as Tactical and other levels. In an early liberation battle, check how much time and how many healing options you have. Read the warning before choosing a challenge mode you may not be able to switch away from."
+      },
+      {
+        "id": "tactics",
+        "heading": "Test one targeting rule at a time",
+        "text": "Use the Units menu to inspect Tactics and set a condition for the skill you want to test. Put a narrow targeting rule ahead of its general fallback. Compare the forecast against two formations so you can see the preferred action when it applies and the fallback when it does not."
+      },
+      {
+        "id": "battle-map",
+        "heading": "Pause to recheck pathing and time",
+        "text": "Use the pause control in a battle to compare routes and planned pickups. Check whether the unit will reach a garrison or an enemy before the next threatened position needs help. When you change the map zoom or camera view, repeat a route check so icons stay readable."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Atlus official Unicorn Overlord tactics tips",
+        "url": "https://unicornoverlord.atlus.com/media/pdf/unicorn_overlord_tips_v2.pdf"
+      },
+      {
+        "label": "Siliconera report on Normal difficulty in update 1.01",
+        "url": "https://www.siliconera.com/UNICORN-OVERLORD-ADDS-NORMAL-DIFFICULTY-IN-UPDATE-V1-01/"
+      }
+    ]
+  },
+  {
+    "id": "stardew-valley",
+    "answer": "Adjust world zoom and UI scale separately. Check tool targeting on an unused tile, and compare the result in your farm and your inventory.",
+    "scope": "These settings follow the desktop reference. Mobile and console players may see different controls and interface options.",
+    "sections": [
+      {
+        "id": "zoom-and-ui",
+        "heading": "Tune the world view and interface independently",
+        "text": "In Options, change Zoom Level to fit the part of the farm you want on screen. Use UI Scale when you need larger inventory, menu or toolbar elements. After a change, verify you can still see the edges of the inventory and the corners of the play area."
+      },
+      {
+        "id": "tool-targeting",
+        "heading": "Turn on the tool hit indicator if direction is unclear",
+        "text": "Look for Always Show Tool Hit Location. Try the marker with a hoe or watering can on a vacant tile and check where the highlight appears as you move. It is easier to learn the targeting on bare ground than around a valuable crop or a piece of equipment."
+      },
+      {
+        "id": "input",
+        "heading": "Try an ordinary morning and a busy room",
+        "text": "Move through a door, select two different toolbar slots and harvest or water something. Check your controller or mobile control mode with the actions you perform most often. Adjust the interface again if the toolbar feels clear in an empty room but covers what you need to see on the farm."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stardew Valley Wiki options reference",
+        "url": "https://stardewvalleywiki.com/Options"
+      },
+      {
+        "label": "Stardew Valley Wiki control schemes",
+        "url": "https://stardewvalleywiki.com/Controls"
+      }
+    ]
+  },
+  {
+    "id": "undertale",
+    "answer": "Learn Confirm, Cancel and Menu before entering the Ruins. On supported desktop versions, use the fullscreen control if window size makes the battle box hard to read.",
+    "scope": "Desktop keyboard shortcuts are described below. Console and controller buttons use their displayed prompts.",
+    "sections": [
+      {
+        "id": "keyboard",
+        "heading": "Learn the three action buttons",
+        "text": "On the original desktop keyboard layout, Z or Enter confirms, X or Shift cancels, and C or Ctrl opens the menu. Try each action before the first serious fight. Learn where the menu opens so you can inspect items before entering an encounter."
+      },
+      {
+        "id": "fullscreen",
+        "heading": "Check the battle box after changing window size",
+        "text": "Try F4 on supported desktop setups to switch fullscreen. If your keyboard uses function keys for hardware controls, check how your device exposes its function row. Judge the result during a white-on-black battle pattern and a dialogue box rather than just the title screen."
+      },
+      {
+        "id": "controller",
+        "heading": "Practise small dodges and menu selection",
+        "text": "If you switch to a controller, test directional movement and the menu before progressing. Use whichever direction input lets you make small deliberate moves around the edge of the battle box. Read the current platform’s prompts for confirmation, backing out and accessing the menu."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official UNDERTALE help and fullscreen notes",
+        "url": "https://undertale.com/help/"
+      },
+      {
+        "label": "GameFAQs UNDERTALE desktop controls",
+        "url": "https://gamefaqs.gamespot.com/pc/180989-undertale/faqs/81196/controls"
+      }
+    ]
+  },
+  {
+    "id": "hades-ii",
+    "answer": "Use God Mode if incoming damage limits practice. Keep Cast, Dash and Omega input comfortable, and test them at the Crossroads before the next night.",
+    "scope": "These accessibility and combat options refer to Hades II. The original Hades uses a separate settings menu.",
+    "sections": [
+      {
+        "id": "god-mode",
+        "heading": "Turn on God Mode if you want more time in fights",
+        "text": "Find God Mode in Settings. It reduces damage taken and can increase that protection after defeats while active. Use it if you want to see more of a familiar boss’s attacks or try weapons without losing the run as quickly. Keep the same weapon for your first comparison."
+      },
+      {
+        "id": "charge-and-dash",
+        "heading": "Set controls for movement while charging attacks",
+        "text": "In the Crossroads training area, try holding Attack or Special for an Omega action, then moving and dashing after releasing it. Put Cast and Dash somewhere you can reach while charging. Take care to preserve the controls you need to use together rather than assessing each one in isolation."
+      },
+      {
+        "id": "route-check",
+        "heading": "Repeat a short run before adjusting all your options",
+        "text": "Pick a familiar weapon and go through the first rooms using the setup you just made. Watch whether you can track your Magick and the attack wind-up together. If it still feels crowded, change one setting or binding and repeat the same opening actions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Supergiant Games Hades II FAQ",
+        "url": "https://www.supergiantgames.com/blog/hades2-faq/"
+      },
+      {
+        "label": "Hades Wiki God Mode reference for Hades II",
+        "url": "https://hades.fandom.com/wiki/God_Mode/Hades_II"
+      },
+      {
+        "label": "Hades II guide to the opening controls",
+        "url": "https://hades2.guide.neonspace.dev/guide/before-the-first-night/"
+      }
+    ]
+  }
+]

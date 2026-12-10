@@ -3,6 +3,7 @@ import { load } from 'cheerio';
 import { readFileSync } from 'node:fs';
 
 const archive: { slug: string }[] = JSON.parse(readFileSync('src/content/wordpress-posts.json', 'utf8'));
+const setup: { id: string }[] = JSON.parse(readFileSync('src/content/setup-guides.json', 'utf8'));
 
 test('@smoke exposes the sitemap index through robots.txt', async ({ request }) => {
   const robots = await request.get('/robots.txt');
@@ -34,6 +35,7 @@ test('sitemaps expose canonical guide paths and separate news discovery', async 
   expect(locations).not.toContain('/search/');
   expect(locations).not.toContain('/game/');
   expect(locations).toEqual(expect.arrayContaining(archive.map(post => '/' + post.slug + '/')));
+  expect(locations).toEqual(expect.arrayContaining(['/settings/', ...setup.map(guide => '/games/' + guide.id + '/settings/')]));
   expect($('url').filter((_, node) => $(node).children('loc').text().endsWith('/games/stardew-valley/stage/1/'))
     .find('image\\:loc').text()).toMatch(/\/game-art\/stardew-valley\.webp$/);
 

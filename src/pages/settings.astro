@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { gameArt } from '../lib/game-art';
+
+const gamesBySlug = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data]));
+const byGenre = new Map<string, { slug: string; name: string; answer: string }[]>();
+for (const { data: guide } of await getCollection('setupGuides')) {
+  const game = gamesBySlug.get(guide.id);
+  if (!game) throw new Error('Unknown game in settings guide: ' + guide.id);
+  const group = byGenre.get(game.genre) ?? [];
+  group.push({ slug: game.slug, name: game.name, answer: guide.answer });
+  byGenre.set(game.genre, group);
+}
+const genres = [...byGenre].sort(([a], [b]) => a.localeCompare(b));
+const anchor = (genre: string) => genre.toLowerCase().replace(/[^a-z]+/g, '-');
+---
+<Base title="RPG Settings and Accessibility Guide Library" description="Find game-specific help with controls, difficulty, display and accessibility options across 30 RPGs." styles={['/pages.css', '/polish.css']}>
+  <main class="wrap runtime-section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › Game settings</nav>
+    <h1>Game settings and accessibility</h1>
+    <p class="publisher-page-lead">Find the controls, display options, and difficulty choices that matter for the game you’re about to play.</p>
+    <nav class="runtime-nav" aria-label="Settings by genre">
+      {genres.map(([genre]) => <a href={'#' + anchor(genre)}>{genre}</a>)}
+    </nav>
+    {genres.map(([genre, games]) => <section class="publisher-shelf" aria-labelledby={anchor(genre)}>
+      <div class="row"><h2 id={anchor(genre)}>{genre}</h2></div>
+      <div class="publisher-shelf-grid publisher-note-grid">
+        {games.sort((a, b) => a.name.localeCompare(b.name)).map(game => <a class="card publisher-pick" href={'/games/' + game.slug + '/settings/'}>
+          {gameArt(game.slug).image && <img class="publisher-archive-thumb" src={gameArt(game.slug).image} alt="" loading="lazy" decoding="async" />}
+          <h3>{game.name}</h3><p>{game.answer}</p>
+        </a>)}
+      </div>
+    </section>)}
+  </main>
+</Base>

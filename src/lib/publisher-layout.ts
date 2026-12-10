@@ -175,7 +175,7 @@ export function publisherLayout(route: string, body: string) {
       card.append($('<h3>').text(title), $('<p>').text(label));
       cards.append(card);
     }
-    const jumps = $('<nav class="wrap publisher-jumpbar" aria-label="Explore IRPGUniverse"><a href="#reading-routes">Reading routes</a><a href="/walkthroughs/">All walkthroughs</a><a href="#dispatch-heading">Gaming news</a><a href="/tools/" data-resume-home>Track your progress</a></nav>');
+    const jumps = $('<nav class="wrap publisher-jumpbar" aria-label="Explore IRPGUniverse"><a href="#reading-routes">Reading routes</a><a href="/walkthroughs/">All walkthroughs</a><a href="#dispatch-heading">Gaming news</a><a href="/settings/">Game settings</a><a href="/tools/" data-resume-home>Track your progress</a></nav>');
     $('.hero').after(jumps);
     jumps.after(shelf);
     const routes = $('<section id="reading-routes" class="wrap publisher-shelf" aria-labelledby="reading-routes-title"><div class="row"><h2 id="reading-routes-title">Follow a reading route</h2></div><div class="publisher-reading-grid"></div></section>');

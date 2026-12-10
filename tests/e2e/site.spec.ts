@@ -8,7 +8,7 @@ const archive: { slug: string; title: string; image: string; wpId: number }[] = 
 const samples = ['/', '/games/', '/games/elden-ring/', '/games/elden-ring/stage/1/',
   '/games/elden-ring/boss/', '/games/elden-ring/build/', '/games/elden-ring/endings/',
   '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/walkthroughs/', '/guides/', '/guides/elden-ring-first-hour/', '/tools/',
-  '/archive/', '/how-edge-computing-is-redefining-data-processing/'];
+  '/archive/', '/how-edge-computing-is-redefining-data-processing/', '/settings/', '/games/elden-ring/settings/'];
 
 for (const url of samples) {
   test('serves ' + url, async ({ page }) => {
@@ -202,6 +202,13 @@ test('Publisher navbar opens on mobile and by keyboard across site layouts', asy
     const menu = page.locator('header [data-publisher-menu]');
     const trigger = menu.locator('summary');
     await expect(trigger).toBeVisible();
+    if (route === '/games/elden-ring/') {
+      expect(await page.locator('header.publisher-nav').evaluate(header => {
+        const bottom = header.getBoundingClientRect().bottom;
+        const items = header.querySelectorAll('nav, .publisher-menu > summary');
+        return [...items].every(item => item.getBoundingClientRect().bottom <= bottom);
+      })).toBe(true);
+    }
     await trigger.press('Enter');
     await expect(menu.getByRole('link', { name: 'Contact' })).toHaveAttribute('href', '/legal/contact/');
     await expect(menu.getByRole('link', { name: 'Privacy Policy' })).toHaveAttribute('href', '/legal/privacy/');
@@ -290,6 +297,20 @@ test('the news countdown uses the announced release time and hides after it', as
   await page.clock.fastForward(31 * 60 * 1000);
   await expect(timer).toBeHidden();
   await expect(page.locator('time[datetime="2026-12-11T19:00:00Z"]')).toBeVisible();
+});
+
+test('game settings link the library, title-specific advice and walkthrough', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
+  await page.goto('/settings/');
+  await expect(page.locator('main .publisher-pick')).toHaveCount(30);
+  const soulslike = page.getByRole('region', { name: 'Soulslike' });
+  await soulslike.getByRole('link', { name: /^Elden Ring Turn ray tracing/ }).click();
+  await expect(page.getByRole('heading', { name: 'Elden Ring Settings and Accessibility' })).toBeVisible();
+  await page.getByRole('navigation', { name: 'On this page' }).getByRole('link', { name: /Turn off ray tracing/ }).click();
+  await expect(page).toHaveURL(/\/settings\/#ray-tracing$/);
+  await expect(page.getByRole('link', { name: /Bandai Namco ray tracing options/ })).toBeVisible();
+  await page.getByRole('navigation', { name: 'More guides for Elden Ring' }).getByRole('link', { name: /Walkthrough/ }).click();
+  await expect(page.getByRole('link', { name: /Settings and accessibility/ })).toBeVisible();
 });
 
 test('specialist guides show sources and keep ending details closed by default', async ({ page, request }) => {

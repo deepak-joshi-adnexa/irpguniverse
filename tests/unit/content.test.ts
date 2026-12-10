@@ -10,6 +10,7 @@ import specialist from '../../src/content/combat-guides.json';
 import askIndex from '../../src/content/ask-index.json';
 import news from '../../src/content/news.json';
 import fieldNotes from '../../src/content/field-notes.json';
+import setupGuides from '../../src/content/setup-guides.json';
 
 describe('source parity', () => {
   it('contains every mockup route and original redirect', () => {
@@ -89,6 +90,16 @@ describe('source parity', () => {
       expect(note.sources.length, note.id).toBeGreaterThan(0);
       expect(note.links.some(link => link.url.startsWith('/games/' + note.game + '/')), note.id).toBe(true);
     }
+  });
+  it('publishes platform-scoped settings advice for every game and returns it in Codex search', () => {
+    expect(setupGuides.map(guide => guide.id).sort()).toEqual(games.map(game => game.slug).sort());
+    for (const guide of setupGuides) {
+      expect(guide.sections.length, guide.id).toBeGreaterThanOrEqual(3);
+      expect(guide.sources.length, guide.id).toBeGreaterThan(0);
+    }
+    expect(guideMatches('How do I turn off ray tracing?', 'elden-ring')).toContainEqual(expect.objectContaining({
+      url: '/games/elden-ring/settings/#ray-tracing',
+    }));
   });
   it('preserves the news inventory and public company contacts', () => {
     expect(news.length).toBeGreaterThan(0);
