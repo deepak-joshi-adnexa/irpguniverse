@@ -1,5 +1,107 @@
 [
   {
+    "game": "pc-gaming",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T13:06:43Z",
+    "id": "steam-replay-2026-achievement-sets",
+    "kind": "News",
+    "title": "Steam Replay 2026 adds completed achievement sets",
+    "answer": "Valve released Steam Replay 2026 on December 15. The recap counts your year’s play on Steam and now calls out completed achievement sets alongside your time and most-played games.",
+    "image": {
+      "src": "/editorial/steam-replay-2026-achievement-sets.webp",
+      "alt": "Editorial illustration of a year of play, with twelve calendar tiles, a controller and an achievement star",
+      "credit": "IRPGUniverse",
+      "source": "Original editorial illustration"
+    },
+    "sections": [
+      {
+        "heading": "What changed in this year’s recap",
+        "text": "Valve’s December 15 announcement says Replay now shows completed achievement sets. That adds a completion view alongside individual achievements. The recap also shows your most-played games, how you played them and how your playtime compares with previous years. Shacknews reported that the recap breaks play down by month, so you can see when a particular game became a regular part of your year."
+      },
+      {
+        "heading": "How to see your Replay",
+        "text": "Sign in on Valve’s official Steam Replay page and open your 2026 recap. If you use multiple Steam accounts, check the account name before interpreting a missing game or achievement. Review the sharing options and the recap itself before sending a link. If all you want to show is the headline result, share only the details you’re comfortable making public."
+      },
+      {
+        "heading": "A way to use the month-by-month view",
+        "text": "Start with a stretch that surprised you and compare the games carrying the most playtime in those months. You might spot a game you kept returning to between bigger releases or a campaign you put down when a new one came out. Before making a year-end comparison with another player, check whether they mostly played on Steam or spread their time across several platforms."
+      }
+    ],
+    "links": [
+      {
+        "label": "Browse the RPG guide library",
+        "url": "/games/"
+      },
+      {
+        "label": "Read the Steam Cloud save conflict explainer",
+        "url": "/news/briefings/steam-cloud-save-conflict-which-file/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve’s December 15 year-end announcement",
+        "url": "https://store.steampowered.com/news/app/593110/view/685272339021037992"
+      },
+      {
+        "label": "Valve’s official Steam Replay page",
+        "url": "https://store.steampowered.com/replay/"
+      },
+      {
+        "label": "Shacknews coverage of Steam Replay 2026",
+        "url": "https://canary.shacknews.com/article/151693/how-view-steam-replay-2026"
+      }
+    ]
+  },
+  {
+    "game": "pc-gaming",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T13:06:43Z",
+    "id": "steam-cloud-save-conflict-which-file",
+    "kind": "Explainer",
+    "title": "Which save should you keep when Steam Cloud shows a conflict?",
+    "answer": "Keep the copy that contains the progress you want. Compare the conflict timestamps against where and when you last played, and back up the local save before resolving a conflict you’re unsure about.",
+    "image": {
+      "src": "/editorial/steam-cloud-save-conflict-which-file.webp",
+      "alt": "Diagram showing a laptop save and a cloud save branching from the same checkpoint",
+      "credit": "IRPGUniverse",
+      "source": "Original editorial diagram"
+    },
+    "sections": [
+      {
+        "heading": "Work out why the copies differ",
+        "text": "Steam Support says a conflict can appear when the local files and cloud copy have changed separately before syncing. For example, you might finish a quest on a laptop while offline, then open the same game on a desktop that still has the earlier cloud save. Once the laptop reconnects, the two copies can describe different play sessions. Steam asks you which version to keep."
+      },
+      {
+        "heading": "Match the clock to a real checkpoint",
+        "text": "Read the dates and times in the conflict window and think about what you did on each device. Say you reached a boss on your laptop, then opened and exited the older desktop save later. The desktop can have a later timestamp even though you want the laptop’s progress. Use the game’s save details when you already have them, such as the slot name, chapter or location, alongside the Steam timestamps."
+      },
+      {
+        "heading": "Keep a copy while the choice is unclear",
+        "text": "Pause at the conflict window. Look up the exact game’s local save location through its publisher and copy the save folder to a separate location if it is available. Keep the original in place. If you suspect the progress is on another device, check that device before resolving the conflict. A separate copy gives you a point to return to if the game loads a different checkpoint than expected."
+      },
+      {
+        "heading": "Check the result before changing devices again",
+        "text": "After choosing the version you want, load the game and confirm the checkpoint or inventory. Exit the game, stay connected and wait until the Steam client shows its sync has finished before opening the game on another device. Steamworks documentation says supported files normally sync around each session. The individual game determines which files it sends to Steam Cloud."
+      }
+    ],
+    "links": [
+      {
+        "label": "Browse PC game settings guides",
+        "url": "/settings/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Steam Support’s guidance on conflicts and missing progress",
+        "url": "https://help.steampowered.com/en/faqs/view/68D2-35AB-09A9-7678"
+      },
+      {
+        "label": "Steamworks documentation for Steam Cloud",
+        "url": "https://partner.steamgames.com/doc/features/cloud"
+      }
+    ]
+  },
+  {
     "id": "steam-client-beta-controller-recovery",
     "game": "pc-gaming",
     "kind": "News",
