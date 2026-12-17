@@ -66,7 +66,6 @@ const schema = {
       <ul>{notes.map(note => <li><a href={'/guides/' + note.id + '/'}>{note.title}</a></li>)}</ul>
     </section>}
     <nav class="runtime-nav" aria-label="Guide sections"><a href={hub+'endings/'}>Ending routes</a><a href={hub + '#walkthrough'}>Full walkthrough</a></nav>
-    <form data-ask data-game={game} data-stage={section.number}><label for="stage-question">Ask the Codex</label><input id="stage-question" name="question" minlength="3" maxlength="500" required><button class="btn">Ask</button><div role="status"></div></form>
   </main>
 </Base>
 

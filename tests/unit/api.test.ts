@@ -2,11 +2,10 @@ import type { APIContext } from 'astro';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const fixture = vi.hoisted(() => ({
-  limit: vi.fn(), send: vi.fn(), insert: vi.fn(), query: vi.fn(), update: vi.fn(), ask: vi.fn(), mailConfigured: vi.fn(),
+  limit: vi.fn(), send: vi.fn(), insert: vi.fn(), query: vi.fn(), update: vi.fn(), mailConfigured: vi.fn(),
 }));
 vi.mock('../../src/lib/ratelimit', () => ({ withinLimit: fixture.limit }));
 vi.mock('../../src/lib/mail', () => ({ sendMail: fixture.send, mailConfigured: fixture.mailConfigured }));
-vi.mock('../../src/lib/ask', () => ({ ask: fixture.ask }));
 vi.mock('../../src/lib/db', () => ({ database: () => ({
   orm: {
     insert: () => ({ values: (...args: unknown[]) => ({
@@ -21,7 +20,7 @@ vi.mock('../../src/lib/db', () => ({ database: () => ({
 
 import { POST as contact } from '../../src/pages/api/contact';
 import { POST as newsletter } from '../../src/pages/api/newsletter';
-import { POST as ask } from '../../src/pages/api/ask';
+import { ALL as retiredAsk } from '../../src/pages/api/ask';
 import { GET as health } from '../../src/pages/api/health';
 
 function context(endpoint: string, data = {}) {
@@ -41,7 +40,6 @@ beforeEach(() => {
   fixture.insert.mockResolvedValue(undefined);
   fixture.update.mockResolvedValue([{ affectedRows:1 }]);
   fixture.query.mockResolvedValue(undefined);
-  fixture.ask.mockResolvedValue(null);
 });
 describe('contact route', () => {
   it('stores and delivers a valid message', async () => {
@@ -75,37 +73,12 @@ describe('newsletter route', () => {
     expect((await newsletter(context('newsletter', signup))).status).toBe(503);
   });
 });
-describe('Ask and health routes', () => {
-  it('maps streamed citations to guide URLs and replaces refusals with a fallback', async () => {
-    const content = [{
-      type: 'text',
-      citations: [{ document_index: 0 }, { document_index: 0 }, { document_index: 99 }],
-    }];
-    const iterator = (async function* () {
-      yield { type: 'content_block_delta', delta: { type: 'text_delta', text: 'Use the stage guide.' } };
-    })();
-    fixture.ask.mockResolvedValueOnce({
-      iterator, first: await iterator.next(),
-      documents: [{ title: 'Stage 1', url: '/games/elden-ring/stage/1/' }],
-      stream: { finalMessage: async () => ({ stop_reason: 'refusal', content }) },
-    });
-    const result = await ask(context('ask', { question: 'Where should I start?' }));
-    const events = await result.text();
-    expect(events).toContain('Use the stage guide.');
-    expect(events).toContain('event: fallback');
-    expect(events.match(/\/games\/elden-ring\/stage\/1\//g)).toHaveLength(1);
+describe('retired endpoint and health route', () => {
+  it('returns Gone for the retired assistant', async () => {
+    expect((await retiredAsk(context('ask', { question: 'Where should I start?' }))).status).toBe(410);
+    expect(fixture.limit).not.toHaveBeenCalled();
   });
-  it('streams a clear answer with citations for missing coverage', async () => {
-    const result = await ask(context('ask', { question:'What is a guide?' }));
-    expect(result.headers.get('content-type')).toContain('text/event-stream');
-    expect(await result.text()).toContain('event: citations');
-  });
-  it('handles invalid input, rate limiting and unavailable services', async () => {
-    expect((await ask(context('ask', { question:'x' }))).status).toBe(400);
-    fixture.limit.mockResolvedValueOnce(false);
-    expect((await ask(context('ask', { question:'First boss?' }))).status).toBe(429);
-    fixture.ask.mockRejectedValueOnce(new Error('unavailable'));
-    expect((await ask(context('ask', { question:'First boss?' }))).status).toBe(503);
+  it('reports an unavailable database', async () => {
     fixture.query.mockRejectedValueOnce(new Error('db unavailable'));
     expect((await health(context('health'))).status).toBe(503);
     expect((await health(context('health'))).status).toBe(200);

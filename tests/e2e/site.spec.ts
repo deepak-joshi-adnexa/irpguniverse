@@ -45,8 +45,8 @@ test('all recovered WordPress posts and their covers serve at their original pat
   const featured = archive.find(post => post.slug === 'ai-innovations-unveiled-what-you-should-know-about-the-latest-tech')!;
   await expect(page.getByRole('heading', { name: featured.title, level: 1 })).toBeVisible();
 });
-test('rejects invalid contact, newsletter and Ask input', async ({ request }) => {
-  for (const endpoint of ['contact', 'newsletter', 'ask']) {
+test('rejects invalid contact and newsletter input', async ({ request }) => {
+  for (const endpoint of ['contact', 'newsletter']) {
     const response = await request.post('/api/' + endpoint, { data: {} });
     expect(response.status()).toBe(400);
   }
@@ -109,17 +109,15 @@ test('keyboard-accessible cookie controls and GPC', async ({ page }) => {
   await expect(dialog.getByRole('checkbox',{name:'Advertising'})).toBeDisabled();
 });
 
-test('the stage Ask box displays streamed text and a citation', async ({ page }) => {
+test('the retired assistant is absent from public pages', async ({ page, request }) => {
   await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":false}'));
-  await page.route('**/api/ask', route => route.fulfill({
-    status:200, contentType:'text/event-stream',
-    body:'event: text\ndata: "Guide answer."\n\nevent: citations\ndata: [{"title":"Stage guide","url":"/games/elden-ring/stage/1/"}]\n\n',
-  }));
-  await page.goto('/games/elden-ring/stage/1/');
-  await page.getByRole('textbox',{name:'Ask the Codex'}).fill('Where should I start?');
-  await page.getByRole('button',{name:'Ask',exact:true}).click();
-  await expect(page.getByRole('status')).toContainText('Guide answer.');
-  await expect(page.getByRole('link',{name:'Stage guide'})).toHaveAttribute('href','/games/elden-ring/stage/1/');
+  for (const path of ['/', '/games/elden-ring/stage/1/', '/news/', '/legal/privacy/']) {
+    await page.goto(path);
+    await expect(page.locator('form[data-ask], a[href="#ask"], a[href="/#ask"]')).toHaveCount(0);
+    await expect(page.getByText(/Ask the Codex/i)).toHaveCount(0);
+  }
+  const retired = await request.post('/api/ask', { data: { question: 'Where do I start?' } });
+  expect(retired.status()).toBe(410);
 });
 
 test('ads remain disabled with a stale opt-in and after accepting cookies', async ({ page, request }) => {
@@ -163,25 +161,27 @@ test('homepage reading routes and newsroom are available before JavaScript', asy
   }
 });
 
-test('homepage supports a narrow screen and routes the hero Ask mode to the Codex', async ({ page }) => {
+test('homepage supports a narrow screen, rotates the spotlight daily, and searches guides', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 900 });
   await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":false}'));
-  await page.route('**/api/ask', route => route.fulfill({
-    status: 200, contentType: 'text/event-stream',
-    body: 'event: text\ndata: "See the Elden Ring guide."\n\n',
-  }));
+  await page.clock.setFixedTime(new Date('2026-12-17T12:00:00Z'));
   await page.goto('/');
   await page.evaluate(() => document.fonts.ready);
   await expect(page.getByText('stages mapped')).toHaveCount(0);
   await expect(page.locator('#featured-guides a')).toHaveCount(5);
   await expect(page.locator('#grid .publisher-backdrop')).toHaveCount(12);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(360);
-  const mode = page.getByRole('group',{name:'Guide search mode'}).getByRole('button',{name:/Ask the Codex/});
-  await mode.press('Enter');
-  await expect(mode).toHaveAttribute('aria-pressed','true');
-  await page.locator('#q').fill('Where do I start in Elden Ring?');
+  const spotlight = page.getByRole('complementary', { name: 'Daily guide spotlight' });
+  await expect(spotlight).toBeVisible();
+  const firstPick = await spotlight.getByRole('link').getAttribute('href');
+  expect(firstPick).toMatch(/^\/games\/[^/]+\/missables\/$/);
+  await page.clock.setFixedTime(new Date('2026-12-18T12:00:00Z'));
+  await page.reload();
+  await expect(spotlight.getByRole('link')).not.toHaveAttribute('href', firstPick!);
+  await page.locator('#q').fill('Margit');
   await page.locator('#hs').getByRole('button',{name:'Go'}).click();
-  await expect(page.locator('#askf [role=status]')).toHaveText('See the Elden Ring guide.');
+  await expect(page).toHaveURL(/\/search\/\?q=Margit$/);
+  await expect(page.locator('.pagefind-ui__result').first()).toBeVisible();
 });
 
 test('homepage field notes lead to answer-first articles with indexable metadata', async ({ page, request }) => {

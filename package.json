@@ -22,7 +22,6 @@
     "newsroom:publish": "node scripts/newsroom.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.72.0",
     "@astrojs/node": "11.1.15",
     "@astrojs/sitemap": "3.7.7",
     "astro": "7.4.14",

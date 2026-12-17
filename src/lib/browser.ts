@@ -1,4 +1,5 @@
 import type { NewsroomPreview } from './newsroom-preview';
+import { dailySpotlight } from './daily-spotlight';
 
 const jsonOptions = (data: object) => ({
   method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data),
@@ -139,54 +140,6 @@ for (const form of document.querySelectorAll<HTMLFormElement>('form[data-contact
   });
 }
 
-for (const form of document.querySelectorAll<HTMLFormElement>('form[data-ask]')) {
-  form.addEventListener('submit', async event => {
-    event.preventDefault();
-    const status = form.querySelector<HTMLElement>('[role=status]');
-    if (!status) return;
-    status.textContent = '';
-    const question = String(new FormData(form).get('question') || '');
-    try {
-      const response = await fetch('/api/ask', jsonOptions({
-        question, game: form.dataset.game, stage: form.dataset.stage === undefined ? undefined : Number(form.dataset.stage),
-      }));
-      if (!response.ok || !response.body) {
-        status.textContent = 'The Codex is temporarily unavailable.';
-        return;
-      }
-      const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
-      let buffer = '';
-      for (;;) {
-        const { value, done } = await reader.read();
-        if (done) break;
-        buffer += value;
-        const chunks = buffer.split('\n\n');
-        buffer = chunks.pop() || '';
-        for (const chunk of chunks) {
-          const [type, data] = chunk.split('\n');
-          if (!data?.startsWith('data: ')) continue;
-          const value = JSON.parse(data.slice(6));
-          if (type === 'event: text') status.append(document.createTextNode(String(value)));
-          if (type === 'event: fallback') status.textContent = String(value);
-          if (type === 'event: citations' && Array.isArray(value)) {
-            const list = document.createElement('ul');
-            for (const item of value) {
-              if (typeof item.url !== 'string' || !item.url.startsWith('/') || item.url.startsWith('//')) continue;
-              const link = document.createElement('a');
-              link.href = item.url;
-              link.textContent = item.title;
-              const row = document.createElement('li');
-              row.append(link);
-              list.append(row);
-            }
-            if (list.childElementCount) status.append(list);
-          }
-        }
-      }
-    } catch { status.textContent = 'The Codex is temporarily unavailable.'; }
-  });
-}
-
 const dialog = document.createElement('dialog');
 dialog.className = 'consent-dialog';
 dialog.setAttribute('aria-labelledby', 'cookie-settings-title');
@@ -244,27 +197,6 @@ consentForm.addEventListener('submit', event => {
 const filterGroup = document.querySelector('#filters');
 const searchInput = document.querySelector<HTMLInputElement>('#hs input');
 if (searchInput) {
-  const searchForm = searchInput.form;
-  const askForm = document.querySelector<HTMLFormElement>('#askf');
-  const askInput = askForm?.querySelector<HTMLInputElement>('input[name="question"]');
-  if (searchForm && askForm && askInput) {
-    const modes = [...document.querySelectorAll<HTMLButtonElement>('.mode button[data-m]')];
-    for (const mode of modes) mode.addEventListener('click', () => {
-      searchForm.dataset.m = mode.dataset.m;
-      for (const button of modes) {
-        button.classList.toggle('on', button === mode);
-        button.setAttribute('aria-pressed', String(button === mode));
-      }
-      searchInput.focus();
-    });
-    searchForm.addEventListener('submit', event => {
-      if (searchForm.dataset.m !== 'ask') return;
-      event.preventDefault();
-      askInput.value = searchInput.value.trim().slice(0, 500);
-      askInput.focus();
-      askForm.requestSubmit();
-    });
-  }
   document.querySelector('[data-focus-search]')?.addEventListener('click', () => searchInput.focus());
   document.addEventListener('keydown', event => {
     if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
@@ -315,6 +247,17 @@ if (!document.querySelector('script[src="/pages.js"]')) {
     const element = document.documentElement;
     element.dataset.theme = element.dataset.theme === 'light' ? '' : 'light';
   });
+}
+const dailyCard = document.querySelector<HTMLElement>('[data-daily-spotlight]');
+if (dailyCard) {
+  const spotlight = dailySpotlight();
+  if (dailyCard.dataset.dailySpotlight !== spotlight.game) {
+    dailyCard.querySelector('img')!.src = '/game-art/' + spotlight.game + '.webp';
+    dailyCard.querySelector('h2')!.textContent = spotlight.title;
+    dailyCard.querySelector('p')!.textContent = spotlight.summary;
+    dailyCard.querySelector('a')!.href = '/games/' + spotlight.game + '/missables/';
+    dailyCard.dataset.dailySpotlight = spotlight.game;
+  }
 }
 const newsroom = document.querySelector<HTMLElement>('[data-newsroom]');
 if (newsroom) {

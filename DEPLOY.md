@@ -12,7 +12,7 @@ Hostinger provisioned a dedicated MySQL database for the live Node.js app on Dec
 
 The WordPress archive preserves the 44 public article paths, post IDs and image paths recovered from the pre-cutover SQL backup. Every original path now serves an editorial article with the date of the new edition. The original records are available in Git history. The app redirects WordPress post-ID queries and old page aliases and provides a topic index at `/archive/`.
 
-Run `npm run newsroom:publish` from the active release directory. The job checks official Steam studio feeds for covered games and publishes up to one dispatch per UTC day, skipping days with no qualifying new source. The homepage and news desk fetch the same validated edition file. The initial edition ships with the release and subsequent editions are written atomically to `~/.irpguniverse/newsroom.json` outside the public directory. The deployment account runs the job daily through Hostinger Cron Jobs. For local testing, point `IRPG_NEWSROOM_FILE` to a scratch JSON path and use `npm run newsroom:publish -- --dry-run`.
+Run `npm run newsroom:publish` from the active release directory. The job checks official Steam studio feeds for covered games and publishes up to one dispatch per UTC day, skipping days with no qualifying new source. The homepage and news desk fetch the same validated edition file. The homepage also rotates its illustrated guide spotlight at midnight UTC across seven sourced checklists. The initial edition ships with the release and subsequent editions are written atomically to `~/.irpguniverse/newsroom.json` outside the public directory. The deployment account runs the job daily through Hostinger Cron Jobs. For local testing, point `IRPG_NEWSROOM_FILE` to a scratch JSON path and use `npm run newsroom:publish -- --dry-run`.
 
 ## Hostinger
 
@@ -20,7 +20,7 @@ IRPGUniverse is deployed directly from the release ZIP. In the existing Hostinge
 
 Set STAGING=1 for a staging instance to prevent indexing. Use separate or disposable database and SMTP fixtures there. Run npm audit --omit=dev against the deployed lockfile before cutover.
 
-Set SITE_URL in GitHub Actions secrets for the smoke job. The build records its SHA from APP_VERSION, GITHUB_SHA, COMMIT_SHA or the checked-out Git history. Confirm that the Hostinger build gets one of these values before enabling production smoke verification. Never copy MySQL, SMTP or Anthropic credentials to GitHub. Use a durable random value for RATE_LIMIT_SECRET in hPanel.
+Set SITE_URL in GitHub Actions secrets for the smoke job. The build records its SHA from APP_VERSION, GITHUB_SHA, COMMIT_SHA or the checked-out Git history. Confirm that the Hostinger build gets one of these values before enabling production smoke verification. Never copy MySQL or SMTP credentials to GitHub. Use a durable random value for RATE_LIMIT_SECRET in hPanel.
 
 For Cloudflare, point the web records to the Hostinger endpoint, preserve existing mail records, and set SSL to Full (strict) after confirming the origin certificate. Cache versioned static assets and keep /api/ uncached. Serve robots.txt and ads.txt directly.
 
@@ -28,7 +28,7 @@ Review application logs in the Node.js web app’s hPanel dashboard. After repub
 
 ## Waiting on owner
 
-- Configure an authorized SMTP sender and enter the SMTP credentials, `ANTHROPIC_API_KEY`, and `RATE_LIMIT_SECRET` in hPanel. Add these to the existing environment and preserve the database variables Hostinger generated. Verify contact, newsletter confirmation, and Ask the Codex after the restart.
+- Configure an authorized SMTP sender and enter the SMTP credentials and `RATE_LIMIT_SECRET` in hPanel. Add these to the existing environment and preserve the database variables Hostinger generated. Verify contact and newsletter confirmation after the restart.
 - Configure GA4 only if approved.
 - Supply the named Grievance Officer and postal address, and arrange review of the supplied legal wording before launch.
 - If newsletter forwarding is desired, set NEWSLETTER_API_KEY to an authorized Brevo API key and NEWSLETTER_LIST_ID to its numeric list ID. Forwarding runs only after the subscriber follows the confirmation link.

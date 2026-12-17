@@ -1,7 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { contactSchema, askSchema, newsletterSchema } from '../../src/lib/schemas';
-import { guideMatches, selectSections } from '../../src/lib/ask';
+import { contactSchema, newsletterSchema } from '../../src/lib/schemas';
 import pages from '../../src/content/templates.json';
 import games from '../../src/content/games.json';
 import starts from '../../src/content/game-starts.json';
@@ -102,15 +101,12 @@ describe('source parity', () => {
       expect(note.links.some(link => link.url.startsWith('/games/' + note.game + '/')), note.id).toBe(true);
     }
   });
-  it('publishes platform-scoped settings advice for every game and returns it in Codex search', () => {
+  it('publishes platform-scoped settings advice for every game', () => {
     expect(setupGuides.map(guide => guide.id).sort()).toEqual(games.map(game => game.slug).sort());
     for (const guide of setupGuides) {
       expect(guide.sections.length, guide.id).toBeGreaterThanOrEqual(3);
       expect(guide.sources.length, guide.id).toBeGreaterThan(0);
     }
-    expect(guideMatches('How do I turn off ray tracing?', 'elden-ring')).toContainEqual(expect.objectContaining({
-      url: '/games/elden-ring/settings/#ray-tracing',
-    }));
   });
   it('preserves the news inventory and public company contacts', () => {
     expect(news.length).toBeGreaterThan(0);
@@ -130,24 +126,7 @@ describe('API input', () => {
     expect(contactSchema.safeParse({ ...message, renderedAt: Date.now() }).success).toBe(false);
     expect(contactSchema.safeParse({ ...message, consent: false }).success).toBe(false);
   });
-  it('validates asks and newsletter signups', () => {
-    expect(askSchema.safeParse({ question: 'a'.repeat(501) }).success).toBe(false);
+  it('validates newsletter signups', () => {
     expect(newsletterSchema.safeParse({ email: 'invalid', consent: true }).success).toBe(false);
-  });
-  it('keeps later game content out of stage-limited Ask requests', () => {
-    const allowed = selectSections('Where do I start?', 'elden-ring', 0);
-    expect(allowed.length).toBeGreaterThan(0);
-    expect(allowed.every(item => item.stage === 0)).toBe(true);
-  });
-  it('returns only guide links that fit the question and selected stage', () => {
-    const allowed = selectSections('Limgrave', 'elden-ring', 4);
-    const matches = guideMatches('Limgrave', 'elden-ring', 4);
-    expect(matches.length).toBeGreaterThan(0);
-    expect(matches.every(match => allowed.some(section => section.url === match.url))).toBe(true);
-    expect(guideMatches('zzzinventedqueryzz')).toEqual([]);
-    expect(guideMatches('How do Luminas work?', 'clair-obscur-expedition-33'))
-      .toContainEqual(expect.objectContaining({ url: '/guides/clair-obscur-expedition-33-pictos-and-luminas/' }));
-    expect(selectSections('How do Luminas work?', 'clair-obscur-expedition-33', 0)
-      .every(section => !section.url.startsWith('/guides/'))).toBe(true);
   });
 });

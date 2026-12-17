@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process';
-import { copyFile, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import sharp from 'sharp';
 
 function gitVersion() {
@@ -10,7 +10,6 @@ const archiveVersion = await readFile('.release-commit', 'utf8').then(value => v
 const version = [process.env.APP_VERSION, process.env.GITHUB_SHA, process.env.COMMIT_SHA, archiveVersion, gitVersion()]
   .find(value => /^[a-f0-9]{40}$/i.test(value || '')) || 'local';
 await writeFile('dist/server/version.json', JSON.stringify({ version }) + '\n');
-await copyFile('src/content/ask-index.json', 'dist/server/ask-index.json');
 
 const client = 'dist/client';
 await mkdir(client + '/og', { recursive: true });

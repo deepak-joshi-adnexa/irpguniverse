@@ -6,6 +6,7 @@ import archivePosts from '../content/wordpress-posts.json';
 import newsroomSeed from '../content/newsroom-seed.json';
 import { newsroomIndex } from '../../scripts/newsroom-store.mjs';
 import { previewStory } from './newsroom-preview';
+import { dailySpotlight } from './daily-spotlight';
 import publisherMenu from '../components/publisher-menu.html?raw';
 
 const archiveSpotlights = ['ai-innovations-unveiled-what-you-should-know-about-the-latest-tech', 'extreme-weather-surge-what-you-need-to-know-about-climate-change', 'global-economic-shifts-what-current-trends-mean-for-the-future'];
@@ -66,7 +67,7 @@ export function publisherLayout(route: string, body: string) {
   const topbar = $('header .hr').first();
   (topbar.length ? topbar : $('header > .wrap').first()).append(publisherMenu);
   $('a[href="/#tools"], a[href="#tools"]').attr('href', '/tools/');
-  $('.site-footer .fnote').text('Independent guides with linked references. Ask the Codex answers from our guide library.');
+  $('.site-footer .fnote').text('Independent RPG guides with linked references.');
   $('.ad').remove();
   $('header .logo .mark, .site-footer .logo .mark').replaceWith(
     '<img class="publisher-brand-mark" src="/brand/mark.png" width="28" height="28" alt="">',
@@ -126,19 +127,18 @@ export function publisherLayout(route: string, body: string) {
     $('section.rv').removeClass('rv').removeAttr('style');
     $('nav a[href="#tools"], nav a[href="#reads"]').remove();
     $('.hero .eyebrow').text('The RPG guide library');
-    $('.hero h1').html('Find your next <em>quest.</em>');
-    $('.hero .sub').text('Find a route through the area you’re in, learn a boss’s openings, or put together your next build. Pick up your walkthrough whenever you return.');
-    $('.hero .nowcard .badge').remove();
-    $('.hero .nowcard small').text('Featured guide');
-    $('.hero .nowcard p').text('Walkthroughs, boss strategies and endings');
+    $('.hero h1').html('Know your <em>next move.</em>');
+    $('.hero .sub').text('Find your way through a quest, learn a boss’s openings, or check what you can miss before the next chapter.');
     $('.trust').closest('section').remove();
-    $('.hero .trend').html('<span class="muted">Start here</span><a class="chip" href="/guides/elden-ring-first-hour/">First hour in Limgrave</a><a class="chip" href="/guides/persona-5-royal-palace-calendar/">Palace planning</a><a class="chip" href="/guides/clair-obscur-expedition-33-pictos-and-luminas/">Pictos and Luminas</a>');
-    $('#ask h2').text('Looking for a specific answer?');
-    $('#ask .lead').text('Ask about a quest, a fight, or a system. Open the matching guide section to read the full route.');
-    $('#ask .chat .msg, #ask > .wrap > p').remove();
-    $('#ask .eyebrow').text('Ask the Codex');
-    $('.hero .nowcard a').first().attr('href', '/games/elden-ring/');
-    $('.hero .nowcard a').last().attr('href', '/games/elden-ring/boss/');
+    $('.hero .trend').html('<a class="chip" href="/walkthroughs/">Walkthroughs</a><a class="chip" href="/missables/">Missables for all 30 games</a><a class="chip" href="#dispatch-heading">Latest gaming news</a>');
+    const spotlight = dailySpotlight();
+    const spotlightCard = $('.hero .nowcard');
+    spotlightCard.attr({ 'aria-label': 'Daily guide spotlight', 'data-daily-spotlight': spotlight.game }).addClass('daily-feature')
+      .html('<div class="daily-feature-art"><img alt="" width="540" height="304" decoding="async"></div><div class="daily-feature-copy"><small>Daily guide spotlight</small><h2></h2><p></p><a class="btn ghost" href="/missables/">Open the checklist →</a></div>');
+    spotlightCard.find('img').attr('src', gameArt(spotlight.game).image).attr('loading', 'lazy');
+    spotlightCard.find('h2').text(spotlight.title);
+    spotlightCard.find('p').text(spotlight.summary);
+    spotlightCard.find('a').attr('href', '/games/' + spotlight.game + '/missables/');
     $('header .mega span').each((_, el) => {
       const placeholder = $(el);
       if (!placeholder.find('span').length) placeholder.remove();
@@ -148,7 +148,6 @@ export function publisherLayout(route: string, body: string) {
     $('.publisher-hero-field .publisher-wordmark').remove();
     $('.publisher-hero-field .publisher-backdrop').attr('decoding', 'sync').wrap('<picture></picture>')
       .before('<source media="(max-width: 640px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">');
-    addImage($('.ncart'), 'elden-ring');
 
     $('#lib h2').text('Explore by genre');
     $('#lib .row').append('<a class="chip" href="/games/">Open the game directory →</a>');
@@ -177,7 +176,6 @@ export function publisherLayout(route: string, body: string) {
     }
     const jumps = $('<nav class="wrap publisher-jumpbar" aria-label="Explore IRPGUniverse"><a href="#reading-routes">Reading routes</a><a href="/walkthroughs/">All walkthroughs</a><a href="#dispatch-heading">Gaming news</a><a href="/settings/">Game settings</a><a href="/tools/" data-resume-home>Track your progress</a></nav>');
     $('.hero').after(jumps);
-    jumps.after(shelf);
     const routes = $('<section id="reading-routes" class="wrap publisher-shelf" aria-labelledby="reading-routes-title"><div class="row"><h2 id="reading-routes-title">Follow a reading route</h2></div><div class="publisher-reading-grid"></div></section>');
     for (const route of readingRoutes) {
       const card = $('<article class="card publisher-reading-card"></article>').appendTo(routes.find('.publisher-reading-grid'));
@@ -189,9 +187,8 @@ export function publisherLayout(route: string, body: string) {
       for (const [label, href] of route.stops) list.append($('<li>').append($('<a>').attr('href', href).text(label)));
     }
     const dispatch = studioDispatches();
-    shelf.after(editorialShelf(4, true), dispatch);
-    jumps.find('a[href="#dispatch-heading"]').attr('href', '#editorial-title');
-    dispatch.after(routes);
+    const editorials = editorialShelf(4, true);
+    jumps.after(dispatch, shelf, editorials, routes);
     const notes = $('<section id="field-notes" class="wrap publisher-shelf"></section>');
     notes.append('<div class="row"><h2>Field notes</h2><a class="chip" href="/guides/">All field notes →</a></div>');
     const noteCards = $('<div class="publisher-shelf-grid publisher-note-grid"></div>').appendTo(notes);
@@ -214,7 +211,7 @@ export function publisherLayout(route: string, body: string) {
         .attr('src', post.image), $('<h3>').text(post.title), $('<p>').text(post.answer));
       restoredCards.append(card);
     }
-    $('#ask').after(archive);
+    notes.after(archive);
     $('header nav a[href="/news/"]').after('<a href="#field-notes">Field notes</a>');
     const realmGames = ['elden-ring', 'baldurs-gate-3', 'cyberpunk-2077', 'ff7-rebirth', 'ffxiv', 'stardew-valley'];
     $('#realms .realm').each((index, el) => {

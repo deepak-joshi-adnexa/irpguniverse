@@ -100,12 +100,12 @@ for (const file of files.filter(path => path.endsWith('.html'))) {
   });
   $('button, a').filter((_, node) => $(node).text().trim() === 'Cookie settings').attr('data-cookie-settings', '');
   $('#ck').remove();
+  $('header a[href="/#ask"]').attr('href', '/missables/').removeClass('ai').text('Missables');
+  $('.tabbar a[href="#ask"]').attr('href', '/missables/').html('✓<span>Missables</span>');
+  $('#ask, #askf, .askbox, a[href="/#ask"], a[href="#ask"]').remove();
   if (file === 'index.html') {
     $('.sbtn').removeAttr('aria-label').attr('data-focus-search', '').find('kbd').attr('aria-hidden', 'true');
-    $('.mode').attr({ role: 'group', 'aria-label': 'Guide search mode' }).find('button').each((_, node) => {
-      const button = $(node);
-      button.removeAttr('role').attr('aria-pressed', String(button.attr('data-m') === 'search'));
-    });
+    $('.mode').remove();
     for (const game of sourceData.games) {
       const card = $('<a class="card game"><div class="cv"><h4></h4></div><div class="meta"></div></a>');
       card.attr({ href: '/games/' + game.slug + '/', 'data-genre': game.genre });
@@ -113,10 +113,9 @@ for (const file of files.filter(path => path.endsWith('.html'))) {
       card.find('.meta').text(game.genre);
       $('#grid').append(card);
     }
-    $('#askf').attr('data-ask', '').find('input').attr({ name: 'question', minlength: '3', maxlength: '500', required: '' });
-    $('#askf').append('<div role="status"></div>');
     $('.msg').remove();
-    $('#hs').attr({ action: '/search/', method: 'get' }).find('input').attr('name', 'q');
+    $('#hs').removeAttr('data-m').attr({ action: '/search/', method: 'get' })
+      .find('input').attr({ name: 'q', 'aria-label': 'Search guides', placeholder: 'Search a game, boss, or quest' });
   }
   if (file === 'games/index.html') {
     $('article').each((_, node) => {

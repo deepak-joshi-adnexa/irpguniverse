@@ -10,8 +10,3 @@ export const contactSchema = z.object({
   renderedAt: z.number().int().refine(time => Date.now() - time >= 3000 && Date.now() - time < 86400000),
 }).strict();
 export const newsletterSchema = z.object({ email, consent }).strict();
-export const askSchema = z.object({
-  question: z.string().trim().min(3).max(500),
-  game: z.string().regex(/^[a-z0-9-]+$/).optional(),
-  stage: z.number().int().nonnegative().optional(),
-}).strict();

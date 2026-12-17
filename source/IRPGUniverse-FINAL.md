@@ -2891,15 +2891,15 @@ Legal pages use the same navbar, so visitors never feel they've left the site.
 
 ### Privacy policy
 
-> **The short version:** you can read every guide without an account. We collect as little as we can: basic visit data, your email only if you join the newsletter or contact us, and what you type into Ask the Codex. Your reading progress stays in your own browser. Ads and analytics use cookies only with your consent where the law requires it. You can ask us to see or delete your data at any time.
+> **The short version:** you can read every guide without an account. We collect as little as we can: basic visit data, your email only if you join the newsletter or contact us. Your reading progress stays in your own browser. Ads and analytics use cookies only with your consent where the law requires it. You can ask us to see or delete your data at any time.
 
-**Last updated:** 9 December 2026
+**Last updated:** 17 December 2026
 **Website:** IRPGUniverse (https://www.irpguniverse.com)
 **Operated by:** AdNexa Tech, India ("we", "us")
 **Privacy contact:** support@adnexatech.in · +91 74099 32257
 
 #### 1. Who this policy covers
-This policy explains how we handle personal data when you visit IRPGUniverse, read our guides, use our tools (build planner, missables checklist, Which RPG next?), use Ask the Codex, join our newsletter or contact us. It does not cover other websites we link to, such as game publishers or official patch notes.
+This policy explains how we handle personal data when you visit IRPGUniverse, read our guides, use our tools (build planner, missables checklist, Which RPG next?), join our newsletter or contact us. It does not cover other websites we link to, such as game publishers or official patch notes.
 
 #### 2. What we collect
 
@@ -2909,10 +2909,9 @@ This policy explains how we handle personal data when you visit IRPGUniverse, re
 | Cookie and similar IDs | When you allow analytics or ad cookies | Measure use, show and limit ads, prevent ad fraud |
 | Email address | You join the newsletter | Send the weekly email |
 | Name, email, topic, message, optional game | You use the contact form | Reply to you; act on corrections, privacy or copyright requests |
-| Questions you type into Ask the Codex | You use Ask the Codex | Answer the question from our guides; improve answers |
 | Theme, saved guides, reading progress, checklist ticks, "Seen it" endings | You use these features | Stored **only in your browser** (local storage); we do not receive them |
 
-We do not ask for and do not want sensitive data (health, religion, government IDs, payment card details). Please don't type personal details into Ask the Codex or the contact form beyond what's needed.
+We do not ask for and do not want sensitive data (health, religion, government IDs, payment card details). Please don't type personal details into the contact form beyond what's needed.
 
 #### 3. How we use your data and our legal bases
 - **Running the site and keeping it secure** (legitimate interests).
@@ -2920,16 +2919,12 @@ We do not ask for and do not want sensitive data (health, religion, government I
 - **Advertising**, which pays for free guides (consent where required).
 - **Newsletter** (consent; unsubscribe link in every email).
 - **Replying to messages and handling requests** (legitimate interests, or to meet a legal duty).
-- **Ask the Codex**: answering your question (to provide the service you asked for) and reviewing anonymised questions to improve guides (legitimate interests).
 - **Legal duties**: tax, accounting, responding to lawful requests.
 
 We do not sell your personal data for money. Where ad cookies count as "selling" or "sharing" under US state laws, you can opt out (see section 9).
 
-#### 4. Ask the Codex (AI)
-- Answers are generated from our own published guides, and every answer links to its source section.
-- Your question and the answer are processed by our AI service provider a third-party AI model provider under a contract that bars it from using your data to train its own models.
-- We keep question logs for up to **90 days**, then delete them or keep only anonymised counts (for example "200 people asked about Malenia").
-- AI answers can be wrong. The linked guide is the source; for anything important, read the guide.
+#### 4. Guide search
+Your browser searches an index of published guides.
 
 #### 5. Cookies and similar tech
 We use three kinds. Full list and controls: **Cookie policy**.
@@ -2947,7 +2942,6 @@ Theme, saved guides and progress use your browser's local storage, not cookies, 
 - **Fonts**: pages load fonts from Google Fonts, which receives your IP address.
 - **Analytics** (Google Analytics 4) and **advertising partners** (as listed in our `ads.txt`), only with consent where required.
 - **Email service** (our newsletter provider): to send the newsletter.
-- **AI service** (our AI model provider): to answer Ask the Codex questions.
 - **Authorities**: when the law requires it.
 - **A buyer or successor** if the site is sold; this policy keeps applying.
 
@@ -2962,7 +2956,7 @@ Our providers may process data outside your country, including in the United Sta
 |---|---|
 | Server logs | 30 days |
 | Analytics | Up to 14 months |
-| Ask the Codex logs | 90 days, then anonymised |
+| Any questions submitted to the former guide assistant | Up to 90 days, then anonymised |
 | Contact messages | 2 years after the last reply |
 | Newsletter email | Until you unsubscribe |
 | Legal and accounting records | As long as the law requires |
@@ -3003,7 +2997,7 @@ Privacy: support@adnexatech.in
 
 > **The short version:** read and share our guides freely for personal use; don't copy them wholesale. Guides are checked carefully but can be wrong. Be decent in anything you send us. We're not affiliated with game publishers.
 
-**Last updated:** 9 December 2026
+**Last updated:** 17 December 2026
 **Operated by:** AdNexa Tech, India
 
 #### 1. Accepting these terms
@@ -3024,8 +3018,8 @@ Game names, logos, characters and official art belong to their publishers. We us
 #### 5. Accuracy
 We play, check and mark every guide (✅ checked, ⚠ being checked), but games change with patches and mistakes happen. Guides are provided "as is". Always keep backup saves before big choices. Found an error? Use *Suggest a fix* or the contact page.
 
-#### 6. Ask the Codex (AI)
-Ask the Codex answers from our guides and links to its sources, but AI can be wrong or incomplete. Don't rely on it for anything outside gaming. Don't type personal or sensitive information into it. Don't try to make it produce harmful or illegal content.
+#### 6. Guide search
+Use guide search to find published walkthroughs, builds, and news. Check the sources linked from each guide.
 
 #### 7. Cheats, mods and fair play
 We only publish official cheat codes, settings, single-player console commands and single-player mods. We never publish hacks for online games. Using mods may break a game's own terms or void support; you use them at your own risk.
@@ -3128,7 +3122,6 @@ Help every player finish the RPGs they love, without spoilers they didn't ask fo
 - **Checked, and marked:** every guide shows what's verified (✅) and what's still being checked (⚠).
 - **Answer first:** every page opens with the short answer.
 - **Spoilers are opt-in.**
-- **AI that cites:** Ask the Codex only answers from our guides and links to them.
 
 #### The team
 IRPGUniverse is run by AdNexa Tech's editorial team of RPG players. Each guide shows its writer and the date it was last checked.
@@ -3178,8 +3171,7 @@ We fix mistakes quickly and note significant corrections at the bottom of the pa
 
 #### How we use AI
 - People write and check every guide.
-- AI helps with search, Ask the Codex and first drafts of summaries; an editor reviews anything published.
-- AI answers always cite the guide they come from.
+- AI can assist with early drafts of summaries. Published guides include links to their sources.
 
 #### Cheats and fair play
 Only official codes, settings, single-player commands and single-player mods. Never online hacks.
@@ -3220,8 +3212,6 @@ IRPGUniverse is not affiliated with, endorsed or sponsored by any game developer
 #### Accuracy
 Guides are checked carefully but games change. Content is provided "as is" without warranty. Keep backup saves before major choices.
 
-#### AI answers
-Ask the Codex can be wrong; the linked guide is the source.
 
 #### External links
 We aren't responsible for content on sites we link to.
