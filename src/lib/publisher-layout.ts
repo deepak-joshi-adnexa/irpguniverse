@@ -127,7 +127,7 @@ export function publisherLayout(route: string, body: string) {
     $('section.rv').removeClass('rv').removeAttr('style');
     $('nav a[href="#tools"], nav a[href="#reads"]').remove();
     $('.hero .eyebrow').text('The RPG guide library');
-    $('header .sbtn').attr('aria-label', 'Search guides').find('span').text('⌕ Search guides');
+    $('header .sbtn').attr('aria-label', 'Search guides').find('span').text('Search guides');
     $('.hero h1').html('Know your <em>next move.</em>');
     $('.hero .sub').text('Find your way through a quest, learn a boss’s openings, or check what you can miss before the next chapter.');
     $('.trust').closest('section').remove();
