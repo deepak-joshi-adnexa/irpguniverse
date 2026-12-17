@@ -15,10 +15,6 @@ const css = stylesheets.map(file => {
   return file === '/fonts/type.css' && homepage
     ? css.replaceAll('font-display: swap', 'font-display: optional') : css;
 }).join('\n');
-const mobileHero = homepage ? readFileSync('public/game-art/elden-ring-mobile.webp').toString('base64') : '';
-const mobileHeroCss = mobileHero ? `@media(max-width:640px){.publisher-home .hero{
-  background:linear-gradient(90deg,#101019ed,#1010199e),url(data:image/webp;base64,${mobileHero}) center/cover no-repeat,#101019
-}.publisher-hero-field{display:none}}` : '';
 ---
 <!doctype html>
 <html lang="en">
@@ -41,7 +37,7 @@ const mobileHeroCss = mobileHero ? `@media(max-width:640px){.publisher-home .her
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/brand/favicon.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
-  <style is:inline set:html={css + mobileHeroCss}></style>
+  <style is:inline set:html={css}></style>
   {schema.map(item => <script type="application/ld+json" set:html={JSON.stringify(item).replaceAll('<', '\\u003c')} />)}
 </head>
 <body data-ga={process.env.GA4_ID}>

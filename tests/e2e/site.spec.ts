@@ -150,11 +150,21 @@ test('ads remain disabled with a stale opt-in and after accepting cookies', asyn
     .toEqual(['placeholder.example.com, placeholder, DIRECT, placeholder']);
 });
 
-test('homepage reading routes and newsroom are available before JavaScript', async ({ browser }) => {
+test('homepage game worlds, reading routes and newsroom are available before JavaScript', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 844 } });
   try {
     const page = await context.newPage();
     await page.goto('/');
+    const worlds = page.getByRole('navigation', { name: 'Featured game worlds' });
+    const games = worlds.getByRole('link');
+    await expect(games).toHaveCount(6);
+    expect(await games.evaluateAll(links => links.map(link => link.getAttribute('href')))).toEqual([
+      '/games/elden-ring/', '/games/baldurs-gate-3/', '/games/monster-hunter-wilds/',
+      '/games/clair-obscur-expedition-33/', '/games/ffxiv/', '/games/stardew-valley/',
+    ]);
+    expect(await worlds.locator('img').evaluateAll(images =>
+      Promise.all(images.map(image => (image as HTMLImageElement).decode()))
+        .then(() => images.every(image => (image as HTMLImageElement).naturalWidth > 0)))).toBe(true);
     const routes = page.locator('#reading-routes');
     await expect(routes.locator('article')).toHaveCount(3);
     await expect(routes.locator('ol a')).toHaveCount(9);
@@ -164,6 +174,9 @@ test('homepage reading routes and newsroom are available before JavaScript', asy
     await expect(page.locator('main.publisher-home .ad')).toHaveCount(0);
     await routes.getByRole('link', { name: 'Open the Community Center' }).click();
     await expect(page.getByRole('heading', { name: /How to start the Community Center/ })).toBeVisible();
+    await page.goBack();
+    await worlds.getByRole('link', { name: /Final Fantasy XIV/ }).click();
+    await expect(page.getByRole('heading', { name: 'Final Fantasy XIV', exact: true })).toBeVisible();
   } finally {
     await context.close();
   }

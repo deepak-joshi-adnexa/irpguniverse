@@ -60,6 +60,15 @@ const featuredGames = [
   ['hades-ii', 'Hades II', 'Find a build for your next run'],
 ] as const;
 
+const gameWorlds = [
+  ['elden-ring', 'Elden Ring', 'Soulslike'],
+  ['baldurs-gate-3', 'Baldur’s Gate 3', 'Party RPG'],
+  ['monster-hunter-wilds', 'Monster Hunter Wilds', 'Action RPG'],
+  ['clair-obscur-expedition-33', 'Clair Obscur: Expedition 33', 'Turn-based RPG'],
+  ['ffxiv', 'Final Fantasy XIV', 'MMO'],
+  ['stardew-valley', 'Stardew Valley', 'Cozy sim'],
+] as const;
+
 export function publisherLayout(route: string, body: string) {
   const slug = route.startsWith('/games/') ? route.split('/')[2]
     : ['/game/', '/boss/', '/build/', '/endings/'].includes(route) ? 'elden-ring' : '';
@@ -126,16 +135,41 @@ export function publisherLayout(route: string, body: string) {
     $('.stats, .scrollcue, .ticker, #continue, #tools, #reads, #news, #feat, .social, .hero .art').remove();
     $('section.rv').removeClass('rv').removeAttr('style');
     $('nav a[href="#tools"], nav a[href="#reads"]').remove();
-    $('.hero .eyebrow').text('The RPG guide library');
     $('header .sbtn').removeAttr('aria-label').text('Search guides');
-    $('.hero h1').html('Know your <em>next move.</em>');
-    $('.hero .sub').text('Find your way through a quest, learn a boss’s openings, or check what you can miss before the next chapter.');
     $('.trust').closest('section').remove();
-    $('.hero .trend').html('<a class="chip" href="/walkthroughs/">Walkthroughs</a><a class="chip" href="/missables/">Missables for all 30 games</a><a class="chip" href="#dispatch-heading">Latest gaming news</a>');
+    const universe = $(`<section class="hero universe-hero" aria-labelledby="universe-title">
+      <div class="wrap">
+        <div class="universe-intro">
+          <div>
+            <h1 id="universe-title">Choose your <em>world.</em></h1>
+            <p>Find your next game or pick up where you left off. Walkthroughs, boss tactics, builds and missables across 30 worlds.</p>
+          </div>
+          <div class="universe-actions">
+            <a class="universe-directory" href="/games/">Browse all 30 games <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <nav class="universe-worlds" aria-label="Featured game worlds"></nav>
+      </div>
+    </section>`);
+    universe.find('.universe-actions').prepend($('.hero #hs'));
+    for (const [game, name, genre] of gameWorlds) {
+      const art = '/worlds/' + game;
+      const card = $('<a class="universe-world"></a>').attr('href', '/games/' + game + '/');
+      card.append(
+        $('<img alt="" width="384" height="512" decoding="async">').attr({
+          src: art + '-240.webp',
+          srcset: art + '-240.webp 240w, ' + art + '.webp 384w',
+          sizes: '(max-width: 640px) 28vw, (max-width: 1020px) 31vw, 180px',
+        }),
+        $('<span class="universe-world-arrow" aria-hidden="true">↗</span>'),
+        $('<span class="universe-world-label"></span>').append($('<small>').text(genre), $('<b>').text(name)),
+      );
+      universe.find('.universe-worlds').append(card);
+    }
+    $('.hero').replaceWith(universe);
     const spotlight = dailySpotlight();
-    const spotlightCard = $('.hero .nowcard');
-    spotlightCard.attr({ 'aria-label': 'Daily guide spotlight', 'data-daily-spotlight': spotlight.game }).addClass('daily-feature')
-      .html('<div class="daily-feature-art"><img alt="" width="540" height="304" decoding="async"></div><div class="daily-feature-copy"><small></small><h2></h2><p></p><a class="btn ghost" href="/missables/">Open the checklist →</a></div>');
+    const spotlightCard = $('<aside class="wrap publisher-daily" aria-label="Daily guide spotlight"><div class="daily-feature"><div class="daily-feature-art"><img alt="" width="160" height="120" decoding="async"></div><div class="daily-feature-copy"><small></small><h2></h2><p></p></div><a class="btn ghost" href="/missables/">Open the checklist →</a></div></aside>')
+      .attr('data-daily-spotlight', spotlight.game);
     spotlightCard.find('img').attr('src', gameArt(spotlight.game).image).attr('loading', 'lazy');
     spotlightCard.find('small').text(spotlightLabel(spotlight));
     spotlightCard.find('h2').text(spotlight.title);
@@ -145,11 +179,6 @@ export function publisherLayout(route: string, body: string) {
       const placeholder = $(el);
       if (!placeholder.find('span').length) placeholder.remove();
     });
-    $('.hero').append($('<div>').addClass('publisher-hero-field').attr('aria-hidden', 'true'));
-    addImage($('.publisher-hero-field'), 'elden-ring', true);
-    $('.publisher-hero-field .publisher-wordmark').remove();
-    $('.publisher-hero-field .publisher-backdrop').attr('decoding', 'sync').wrap('<picture></picture>')
-      .before('<source media="(max-width: 640px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">');
 
     $('#lib h2').text('Explore by genre');
     $('#lib .row').append('<a class="chip" href="/games/">Open the game directory →</a>');
@@ -190,7 +219,7 @@ export function publisherLayout(route: string, body: string) {
     }
     const dispatch = studioDispatches();
     const editorials = editorialShelf(4, true);
-    jumps.after(dispatch, shelf, editorials, routes);
+    jumps.after(dispatch, spotlightCard, shelf, editorials, routes);
     const notes = $('<section id="field-notes" class="wrap publisher-shelf"></section>');
     notes.append('<div class="row"><h2>Field notes</h2><a class="chip" href="/guides/">All field notes →</a></div>');
     const noteCards = $('<div class="publisher-shelf-grid publisher-note-grid"></div>').appendTo(notes);
