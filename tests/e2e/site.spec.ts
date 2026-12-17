@@ -120,6 +120,14 @@ test('the retired assistant is absent from public pages', async ({ page, request
   expect(retired.status()).toBe(410);
 });
 
+test('the desktop header search button focuses the guide search field', async ({ page }) => {
+  await page.setViewportSize({ width: 1024, height: 900 });
+  await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Search guides', exact: true }).click();
+  await expect(page.getByRole('textbox', { name: 'Search guides', exact: true })).toBeFocused();
+});
+
 test('ads remain disabled with a stale opt-in and after accepting cookies', async ({ page, request }) => {
   await page.addInitScript(() => localStorage.setItem('irpg-consent','{"analytics":false,"ads":true}'));
   const adRequests: string[] = [];
