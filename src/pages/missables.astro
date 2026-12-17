@@ -1,0 +1,25 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { gameArt } from '../lib/game-art';
+
+const games = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data.name]));
+const guides = (await getCollection('missables')).map(({ data }) => {
+  const name = games.get(data.id);
+  if (!name) throw new Error('Missables guide references an unknown game: ' + data.id);
+  return { ...data, name };
+}).sort((a, b) => a.name.localeCompare(b.name));
+---
+<Base title="RPG Missables and Point-of-No-Return Checklists" description="Check which quests, items and routes can close before you pass the next story milestone in an RPG." styles={['/pages.css', '/polish.css']}>
+  <main class="wrap runtime-section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › RPG missables</nav>
+    <h1>RPG missables</h1>
+    <p class="publisher-page-lead">Check what you can lose access to before the next chapter, quest or season. Open only the checks relevant to your playthrough.</p>
+    <div class="publisher-shelf-grid publisher-note-grid">
+      {guides.map(guide => <a class="card publisher-pick" href={'/games/' + guide.id + '/missables/'}>
+        {gameArt(guide.id).image && <img class="publisher-archive-thumb" src={gameArt(guide.id).image} alt="" loading="lazy" decoding="async" />}
+        <h2>{guide.name}</h2><p>{guide.answer}</p>
+      </a>)}
+    </div>
+  </main>
+</Base>

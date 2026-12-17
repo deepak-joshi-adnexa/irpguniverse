@@ -6,12 +6,13 @@ import { gameArt } from '../../../lib/game-art';
 import starts from '../../../content/game-starts.json';
 export async function getStaticPaths() {
   const notes = (await getCollection('fieldNotes')).map(({ data }) => data);
+  const missables = new Set((await getCollection('missables')).map(({ data }) => data.id));
   const codex = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data]));
   return (await getCollection('games')).map(({ data }) => ({
-    params: { slug: data.slug }, props: { ...data, entry: codex.get(data.slug), notes: notes.filter(note => note.game === data.slug) },
+    params: { slug: data.slug }, props: { ...data, entry: codex.get(data.slug), notes: notes.filter(note => note.game === data.slug), hasMissables: missables.has(data.slug) },
   }));
 }
-const { slug, title, sections, entry, notes } = Astro.props;
+const { slug, title, sections, entry, notes, hasMissables } = Astro.props;
 const name = entry?.name ?? title;
 const path = '/games/' + slug + '/';
 const canonical = new URL(path, Astro.site).href;
@@ -46,6 +47,7 @@ const breadcrumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',it
       <a class="card" href={path + 'build/'}><b>Character builds</b><span>Gear and progression →</span></a>
       <a class="card" href={path + 'endings/'}><b>Ending routes</b><span>Requirements and choices →</span></a>
       <a class="card" href={path + 'settings/'}><b>Settings and accessibility</b><span>Controls, display and difficulty →</span></a>
+      {hasMissables && <a class="card" href={path + 'missables/'}><b>Missables checklist</b><span>Quests, items and decisions to check →</span></a>}
     </nav>
     <section class="publisher-hub-walkthrough" aria-labelledby="walkthrough">
       <div class="publisher-walkthrough-heading"><h2 id="walkthrough">Walkthrough</h2>{stages[0] && <a class="btn ghost" data-resume-guide={slug} href={path + "stage/" + startingStage.number + "/"}>Start walkthrough</a>}</div>

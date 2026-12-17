@@ -1,0 +1,71 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import GameBanner from '../../../components/GameBanner.astro';
+import { gameArt } from '../../../lib/game-art';
+
+export async function getStaticPaths() {
+  const games = new Map((await getCollection('codex')).map(({ data }) => [data.slug, data.name]));
+  return (await getCollection('missables')).map(({ data: guide }) => {
+    const game = games.get(guide.id);
+    if (!game) throw new Error('Missables guide references an unknown game: ' + guide.id);
+    return { params: { slug: guide.id }, props: { game, guide } };
+  });
+}
+
+const { game, guide } = Astro.props;
+const slug = guide.id;
+const hub = '/games/' + slug + '/';
+const title = game + ' Missables Checklist';
+const art = gameArt(slug).image;
+const trail = [['Home', '/'], ['RPG missables', '/missables/'], [title, Astro.url.pathname]];
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'Article', headline: title, description: guide.answer,
+    mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+    image: art && new URL(art, Astro.site).href,
+    about: { '@type': 'VideoGame', name: game, url: new URL(hub, Astro.site).href },
+    author: { '@type': 'Organization', name: 'IRPGUniverse', url: new URL('/legal/about/', Astro.site).href },
+    citation: [...new Set(guide.checks.flatMap(check => check.sources.map(source => source.url)))],
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: trail.map(([name, path], index) => ({
+      '@type': 'ListItem', position: index + 1, name, item: new URL(path, Astro.site).href,
+    })),
+  },
+];
+---
+<Base {title} description={guide.answer} {schema} article styles={['/pages.css', '/polish.css']}>
+  <main class="wrap runtime-section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/missables/">RPG missables</a> › <a href={hub}>{game}</a></nav>
+    <GameBanner {slug} title={game} />
+    <article class="publisher-field-note">
+      <h1>{title}</h1>
+      <p class="publisher-answer">{guide.answer}</p>
+      <p class="muted">Open a checkpoint for the deadline, steps, and recovery options. Your checkmarks are saved in this browser.</p>
+      <div class="publisher-specialist-list">
+        {guide.checks.map(check => <details class="publisher-specialist-card">
+          <summary>{check.window}</summary>
+          <div data-pagefind-ignore>
+            <h2>{check.title}</h2>
+            <p><strong>Deadline.</strong> {check.deadline}</p>
+            <ol>{check.steps.map(step => <li>{step}</li>)}</ol>
+            <p><strong>If you missed it.</strong> {check.recovery}</p>
+            <h3>Sources</h3>
+            <ul>{check.sources.map(source => <li><a href={source.url}>{source.label}</a></li>)}</ul>
+            <label class="publisher-tool-step">
+              <input type="checkbox" data-guide-progress={'missables:' + slug + ':' + check.id} />
+              <span>Mark this checkpoint complete</span>
+            </label>
+          </div>
+        </details>)}
+      </div>
+    </article>
+    <nav class="publisher-guide-links" aria-label={'More guides for ' + game}>
+      <a class="card" href={hub + '#walkthrough'}><b>Walkthrough</b><span>Find your current chapter →</span></a>
+      <a class="card" href={hub + 'endings/'}><b>Ending requirements</b><span>Review the route you want →</span></a>
+      <a class="card" href="/missables/"><b>All missables</b><span>Browse the checklists →</span></a>
+    </nav>
+  </main>
+</Base>

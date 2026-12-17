@@ -10,6 +10,7 @@ const notes = await getCollection('fieldNotes');
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › Field notes</nav>
     <h1>Field notes</h1>
     <p>Practical answers to questions that come up while you play.</p>
+    <nav class="runtime-nav" aria-label="More guide collections"><a href="/missables/">RPG missables checklists</a><a href="/settings/">Game settings</a></nav>
     <div class="publisher-shelf-grid publisher-note-grid">
       {notes.map(({ data: note }) => <a class="card publisher-pick" href={'/guides/' + note.id + '/'}>
         {gameArt(note.game).image && <img class="publisher-archive-thumb" src={gameArt(note.game).image} alt="" loading="lazy" decoding="async" />}

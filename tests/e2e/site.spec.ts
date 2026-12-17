@@ -8,7 +8,7 @@ const archive: { slug: string; title: string; image: string; wpId: number }[] = 
 const samples = ['/', '/games/', '/games/elden-ring/', '/games/elden-ring/stage/1/',
   '/games/elden-ring/boss/', '/games/elden-ring/build/', '/games/elden-ring/endings/',
   '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/walkthroughs/', '/guides/', '/guides/elden-ring-first-hour/', '/tools/',
-  '/archive/', '/how-edge-computing-is-redefining-data-processing/', '/settings/', '/games/elden-ring/settings/'];
+  '/archive/', '/how-edge-computing-is-redefining-data-processing/', '/settings/', '/games/elden-ring/settings/', '/missables/', '/games/elden-ring/missables/'];
 
 for (const url of samples) {
   test('serves ' + url, async ({ page }) => {
@@ -66,6 +66,29 @@ test('Pagefind searches the built guides', async ({ page }) => {
   await expect(search).toBeVisible();
   await search.fill('Margit');
   await expect(page.locator('.pagefind-ui__result').first()).toBeVisible();
+});
+
+test('missables checklist reveals details on request and remembers progress', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
+  await page.goto('/games/elden-ring/');
+  await page.getByRole('link', { name: /Missables checklist/ }).click();
+  await expect(page).toHaveURL(/\/games\/elden-ring\/missables\/$/);
+  const checkpoint = page.locator('article details').first();
+  const details = checkpoint.locator('summary');
+  await expect(checkpoint.locator('h2')).toBeHidden();
+  await details.press('Enter');
+  await expect(checkpoint.locator('h2')).toBeVisible();
+  await expect(checkpoint.locator('ol li')).toHaveCount(3);
+  await expect(checkpoint.getByRole('link', { name: /Seluvis quest sequence/ })).toBeVisible();
+  const checkbox = checkpoint.getByRole('checkbox', { name: 'Mark this checkpoint complete' });
+  await checkbox.check();
+  await page.reload();
+  await expect(checkpoint.locator('h2')).toBeHidden();
+  await details.press('Enter');
+  await expect(checkbox).toBeChecked();
+  await page.getByRole('link', { name: /All missables/ }).click();
+  await expect(page).toHaveURL(/\/missables\/$/);
+  await expect(page.getByRole('link', { name: /Elden Ring/ })).toBeVisible();
 });
 
 test('keyboard-accessible cookie controls and GPC', async ({ page }) => {

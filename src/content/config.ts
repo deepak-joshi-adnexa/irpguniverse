@@ -51,6 +51,16 @@ export const setupGuideSchema = z.object({
   sections: z.array(z.object({ id: guideKey, heading: text, text }).strict()).min(3).refine(uniqueEntries),
   sources: z.array(guideSource).min(1),
 }).strict();
+export const missablesGuideSchema = z.object({
+  id: guideKey,
+  answer: text,
+  checks: z.array(z.object({
+    id: guideKey, window: text, title: text, deadline: text,
+    steps: z.array(text).min(2),
+    recovery: text,
+    sources: z.array(guideSource).min(1),
+  }).strict()).min(2).refine(uniqueEntries),
+}).strict();
 export const newsSchema = z.object({
   id: text, date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), game: text, slug: z.string(),
   type: text, title: text, notes: z.array(text).min(1), source: text, checked: z.boolean(),

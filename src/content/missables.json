@@ -1,0 +1,582 @@
+[
+  {
+    "id": "elden-ring",
+    "answer": "Two base-game rewards have firm cutoffs. Check one NPC hand-in and one Leyndell pickup before advancing the relevant quests.",
+    "checks": [
+      {
+        "id": "seluvis-charm",
+        "window": "Liurnia quest hand-in",
+        "title": "Get the Magic Scorpion Charm from Seluvis",
+        "deadline": "Finish Seluvis’s reward steps before giving Ranni the Fingerslayer Blade.",
+        "steps": [
+          "Advance Seluvis’s puppet quest and follow his dialogue until he asks for Amber Starlight. Read his next line after each step so you know which part he is waiting on.",
+          "Collect Amber Starlight in Altus Plateau, in the valley with the statue northeast of the Altus Highway Junction Site of Grace. Bring it back to Seluvis and confirm the Magic Scorpion Charm is in your talismans.",
+          "After receiving the charm, continue Ranni’s quest whenever you are ready. You can make the blade hand-in without attempting the next part of Seluvis’s scheme."
+        ],
+        "recovery": "If you delivered the blade and lost access to Seluvis’s quest, the charm is unavailable from him on that cycle. An earlier save or another playthrough restores the quest opportunity.",
+        "sources": [
+          {
+            "label": "Eldenpedia’s Seluvis quest sequence",
+            "url": "https://eldenring.wiki.gg/wiki/Preceptor_Seluvis"
+          },
+          {
+            "label": "Eldenpedia’s Amber Starlight location",
+            "url": "https://eldenring.wiki.gg/wiki/Amber_Starlight"
+          }
+        ]
+      },
+      {
+        "id": "gransax",
+        "window": "Capital exploration",
+        "title": "Collect the Bolt of Gransax in Leyndell",
+        "deadline": "Pick up the weapon in the Royal Capital before defeating Maliketh, which changes the city.",
+        "steps": [
+          "Reach the Erdtree Sanctuary Site of Grace in Leyndell, Royal Capital. From there take the western exit, go down the stairs and ride the nearby lift down.",
+          "Follow the stairs to the railing beside the enormous spear lodged through the city. Drop carefully from the railing onto the lower ledge and climb along the spear to its glowing pickup.",
+          "Check your weapon inventory for Bolt of Gransax before continuing through Crumbling Farum Azula. It counts toward the Legendary Armaments achievement."
+        ],
+        "recovery": "If the Ashen Capital is already in place, the original pickup is gone for that cycle. Use a pre-Maliketh save or pick it up on another cycle.",
+        "sources": [
+          {
+            "label": "Eldenpedia’s Legendary Armaments reference",
+            "url": "https://eldenring.wiki.gg/wiki/Legendary_Armaments"
+          },
+          {
+            "label": "PowerPyx’s illustrated legendary weapon locations",
+            "url": "https://www.powerpyx.com/elden-ring-all-legendary-armament-locations/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "baldurs-gate-3",
+    "answer": "Resolve two rescues before moving away from the areas that trigger them. The Act 2 journal can leave the rescue on your list even when the next story transition is close.",
+    "checks": [
+      {
+        "id": "fire-rescue",
+        "window": "Act 1 burning inn",
+        "title": "Rescue Counsellor Florrick at Waukeen’s Rest",
+        "deadline": "Once you arrive at the fire and trigger the rescue, finish it before leaving the area or taking a Long Rest.",
+        "steps": [
+          "Go through the main entrance with the Flaming Fist and follow the objective toward the upper floor. Check health and movement before walking through burning floor tiles.",
+          "Break open the blocked doorway to Florrick’s room and make space for her to leave. Head out of the building and speak to her outside to confirm the rescue and claim the reward.",
+          "If you also want to save the other trapped person, return to the rescue while the incident is still active. Track that objective separately from Florrick’s rescue."
+        ],
+        "recovery": "If the inn is burned out and the rescue failed, reload a save from before you left the triggered scene to preserve both opportunities.",
+        "sources": [
+          {
+            "label": "Baldur’s Gate 3 Wiki on Waukeen’s Rest",
+            "url": "https://bg3.wiki/wiki/Waukeen%27s_Rest"
+          },
+          {
+            "label": "Baldur’s Gate 3 Wiki time-sensitive activities",
+            "url": "https://bg3.wiki/wiki/Time_sensitive_activities"
+          }
+        ]
+      },
+      {
+        "id": "prisoners",
+        "window": "Act 2 before the story threshold",
+        "title": "Free the prisoners at Moonrise Towers",
+        "deadline": "Rescue the prisoners before entering the Shadowfell through the Gauntlet of Shar’s point-of-no-return pool.",
+        "steps": [
+          "Visit Moonrise while the prison is still accessible. Go downstairs, speak to Wulbren and check the tiefling prisoners before picking an escape plan.",
+          "For the tunnel escape, give Wulbren a suitable blunt weapon and clear or manage the guards. Coordinate the timing so the prisoners can break the rear walls and head toward the boat.",
+          "Accompany or follow the escape to Last Light Inn as the quests direct. Speak to survivors and check both journal entries rather than assuming one rescue completes the other."
+        ],
+        "recovery": "If you already entered the Shadowfell and the prisoners are gone, reload before that transition. The rescue needs to happen during the earlier version of Moonrise.",
+        "sources": [
+          {
+            "label": "Baldur’s Gate 3 Wiki on rescuing Wulbren",
+            "url": "https://bg3.wiki/wiki/Rescue_Wulbren"
+          },
+          {
+            "label": "Baldur’s Gate 3 Wiki on rescuing the tieflings",
+            "url": "https://bg3.wiki/wiki/Rescue_the_Tieflings"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cyberpunk-2077",
+    "answer": "One optional rescue can change a later outcome. The final main-job warning also gives you a practical place to save before trying different routes.",
+    "checks": [
+      {
+        "id": "apartment-rescue",
+        "window": "During a late main-job escape",
+        "title": "Return for Takemura in Search and Destroy",
+        "deadline": "Act while escaping the apartment raid in Search and Destroy, before leaving the building.",
+        "steps": [
+          "After the floor collapses, take a detour toward the stairs instead of following the immediate exit waypoint. The default objective points out of the building.",
+          "Climb back toward the apartment and follow the optional rescue objective when it appears. Clear the enemies near Takemura and leave with him.",
+          "Check the job’s updated objective before leaving the area. The rescue matters if you later want the achievement associated with the Arasaka ending."
+        ],
+        "recovery": "A save before the raid or before leaving the building lets you retry the rescue. Returning to the building in free roam does not replay the event.",
+        "sources": [
+          {
+            "label": "PowerPyx Search and Destroy route",
+            "url": "https://www.powerpyx.com/cyberpunk-2077-search-and-destroy-walkthrough/"
+          },
+          {
+            "label": "Push Square’s Takemura rescue guide",
+            "url": "https://www.pushsquare.com/guides/cyberpunk-2077-how-to-save-takemura-in-search-and-destroy"
+          }
+        ]
+      },
+      {
+        "id": "embers",
+        "window": "Before the finale",
+        "title": "Make a manual save outside Embers",
+        "deadline": "Save and finish prerequisites before accepting the point-of-no-return prompt at the entrance to Embers in Nocturne Op55N1.",
+        "steps": [
+          "Check the Journal for side jobs tied to any finale approach you want to try. Completing a finale once cannot add prerequisites to the earlier story state.",
+          "Make a named manual save outside Embers and leave it untouched while trying different routes. Use a separate slot for later free-roam progress if you return.",
+          "Read the options the game offers after the credits. Returning to the point of no return lets you finish remaining jobs and try another ending if you meet its conditions."
+        ],
+        "recovery": "Reload the pre-Embers save if you need a route that the current finale does not offer. Finish its related jobs before entering again.",
+        "sources": [
+          {
+            "label": "Cyberpunk Wiki on Nocturne Op55N1",
+            "url": "https://cyberpunk.fandom.com/wiki/Nocturne_Op55N1"
+          },
+          {
+            "label": "PowerPyx’s Cyberpunk story choices guide",
+            "url": "https://www.powerpyx.com/cyberpunk-2077-story-choices-guide/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "persona-5-royal",
+    "answer": "Reserve time for two Confidants with November cutoffs. One opens a substantial part of Royal’s story and the other competes for limited evening slots.",
+    "checks": [
+      {
+        "id": "councillor",
+        "window": "School afternoons before mid-November",
+        "title": "Reach Councillor rank 9",
+        "deadline": "Raise Takuto Maruki’s Councillor Confidant to rank 9 by November 17.",
+        "steps": [
+          "Use Maruki’s school availability when his Confidant is open. Check the map and your messages for visits as the deadline approaches instead of assuming there will always be another afternoon.",
+          "Bring a Councillor Persona when you can and prioritise meetings that are ready to rank up. Take advantage of the school days before November to keep a buffer.",
+          "Confirm the Confidant menu shows rank 9 by the cutoff. Rank 10 is awarded by the story on November 18 when you met the requirement."
+        ],
+        "recovery": "If the deadline has passed below rank 9, reload an earlier calendar save or meet the requirement on a later run to reach Royal’s third semester.",
+        "sources": [
+          {
+            "label": "Push Square’s Royal third-semester requirements",
+            "url": "https://www.pushsquare.com/guides/persona-5-royal-endgame-how-to-unlock-persona-5-royals-new-semester"
+          }
+        ]
+      },
+      {
+        "id": "sun",
+        "window": "Sunday evenings before the election",
+        "title": "Finish Yoshida’s Sun Confidant",
+        "deadline": "Rank up Yoshida before his availability ends in November. Plan to finish by the last available Sunday evening, November 13.",
+        "steps": [
+          "Unlock Yoshida through his speeches in front of Shibuya Station and the related introduction through the beef bowl shop. Begin this chain early so you can use multiple Sundays.",
+          "Check your evening plans on Sundays and meet him at Station Square on nights when he is available. His meetings are spaced out by the calendar, so a late start gives you fewer chances.",
+          "Review the Confidant menu early in November to see how many ranks remain. Keep a save before any of your final available evenings if you are balancing several deadlines."
+        ],
+        "recovery": "Yoshida’s regular meetings end with his election schedule. Resume from an earlier save or plan his Sunday slots in another playthrough.",
+        "sources": [
+          {
+            "label": "Persona 5 Royal Confidant availability and cutoffs",
+            "url": "https://gameland.gg/persona-5-royal-confidant-guide-who-is-missable-who-to-focus/"
+          },
+          {
+            "label": "Royal Confidant Priority Planner",
+            "url": "https://www.ibunroku.com/p5r/confidant-planner"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "witcher-3",
+    "answer": "Before the main story closes earlier quest lines, check the masquerade tournament and the political side jobs you want to follow.",
+    "checks": [
+      {
+        "id": "garden-gwent",
+        "window": "Novigrad masquerade",
+        "title": "Play the Gwent tournament at the Vegelbud party",
+        "deadline": "Complete the optional card matches during A Matter of Life and Death, while you can still explore the party.",
+        "steps": [
+          "Go to the card tables at the Vegelbud estate before pushing ahead with Triss’s objective. Join the small Gwent tournament when offered.",
+          "Win all three matches to collect the event’s cards. If the first deck struggles, adjust it in the party and use a save from before the tournament where practical.",
+          "Check your collection for Milva, Vampire: Bruxa and Dandelion before leaving the estate or advancing the evening."
+        ],
+        "recovery": "Return to a save from before or during the party to play the tournament. Finish the games before leaving the estate on that save.",
+        "sources": [
+          {
+            "label": "Witcher Wiki’s Vegelbud quest and tournament reference",
+            "url": "https://witcher.fandom.com/wiki/A_Matter_of_Life_and_Death_%28The_Witcher_3%29"
+          }
+        ]
+      },
+      {
+        "id": "political-route",
+        "window": "Before the main-story island warning",
+        "title": "Keep the route to Reason of State open",
+        "deadline": "Finish the earlier political side quests before departing for the Isle of Mists.",
+        "steps": [
+          "Check the quest journal for A Deadly Plot, An Eye for an Eye and Redania’s Most Wanted. Work through each and complete its hand-in before the island trip.",
+          "Save before leaving for the Isle of Mists and confirm the three quests are in the completed list. An accepted quest can still fail at the transition if its objectives are open.",
+          "Later, during Blindingly Obvious, use the conversation path that gives Dijkstra information about the emperor to move past the encounter without attacking him. This keeps the conditions for Reason of State in place."
+        ],
+        "recovery": "Use a pre-island save for unfinished prerequisites, or a save before the relevant Blindingly Obvious conversation if that is where the route closed.",
+        "sources": [
+          {
+            "label": "Witcher Wiki’s Reason of State conditions",
+            "url": "https://witcher.fandom.com/wiki/Reason_of_State"
+          },
+          {
+            "label": "Witcher Wiki’s decision checklist",
+            "url": "https://witcher.fandom.com/wiki/The_Witcher_3_decision_checklist"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lies-of-p",
+    "answer": "Plan the ending choices before the final encounters, then check the Hotel once more before starting another cycle.",
+    "checks": [
+      {
+        "id": "humanity",
+        "window": "After the bridge encounter at Arche Abbey",
+        "title": "Check Humanity before speaking with Sophia",
+        "deadline": "Make the Humanity check before resolving Sophia’s scene after Laxasia if you want the Rise of P route.",
+        "steps": [
+          "After defeating Laxasia, stop before going into Sophia’s room. If you still need Humanity, revisit available character quests and listen to eligible records at Hotel Krat.",
+          "PowerPyx uses the highest Humanity message as a practical cue for this route. Once you reach that level, choose to give Sophia peace and check the visual change that follows.",
+          "Continue toward the final choice, refuse to hand over the heart and defeat Nameless Puppet. The Sophia choice and Humanity condition both matter for this outcome."
+        ],
+        "recovery": "If the Sophia choice is already recorded, an earlier save or another playthrough is needed to make a different choice.",
+        "sources": [
+          {
+            "label": "PowerPyx’s Lies of P ending conditions",
+            "url": "https://www.powerpyx.com/lies-of-p-all-endings-guide/"
+          }
+        ]
+      },
+      {
+        "id": "hotel-letter",
+        "window": "After the credits",
+        "title": "Collect the ending-specific Hotel letter",
+        "deadline": "Before starting New Game Plus, return to Hotel Krat if you reached Rise of P or Real Boy.",
+        "steps": [
+          "Decline starting the next cycle at the post-credits prompt so you can return to the Hotel in the current playthrough.",
+          "Go to Geppetto’s study and inspect the desk. Read Sophia’s letter after Rise of P or Geppetto’s letter after Real Boy, depending on the ending you earned.",
+          "If you are tracking trophies, open the relevant letter from your collectibles after picking it up. Start the next cycle once you have handled the post-ending check."
+        ],
+        "recovery": "If you already started a new cycle, use a pre-transition save if available or collect the letter when you complete the relevant ending again.",
+        "sources": [
+          {
+            "label": "PowerPyx’s trophy roadmap and post-ending steps",
+            "url": "https://www.powerpyx.com/lies-of-p-trophy-guide-roadmap/"
+          },
+          {
+            "label": "PowerPyx’s ending guide and Hotel letters",
+            "url": "https://www.powerpyx.com/lies-of-p-all-endings-guide/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ff16",
+    "answer": "Use the Drake’s Head warning as a final sweep for early side quests. Here are two groups worth clearing before the story changes the map.",
+    "checks": [
+      {
+        "id": "hideaway",
+        "window": "Early Hideaway errands",
+        "title": "Finish Kenneth’s two Hideaway quests",
+        "deadline": "Complete these early Hideaway quests before advancing through The Crystals’ Curse.",
+        "steps": [
+          "Speak to Kenneth in the Ale Hall for Food for Thought. Follow the markers to distribute the bowls and return to the cook to finish the quest.",
+          "When A Place for Everyone becomes available, speak to Kenneth again. Bring the meals to the three marked recipients and complete the return conversation.",
+          "Use the journal’s completed quests list to confirm both hand-ins before travelling to Drake’s Head. Food for Thought is a prerequisite for the second quest."
+        ],
+        "recovery": "Reload a save from before The Crystals’ Curse or complete the errands on a later playthrough if the old Hideaway quest markers have disappeared.",
+        "sources": [
+          {
+            "label": "RPG Site’s Final Fantasy XVI quest reference",
+            "url": "https://www.rpgsite.net/feature/14424-final-fantasy-xvi-quest-guide-all-side-quests-how-to-complete-them-including-the-rising-tide"
+          },
+          {
+            "label": "RPG Guides’ chapter-by-chapter missables reference",
+            "url": "https://rpg-guides.co.uk/final-fantasy/ff16/missables/"
+          }
+        ]
+      },
+      {
+        "id": "royal-meadows",
+        "window": "Around Moore before Drake’s Head",
+        "title": "Complete All Bark and Playthings",
+        "deadline": "Finish both Royal Meadows quests after they appear during The Dame and before the Drake’s Head story transition.",
+        "steps": [
+          "Find Benoit near Moore for All Bark. Follow the nearby wolf encounter, then complete the follow-up and help Raymond rather than leaving after the fight.",
+          "Find Lisette in Moore for Playthings. Follow the search prompts for Chloe, speak with the marked resident, and return to the requester after inspecting the final marker.",
+          "Confirm both journal entries are completed before accepting the pivotal-story warning at Drake’s Head."
+        ],
+        "recovery": "These quests belong to the early world state. Use an earlier save or a later playthrough if the warning was accepted and the story has advanced past the cutoff.",
+        "sources": [
+          {
+            "label": "RPG Guides’ Moore quests and point of no return",
+            "url": "https://rpg-guides.co.uk/final-fantasy/ff16/missables/"
+          },
+          {
+            "label": "RPG Site’s side quest and chapter list",
+            "url": "https://www.rpgsite.net/feature/14424-final-fantasy-xvi-quest-guide-all-side-quests-how-to-complete-them-including-the-rising-tide"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "persona-3-reload",
+    "answer": "Keep an early October save for a limited Linked Episode chain and a separate save for the final December decision.",
+    "checks": [
+      {
+        "id": "linked-episodes",
+        "window": "Early autumn dorm invitations",
+        "title": "Finish Shinjiro’s Linked Episode chain",
+        "deadline": "Finish the first four episodes by October 2, then make the dorm-room visit between October 5 and October 31.",
+        "steps": [
+          "Speak to Mitsuru in September to start Shinjiro’s episodes. Take each outing in sequence and save before committing to a different activity.",
+          "Keep afternoons free when the chain points you to the Port Island Station outskirts. Finish the outings before October 3.",
+          "From October 5 through October 31, enter Shinjiro’s room on the dorm’s second floor and examine his desk. The Incomplete Form lets you fuse Hell Biker."
+        ],
+        "recovery": "If you passed the story cutoff before the required outings, return to your autumn save or follow the earlier invitations in a later run.",
+        "sources": [
+          {
+            "label": "PlayStationTrophies’ Reload Linked Episode dates",
+            "url": "https://www.playstationtrophies.org/game/persona-3-reload/guide/all-new-linked-episode-dates"
+          },
+          {
+            "label": "Megami Tensei Wiki’s Shinjiro gameplay reference",
+            "url": "https://megatenwiki.com/wiki/Gameplay%3AShinjiro_Aragaki"
+          }
+        ]
+      },
+      {
+        "id": "december-choice",
+        "window": "New Year’s Eve",
+        "title": "Keep January and the main ending route available",
+        "deadline": "Decide which route you want before confirming Ryoji’s choice on December 31.",
+        "steps": [
+          "Create a separate save before the evening sequence. It gives you a clean point to try the choice again without replaying the month.",
+          "Choose to spare Ryoji to continue the main story into January. If the game asks you to confirm the decision more than once, keep the same choice.",
+          "After advancing, check the calendar and reserve time for the remaining Tartarus route and the Social Links you still want to finish."
+        ],
+        "recovery": "If you chose the early ending, open a save from before the December 31 choice. January’s route starts from the alternate decision.",
+        "sources": [
+          {
+            "label": "Neoseeker’s Reload December walkthrough",
+            "url": "https://www.neoseeker.com/persona-3-reload/walkthrough/December"
+          },
+          {
+            "label": "Persona Guides’ December 31 route notes",
+            "url": "https://personaguides.com/p3r/dec-31/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fire-emblem-three-houses",
+    "answer": "In Fire Emblem: Three Houses, make a separate Part I save before the Chapter 11 mission. Two easy-to-miss events can change your Black Eagles route or whether a Blue Lions unit returns later.",
+    "checks": [
+      {
+        "id": "edelgard-coronation",
+        "window": "Black Eagles · Chapter 11",
+        "title": "Attend the coronation before the Holy Tomb",
+        "deadline": "Use an Explore day in Chapter 11 before the Holy Tomb mission.",
+        "steps": [
+          "Reach at least C+ support with Edelgard and view the available support conversations before the mission.",
+          "During Explore, speak to Edelgard in the Entrance Hall and agree to go with her to Enbarr. Spend your remaining activity points first because the trip ends exploration for the day.",
+          "After the chapter battle, choose to protect Edelgard if you want Crimson Flower. Attending the coronation makes the option available."
+        ],
+        "recovery": "If the choice is missing, reload a save with a Chapter 11 Explore day available and check your support rank.",
+        "sources": [
+          {
+            "label": "Fire Emblem Wiki · Throne of Knowledge",
+            "url": "https://fireemblemwiki.org/wiki/Throne_of_Knowledge"
+          },
+          {
+            "label": "GameFAQs · Crimson Flower entry requirements",
+            "url": "https://gamefaqs.gamespot.com/switch/204445-fire-emblem-three-houses/faqs/77646/crimson-flower"
+          }
+        ]
+      },
+      {
+        "id": "dedue-paralogue",
+        "window": "Blue Lions · Chapters 6–11",
+        "title": "Complete Dedue’s paralogue",
+        "deadline": "Use a Battle day during Chapters 6–11 while Dedue is available.",
+        "steps": [
+          "Keep Dedue alive and look for War for the Weak when choosing an optional battle.",
+          "Finish the paralogue. If you also want to save more Duscur units, move toward the contested area early so the Kingdom Army has fewer turns to defeat them.",
+          "Confirm the paralogue is complete before progressing into Chapter 12. Its completion is required for Dedue to return in Part II."
+        ],
+        "recovery": "Reload a Part I save with a usable Battle day. The paralogue cannot be started after its window closes.",
+        "sources": [
+          {
+            "label": "Fire Emblem Wiki · War for the Weak",
+            "url": "https://fireemblemwiki.org/wiki/War_for_the_Weak"
+          },
+          {
+            "label": "Fire Emblem Wiki · Dedue",
+            "url": "https://fireemblemwiki.org/wiki/Dedue"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "triangle-strategy",
+    "answer": "Triangle Strategy’s Golden Route depends on several votes and battle decisions from Chapters 7–15. Keep separate saves before key votes so you can retry a branch.",
+    "checks": [
+      {
+        "id": "wolffort-wildfire",
+        "window": "Chapter 7 · Wolffort",
+        "title": "Keep the wildfire houses intact",
+        "deadline": "If you keep Roland at Wolffort, finish the Chapter 7 defense without activating any wildfire traps.",
+        "steps": [
+          "Save before the vote over Roland. Surrendering him bypasses this specific defense requirement and can still lead to the Golden Route.",
+          "If you protect him, position units to hold narrow lanes, use ranged attacks to pick off threats, and leave the wildfire triggers untouched throughout the battle.",
+          "Confirm the fight ended with no trap activated before overwriting the pre-battle save."
+        ],
+        "recovery": "If a trap was used, reload before the battle and win without triggering any, or reload before the vote and choose the surrender branch.",
+        "sources": [
+          {
+            "label": "Pocket Tactics · Golden Route",
+            "url": "https://www.pockettactics.com/triangle-strategy/golden-route"
+          }
+        ]
+      },
+      {
+        "id": "symon-visit",
+        "window": "Chapters 9–15 · Route votes",
+        "title": "Take the Wolffort branch in Chapter 15",
+        "deadline": "Make the Wolffort choice when the Chapter 15 vote separates the party.",
+        "steps": [
+          "For the Golden Route, agree to move Sorsley’s salt in Chapter 9 and tell Svarog who Roland is in Chapter 10.",
+          "Defend the Roselle in Chapter 11 and find the Pink Rock during the ensuing investigation.",
+          "When Chapter 15 puts the next destination to a vote, choose to visit Symon in Wolffort. Look for the fourth route option in Chapter 17."
+        ],
+        "recovery": "If the fourth option never appears, return to the earliest vote or battle where your choices diverged. Correcting Chapter 15 alone cannot fix a missed earlier flag.",
+        "sources": [
+          {
+            "label": "Pocket Tactics · Golden Route",
+            "url": "https://www.pockettactics.com/triangle-strategy/golden-route"
+          },
+          {
+            "label": "GameFAQs · A Banner’s Worth",
+            "url": "https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/79871/chapter-15-part-1-a-banners-worth"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "undertale",
+    "answer": "Undertale’s True Pacifist route depends on keeping EXP at zero and helping a character before leaving a specific room. You can finish a Neutral ending first and reuse an eligible save.",
+    "checks": [
+      {
+        "id": "zero-exp",
+        "window": "From the Ruins onward",
+        "title": "Keep EXP at zero",
+        "deadline": "Keep the entire route free of EXP gains if you want to use its save for True Pacifist.",
+        "steps": [
+          "Open STAT periodically and verify your EXP is 0.",
+          "Use ACT to get monsters ready to spare and MERCY to end the fight. Flee when the encounter allows it if you are unsure of the solution.",
+          "On a first playthrough, finish the Neutral ending, then reload your eligible save and pursue the remaining friendship events."
+        ],
+        "recovery": "If you accidentally earned EXP, reload a save from before the kill. If your only save already has EXP, reset to restore eligibility.",
+        "sources": [
+          {
+            "label": "Undertale Wiki · True Pacifist requirements",
+            "url": "https://undertale.wiki/w/Pacifist"
+          }
+        ]
+      },
+      {
+        "id": "undyne-water",
+        "window": "Waterfall to Hotland · Pursuit",
+        "title": "Help Undyne before leaving the room",
+        "deadline": "Act while Undyne is on the ground beside the water cooler.",
+        "steps": [
+          "During the fight, escape when MERCY lets you flee and continue toward Hotland.",
+          "After Undyne collapses from the heat, interact with the cooler and bring a cup of water to her before walking through an exit.",
+          "Later, complete Papyrus’s visit if needed, then speak to him at Undyne’s house in Waterfall to start her hangout."
+        ],
+        "recovery": "If you left the room without helping and Undyne has disappeared, reload a save from before leaving. If you saved over that point, reset for True Pacifist.",
+        "sources": [
+          {
+            "label": "Undertale Wiki · True Pacifist requirements",
+            "url": "https://undertale.wiki/w/Pacifist"
+          },
+          {
+            "label": "Undertale Wiki · Undyne in battle",
+            "url": "https://undertale.wiki/w/Undyne_in_battle"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stardew-valley",
+    "answer": "Standard Community Center bundles can cost you a season if you sell your last spring crop or let a good fishing day pass. These checks help you finish earlier while keeping a relaxed farm schedule.",
+    "checks": [
+      {
+        "id": "spring-crops",
+        "window": "Spring · Standard Pantry bundle",
+        "title": "Set aside four spring crops",
+        "deadline": "Harvest spring crops by Spring 28 if you want to complete the bundle in the first spring.",
+        "steps": [
+          "Plant parsnip, green bean, cauliflower and potato. Get cauliflower started early because it takes the longest of those four under normal growing conditions.",
+          "Put one of each in a chest before shipping your harvest. The standard Spring Crops Bundle does not require gold-quality produce.",
+          "Check the Pantry’s actual list before shopping if you enabled remixed bundles."
+        ],
+        "recovery": "Check the Traveling Cart for missing crops, or grow them next spring. An accessible Greenhouse can grow them year-round if you already have it.",
+        "sources": [
+          {
+            "label": "Stardew Valley Wiki · Spring Crops Bundle",
+            "url": "https://stardewvalleywiki.com/Bundles#Pantry"
+          },
+          {
+            "label": "Stardew Valley Wiki · Spring crops",
+            "url": "https://stardewvalleywiki.com/Spring#Crops"
+          }
+        ]
+      },
+      {
+        "id": "catfish-rain",
+        "window": "Spring or Fall · Standard River Fish bundle",
+        "title": "Fish for Catfish on a rainy day",
+        "deadline": "The ordinary river window is rain, from 6 a.m. to midnight in Spring or Fall.",
+        "steps": [
+          "When the weather forecast calls for rain in Spring or Fall, set aside time to fish at the Pelican Town or Cindersap Forest river.",
+          "Catfish can dart around the bar. If you have an Iridium Rod, a Trap Bobber slows the escape meter while the fish is out of the bar.",
+          "Keep your first catch for the River Fish Bundle. Check the bundle screen before selling any extras."
+        ],
+        "recovery": "Try another rainy day. If the season has changed, the Secret Woods and Witch’s Swamp can have Catfish in rainy Summer weather, and the Traveling Cart sometimes sells it.",
+        "sources": [
+          {
+            "label": "Stardew Valley Wiki · Catfish",
+            "url": "https://stardewvalleywiki.com/Catfish"
+          },
+          {
+            "label": "Stardew Valley Wiki · Trap Bobber",
+            "url": "https://stardewvalleywiki.com/Trap_Bobber"
+          }
+        ]
+      }
+    ]
+  }
+]
