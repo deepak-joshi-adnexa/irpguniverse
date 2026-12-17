@@ -1,7 +1,24 @@
-import { expect, it } from 'vitest';
+import { join } from 'node:path';
+import { expect, it, vi } from 'vitest';
 import { buildDispatchSitemap } from '../../src/lib/news-sitemap';
-import { newsroomEntry } from '../../scripts/newsroom-store.mjs';
+import { newsroomEntry, newsroomPath } from '../../scripts/newsroom-store.mjs';
 import seed from '../../src/content/newsroom-seed.json';
+
+vi.mock('node:os', () => ({
+  homedir: () => '/hosting/account/domains/example.test',
+  userInfo: () => ({ homedir: '/hosting/account' }),
+}));
+
+it('reads the cron edition from the account home when the web app has a domain home', () => {
+  vi.stubEnv('IRPG_NEWSROOM_FILE', undefined);
+  try {
+    expect(newsroomPath()).toBe(join('/hosting/account', '.irpguniverse', 'newsroom.json'));
+    vi.stubEnv('IRPG_NEWSROOM_FILE', '/custom/edition.json');
+    expect(newsroomPath()).toBe('/custom/edition.json');
+  } finally {
+    vi.unstubAllEnvs();
+  }
+});
 
 const site = new URL('https://irpguniverse.com');
 const story = newsroomEntry.parse(seed[0]);

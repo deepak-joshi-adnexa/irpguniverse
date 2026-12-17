@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises';
-import { homedir } from 'node:os';
+import { userInfo } from 'node:os';
 import { join } from 'node:path';
 import { z } from 'zod';
 
@@ -22,7 +22,9 @@ export const newsroomEntry = z.object({
 }).strict();
 
 export const newsroomIndex = z.array(newsroomEntry).max(90);
-export const newsroomPath = () => process.env.IRPG_NEWSROOM_FILE || join(homedir(), '.irpguniverse', 'newsroom.json');
+// The web app and cron may have different HOME values under the same hosting account.
+export const newsroomPath = () =>
+  process.env.IRPG_NEWSROOM_FILE || join(userInfo().homedir, '.irpguniverse', 'newsroom.json');
 
 export async function readNewsroom() {
   try {
