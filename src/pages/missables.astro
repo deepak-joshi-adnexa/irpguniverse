@@ -14,7 +14,7 @@ const guides = (await getCollection('missables')).map(({ data }) => {
   <main class="wrap runtime-section">
     <nav aria-label="Breadcrumb"><a href="/">Home</a> › RPG missables</nav>
     <h1>RPG missables</h1>
-    <p class="publisher-page-lead">Check what you can lose access to before the next chapter, quest or season. Open only the checks relevant to your playthrough.</p>
+    <p class="publisher-page-lead">Find quest cutoffs, one-time rewards, and recovery routes across {guides.length} games. Open only the checkpoints relevant to your playthrough.</p>
     <div class="publisher-shelf-grid publisher-note-grid">
       {guides.map(guide => <a class="card publisher-pick" href={'/games/' + guide.id + '/missables/'}>
         {gameArt(guide.id).image && <img class="publisher-archive-thumb" src={gameArt(guide.id).image} alt="" loading="lazy" decoding="async" />}

@@ -11,8 +11,19 @@ import askIndex from '../../src/content/ask-index.json';
 import news from '../../src/content/news.json';
 import fieldNotes from '../../src/content/field-notes.json';
 import setupGuides from '../../src/content/setup-guides.json';
+import missables from '../../src/content/missables.json';
+import { missablesGuideSchema } from '../../src/content/config';
 
 describe('source parity', () => {
+  it('publishes a sourced missables checklist for every game', () => {
+    expect(missables.map(guide => guide.id).sort()).toEqual(codex.map(game => game.slug).sort());
+    for (const guide of missables) {
+      expect(missablesGuideSchema.safeParse(guide).success, guide.id).toBe(true);
+      for (const check of guide.checks) {
+        expect(check.steps.length, guide.id + '/' + check.id).toBeGreaterThanOrEqual(3);
+      }
+    }
+  });
   it('contains every mockup route and original redirect', () => {
     const originals = readdirSync('source/mockup', { recursive: true }).map(String)
       .filter(file => file.endsWith('.html')).map(file => '/' + file.replaceAll('\\', '/')).sort();

@@ -578,5 +578,899 @@
         ]
       }
     ]
+  },
+  {
+    "id": "elden-ring-nightreign",
+    "answer": "Check the map before committing to a route. These two Shifting Earth rewards must be earned during the expedition in which their landmarks appear.",
+    "checks": [
+      {
+        "id": "crater-forge",
+        "window": "Crater expedition · Day 2",
+        "title": "Upgrade one weapon at the Crater forge",
+        "deadline": "Use the special smithing table before the Day 2 circle forces you out of the Crater.",
+        "steps": [
+          "Look for the Crater on the expedition map. Use Day 1 to level and find a weapon you intend to keep, then head to the Crater early on Day 2.",
+          "Follow the descending route to the Magma Wyrm chamber rather than circling the rim for minor drops. Defeat the boss, then find the special table beyond it.",
+          "Select the weapon you actually intend to use against the Nightlord. The table can take a weapon to legendary without a smithing stone. Check your equipment before riding out."
+        ],
+        "recovery": "The upgrade belongs to this expedition. If the storm cuts you off, finish the run with your current gear and try the forge again when the Crater returns.",
+        "sources": [
+          {
+            "label": "PC Gamer · Crater route and smithing table",
+            "url": "https://www.pcgamer.com/games/rpg/elden-ring-nightreign-shifting-earth-crater-special-smithing-table-location/"
+          },
+          {
+            "label": "Mobalytics · Shifting Earth rewards",
+            "url": "https://mobalytics.gg/elden-ring-nightreign/guides/shifting-earth"
+          }
+        ]
+      },
+      {
+        "id": "city-favor",
+        "window": "Shrouded City expedition · Day 2",
+        "title": "Claim the Shrouded City’s revival effect",
+        "deadline": "Reach the reward chamber before the Day 2 storm closes the city route.",
+        "steps": [
+          "If Noklateo is on the map, start toward it early. Bring a leveled weapon and avoid sweeping every side corridor. The lower districts take time to cross.",
+          "Follow the main route to Naturalborn of the Void. Attack its head when safe and back off when it vanishes so you can locate the next attack.",
+          "Continue past the arena and interact with the reward chest. Confirm you picked up the Favor of Noklateo before leaving. It gives a one-time recovery during the expedition."
+        ],
+        "recovery": "If you reached the Nightlord without the Favor, there is no return trip within that run. Try again on another expedition with Noklateo active.",
+        "sources": [
+          {
+            "label": "Mobalytics · Noklateo route and Favor",
+            "url": "https://mobalytics.gg/elden-ring-nightreign/guides/shifting-earth"
+          },
+          {
+            "label": "Eldenpedia · Noklateo",
+            "url": "https://eldenring.wiki.gg/wiki/Nightreign%3AShifting_Earth%3A_Noklateo%2Cthe_Shrouded_City"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dark-souls-iii",
+    "answer": "Check two NPC dependencies before advancing through Irithyll or ranking up a covenant. Both can close before an ordinary boss clear makes the change obvious.",
+    "checks": [
+      {
+        "id": "second-scavenge",
+        "window": "Irithyll · Second scavenging trip",
+        "title": "Keep a rescuer in place for Greirat",
+        "deadline": "Arrange a rescue before winning the boss fight that resolves Greirat’s Irithyll trip. Stay out of Irithyll Dungeon in the meantime.",
+        "steps": [
+          "Clear Greirat’s first scavenging trip. After entering Irithyll, speak to him in Firelink Shrine to send him on the second run.",
+          "For the Siegward route, return his Catarina armor at the Cleansing Chapel well, then verify that he is seated in the Irithyll kitchen. Do not advance him to the Dungeon.",
+          "Alternatively, if Patches still has the armor and Siegward remains in the well, tell Patches where Greirat went after the departure. Once either rescue is arranged, defeat a boss and check Firelink for Greirat."
+        ],
+        "recovery": "If Greirat dies, look for his ashes in the Irithyll sewers near the kitchen. Giving them to the Shrine Handmaid restores the associated shop stock, while finishing his personal route requires another cycle.",
+        "sources": [
+          {
+            "label": "Dark Souls III Wikidot · Greirat’s scavenging trips",
+            "url": "https://darksouls3.wikidot.com/npc:greirat-of-the-undead-settlement"
+          }
+        ]
+      },
+      {
+        "id": "covenant-handoff",
+        "window": "Cathedral of the Deep · Covenant choices",
+        "title": "Keep Sirris’s quest available",
+        "deadline": "Finish Sirris’s route before offering a Pale Tongue to increase rank with Rosaria’s Fingers.",
+        "steps": [
+          "Bring the Dreamchaser’s Ashes to the Shrine Handmaid, reload Firelink Shrine, then talk to Sirris.",
+          "After crossing the Irithyll bridge, return to the entry end of the bridge and use her summon sign when it appears. Continue checking her quest dialogue after each encounter.",
+          "If you visit Rosaria in the meantime, use the separate reallocation or appearance options if needed. Leave covenant rank offerings until Sirris’s quest is complete."
+        ],
+        "recovery": "A covenant rank offering makes Sirris hostile and ends her route in that cycle. Revisit it in New Game Plus if you have already made the offering.",
+        "sources": [
+          {
+            "label": "Dark Souls III Wikidot · Sirris’s quest and covenant restrictions",
+            "url": "https://darksouls3.wikidot.com/npc:sirris-of-the-sunless-realms"
+          },
+          {
+            "label": "Dark Souls III Wikidot · NPC quest order",
+            "url": "https://darksouls3.wikidot.com/quests"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "divinity-original-sin-2",
+    "answer": "Keep a save on Reaper’s Eye before boarding the ship. Two island side quests can be finished after escaping the fort itself, while the act transition closes that second chance.",
+    "checks": [
+      {
+        "id": "island-soul-jar",
+        "window": "Reaper’s Eye · Fort Joy",
+        "title": "Free Withermoore before leaving the island",
+        "deadline": "Finish the Soul Jar quest before leaving Reaper’s Eye aboard the Lady Vengeance.",
+        "steps": [
+          "Find Mody in the Fort Joy caverns and play hide-and-seek to reach Withermoore’s chamber. Pull the spear free to speak with him.",
+          "Use the revealed route beneath the shrine and find the Ancient Passage. Inspect the jar names carefully and select the one marked Withermoore the Supplicant.",
+          "Break the correct jar to free him. Check the quest log before moving on. The other jars can trigger encounters or traps."
+        ],
+        "recovery": "If you have only escaped the fort, return to finish it before sailing. After leaving the island, load a save from Reaper’s Eye to take this route.",
+        "sources": [
+          {
+            "label": "Divinity Wiki · Withermoore’s Soul Jar",
+            "url": "https://divinitywiki.com/index.php/DOS2%3AWithermoore%27s_Soul_Jar"
+          },
+          {
+            "label": "GamesRadar+ · Fort Joy escape routes",
+            "url": "https://www.gamesradar.com/games/rpg/divinity-original-sin-2-escape-fort-joy/"
+          }
+        ]
+      },
+      {
+        "id": "frozen-coast",
+        "window": "Reaper’s Eye · Frozen coast",
+        "title": "Resolve the Purged Dragon before boarding",
+        "deadline": "Complete the handoff on the island before taking the Lady Vengeance onward.",
+        "steps": [
+          "Find Slane bound on the frozen coast. Destroy the chains so you can start the conversation, then make a save before entering the nearby cave.",
+          "Defeat Radeka and loot her Purging Wand. Bring the wand back to Slane and give it to him if you want to free him.",
+          "If you want his help with the Shriekers, visit him before clearing that approach yourself. Wait for the encounter near the Shriekers and verify the path is open."
+        ],
+        "recovery": "If you missed his help, a Purging Wand or another available source of Purge can clear the approach. To complete Slane’s handoff after leaving the act, return to the island save.",
+        "sources": [
+          {
+            "label": "Divinity Wiki · The Purged Dragon",
+            "url": "https://divinitywiki.com/index.php/DOS2%3AThe_Purged_Dragon"
+          },
+          {
+            "label": "Divinity Wiki · Radeka",
+            "url": "https://divinitywiki.com/index.php/DOS2%3ARadeka"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pillars-of-eternity-2",
+    "answer": "Keep a port save before accepting a faction’s final mission. Finish companion business first so you can revisit a different political route without replaying the archipelago.",
+    "checks": [
+      {
+        "id": "faction-pledge",
+        "window": "Late main quest · Neketaka",
+        "title": "Save before accepting a final alliance",
+        "deadline": "Use a separate save before committing to a faction’s final mission in The Coming Storm.",
+        "steps": [
+          "After Ashen Maw, read the objectives for The Coming Storm and visit any factions you are still considering before committing.",
+          "Ask about passage to Ukaizo and review the final task they give you. Save before agreeing to the branch that sets them against a rival.",
+          "If you want the independent route, use the ship-upgrade alternative described in The Coming Storm and check the hull and sail requirements before setting out."
+        ],
+        "recovery": "Travel back to your port save if you want to compare a different faction’s ending or keep companions who object to your alliance.",
+        "sources": [
+          {
+            "label": "Sorcerer’s Place · The Coming Storm and independent route",
+            "url": "https://sorcerers.net/Games/Pillars-of-Eternity2/Walkthrough/quests/main/the-coming-storm.php"
+          },
+          {
+            "label": "Pillars Wiki · Deadfire endings",
+            "url": "https://pillarsofeternity.fandom.com/wiki/Pillars_of_Eternity_II%3A_Deadfire_endings"
+          }
+        ]
+      },
+      {
+        "id": "courier-letters",
+        "window": "Companion quest · Before the final alliance",
+        "title": "Complete Maia’s deliveries while she can travel with you",
+        "deadline": "Finish The Courier’s Calling before making late faction choices that cost you Maia’s support.",
+        "steps": [
+          "Keep Maia in the party once she brings up the courier assignment. The two letters go to Tuaha in Port Maje Harbor, near the Kraken’s Eye, and Harama in Tikawara.",
+          "Make a save before resolving each contact’s local dispute. Delivering a letter and deciding what to do about the people nearby can affect that settlement’s ending.",
+          "Return with Maia to Secretary Atsura at the Brass Citadel in Neketaka. Give Maia the time she requests for her report, then speak to her again to close the quest."
+        ],
+        "recovery": "If Maia leaves after a faction decision, reload a save while she was still available to finish the deliveries and report.",
+        "sources": [
+          {
+            "label": "Gamepressure · Maia’s delivery locations",
+            "url": "https://www.gamepressure.com/pillars-of-eternity-2/maia-the-couriers-calling/zfaf35"
+          },
+          {
+            "label": "Sorcerer’s Place · Courier choices and report",
+            "url": "https://sorcerers.net/Games/Pillars-of-Eternity2/Walkthrough/quests/character/the-couriers-calling.php"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disco-elysium",
+    "answer": "Make a save before sending evidence away for processing. Two optional checks in the yard require access to the body, and one is easiest when you are alone.",
+    "checks": [
+      {
+        "id": "examination",
+        "window": "Early investigation · Field examination",
+        "title": "Complete the extra examination before processing",
+        "deadline": "Follow up on the autopsy before telling Kim to send the body for processing.",
+        "steps": [
+          "Bring the body down and complete the field autopsy with Kim. When the examination seems finished, keep the body available for another look.",
+          "Let the Visual Calculus prompt start the follow-up task and choose to inspect the head. Save before attempting the examination if you want the option to try again.",
+          "If the check fails, review which skill controls it and improve your odds or retry once the white check has reopened. The task can be investigated while the body is still accessible."
+        ],
+        "recovery": "Once the body has been sent away, reload a save before its removal if you want to do this optional investigation.",
+        "sources": [
+          {
+            "label": "Disco Elysium Wiki · Find the bullet before you get fooled",
+            "url": "https://discoelysium.wiki.gg/wiki/Find_the_bullet_before_you_get_fooled"
+          },
+          {
+            "label": "Gamepressure · Sending the body for processing",
+            "url": "https://www.gamepressure.com/disco-elysium/send-victims-body-to-processing/zfe41e"
+          }
+        ]
+      },
+      {
+        "id": "yard-equipment",
+        "window": "Early investigation · After hours",
+        "title": "Recover the boots before the body is taken away",
+        "deadline": "Wait for an opportunity to work alone before signing off on removal of the body.",
+        "steps": [
+          "Inspect the victim’s boots and ask about the armor during the early investigation. Finish the autopsy without sending the body off for processing.",
+          "End the evening with Kim so he leaves you for the night. Return to where the body is being kept and remove the boots without him present.",
+          "Take the boots to the kitchen at the Whirling-in-Rags and use the pot to clean them when the kitchen is accessible. Only then send the body for processing if you also finished your other checks."
+        ],
+        "recovery": "If the body has already been removed, there is no second set of those boots in that run. A save from before processing gives you another chance.",
+        "sources": [
+          {
+            "label": "Disco Elysium Wiki · Getting the Hanged Man’s boots",
+            "url": "https://discoelysium.wiki.gg/wiki/Getting_the_Hanged_Man%27s_boots"
+          },
+          {
+            "label": "Disco Elysium Wiki · Armor set",
+            "url": "https://discoelysium.wiki.gg/wiki/Find_all_armour_pieces"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diablo-iv",
+    "answer": "Use the character-creation campaign setting to keep a story route available. Check the seasonal reward screen separately before a season rolls over.",
+    "checks": [
+      {
+        "id": "campaign-setting",
+        "window": "Character setup · Campaign selection",
+        "title": "Keep the campaign you intend to play",
+        "deadline": "Review the campaign setting before creating or committing an existing character to a skip.",
+        "steps": [
+          "On the final character-creation screen, open the campaign state selector and read the chapters each available option marks complete. Options can vary with account progress and owned expansions.",
+          "Choose the earliest story segment you want to experience. If you also want seasonal activities, verify the realm separately in the creation flow.",
+          "After spawning, open the journal and check that the expected main quest appears before committing time or resources to that character."
+        ],
+        "recovery": "A skipped campaign stays cleared for that character. Create another character with the desired campaign setting if you want to play those quests.",
+        "sources": [
+          {
+            "label": "Wowhead · Diablo IV campaign skip settings",
+            "url": "https://www.wowhead.com/diablo-4/guide/zones/campaign-skip-guide"
+          },
+          {
+            "label": "Blizzard · Campaign options for Vessel of Hatred",
+            "url": "https://worldofwarcraft.blizzard.com/en-us/news/24140359"
+          }
+        ]
+      },
+      {
+        "id": "reliquary-claim",
+        "window": "Seasonal realm · Reward rotation",
+        "title": "Redeem the current seasonal rewards",
+        "deadline": "Redeem rewards you want while their Reliquary is still listed in the game.",
+        "steps": [
+          "Open the in-game Reliquaries screen and check the timer on the track you care about. Compare it with the season’s published end time if the track deadline is unclear.",
+          "Unlock the specific cosmetics you want with Favor Tokens. If you want the track’s bonus, unlock all the required items, then open its reward tile and claim it.",
+          "Check your wardrobe or collections before the timer expires. Saved Favor Tokens and access to the outgoing cosmetics are separate things."
+        ],
+        "recovery": "If the track rotates out, keep any carried-over Favor Tokens for a future track. Check official announcements for a return of the exact cosmetic if you missed it.",
+        "sources": [
+          {
+            "label": "Blizzard · Reliquaries, Favor Tokens, and bonus claims",
+            "url": "https://news.blizzard.com/en-us/article/24189530/combat-deception-in-season-8-belials-return"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "path-of-exile-2",
+    "answer": "Optional campaign rewards can stay unclaimed when the story moves on. These two checks add permanent character power and can be recovered by backtracking.",
+    "checks": [
+      {
+        "id": "manor-essence",
+        "window": "Act 1 · Ogham Manor",
+        "title": "Claim Candlemass’s permanent life reward",
+        "deadline": "Check the optional room before advancing to the next act if you want the extra life for early leveling.",
+        "steps": [
+          "Explore the side rooms in Ogham Manor until you find the Psalm of Madness. Interact with it to start the Candlemass encounter.",
+          "Defeat Candlemass and pick up Candlemass’ Essence. Use it from the inventory to add 20 maximum life. Killing the boss alone does not apply the reward.",
+          "Review the Act 1 world map for the optional objective’s completion before leaving the manor."
+        ],
+        "recovery": "Return through the manor waypoint and look for the encounter if it is still incomplete. If the Essence is already in your inventory, use it there.",
+        "sources": [
+          {
+            "label": "Guides of Exile · Act 1 route and permanent rewards",
+            "url": "https://guidesofexile.com/poe2/kampagne#act-1"
+          },
+          {
+            "label": "Path of Exile 2 Wiki · Campaign quest rewards",
+            "url": "https://www.poe2wiki.net/wiki/List_of_quest_rewards"
+          }
+        ]
+      },
+      {
+        "id": "sacrificial-dais",
+        "window": "Act 3 · Past-city route",
+        "title": "Convert the Sacrificial Heart into passive points",
+        "deadline": "Collect and use the heart while passing through Utzaal and Aggorat, or return through the Act 3 waypoints later.",
+        "steps": [
+          "In Utzaal, watch for the Sacrificial Heart to drop while clearing enemies. Pick it up and keep it in your inventory.",
+          "From Utzaal, reach Aggorat and search the side routes for the Sacrificial Dais. Pick up the Sacrificial Dagger at the altar.",
+          "Place the heart on the dais and interact using the dagger. Check the map reward indicator and the passive tree to confirm the two points."
+        ],
+        "recovery": "If you advanced the campaign, revisit Utzaal or Aggorat from the Act 3 map. If you kept the heart, go directly to the altar.",
+        "sources": [
+          {
+            "label": "Guides of Exile · Act 3 route and Aggorat reward",
+            "url": "https://guidesofexile.com/poe2/kampagne"
+          },
+          {
+            "label": "Path of Exile 2 Wiki · Campaign quest rewards",
+            "url": "https://www.poe2wiki.net/wiki/List_of_quest_rewards"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "monster-hunter-wilds",
+    "answer": "Check the schedule for festival rewards and timed challenges before planning a hunt. The base game has permanent event quests too, so use the deadline shown for the specific quest.",
+    "checks": [
+      {
+        "id": "festival-equipment",
+        "window": "Festival of Accord · Seasonal rotation",
+        "title": "Finish the festival gear you want",
+        "deadline": "Collect materials while the relevant festival hunt and festival bonuses are available on your server.",
+        "steps": [
+          "Unlock the Grand Hub at Hunter Rank 16 by talking to Tetsuzan in Suja. During the festival, open the login bonus and check the Event Quest list.",
+          "Use the Smithy’s preview to identify the exact ticket or quest material the set requires. Run the event quest named for that material until you have enough for the pieces you want.",
+          "Forge the equipment or confirm the required materials are in your inventory before the festival rotation changes."
+        ],
+        "recovery": "Check whether the hunt was made permanent or if Capcom has announced the festival’s return. Keep the tickets you already earned for the next opportunity.",
+        "sources": [
+          {
+            "label": "Capcom via PlayStation Blog · Grand Hub and festival activities",
+            "url": "https://blog.playstation.com/2025/03/25/monster-hunter-wilds-a-new-monster-challenges-and-more-content-arrives-on-april-4/"
+          },
+          {
+            "label": "Capcom via PlayStation Blog · Rotating festivals and permanent quests",
+            "url": "https://blog.playstation.com/2026/02/09/monster-hunter-wilds-new-content-update-and-arch-tempered-arkveld-arrive-february-18/"
+          }
+        ]
+      },
+      {
+        "id": "challenge-pendant",
+        "window": "Grand Hub · Timed challenge",
+        "title": "Register a qualifying clear for its pendant",
+        "deadline": "Clear the specified Challenge Quest or Free Challenge Quest before its availability ends.",
+        "steps": [
+          "Check the specific challenge’s start and end times, Hunter Rank requirement, and which reward depends on completion, time, or ranking.",
+          "Enter the timed quest listed in that announcement. Challenge Quests use preset gear. Free Challenge Quests let you bring your own gear.",
+          "Finish at least one qualifying clear before trying for a faster time. If the announcement says rewards arrive after results are reviewed, follow that schedule and check the in-game reward notices."
+        ],
+        "recovery": "Completing a normal hunt against the same monster won’t submit a score for the expired challenge. Watch official announcements for a rerun.",
+        "sources": [
+          {
+            "label": "Capcom via PlayStation Blog · Challenge Quest formats and pendants",
+            "url": "https://blog.playstation.com/2025/03/25/monster-hunter-wilds-a-new-monster-challenges-and-more-content-arrives-on-april-4/"
+          },
+          {
+            "label": "Capcom via PlayStation Blog · Later event availability",
+            "url": "https://blog.playstation.com/2026/02/09/monster-hunter-wilds-new-content-update-and-arch-tempered-arkveld-arrive-february-18/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ff7-rebirth",
+    "answer": "Use manual saves for chapter-only minigames and quest encounters with special loot. Chapter Select gives you a recovery path after the main story.",
+    "checks": [
+      {
+        "id": "junon-rehearsal",
+        "window": "Chapter 4 · Junon",
+        "title": "Recruit all ten squads before the parade",
+        "deadline": "Finish recruiting and save in Larboard Junon before confirming you are ready to march.",
+        "steps": [
+          "Check the street platforms and the group posing by the Rufus cutout. Frame the photo until the outline turns green if you also want the collector’s item.",
+          "Check The Full Arsenal, The Glabrescent, Cecilia’s, the Folios shop’s upper floor, both upstairs barracks rooms, Le Sourire and the downstairs garrison storeroom. Verify all ten squads are found.",
+          "For the performance trophy, follow the formation screen and put two Grenadiers, one Flametrooper and two Riot Troopers in that order to get three high-difficulty routines. Save before starting and aim for more than 100,000 likes."
+        ],
+        "recovery": "Retry from a save before the parade. If you continued the story without one, use Chapter Select after completing the game to repeat Chapter 4.",
+        "sources": [
+          {
+            "label": "PowerPyx · Ten Junon squads and parade formation",
+            "url": "https://www.powerpyx.com/final-fantasy-7-vii-rebirth-all-collectible-locations-guide/"
+          }
+        ]
+      },
+      {
+        "id": "corel-crown",
+        "window": "Corel · A particular field encounter",
+        "title": "Steal the pristine crown before the fight ends",
+        "deadline": "Use Steal on the dropped crown before defeating the Tonberry King if you want the pristine version.",
+        "steps": [
+          "Follow The Saga of the Seaside Inn and complete enough Corel Lifesprings to reveal the Tonberry King’s Classified Intel. Equip Steal materia before starting the encounter.",
+          "Dodge a committed attack and hit the boss in the opening to pressure it. When the crown falls on the ground, target the crown itself with Steal.",
+          "Check that the pristine crown was obtained, then finish the fight and give Johnny that version if you want the better quest result."
+        ],
+        "recovery": "If you defeat the boss first, restart the intel encounter and get the pristine crown before handing anything in to Johnny. If you already resolved the quest with the other crown, use the quest-reset option in Chapter Select after the story.",
+        "sources": [
+          {
+            "label": "PowerPyx · Tonberry King crown and repeat attempt",
+            "url": "https://www.powerpyx.com/final-fantasy-7-vii-rebirth-tonberry-kings-crown-location/"
+          },
+          {
+            "label": "VGC · Steal targeting and quest turn-in",
+            "url": "https://www.videogameschronicle.com/guide/ff7-rebirth-steal-and-deliver-the-tonberry-king-crown/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "metaphor-refantazio",
+    "answer": "Use separate saves for one-visit maps and late dialogue decisions. A collectible can disappear when a map closes, while an early ending can be retried from a save.",
+    "checks": [
+      {
+        "id": "one-visit-beetles",
+        "window": "Opening route and September 24 · One-visit maps",
+        "title": "Collect the beetles in maps you visit only once",
+        "deadline": "Sweep the opening campsite and the Plaza of Light before leaving their story sequences.",
+        "steps": [
+          "While camping in the Mountain Forest on the opening route, look for the Gold Beetle by a tree before continuing the journey.",
+          "On September 24, after the scene near the fountain, search beside the damaged houses in the Plaza of Light for the beetle before following the next objective.",
+          "Track the opening and plaza pickups separately. You only need 46 beetles to exhaust the collector’s rewards, so missing one doesn’t necessarily prevent finishing the exchange."
+        ],
+        "recovery": "Reload the save from before leaving that map if you want every beetle. If you only want all trade rewards, check the later locations before restarting.",
+        "sources": [
+          {
+            "label": "Push Square · Gold Beetle locations and exchange rewards",
+            "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-gold-beetle-locations-and-rewards"
+          },
+          {
+            "label": "PowerPyx · Opening and September 24 walkthrough",
+            "url": "https://www.powerpyx.com/metaphor-refantazio-100-walkthrough/"
+          }
+        ]
+      },
+      {
+        "id": "late-story-dialogue",
+        "window": "September 24 onward · Late story decisions",
+        "title": "Keep the route to the full ending open",
+        "deadline": "Keep a save from before the September 24 story battles and a second save before the last dungeon choice.",
+        "steps": [
+          "When Louis asks you to join him during the September 24 confrontation, decline if you want to continue the main route.",
+          "At the next major village scene, accept the Prince’s role when the choice appears. Refusing it ends the story early.",
+          "In Akademia near the finale, reject the offer of a way out. Continue to the final battle and keep your pre-choice save if you also want to see the alternative outcomes."
+        ],
+        "recovery": "All these early outcomes offer a chance to reload. Use the latest save before the choice you want to change.",
+        "sources": [
+          {
+            "label": "Kakuchopurei · Three early endings and how to avoid them",
+            "url": "https://www.kakuchopurei.com/2024/10/metaphor-refantazio-ending-guide/"
+          },
+          {
+            "label": "Siliconera · Ending routes",
+            "url": "https://www.siliconera.com/HOW-TO-GET-EVERY-METAPHOR-REFANTAZIO-ENDING/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dragon-quest-xi-s",
+    "answer": "In the Definitive Edition, some character interludes have one-visit maps. Sweep their side rooms before advancing the individual story.",
+    "checks": [
+      {
+        "id": "limboo-supplies",
+        "window": "Definitive Edition · Tournament interlude",
+        "title": "Take the supplies in the Limboo cells",
+        "deadline": "Search the cell area before starting Jade’s tournament.",
+        "steps": [
+          "While the cells are still accessible, look for the central cell on the north side and break its pot for Special Medicine.",
+          "Return toward the cell-area entrance and speak to the prisoner who offers supplies. Take the full bundle, including the Magic Water and Rockbomb Shard.",
+          "Check your inventory before talking to the NPC who starts the bouts. These supplies are useful immediately, especially if you are saving healing for later fights."
+        ],
+        "recovery": "Limboo’s cell area closes with the tournament. Reload a save from before the first bout if you want those specific pickups.",
+        "sources": [
+          {
+            "label": "RPG Guides · Definitive Edition Limboo pickups",
+            "url": "https://rpg-guides.co.uk/dragon-quest/dragon-quest-xi/missables/"
+          }
+        ]
+      },
+      {
+        "id": "rock-of-wrong",
+        "window": "Definitive Edition · Prison interlude",
+        "title": "Sweep the Rock of Wrong before the exit",
+        "deadline": "Collect the seeds and equipment before finishing Erik’s interlude.",
+        "steps": [
+          "Check the northwest and southeast chests in the chamber with the grouped treasure. Both contain Cannibox fights that reward a Seed of Skill. The center chest holds the Hideout Key.",
+          "At the ledges by the statue, open both chests for the Seed of Deftness and Agility Ring. Check the southeast passage by the hole in the wall for a Steel Broadsword.",
+          "Use the key on the locked route near the cells, and check the remaining side chests before taking the story exit."
+        ],
+        "recovery": "The Rock of Wrong closes when the episode ends. Return to a save from the interlude if you want its exact pickups.",
+        "sources": [
+          {
+            "label": "RPG Guides · Rock of Wrong chest and Cannibox checklist",
+            "url": "https://rpg-guides.co.uk/dragon-quest/dragon-quest-xi/missables/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clair-obscur-expedition-33",
+    "answer": "Check two stops during the prologue and one camp visit in Act II. The current game has a recovery route for one former lockout, while the original prologue fight still needs its own save.",
+    "checks": [
+      {
+        "id": "street-encounter",
+        "window": "Prologue · Main Street",
+        "title": "Fight the optional Mime before the harbor",
+        "deadline": "Fight the Mime before confirming the transition from Main Street to the docks.",
+        "steps": [
+          "Explore Main Street with Sophie and check the stage on the right near the far end of the street.",
+          "Interact with the Mime. Use defensive timing, build its Break meter, and practice the pattern if you get knocked out. The encounter can be retried while you are still in this part of the prologue.",
+          "Confirm A Peculiar Encounter and pick up the Lumière music record before taking the dock exit."
+        ],
+        "recovery": "A second copy of the track appears later. For the achievement tied to the prologue fight, use a pre-dock save, a fresh run, or New Game Plus.",
+        "sources": [
+          {
+            "label": "PowerPyx · Prologue encounter and track recovery",
+            "url": "https://www.powerpyx.com/clair-obscur-expedition-33-prologue-collectible-locations/"
+          },
+          {
+            "label": "Fullclear · Permanent prologue achievement window",
+            "url": "https://fullclear.gg/expedition33/missables/"
+          }
+        ]
+      },
+      {
+        "id": "festival-trade",
+        "window": "Prologue · Festival",
+        "title": "Get the Old Key for a later journal",
+        "deadline": "Take the festival trade while the stall is open if you want the earliest route to the journal.",
+        "steps": [
+          "After receiving a Festival Token, look for Colette at the stall toward the back-left of the festival area. Trade one token to her for the Old Key.",
+          "Keep the key until you can revisit the Left Street flag in Old Lumière. Follow the route down to the locked gate and use the key.",
+          "Pick up the Fracture Survivor Journal beyond the gate and check that it appears in the journal collection."
+        ],
+        "recovery": "On patch 1.5.0 or later, there is a second Old Key pickup when you return to Lumière in Act III. Take that key back to Old Lumière for the same journal.",
+        "sources": [
+          {
+            "label": "PowerPyx · Colette’s festival trade",
+            "url": "https://www.powerpyx.com/clair-obscur-expedition-33-prologue-collectible-locations/"
+          },
+          {
+            "label": "Fullclear · Patch 1.5.0 Old Key recovery",
+            "url": "https://fullclear.gg/expedition33/articles/patch-completion-changes"
+          },
+          {
+            "label": "PC Gamer · Old Key gate and journal",
+            "url": "https://www.pcgamer.com/games/rpg/clair-obscur-expedition-33-old-key-use/"
+          }
+        ]
+      },
+      {
+        "id": "act-two-camp",
+        "window": "Act II · Camp visit",
+        "title": "Play the optional camp scene for its record",
+        "deadline": "Visit camp after defeating the first Axon and before finishing the Monolith sequence.",
+        "steps": [
+          "Return to camp after the first Axon rather than going straight to the next story objective.",
+          "Use the option to check in on the others. If a different optional scene plays first, keep checking in until you see the piano scene.",
+          "Confirm that Lettre à Maelle is available in the collection before ending Act II."
+        ],
+        "recovery": "If the camp scene has closed, load a save before the Monolith finale to collect this specific track. Other records can still contribute toward the collection achievement.",
+        "sources": [
+          {
+            "label": "Fullclear · Act II camp scene and record cutoff",
+            "url": "https://fullclear.gg/expedition33/missables/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ffxiv",
+    "answer": "Squeeze limited rewards into your schedule by distinguishing the quest’s completion cutoff from your PvP claim window. Write down the exact end time shown on the Lodestone.",
+    "checks": [
+      {
+        "id": "seasonal-quest",
+        "window": "Seasonal event · Quest and vendor",
+        "title": "Finish the event quest and collect the reward",
+        "deadline": "Turn in the quest and use the event vendor before its published regional end time.",
+        "steps": [
+          "Open the Lodestone page for the active event and locate the starter NPC, required level, and end time. Convert the time zone before planning your last session.",
+          "Complete the entire quest chain on the character that should get the reward. If there’s a follow-up duty or currency step, finish it before leaving the festival area.",
+          "Use the event vendor if the item requires currency or a completed quest. Check the item in your inventory and use it there when it needs to be registered."
+        ],
+        "recovery": "Check a later seasonal vendor listing or the Online Store for the specific past item. The original quest cannot be turned in once its event has ended.",
+        "sources": [
+          {
+            "label": "Square Enix · Starlight event requirements and cutoff",
+            "url": "https://na.finalfantasyxiv.com/lodestone/special/2026/Starlight_Celebration/bifk4jh2td"
+          },
+          {
+            "label": "Square Enix · The Rising seasonal vendor and cutoff",
+            "url": "https://na.finalfantasyxiv.com/lodestone/special/2026/The_Rising/cula62e5jx"
+          }
+        ]
+      },
+      {
+        "id": "series-malmstones",
+        "window": "PvP · Series changeover",
+        "title": "Earn and claim Series rewards on time",
+        "deadline": "Earn the level before its Series ends. Unclaimed rewards you already earned can be claimed until the following Series ends.",
+        "steps": [
+          "Open PvP Profile and select Series Malmstones. Find the level required for the reward you want before queuing.",
+          "Play eligible PvP duties to earn Series EXP. Use the reward grid to claim each unlocked tier as you go, including any mount, minion, or gear reward.",
+          "After a rollover, check the previous-Series view if you earned a tier but did not claim it. Open any item that must be registered to a collection."
+        ],
+        "recovery": "Use the previous-Series claim window for tiers already unlocked. If it has closed, check the Wolves’ Den Trophy Crystal vendors and patch notes for direct availability of that particular reward.",
+        "sources": [
+          {
+            "label": "Square Enix · PvP Series levels and reward claim window",
+            "url": "https://na.finalfantasyxiv.com/lodestone/playguide/pvpguide/system/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "genshin-impact",
+    "answer": "Lock rare equipment as soon as you receive it and check each event’s separate claim deadline. One-time world rewards and rotating event rewards have different recovery options.",
+    "checks": [
+      {
+        "id": "limited-sword-copies",
+        "window": "Liyue and Chenyu Vale · Inventory check",
+        "title": "Find and lock a Dark Iron Sword",
+        "deadline": "Lock each copy on pickup, before upgrading another weapon or using bulk enhancement.",
+        "steps": [
+          "In Liyue Harbor, talk to Chen the Sharp about how his fish are selling, then ask about the Guhua Clan to claim his one-time sword.",
+          "For another copy, follow the Wangshan Hall quest route in Chenyu Vale. In the final chamber, check the Common Chest along the south wall among the ruins.",
+          "Open the weapon inventory, select Dark Iron Sword and use the lock icon. Keep it locked if you use low-rarity weapons as enhancement materials."
+        ],
+        "recovery": "If you consumed the harbor copy, check the Wangshan Hall chest if it was never opened. A claimed dialogue gift or chest does not refresh with the daily reset.",
+        "sources": [
+          {
+            "label": "HoYoLAB community guide · Both Dark Iron Sword pickups",
+            "url": "https://www.hoyolab.com/article/20675277"
+          },
+          {
+            "label": "Genshin Impact Wiki · Dark Iron Sword sources",
+            "url": "https://genshin-impact.fandom.com/wiki/Dark_Iron_Sword"
+          }
+        ]
+      },
+      {
+        "id": "event-refinement",
+        "window": "Limited event · Weapon reward track",
+        "title": "Collect the weapon and its refinement materials",
+        "deadline": "Use the dates on the event details and reward screen. The gameplay and exchange windows can have different cutoffs.",
+        "steps": [
+          "Read the event notice and check the entry requirements, the unlock task for the weapon, and where its dedicated refinement material is awarded.",
+          "Finish enough tasks to receive the weapon and each refinement material before the relevant deadlines. Open each reward tab or exchange the currency in the event shop if one is provided.",
+          "Verify the weapon and materials in inventory. If you plan to refine immediately, select that weapon and confirm the dedicated material is being used."
+        ],
+        "recovery": "Check official notices for an explicit rerun or alternate source. Permanent copies of event story content or challenge stages do not guarantee access to the original rewards.",
+        "sources": [
+          {
+            "label": "HoYoverse · Example of a limited weapon reward in Dragonspine",
+            "url": "https://genshin.hoyoverse.com/en/news/detail/103792"
+          },
+          {
+            "label": "HoYoverse · Event reward and exchange example",
+            "url": "https://genshin.hoyoverse.com/en/news/detail/7487"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "honkai-star-rail",
+    "answer": "An early optional scene and a companion mission each have one-time choices. Decide which outcome you want before confirming the relevant conversation.",
+    "checks": [
+      {
+        "id": "station-departure",
+        "window": "Prologue · First departure",
+        "title": "See the alternate station scene before boarding",
+        "deadline": "Take the optional dialogue before joining the Astral Express for the first time.",
+        "steps": [
+          "After the first Simulated Universe visit in the opening chapter, tell Herta you want to stay on the station and follow the choice through to her permission.",
+          "Find Asta and ask about staying. Once both have agreed, return to Himeko at the platform and tell her about the decision.",
+          "Watch the optional scene and log back in. The normal boarding option is still available so you can continue the main quest."
+        ],
+        "recovery": "If you already departed, that opening dialogue is no longer available on the same character. The scene has no required progression reward.",
+        "sources": [
+          {
+            "label": "Honkai: Star Rail Wiki · Alternate departure sequence",
+            "url": "https://honkai-star-rail.fandom.com/wiki/The_Voyage_Continues/Alternative_Ending"
+          },
+          {
+            "label": "GameSkinny · Herta, Asta, and Himeko dialogue order",
+            "url": "https://www.gameskinny.com/tips/honkai-star-rail-how-to-get-the-bad-ending/"
+          }
+        ]
+      },
+      {
+        "id": "companion-reply",
+        "window": "Xianzhou · Optional companion mission",
+        "title": "Choose your outcome in Kafka’s companion mission",
+        "deadline": "Decide how to respond before completing the opening dialogue in Letter from a Strange Woman.",
+        "steps": [
+          "Meet Kafka in the Divination Commission. If you want the full quest, agree to help, complete the fights and dialogue game, then turn it in for Free Will.",
+          "If you want True Free Will instead, say that you came to refuse and keep declining until you explicitly choose to leave. Interact with the marked spot to finish that shorter route.",
+          "Check the achievement after the mission. The later question game on the help route changes dialogue, while the initial decision determines which achievement you earn."
+        ],
+        "recovery": "Only one outcome is available per character. The mission cannot be reset to earn both achievements after completion.",
+        "sources": [
+          {
+            "label": "Pro Game Guides · Companion mission choices and achievements",
+            "url": "https://progameguides.com/honkai-star-rail/honkai-star-rail-letter-from-a-strange-woman-guide-all-endings-truths-lies/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elder-scrolls-online",
+    "answer": "Check both the campaign timer and the event’s daily reset. Golden Pursuits must be claimed from their own screen, while seasonal events can award Trade Bars on a separate schedule.",
+    "checks": [
+      {
+        "id": "pursuit-capstone",
+        "window": "Activity Finder · Golden Pursuits",
+        "title": "Claim campaign milestones and the capstone",
+        "deadline": "Redeem completed tasks and milestone rewards before the Golden Pursuit campaign ends.",
+        "steps": [
+          "Open Golden Pursuits in the Group & Activity Finder and read the timer, activity conditions and capstone requirement.",
+          "Pick the shortest activities you can actually complete. If the capstone only requires part of the list, stop doing extra tasks once its progress bar is full unless you want their individual rewards.",
+          "Open each completed task and milestone, then claim the capstone separately. Check character-bound rewards before claiming them on an alternate character."
+        ],
+        "recovery": "If the campaign is gone, check the Gold Coast Bazaar or official news for a later offering of the specific item. Campaign completion alone does not claim it.",
+        "sources": [
+          {
+            "label": "ESO Hub · Golden Pursuits menu, milestones and claim window",
+            "url": "https://eso-hub.com/en/golden-pursuits"
+          },
+          {
+            "label": "ZeniMax · Golden Pursuits official campaign discussion",
+            "url": "https://forums.elderscrollsonline.com/en/discussion/689306/official-discussion-thread-for-golden-pursuits-seals-celebration"
+          }
+        ]
+      },
+      {
+        "id": "daily-event-currency",
+        "window": "Seasonal event · Daily reward",
+        "title": "Collect Trade Bars before the daily reset",
+        "deadline": "Complete and claim the event’s qualifying activity while that day’s award is still available.",
+        "steps": [
+          "Read the specific event’s reward section. Identify its qualifying activity or hand-in, how often it awards Trade Bars, and when your server resets.",
+          "Do that activity on a character with the prerequisites. Finish the claim step and check your currency balance before moving to an alternate character or farming ordinary reward containers.",
+          "Check the Gold Coast Bazaar if you are saving toward a collectible. The Bazaar’s offerings and the event that supplies the currency can rotate independently."
+        ],
+        "recovery": "Resume on the next event day. Missed daily awards do not stockpile. The old Event Ticket cap does not apply to Trade Bars.",
+        "sources": [
+          {
+            "label": "ZeniMax · Update 49 Trade Bar conversion FAQ",
+            "url": "https://forums.elderscrollsonline.com/en/discussion/comment/8439631"
+          },
+          {
+            "label": "ESO Hub · Anniversary Jubilee daily Trade Bar example",
+            "url": "https://eso-hub.com/en/events/anniversary-jubilee"
+          },
+          {
+            "label": "ESO Hub · Trade Bar and Bazaar mechanics",
+            "url": "https://eso-hub.com/en/guides/trade-bars"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unicorn-overlord",
+    "answer": "Recruitment can depend on a field conversation or the first decision after a battle. Keep separate saves for the Cornia and Drakenhold checks if you want both recruits.",
+    "checks": [
+      {
+        "id": "barbatimo-decision",
+        "window": "Cornia · After a liberation battle",
+        "title": "Recruit Mordon at Barbatimo",
+        "deadline": "Keep Mordon alive at the post-battle decision in The Battle for Barbatimo.",
+        "steps": [
+          "Start The Battle for Barbatimo and defeat the enemy command unit. Save before taking the town if you want to keep both dialogue outcomes available.",
+          "In the scene after the battle, choose to spare Mordon so he can join the Liberation Army.",
+          "Check the roster for the Warrior. His bridge-repair role can be useful once you gather the materials for a damaged crossing."
+        ],
+        "recovery": "If you executed him, restore the pre-battle save to recruit him. Another eligible character can handle bridge repairs if you continue without him.",
+        "sources": [
+          {
+            "label": "GameSkinny · Mordon’s recruitment decision",
+            "url": "https://www.gameskinny.com/tips/unicorn-overlord-recruitment-guide-how-to-recruit-all-characters/"
+          },
+          {
+            "label": "Bai Gaming · Recruitment route by region",
+            "url": "https://bai-gaming.com/unicorn-overlord-all-unit-recruitment-guide/"
+          }
+        ]
+      },
+      {
+        "id": "drakenhold-meeting",
+        "window": "Drakenhold · Before the fort battle",
+        "title": "Arrange Gilbert’s recruitment before the battle",
+        "deadline": "Set up the meeting before starting Heir to the Dragonlands.",
+        "steps": [
+          "In The General in Black, use Primm to speak to Aramis and verify he joined your roster before leaving that chapter.",
+          "Approach Heir to the Dragonlands from the east and meet Gilbert at the fort before launching the battle. Keep a save outside the quest so you can try the other approach if the scene is missing.",
+          "When Virginia asks whether to involve Aramis, agree to speak with him. Win the battle and check your roster after the post-battle conversation."
+        ],
+        "recovery": "If the conversation never appeared or you declined, reload before starting the chapter. If Aramis is absent, go back to The General in Black to recover the prerequisite.",
+        "sources": [
+          {
+            "label": "Siliconera · Gilbert’s prerequisites and east approach",
+            "url": "https://www.siliconera.com/how-to-recruit-gilbert-in-unicorn-overlord/"
+          },
+          {
+            "label": "GameSkinny · Aramis recruitment",
+            "url": "https://www.gameskinny.com/tips/unicorn-overlord-recruitment-guide-how-to-recruit-all-characters/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hades-ii",
+    "answer": "These are opportunities within a run. If you pass a chamber or a surface waypoint, use a later run to make another attempt without losing your existing progress.",
+    "checks": [
+      {
+        "id": "thessaly-dock",
+        "window": "Surface run · Start of the second region",
+        "title": "Bring a Witch’s Delight for Toula",
+        "deadline": "Check the dock on the left at the entrance to the Rift of Thessaly before choosing your next exit.",
+        "steps": [
+          "Unlock familiar bonding with Faith of Familiar Spirits and keep a Witch’s Delight available before leaving the Crossroads.",
+          "Take the surface route through the City of Ephyra. When you reach the Rift of Thessaly entrance, walk left along the dock and check for Toula before using the next exit.",
+          "Offer the treat when the bonding prompt appears. On later runs, select Toula near the Silver Pool for her bonus Death Defiance and fishing benefits."
+        ],
+        "recovery": "If you left the dock or had no treat, bring one on a later surface run. Familiar bonding progress carries over.",
+        "sources": [
+          {
+            "label": "GamesRadar+ · Toula’s location and familiar bonding",
+            "url": "https://www.gamesradar.com/games/hades/hades-2-familiars/"
+          }
+        ]
+      },
+      {
+        "id": "chaos-gate",
+        "window": "Underworld run · Optional chamber exit",
+        "title": "Meet Chaos and claim the first keepsake",
+        "deadline": "Enter the Chaos Gate and offer Nectar before leaving Chaos’s chamber.",
+        "steps": [
+          "Keep one Nectar in reserve. If a Chaos Gate appears, inspect its health cost and make sure your current run can afford the entrance.",
+          "Inside, use the gift action for Chaos before taking the boon and leaving. Your first Nectar gift unlocks the Transcendent Embryo keepsake.",
+          "Back at the Crossroads, check the keepsake collection and equip it before a future run if you want its temporary Chaos boon."
+        ],
+        "recovery": "If you chose another exit or arrived without Nectar, watch for a new Chaos Gate on a later run. The first-gift reward stays available.",
+        "sources": [
+          {
+            "label": "GameSpot · Chaos Gate costs and boon mechanics",
+            "url": "https://www.gamespot.com/articles/hades-2-chaos-boons-guide/1100-6523316/"
+          },
+          {
+            "label": "GameSpot · Chaos’s keepsake and first gift",
+            "url": "https://www.gamespot.com/gallery/hades-2-keepsakes-unlock-guide/2900-5377/"
+          }
+        ]
+      }
+    ]
   }
 ]

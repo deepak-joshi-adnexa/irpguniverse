@@ -4,7 +4,8 @@ import { readFileSync } from 'node:fs';
 
 const archive: { slug: string }[] = JSON.parse(readFileSync('src/content/wordpress-posts.json', 'utf8'));
 const setup: { id: string }[] = JSON.parse(readFileSync('src/content/setup-guides.json', 'utf8'));
-const missables: { id: string }[] = JSON.parse(readFileSync('src/content/missables.json', 'utf8'));
+const missables: { id: string; checks: { id: string; sources: { url: string }[] }[] }[] =
+  JSON.parse(readFileSync('src/content/missables.json', 'utf8'));
 
 test('@smoke exposes the sitemap index through robots.txt', async ({ request }) => {
   const robots = await request.get('/robots.txt');
@@ -50,4 +51,30 @@ test('sitemaps expose canonical guide paths and separate news discovery', async 
   const overview = await request.get('/games/stardew-valley/stage/0/');
   expect(overview.ok()).toBe(true);
   expect(await overview.text()).toMatch(/<meta name="robots" content="noindex, follow"/);
+});
+
+test('lists every missables guide with its checkpoints collapsed by default', async ({ request }) => {
+  const response = await request.get('/missables/');
+  expect(response.ok()).toBe(true);
+  const directory = load(await response.text());
+  expect(directory('main a.publisher-pick').length).toBe(missables.length);
+  for (const guide of missables) {
+    const hub = '/games/' + guide.id + '/';
+    const path = hub + 'missables/';
+    expect(directory('main a[href="' + path + '"]').length, path).toBe(1);
+    const [article, game] = await Promise.all([request.get(path), request.get(hub)]);
+    expect(article.ok(), path).toBe(true);
+    expect(game.ok(), hub).toBe(true);
+    expect(load(await game.text())('main a[href="' + path + '"]').length, hub).toBe(1);
+    const $ = load(await article.text());
+    const checkpoints = $('article details');
+    expect(checkpoints.length, path).toBe(guide.checks.length);
+    expect(checkpoints.filter('[open]').length, path).toBe(0);
+    for (const [index, check] of guide.checks.entries()) {
+      const details = checkpoints.eq(index);
+      expect(details.children('summary').length, check.id).toBe(1);
+      expect(details.children('[data-pagefind-ignore]').find('ol li').length, check.id).toBeGreaterThanOrEqual(3);
+      expect(details.find('a').toArray().map(link => $(link).attr('href')), check.id).toEqual(check.sources.map(source => source.url));
+    }
+  }
 });
