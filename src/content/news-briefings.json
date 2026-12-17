@@ -1,6 +1,104 @@
 [
   {
     "game": "pc-gaming",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T03:36:48Z",
+    "id": "xbox-labs-rust-pc-app-preview",
+    "kind": "News",
+    "title": "Xbox Labs opens a preview of its rebuilt Windows PC app",
+    "answer": "Microsoft’s Xbox Labs is testing a Rust rebuild of the Xbox PC app on Windows through the Xbox Insider program. Microsoft reports a faster launch and lower memory use in its own tests.",
+    "image": {
+      "src": "/editorial/xbox-labs-rust-pc-app-preview.webp",
+      "alt": "Editorial illustration of a desktop game launcher window next to an opening-time stopwatch",
+      "credit": "IRPGUniverse",
+      "source": "Original editorial illustration"
+    },
+    "sections": [
+      {
+        "heading": "What is available",
+        "text": "Xbox Labs opened an early preview of the rebuilt Xbox PC app for Windows. Its project page identifies Rust as the language behind the rebuild, and PC Gamer reported on the open preview on December 15. Access is through the PC Gaming preview in Xbox Insider Hub. The figures apply to the Windows launcher itself."
+      },
+      {
+        "heading": "How to read the benchmark",
+        "text": "Microsoft reports that the app reached its home screen in 1.7 seconds in an internal test on an Asus ROG Ally X20. The company also reports reductions in initial load time and memory use compared with the app it relaunched in November, with memory use falling by up to 70% in its tests. Your device, connection and setup can affect the outcome. If you compare the apps on your PC, time the same action several times, such as opening the library after launch."
+      },
+      {
+        "heading": "Where to find the preview",
+        "text": "In Xbox Insider Hub on Windows, choose Previews, open PC Gaming and select Manage. Save your selection of the Xbox Labs group, then use the Microsoft Store’s Downloads page to check for an update to the Xbox PC app. Xbox Labs also lists the steps for returning to the standard app, which involve changing your preview group and reinstalling the launcher."
+      }
+    ],
+    "links": [
+      {
+        "label": "Browse our PC game settings guides",
+        "url": "/settings/"
+      },
+      {
+        "label": "Read our guide to frame pacing in games",
+        "url": "/news/briefings/why-games-stutter-at-60-fps/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft’s Xbox Labs PC app preview and opt-in instructions",
+        "url": "https://labs.xbox.com/xbox-pc-app/"
+      },
+      {
+        "label": "PC Gamer’s December 15 coverage of the Xbox Labs preview",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/"
+      }
+    ]
+  },
+  {
+    "game": "pc-gaming",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T03:36:48Z",
+    "id": "shader-compilation-cache-first-run-stutter",
+    "kind": "Explainer",
+    "title": "Why can a PC game stutter the first time it shows a new effect?",
+    "answer": "The game may be waiting for a shader or graphics pipeline to finish compiling. If the result is cached, revisiting the same effect can be smoother. A repeated route helps tell that pattern apart from a hitch that happens every time.",
+    "image": {
+      "src": "/editorial/shader-compilation-cache-first-run-stutter.webp",
+      "alt": "Diagram showing a long first-pass frame-time bar beside shorter bars on a repeat pass",
+      "credit": "IRPGUniverse",
+      "source": "Original editorial diagram"
+    },
+    "sections": [
+      {
+        "heading": "What the computer is preparing",
+        "text": "Shaders are small programs the graphics processor runs to help draw things like surfaces, light and shadows. The game and driver may have to prepare a combination of those programs and other drawing settings before an effect can appear. Epic’s Unreal Engine team explains how doing that work just before drawing can make one frame take much longer than those around it. Games can move some of that work earlier, such as into a loading step."
+      },
+      {
+        "heading": "What a cache changes",
+        "text": "A cache lets the game or driver reuse compatible results from work it has already done. On a first visit, an unfamiliar area or effect might need something that is missing from the cache. On a repeat visit, that work may already be available. An update can change which results are usable, so a smooth repeat run today does not guarantee the same first run after a different game or driver version."
+      },
+      {
+        "heading": "Repeat the same route before changing settings",
+        "text": "If the game shows a shader preparation screen, let it finish. Then take the same route twice with the same settings. Note whether the hitch tracks the first appearance of an effect and whether it improves on the repeat. A loading transition or another background task can create a similar hitch. If the pause happens each time, record where and when it occurs before changing a graphics option."
+      }
+    ],
+    "links": [
+      {
+        "label": "Read how frame-time spikes can hide behind an FPS average",
+        "url": "/news/briefings/why-games-stutter-at-60-fps/"
+      },
+      {
+        "label": "Browse game-specific settings guides",
+        "url": "/settings/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Epic Games explains how shader compilation can cause stutter",
+        "url": "https://www.unrealengine.com/tech-blog/game-engines-and-shader-stuttering-unreal-engines-solution-to-the-problem"
+      },
+      {
+        "label": "Microsoft DirectX explains Advanced Shader Delivery",
+        "url": "https://devblogs.microsoft.com/directx/introducing-advanced-shader-delivery/"
+      }
+    ]
+  },
+  {
+    "game": "pc-gaming",
     "date": "2026-12-16",
     "publishedAt": "2026-12-16T13:06:43Z",
     "id": "steam-replay-2026-achievement-sets",
