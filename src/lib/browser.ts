@@ -1,5 +1,5 @@
 import type { NewsroomPreview } from './newsroom-preview';
-import { dailySpotlight } from './daily-spotlight';
+import { dailySpotlight, spotlightLabel } from './daily-spotlight';
 
 const jsonOptions = (data: object) => ({
   method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data),
@@ -253,6 +253,7 @@ if (dailyCard) {
   const spotlight = dailySpotlight();
   if (dailyCard.dataset.dailySpotlight !== spotlight.game) {
     dailyCard.querySelector('img')!.src = '/game-art/' + spotlight.game + '.webp';
+    dailyCard.querySelector('small')!.textContent = spotlightLabel(spotlight);
     dailyCard.querySelector('h2')!.textContent = spotlight.title;
     dailyCard.querySelector('p')!.textContent = spotlight.summary;
     dailyCard.querySelector('a')!.href = '/games/' + spotlight.game + '/missables/';

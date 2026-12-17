@@ -114,7 +114,7 @@ test('the retired assistant is absent from public pages', async ({ page, request
   for (const path of ['/', '/games/elden-ring/stage/1/', '/news/', '/legal/privacy/']) {
     await page.goto(path);
     await expect(page.locator('form[data-ask], a[href="#ask"], a[href="/#ask"]')).toHaveCount(0);
-    await expect(page.getByText(/Ask the Codex/i)).toHaveCount(0);
+    await expect(page.getByText(/Ask the Codex|Search or ask/i)).toHaveCount(0);
   }
   const retired = await request.post('/api/ask', { data: { question: 'Where do I start?' } });
   expect(retired.status()).toBe(410);

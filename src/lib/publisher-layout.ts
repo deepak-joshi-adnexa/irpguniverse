@@ -6,7 +6,7 @@ import archivePosts from '../content/wordpress-posts.json';
 import newsroomSeed from '../content/newsroom-seed.json';
 import { newsroomIndex } from '../../scripts/newsroom-store.mjs';
 import { previewStory } from './newsroom-preview';
-import { dailySpotlight } from './daily-spotlight';
+import { dailySpotlight, spotlightLabel } from './daily-spotlight';
 import publisherMenu from '../components/publisher-menu.html?raw';
 
 const archiveSpotlights = ['ai-innovations-unveiled-what-you-should-know-about-the-latest-tech', 'extreme-weather-surge-what-you-need-to-know-about-climate-change', 'global-economic-shifts-what-current-trends-mean-for-the-future'];
@@ -127,6 +127,7 @@ export function publisherLayout(route: string, body: string) {
     $('section.rv').removeClass('rv').removeAttr('style');
     $('nav a[href="#tools"], nav a[href="#reads"]').remove();
     $('.hero .eyebrow').text('The RPG guide library');
+    $('header .sbtn').attr('aria-label', 'Search guides').find('span').text('⌕ Search guides');
     $('.hero h1').html('Know your <em>next move.</em>');
     $('.hero .sub').text('Find your way through a quest, learn a boss’s openings, or check what you can miss before the next chapter.');
     $('.trust').closest('section').remove();
@@ -134,8 +135,9 @@ export function publisherLayout(route: string, body: string) {
     const spotlight = dailySpotlight();
     const spotlightCard = $('.hero .nowcard');
     spotlightCard.attr({ 'aria-label': 'Daily guide spotlight', 'data-daily-spotlight': spotlight.game }).addClass('daily-feature')
-      .html('<div class="daily-feature-art"><img alt="" width="540" height="304" decoding="async"></div><div class="daily-feature-copy"><small>Daily guide spotlight</small><h2></h2><p></p><a class="btn ghost" href="/missables/">Open the checklist →</a></div>');
+      .html('<div class="daily-feature-art"><img alt="" width="540" height="304" decoding="async"></div><div class="daily-feature-copy"><small></small><h2></h2><p></p><a class="btn ghost" href="/missables/">Open the checklist →</a></div>');
     spotlightCard.find('img').attr('src', gameArt(spotlight.game).image).attr('loading', 'lazy');
+    spotlightCard.find('small').text(spotlightLabel(spotlight));
     spotlightCard.find('h2').text(spotlight.title);
     spotlightCard.find('p').text(spotlight.summary);
     spotlightCard.find('a').attr('href', '/games/' + spotlight.game + '/missables/');
