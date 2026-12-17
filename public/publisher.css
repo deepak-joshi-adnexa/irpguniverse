@@ -153,6 +153,7 @@
   .universe-intro { grid-template-columns: 1fr; }
   .universe-directory { justify-self: start; }
   .universe-world { aspect-ratio: 3 / 4; border-radius: 9px; }
+  .universe-world-label b { font-size: .88rem; overflow-wrap: anywhere; }
   .universe-world-arrow { width: 21px; height: 21px; inset: 5px 5px auto auto; }
 }
 @media (prefers-reduced-motion: reduce) {

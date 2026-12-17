@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
 import { load } from 'cheerio';
+import { worldEdition, worldLineups } from '../../scripts/featured-worlds.mjs';
 const pages: { original: string; route: string }[] = JSON.parse(readFileSync('src/content/templates.json','utf8'));
 const archive: { slug: string; title: string; image: string; wpId: number }[] = JSON.parse(readFileSync('src/content/wordpress-posts.json', 'utf8'));
 
@@ -154,14 +155,17 @@ test('homepage game worlds, reading routes and newsroom are available before Jav
   const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 844 } });
   try {
     const page = await context.newPage();
+    const beforeNavigation = worldEdition();
     await page.goto('/');
     const worlds = page.getByRole('navigation', { name: 'Featured game worlds' });
     const games = worlds.getByRole('link');
     await expect(games).toHaveCount(6);
-    expect(await games.evaluateAll(links => links.map(link => link.getAttribute('href')))).toEqual([
-      '/games/elden-ring/', '/games/baldurs-gate-3/', '/games/monster-hunter-wilds/',
-      '/games/clair-obscur-expedition-33/', '/games/ffxiv/', '/games/stardew-valley/',
-    ]);
+    const edition = Number(await worlds.getAttribute('data-world-edition'));
+    expect([beforeNavigation, worldEdition()]).toContain(edition);
+    expect(await games.evaluateAll(links => links.map(link => link.getAttribute('href'))))
+      .toEqual(worldLineups[edition].map(game => '/games/' + game + '/'));
+    const firstGame = await games.first().getAttribute('href');
+    const firstGameName = await games.first().locator('b').innerText();
     expect(await worlds.locator('img').evaluateAll(images =>
       Promise.all(images.map(image => (image as HTMLImageElement).decode()))
         .then(() => images.every(image => (image as HTMLImageElement).naturalWidth > 0)))).toBe(true);
@@ -175,10 +179,21 @@ test('homepage game worlds, reading routes and newsroom are available before Jav
     await routes.getByRole('link', { name: 'Open the Community Center' }).click();
     await expect(page.getByRole('heading', { name: /How to start the Community Center/ })).toBeVisible();
     await page.goBack();
-    await worlds.getByRole('link', { name: /Final Fantasy XIV/ }).click();
-    await expect(page.getByRole('heading', { name: 'Final Fantasy XIV', exact: true })).toBeVisible();
+    await games.first().click();
+    expect(new URL(page.url()).pathname).toBe(firstGame);
+    await expect(page.getByRole('heading', { name: firstGameName, exact: true })).toBeVisible();
   } finally {
     await context.close();
+  }
+});
+
+test('all featured game cards lead to published game hubs', async ({ request }) => {
+  for (const game of worldLineups.flat()) {
+    const route = '/games/' + game + '/';
+    const response = await request.get(route);
+    expect(response.ok(), route).toBe(true);
+    const $ = load(await response.text());
+    expect(new URL($('link[rel="canonical"]').attr('href')!).pathname).toBe(route);
   }
 });
 

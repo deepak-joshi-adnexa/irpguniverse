@@ -24,4 +24,6 @@ For a new game, add its metadata, walkthrough, combat guides and corresponding m
 
 Game artwork and wordmarks belong to their respective rights holders. The editorial guides use publisher promotional assets from Steam, Nintendo, Atlus, and PlayStation. The WebP files in `public/game-art` use the guide slug for key art and the same slug plus `-logo` for standalone wordmarks where available.
 
+The homepage hero serves a new lineup from `scripts/featured-worlds.mjs` at midnight UTC. Each five-day cycle features all 30 games once. Keep each lineup at six slugs and maintain at least five library genres per day. The portraits live in `public/worlds` at 240 and 384 pixels wide. Most are cropped from the guide artwork. [Unicorn Overlord artwork from Atlus](https://atlus.com/atlus-titles/unicorn-overlord/?ItemID=18) and [Path of Exile 2 artwork from Steam](https://store.steampowered.com/app/2694490/Path_of_Exile_2/).
+
 The homepage Field Notes are original editorial explainers in `src/content/field-notes.json`. Link each new note to the relevant guide sections and keep its opening answer visible in the article. The compass mark and atlas artwork in `public/brand` were generated with built-in image generation using a flat antique-gold compass with a violet core on transparency and a lantern-lit fantasy cartographer's desk with a dark left side.

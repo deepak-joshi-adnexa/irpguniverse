@@ -1,14 +1,21 @@
 import { createServer } from 'node:http';
 import { randomBytes } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { brotliCompressSync, gzipSync } from 'node:zlib';
+import { brotliCompressSync, constants, gzipSync } from 'node:zlib';
 import { legacyGuideRedirects } from '../src/lib/crawl-paths.mjs';
+import { featuredWorldsMarkup, utcDayLength, worldEdition, worldLineups } from './featured-worlds.mjs';
 
 process.env.ASTRO_NODE_AUTOSTART = 'disabled';
 process.env.APP_VERSION ||= JSON.parse(readFileSync(new URL('../dist/server/version.json', import.meta.url), 'utf8')).version;
 const { handler } = await import('../dist/server/entry.mjs');
-const home = readFileSync(new URL('../dist/client/index.html', import.meta.url));
-const homeVariants = { br: brotliCompressSync(home), gzip: gzipSync(home) };
+const homeTemplate = readFileSync(new URL('../dist/client/index.html', import.meta.url), 'utf8');
+const featuredWorlds = /<nav\b[^>]*\bdata-world-edition="\d+"[^>]*>[\s\S]*?<\/nav>/;
+if (!featuredWorlds.test(homeTemplate)) throw new Error('Missing featured worlds in the homepage build');
+const codex = JSON.parse(readFileSync(new URL('../src/content/codex.json', import.meta.url), 'utf8'));
+const homeEditions = worldLineups.map((_, edition) => {
+  const html = Buffer.from(homeTemplate.replace(featuredWorlds, () => featuredWorldsMarkup(codex, edition)));
+  return { html, br: brotliCompressSync(html, { params: { [constants.BROTLI_PARAM_QUALITY]: 5 } }), gzip: gzipSync(html) };
+});
 const templates = JSON.parse(readFileSync(new URL('../src/content/templates.json', import.meta.url), 'utf8'));
 const redirects = new Map([...templates.map(({ original, route }) => [original, route]), ...legacyGuideRedirects]);
 redirects.set('/sitemap.xml', '/sitemap-index.xml');
@@ -58,8 +65,12 @@ const server = createServer((request, response) => {
     }));
     const quality = encoding => accepted.get(encoding) ?? accepted.get('*') ?? 0;
     const encoding = quality('br') > 0 && quality('br') >= quality('gzip') ? 'br' : quality('gzip') > 0 ? 'gzip' : undefined;
-    const payload = encoding ? homeVariants[encoding] : home;
+    const now = Date.now();
+    const home = homeEditions[worldEdition(now)];
+    const payload = encoding ? home[encoding] : home.html;
     response.setHeader('Vary', 'Accept-Encoding');
+    const maxAge = Math.min(300, Math.floor((utcDayLength - now % utcDayLength) / 1000));
+    response.setHeader('Cache-Control', 'public, max-age=' + maxAge + ', must-revalidate');
     response.setHeader('Content-Type', 'text/html; charset=utf-8');
     response.setHeader('Content-Length', payload.length);
     if (encoding) response.setHeader('Content-Encoding', encoding);

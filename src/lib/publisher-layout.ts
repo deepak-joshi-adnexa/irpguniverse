@@ -7,6 +7,8 @@ import newsroomSeed from '../content/newsroom-seed.json';
 import { newsroomIndex } from '../../scripts/newsroom-store.mjs';
 import { previewStory } from './newsroom-preview';
 import { dailySpotlight, spotlightLabel } from './daily-spotlight';
+import { featuredWorldsMarkup, worldEdition } from '../../scripts/featured-worlds.mjs';
+import codex from '../content/codex.json';
 import publisherMenu from '../components/publisher-menu.html?raw';
 
 const archiveSpotlights = ['ai-innovations-unveiled-what-you-should-know-about-the-latest-tech', 'extreme-weather-surge-what-you-need-to-know-about-climate-change', 'global-economic-shifts-what-current-trends-mean-for-the-future'];
@@ -58,15 +60,6 @@ const featuredGames = [
   ['baldurs-gate-3', "Baldur’s Gate 3", 'Plan your next move'],
   ['clair-obscur-expedition-33', 'Clair Obscur: Expedition 33', 'Follow the expedition'],
   ['hades-ii', 'Hades II', 'Find a build for your next run'],
-] as const;
-
-const gameWorlds = [
-  ['elden-ring', 'Elden Ring', 'Soulslike'],
-  ['baldurs-gate-3', 'Baldur’s Gate 3', 'Party RPG'],
-  ['monster-hunter-wilds', 'Monster Hunter Wilds', 'Action RPG'],
-  ['clair-obscur-expedition-33', 'Clair Obscur: Expedition 33', 'Turn-based RPG'],
-  ['ffxiv', 'Final Fantasy XIV', 'MMO'],
-  ['stardew-valley', 'Stardew Valley', 'Cozy sim'],
 ] as const;
 
 export function publisherLayout(route: string, body: string) {
@@ -142,30 +135,16 @@ export function publisherLayout(route: string, body: string) {
         <div class="universe-intro">
           <div>
             <h1 id="universe-title">Choose your <em>world.</em></h1>
-            <p>Find your next game or pick up where you left off. Walkthroughs, boss tactics, builds and missables across 30 worlds.</p>
+            <p>Six worlds rotate daily. Find walkthroughs, boss tactics, builds and missables across all 30 games.</p>
           </div>
           <div class="universe-actions">
             <a class="universe-directory" href="/games/">Browse all 30 games <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <nav class="universe-worlds" aria-label="Featured game worlds"></nav>
+        ${featuredWorldsMarkup(codex, worldEdition())}
       </div>
     </section>`);
     universe.find('.universe-actions').prepend($('.hero #hs'));
-    for (const [game, name, genre] of gameWorlds) {
-      const art = '/worlds/' + game;
-      const card = $('<a class="universe-world"></a>').attr('href', '/games/' + game + '/');
-      card.append(
-        $('<img alt="" width="384" height="512" decoding="async">').attr({
-          src: art + '-240.webp',
-          srcset: art + '-240.webp 240w, ' + art + '.webp 384w',
-          sizes: '(max-width: 640px) 28vw, (max-width: 1020px) 31vw, 180px',
-        }),
-        $('<span class="universe-world-arrow" aria-hidden="true">↗</span>'),
-        $('<span class="universe-world-label"></span>').append($('<small>').text(genre), $('<b>').text(name)),
-      );
-      universe.find('.universe-worlds').append(card);
-    }
     $('.hero').replaceWith(universe);
     const spotlight = dailySpotlight();
     const spotlightCard = $('<aside class="wrap publisher-daily" aria-label="Daily guide spotlight"><div class="daily-feature"><div class="daily-feature-art"><img alt="" width="160" height="120" decoding="async"></div><div class="daily-feature-copy"><small></small><h2></h2><p></p></div><a class="btn ghost" href="/missables/">Open the checklist →</a></div></aside>')
