@@ -88,7 +88,8 @@ test('missables checklist reveals details on request and remembers progress', as
   await expect(checkbox).toBeChecked();
   await page.getByRole('link', { name: /All missables/ }).click();
   await expect(page).toHaveURL(/\/missables\/$/);
-  await expect(page.getByRole('link', { name: /Elden Ring/ })).toBeVisible();
+  const guideCard = page.getByRole('link').filter({ has: page.getByRole('heading', { name: 'Elden Ring', exact: true }) });
+  await expect(guideCard).toHaveAttribute('href', '/games/elden-ring/missables/');
 });
 
 test('keyboard-accessible cookie controls and GPC', async ({ page }) => {
