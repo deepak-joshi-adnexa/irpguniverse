@@ -1,6 +1,116 @@
 [
   {
     "game": "pc-gaming",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T08:01:29.377Z",
+    "id": "steam-deck-offline-mode-after-disconnect",
+    "kind": "News",
+    "title": "Steam Deck can now switch to Offline Mode after losing its connection",
+    "answer": "Valve’s December 16 stable Steam client update makes Offline Mode available on Steam Deck and in Big Picture even after the internet drops. Finish downloads and launch each game online once before relying on it away from Wi-Fi.",
+    "sections": [
+      {
+        "heading": "What changed on December 16",
+        "text": "The stable Steam client update lets you deliberately switch into Offline Mode even if you have already lost internet access. The old restriction applied to Steam Deck and Big Picture, Steam’s controller-friendly interface. This is a change to when you can select the mode. Valve published the release notes on December 16 at 20:18 UTC and says the update downloads automatically. Notebookcheck and Digital Trends independently reported the change on December 17."
+      },
+      {
+        "heading": "What stays visible offline",
+        "text": "Valve now stores achievement icons and avatars for friends, family and groups on the device. Previously loaded library activity can still appear on return visits to many game pages after a disconnect. These are locally saved details. The client still needs a connection to fetch new online information, and individual games can have their own connection requirements."
+      },
+      {
+        "heading": "The most useful test before travelling",
+        "text": "While connected, finish the Steam update and any downloads for the games you want to bring. Launch each title at least once, close it normally, and then disconnect while you can still get back online. Open Offline Mode and try the actual save or single-player mode you plan to use. A title that needs a server or another launcher’s sign-in can still stop at its own check. Testing just the title screen may miss a sign-in prompt that appears when a save loads."
+      },
+      {
+        "heading": "What the update means for a trip",
+        "text": "The practical gain is a recovery option after a connection drops. It removes one reason to remember the setting before boarding a train or plane. Treat the at-home test as the evidence that a specific game and save will work, and reconnect when you need to update or sync."
+      }
+    ],
+    "links": [
+      {
+        "label": "Check which Steam Cloud save to keep after a conflict",
+        "url": "/news/briefings/steam-cloud-save-conflict-which-file/"
+      },
+      {
+        "label": "Browse all game walkthroughs",
+        "url": "/walkthroughs/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve’s December 16 stable Steam client release notes",
+        "url": "https://store.steampowered.com/news/app/593110/view/678517573151623452"
+      },
+      {
+        "label": "Valve’s Steam Support guide to Offline Mode",
+        "url": "https://help.steampowered.com/en/faqs/view/0E18-319B-E34B-B2C8"
+      },
+      {
+        "label": "Notebookcheck’s December 17 coverage of the Steam Deck change",
+        "url": "https://www.notebookcheck.net/Steam-Deck-update-fixes-a-frustrating-offline-mode-limitation-dating-back-to-2022.1481718.0.html"
+      }
+    ],
+    "image": {
+      "src": "/editorial/steam-deck-offline-mode-after-disconnect.webp",
+      "alt": "Illustration of a handheld game system next to a crossed-out Wi-Fi signal",
+      "source": "Original editorial illustration",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "pc-gaming",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T08:01:29.377Z",
+    "id": "vrr-monitor-hz-vs-game-fps",
+    "kind": "Explainer",
+    "title": "Why can your monitor show 80 Hz when the game runs at 40 FPS?",
+    "answer": "A variable-refresh display can repeat each rendered frame when the game falls below the display’s supported range. That can produce 80 refreshes per second from 40 distinct frames, keeping the display in range without adding new game frames.",
+    "sections": [
+      {
+        "heading": "Read each counter separately",
+        "text": "The game’s FPS counter measures how many frames it produces. A monitor overlay that reports live Hz shows how often the display refreshes. Variable refresh rate, or VRR, lets a compatible display time its refreshes around the arrival of frames within its supported range. Windows lists the selected display’s resolution, current refresh setting and whether it supports VRR under Settings, System, Display, Advanced display. The selected refresh setting and an on-monitor live readout can show different values."
+      },
+      {
+        "heading": "How 40 frames can become 80 refreshes",
+        "text": "AMD gives the example of a FreeSync display with a 60–144 Hz range. If the game falls to 40 FPS, a display that supports low framerate compensation can present each frame twice and refresh at 80 Hz. The screen still receives 40 distinct game frames per second. Repeating those frames keeps the refresh cadence within range. It is a different operation from rendering or generating a new frame between two game frames."
+      },
+      {
+        "heading": "What VRR can help and what to test next",
+        "text": "Matching the display’s timing to the frames it receives can reduce visible tearing and some unevenness. A long pause in rendering still leaves a longer wait for a new frame. If motion looks wrong, compare the game’s frame-time graph with the monitor’s refresh readout on the same route. Check VRR support and settings for the actual monitor, input and graphics hardware. If the monitor reads around twice the stable game FPS only below its VRR minimum, that pattern is consistent with compensation. If the game’s frame-time graph shows a large spike at the interruption, investigate the pause separately."
+      }
+    ],
+    "links": [
+      {
+        "label": "See how a 60 FPS average can hide a hitch",
+        "url": "/news/briefings/why-games-stutter-at-60-fps/"
+      },
+      {
+        "label": "Learn why the first appearance of an effect can hitch",
+        "url": "/news/briefings/shader-compilation-cache-first-run-stutter/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMD FreeSync documentation and its low framerate compensation example",
+        "url": "https://www.amd.com/en/products/graphics/technologies/freesync.html"
+      },
+      {
+        "label": "Microsoft Support on Windows display refresh rate and VRR",
+        "url": "https://support.microsoft.com/en-au/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows"
+      },
+      {
+        "label": "Digital Foundry on VRR and its limits",
+        "url": "https://www.youtube.com/watch?v=Ldic94hqLFc"
+      }
+    ],
+    "image": {
+      "src": "/editorial/vrr-monitor-hz-vs-game-fps.webp",
+      "alt": "A timing diagram showing four distinct game frames and each appearing twice in the monitor refresh row",
+      "source": "Original editorial diagram",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "pc-gaming",
     "date": "2026-12-17",
     "publishedAt": "2026-12-17T03:36:48Z",
     "id": "xbox-labs-rust-pc-app-preview",
