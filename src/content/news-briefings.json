@@ -1,5 +1,127 @@
 [
   {
+    "game": "space-science",
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T13:23:49.069Z",
+    "id": "webb-hebe-first-stars-evidence",
+    "kind": "News",
+    "title": "Webb finds new evidence of the first kind of stars in the galaxy Hebe",
+    "answer": "Light from Hebe, a small galaxy seen about 440 million years after the Big Bang, carries strong signatures of hydrogen and helium. Astronomers say the spectrum is best explained by stars resembling the universe’s first generation.",
+    "sections": [
+      {
+        "heading": "What Webb measured",
+        "text": "On December 18, ESA and the Space Telescope Science Institute presented new observations of Hebe, a faint object near the much larger galaxy GN-z11. Webb’s near-infrared spectrograph separated Hebe’s light by wavelength. Researchers found bright signals from helium and hydrogen and saw no lines from heavier elements such as oxygen or neon at the sensitivity of the observations. A paper in Monthly Notices of the Royal Astronomical Society confirmed a helium signal researchers had reported from earlier, lower-resolution data."
+      },
+      {
+        "heading": "Why the missing lines matter",
+        "text": "Astronomers expect the first generation of stars, called Population III, to have formed out of gas made almost entirely of hydrogen and helium. Later generations inherited heavier elements made inside earlier stars and dispersed when some of those stars exploded. Strong helium emission combined with the missing heavier-element lines makes Hebe a promising place to look for stars formed from gas that had escaped much of that enrichment."
+      },
+      {
+        "heading": "What scientists can infer",
+        "text": "The researchers compared the observed light with signatures expected from hot evolved stars and from material feeding a black hole. Those explanations fit the measured spectrum less well. Their preferred interpretation is that very massive Population III stars account for much of Hebe’s light. The signal comes from groups of stars and the gas around them. Astronomers have yet to directly identify an individual star from this population."
+      },
+      {
+        "heading": "How to read the evidence for yourself",
+        "text": "The Webb team’s published spectrum marks the hydrogen and helium peaks and shows where oxygen and neon lines would appear. Start there, then use the annotated deep-field image to see how small Hebe looks beside GN-z11. The two views show complementary observations. The image locates the target, while the spectrum supplies the clues about the material producing its light."
+      }
+    ],
+    "links": [
+      {
+        "label": "Browse the newsroom",
+        "url": "/news/"
+      },
+      {
+        "label": "Explore the restored science and technology archive",
+        "url": "/archive/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ESA/Webb’s December 18 science release",
+        "url": "https://esawebb.org/news/weic2623/"
+      },
+      {
+        "label": "Maiolino and colleagues’ spectroscopic confirmation in MNRAS",
+        "url": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2336/9186094"
+      },
+      {
+        "label": "NASA’s annotated spectrum and instrument notes",
+        "url": "https://science.nasa.gov/asset/webb/identifying-massive-pristine-stars-in-hebe-nirspec-ifu-spectrum/"
+      },
+      {
+        "label": "ESA/Webb’s annotated image of Hebe and GN-z11",
+        "url": "https://esawebb.org/images/weic2623a/"
+      },
+      {
+        "label": "PetaPixel’s independent reporting on Webb’s observations",
+        "url": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/webb-hebe-first-stars-evidence.webp",
+      "alt": "Illustration of Webb’s gold hexagonal mirror facing a field of distant galaxies",
+      "source": "Original editorial illustration",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "pc-gaming",
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T13:23:49.069Z",
+    "id": "same-usb-c-different-transfer-speeds",
+    "kind": "Explainer",
+    "title": "Why do two USB-C cables copy the same file at different speeds?",
+    "answer": "USB-C describes the plug shape. File transfer speed depends on the connection that the cable, computer port and device can all support. A cable built for high-power charging can still carry data at USB 2.0 speeds.",
+    "sections": [
+      {
+        "heading": "Read watts and gigabits separately",
+        "text": "The wattage tells you how much charging power the cable can handle with compatible equipment. The bit rate describes the data link. Apple’s 2-metre 240W charge cable is a concrete example: Apple specifies USB 2.0 transfer rates. USB-IF lists a 480 Mb/s signaling ceiling for that cable class. That converts to 60 MB/s before overhead, and the file copy rate can be lower. USB-IF’s cable certification guidance shows how higher-speed cable labels can state both data speed and charging power."
+      },
+      {
+        "heading": "Check the whole connection",
+        "text": "Start with the speeds listed for the exact computer port and the external SSD or enclosure. Then check the cable’s stated data rate. An SSD and port rated for 10 Gb/s can fall back to USB 2.0 with a USB 2.0 cable. A faster cable on its own also leaves a USB 2.0 host or device limited to that speed. If a hub or dock sits in the middle, plug the drive directly into the computer for your first comparison."
+      },
+      {
+        "heading": "Change one part at a time",
+        "text": "Copy the same large game recording or other expendable file between the same source and destination. Compare a sustained stretch of the copy instead of the initial burst, then safely eject the drive and repeat with a cable rated for the speed both devices support. Keep the same port. If the rate improves only when the cable changes, the original cable likely limited the link. If both cables give the same result, try another port known to support the target rate. The speed of the drive and how it handles sustained writes can also limit the copy."
+      },
+      {
+        "heading": "What to check before buying",
+        "text": "Match the advertised data rate to the port and drive you intend to use. If the same cable will charge a laptop or feed a display through a dock, check the power and video requirements separately in the device manufacturer’s documentation. That gives you a way to choose a cable for the actual job instead of guessing from the connector."
+      }
+    ],
+    "links": [
+      {
+        "label": "Read what changed in Steam Deck’s Offline Mode",
+        "url": "/news/briefings/steam-deck-offline-mode-after-disconnect/"
+      },
+      {
+        "label": "See why monitor refresh and rendered frames can differ",
+        "url": "/news/briefings/vrr-monitor-hz-vs-game-fps/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "USB-IF’s USB Type-C capabilities and packaging guidelines",
+        "url": "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf#page=4"
+      },
+      {
+        "label": "USB-IF’s guide to cable certification and power labels",
+        "url": "https://www.usb.org/cable_connector"
+      },
+      {
+        "label": "Apple’s specifications for its 2-metre 240W charge cable",
+        "url": "https://www.apple.com/shop/product/myqt3am/a/240w-usb-c-charge-cable-2-m"
+      }
+    ],
+    "image": {
+      "src": "/editorial/same-usb-c-different-transfer-speeds.webp",
+      "alt": "Two identical-looking USB-C plugs beside example data ratings of 480 megabits and 10 gigabits per second",
+      "source": "Original editorial diagram",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
     "game": "pc-gaming",
     "date": "2026-12-18",
     "publishedAt": "2026-12-18T08:01:29.377Z",
