@@ -1,6 +1,124 @@
 [
   {
     "game": "space-science",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T06:00:43.495Z",
+    "id": "amazon-leo-lf-04-satellite-deployment",
+    "kind": "News",
+    "title": "Falcon 9 deploys 24 Amazon Leo internet satellites",
+    "answer": "A Falcon 9 released 24 Amazon Leo broadband satellites on December 19. Amazon says it reached every spacecraft and now has more than 450 in orbit. The new batch still has to climb into its working orbit and pass commissioning.",
+    "sections": [
+      {
+        "heading": "What the December 19 flight delivered",
+        "text": "The LF-04 mission left Cape Canaveral Space Force Station in Florida at 11:18 UTC, or 6:18 a.m. local time. SpaceX’s upper stage carried the satellites into low Earth orbit. Space.com reported that their release began about 58½ minutes after liftoff and took roughly seven and a half minutes. The rocket’s first stage separately landed on a ship in the Atlantic."
+      },
+      {
+        "heading": "From 465 kilometres to a working orbit",
+        "text": "Amazon puts the release altitude at about 465 kilometres. Its December 19 update says the operations team took control and plans to raise the spacecraft to about 630 kilometres. The update describes initial health checks and commissioning before the satellites enter service. Deployment is the handover from the rocket to the operator. Commissioning is when the operator checks that the spacecraft can do its job."
+      },
+      {
+        "heading": "Why Amazon keeps adding satellites",
+        "text": "A satellite in low Earth orbit moves across the sky relative to a customer’s antenna. The antenna tracks a spacecraft while it is usable, then the network hands the connection to another as the first moves away. More satellites in their assigned positions can improve coverage or add capacity where there is already service. The effect in any one place depends on how the fleet is spaced and how much traffic the network can carry."
+      },
+      {
+        "heading": "What the fleet count tells customers",
+        "text": "Amazon’s figure of more than 450 describes satellites in orbit. The company has reported deployment and contact for this batch, with further work ahead before it carries traffic. For households deciding whether to buy, an address-level availability check and local performance measurements will answer more than a global satellite count."
+      }
+    ],
+    "links": [
+      {
+        "label": "Calculate why a lower orbit can shorten ping",
+        "url": "/news/briefings/low-orbit-satellite-internet-ping/"
+      },
+      {
+        "label": "Read more science and technology news",
+        "url": "/news/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Amazon’s December 19 LF-04 deployment and commissioning update",
+        "url": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
+      },
+      {
+        "label": "SpaceX’s LF-04 mission page",
+        "url": "https://www.spacex.com/launches/lf-04"
+      },
+      {
+        "label": "Space.com’s launch and deployment reporting",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+      },
+      {
+        "label": "Amazon’s technical overview of orbital ascent and antenna handoffs",
+        "url": "https://www.aboutamazon.com/stories/how-amazon-leo-satellite-internet-works"
+      }
+    ],
+    "image": {
+      "src": "/editorial/amazon-leo-lf-04-satellite-deployment.webp",
+      "alt": "Illustration of a satellite with blue solar panels above Earth’s sunlit horizon",
+      "source": "Original editorial illustration",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "space-science",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T06:00:43.495Z",
+    "id": "low-orbit-satellite-internet-ping",
+    "kind": "Explainer",
+    "title": "Why does low-orbit satellite internet usually have lower ping?",
+    "answer": "Radio signals travel a shorter distance when the satellite is closer to Earth. Lower altitude cuts that part of the delay. Your game’s full round trip also depends on network routing, congestion and the stability of the link.",
+    "sections": [
+      {
+        "heading": "Count the four legs of a ping",
+        "text": "In a simple satellite connection, your request travels up from the dish to the satellite and down to a ground gateway. After crossing the ground network, the reply crosses the satellite link again in the other direction. Those are four trips between the surface and orbit. For an optimistic estimate, treat each trip as the satellite’s altitude and divide the total distance by the speed of light, about 300,000 kilometres per second."
+      },
+      {
+        "heading": "What changing the altitude saves",
+        "text": "A geostationary satellite is 35,786 kilometres above the equator. Four legs at that altitude give a propagation floor of about 477 milliseconds for this simple route. Try the same arithmetic with a satellite at 550 kilometres and you get about 7 milliseconds. The numbers describe idealized radio travel only. Real links usually cross the atmosphere at an angle, and forwarding, queues and the trip from the gateway to the server add time."
+      },
+      {
+        "heading": "Why the ping can still jump during a match",
+        "text": "Low-orbit satellites move across the sky and the connection has to pass between them. Obstructions, changing routes and congestion can affect how steady the link feels. Jitter is how much the delay varies. Packet loss measures how often data fails to arrive. A fast download result is best read alongside these measures because a match needs a steady stream of small updates."
+      },
+      {
+        "heading": "How to compare two connections for gaming",
+        "text": "Choose the same game server region on both connections and play at a similar time of day. Use the game’s network display if it provides one. Note the typical ping, any spikes, packet loss and disconnects over several sessions. A general speed test can help you check jitter and compare latency while the connection is idle and busy. Its test server may use a different route from your game, so use the in-game readings to judge the match."
+      }
+    ],
+    "links": [
+      {
+        "label": "Read the LF-04 launch and commissioning report",
+        "url": "/news/briefings/amazon-leo-lf-04-satellite-deployment/"
+      },
+      {
+        "label": "Compare network delay with a PC frame-time hitch",
+        "url": "/news/briefings/why-games-stutter-at-60-fps/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Asian Development Bank’s comparison of satellite orbits and delay",
+        "url": "https://www.adb.org/sites/default/files/publication/696521/sdwp-076-digital-connectivity-low-earth-orbit-satellite.pdf#page=18"
+      },
+      {
+        "label": "NIST’s reference value for the speed of light",
+        "url": "https://www.nist.gov/pml/owm/si-units-length"
+      },
+      {
+        "label": "Cloudflare’s explanation of loaded latency, jitter and loss",
+        "url": "https://blog.cloudflare.com/how-does-cloudflares-speed-test-really-work/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/low-orbit-satellite-internet-ping.webp",
+      "alt": "Two schematic radio routes showing a travel-time floor of about 7 milliseconds at 550 kilometres and 477 milliseconds at 35,786 kilometres",
+      "source": "Original editorial diagram",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "space-science",
     "date": "2026-12-19",
     "publishedAt": "2026-12-19T13:23:49.069Z",
     "id": "webb-hebe-first-stars-evidence",
