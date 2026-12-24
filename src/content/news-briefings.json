@@ -1,6 +1,120 @@
 [
   {
     "game": "space-science",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T07:10:55.047Z",
+    "id": "curiosity-mars-rover-5112-sol-record",
+    "kind": "News",
+    "title": "Curiosity passes Opportunity’s Mars record with 5,112 sols",
+    "answer": "NASA’s Curiosity rover became the longest-operating mission on the Martian surface on December 23. It passed Opportunity’s record by one Martian day and marked the milestone with a new self-portrait assembled from images taken on two days.",
+    "sections": [
+      {
+        "heading": "What Curiosity’s record measures",
+        "text": "Curiosity reached its 5,112th sol on December 23, 2026, NASA’s Jet Propulsion Laboratory reported. A sol is a solar day on Mars, approximately 24 hours and 39 minutes long. Opportunity operated for 5,111 sols before falling silent in 2018. The new record measures time on the surface. Curiosity has been examining rocks in and around Gale Crater since its 2012 landing."
+      },
+      {
+        "heading": "How the team took the portrait",
+        "text": "The rover used a camera at the tip of its robotic arm to take 57 images on December 11. A separate set taken on December 17 by the mast camera filled in scenery at the top. The mission team assembled the views on Earth. JPL says engineers changed the arm sequence to keep the demand on its brakes comparable to a normal day of science work. They had largely reserved arm movements for science since the previous selfie five years ago."
+      },
+      {
+        "heading": "Why the rover is still working",
+        "text": "Curiosity draws electricity from a generator that converts heat from radioactive decay. That gives the rover a continuing source of power without depending on sunlight. The selfie also shows the value of careful operations. The team still has to balance activities with power and limit wear on moving parts, including the arm brakes."
+      },
+      {
+        "heading": "What the rocks have revealed",
+        "text": "Curiosity has been climbing the lower slopes of Mount Sharp, sampling rock layers that record changes in the crater’s environment. National Geographic reports that samples from the ancient lakebed at Yellowknife Bay contained chemical ingredients and potential energy sources that microbes could have used. Those findings help establish that the environment could have supported microbial life. Evidence that life actually existed would require a separate finding."
+      }
+    ],
+    "links": [
+      {
+        "label": "Read more science and technology reporting",
+        "url": "/news/"
+      },
+      {
+        "label": "Read how Webb weighs evidence for the first stars",
+        "url": "/news/briefings/webb-hebe-first-stars-evidence/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA JPL’s December 23 milestone report and original rover selfie",
+        "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      },
+      {
+        "label": "NASA Science’s explanation of Curiosity’s power supply",
+        "url": "https://science.nasa.gov/resource/mars-rover-power/"
+      },
+      {
+        "label": "National Geographic’s independent reporting on the milestone and Curiosity’s findings",
+        "url": "https://www.nationalgeographic.com/science/article/curiosity-longest-operating-rover-mars"
+      }
+    ],
+    "image": {
+      "src": "/editorial/curiosity-mars-rover-5112-sol-record.webp",
+      "alt": "Illustration of a rover with a tall camera mast and six wheels against rust-coloured ridges on Mars",
+      "source": "Original editorial illustration",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "pc-gaming",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T07:10:55.047Z",
+    "id": "controller-inner-dead-zone-stick-drift",
+    "kind": "Explainer",
+    "title": "What does a controller’s inner dead zone do about stick drift?",
+    "answer": "An inner dead zone ignores small readings near a thumbstick’s resting position. Make it just large enough to stop hands-off camera movement or character creep. A larger setting also hides some of your deliberate small inputs.",
+    "sections": [
+      {
+        "heading": "What happens near the centre",
+        "text": "A stick can report a small offset while it appears centred. Games can treat readings inside a small region around the centre as zero. Microsoft’s XInput example uses a circle and measures the distance from the centre in any direction. Once the stick passes the threshold, the game can scale the remaining travel. Sensitivity and response curves govern how strongly that accepted movement is applied."
+      },
+      {
+        "heading": "How to set the smallest useful dead zone",
+        "text": "Take a screenshot of the current settings so you can restore them. In a training area, keep your hands off both sticks and watch for camera rotation or character movement. Then move the affected stick in several directions and let it spring back each time. Raise that stick’s inner dead zone one step at a time until it settles across repeated releases. Try slow tracking or a diagonal walk afterward. If the first few millimetres of travel feel unresponsive, check how much filtering the game is applying."
+      },
+      {
+        "heading": "Check which layer is changing the signal",
+        "text": "On Steam, check the controller layout as well as the game’s own settings. An input remapper can reshape the signal before the game applies its filter. Change one setting per test to keep the cause clear. Valve’s anti-deadzone feature boosts the smallest accepted input to overcome a game’s built-in threshold. Too much boost can bring back visible movement near the centre."
+      },
+      {
+        "heading": "When adjustment is only a workaround",
+        "text": "If the same stick drifts in several games or in a controller test screen, check the manufacturer’s calibration and support options. Xbox Accessories offers calibration for supported controllers with minor inconsistencies. Microsoft says that calibration cannot correct every case, including drift from ordinary wear. A persistent need for a large dead zone is a reason to consider service or replacement."
+      }
+    ],
+    "links": [
+      {
+        "label": "Explore game settings and setup guides",
+        "url": "/settings/"
+      },
+      {
+        "label": "Find out why a steady FPS number can hide stutter",
+        "url": "/news/briefings/why-games-stutter-at-60-fps/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft’s XInput documentation and circular dead-zone example",
+        "url": "https://learn.microsoft.com/en-us/windows/win32/xinput/getting-started-with-xinput#dead-zone"
+      },
+      {
+        "label": "Valve’s Steam Input documentation for response curves and anti-deadzone",
+        "url": "https://partner.steamgames.com/doc/features/steam_controller/input_source_modes"
+      },
+      {
+        "label": "Xbox Wire’s explanation of thumbstick calibration and its limits",
+        "url": "https://news.xbox.com/en-us/2024/02/14/xbox-february-update-rolls-out-2024/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/controller-inner-dead-zone-stick-drift.webp",
+      "alt": "Thumbstick diagram with a small off-centre reading inside the dead zone and a deliberate input beyond the boundary",
+      "source": "Original editorial diagram",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "space-science",
     "date": "2026-12-21",
     "publishedAt": "2026-12-21T06:00:43.495Z",
     "id": "amazon-leo-lf-04-satellite-deployment",
