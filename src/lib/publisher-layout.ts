@@ -127,7 +127,8 @@ export function publisherLayout(route: string, body: string) {
         $('<h3>').text(story.title),
         $('<p>').text(story.answer),
       );
-      card.append(image, copy);
+      if (feature && index === 0) card.append(copy, image);
+      else card.append(image, copy);
     }
     return section;
   };
@@ -270,6 +271,7 @@ export function publisherLayout(route: string, body: string) {
     $('.nhero').after(releasesShelf, dispatches, explainersShelf, newsDesk, releaseCalendar,
       editorialShelf(features, 'Science and technology', 'science-technology'));
     $('.nhero').addClass('universe-news-header');
+    $('.nhero .eyebrow').remove();
     $('.nhero h1').text('Gaming News');
     $('.nhero p').text('RPG updates, release coverage and practical PC gaming explainers.');
     $('.nhero').append('<nav class="news-desk-nav" aria-label="News sections"><a href="#editorial-title">Latest news</a><a href="#dispatch-heading">Studio dispatches</a><a href="#gaming-explainers">Explainers</a><a href="#release-calendar">Release calendar</a></nav>');
