@@ -75,6 +75,7 @@ export const fieldNoteSchema = z.object({
 export const newsBriefingSchema = fieldNoteSchema.extend({
   date: z.iso.date(),
   kind: z.enum(['News', 'Explainer']).optional(),
+  keyPoints: z.array(z.object({ label: text, value: text }).strict()).min(2).max(4).optional(),
   publishedAt: z.iso.datetime({ offset: true }).optional(),
   image: z.object({
     src: z.string().regex(/^\/editorial\/[a-z0-9-]+\.webp$/),

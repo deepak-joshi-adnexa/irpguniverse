@@ -14,6 +14,11 @@ export const newsroomEntry = z.object({
   announced: z.iso.datetime(),
   published: z.iso.datetime(),
   kind: z.enum(['Patch', 'Release', 'Update']),
+  highlights: z.object({
+    excerpt: z.string().min(1).max(155),
+    topics: z.array(z.string().min(1).max(40)).min(1).max(4),
+    preview: z.boolean(),
+  }).strict().optional(),
   editorial: z.object({
     answer: text,
     source: z.url({ protocol: /^https$/ }),

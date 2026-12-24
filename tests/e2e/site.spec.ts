@@ -359,6 +359,20 @@ test('the news countdown uses the announced release time and hides after it', as
   await expect(page.locator('time[datetime="2026-12-11T19:00:00Z"]')).toBeVisible();
 });
 
+test('the gaming news desk leads with illustrated reports and links to readable key facts', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
+  await page.goto('/news/');
+  await expect(page.getByRole('heading', { name: 'Gaming News', exact: true, level: 1 })).toBeVisible();
+  const lead = page.getByRole('region', { name: 'Latest gaming news', exact: true }).getByRole('link').first();
+  await expect(lead.locator('img')).toBeVisible();
+  await expect(lead.locator('img')).toHaveAttribute('alt', /.+/);
+  await page.getByRole('navigation', { name: 'News sections' }).getByRole('link', { name: 'Explainers' }).click();
+  await expect(page).toHaveURL(/#gaming-explainers$/);
+  await page.getByRole('link', { name: /SteamOS 3.9.10 fixes charging alerts/ }).click();
+  await expect(page.getByRole('region', { name: 'At a glance' })).toContainText('Beta 3.10.3');
+  await expect(page.getByRole('link', { name: /Valve’s Steam Deck release notes/ })).toBeVisible();
+});
+
 test('game settings link the library, title-specific advice and walkthrough', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
   await page.goto('/settings/');

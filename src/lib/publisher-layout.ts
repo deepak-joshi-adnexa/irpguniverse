@@ -45,6 +45,8 @@ const readingRoutes = [
 const seedPreviews = newsroomIndex.parse(newsroomSeed).slice(0, 4).map(previewStory);
 const latestEditorial = newsBriefings.filter(story => story.image && story.publishedAt)
   .sort((a, b) => Date.parse(b.publishedAt!) - Date.parse(a.publishedAt!));
+const gamingEditorial = latestEditorial.filter(story => story.game !== 'space-science'
+  && story.id !== 'same-usb-c-different-transfer-speeds');
 const releaseReferences = [
   ['Expansion', 'Final Fantasy XIV', 'The Lodestone', 'https://na.finalfantasyxiv.com/lodestone/topics/detail/8874f1c53cc82ba16ae400053034af16e65dbe3f'],
   ['Version', 'Genshin Impact', 'Genshin Impact preview', 'https://www.youtube.com/watch?v=OCC5F4cqTdc'],
@@ -104,22 +106,28 @@ export function publisherLayout(route: string, body: string) {
     }
     return section;
   };
-  const editorialShelf = (limit: number, home = false) => {
-    const section = $('<section class="publisher-briefing-shelf" aria-labelledby="editorial-title"><div class="row"><h2 id="editorial-title">Latest news and explainers</h2></div><div class="publisher-briefing-grid"></div></section>');
+  const editorialShelf = (stories: typeof latestEditorial, heading: string, id: string, feature = false, home = false) => {
+    const section = $('<section class="publisher-briefing-shelf news-editorial"><div class="row"><h2></h2></div><div class="publisher-briefing-grid"></div></section>')
+      .attr('aria-labelledby', id);
+    section.find('h2').attr('id', id).text(heading);
+    if (feature) section.addClass('news-editorial-lead');
     if (home) section.addClass('wrap publisher-shelf').find('.row')
       .append('<a class="chip" href="/news/">Open the news desk →</a>');
     const list = section.find('.publisher-briefing-grid');
-    for (const story of latestEditorial.slice(0, limit)) {
+    for (const [index, story] of stories.entries()) {
       if (!story.image) continue;
       const card = $('<a class="card publisher-pick"></a>').attr('href', '/news/briefings/' + story.id + '/').appendTo(list);
-      card.append(
-        $('<img class="publisher-editorial-thumb" width="1200" height="630" loading="lazy" decoding="async">')
-          .attr({ src: story.image.src, alt: story.image.alt }),
+      const image = $('<img class="publisher-editorial-thumb" width="1200" height="630" loading="lazy" decoding="async">')
+        .attr({ src: story.image.src, alt: story.image.alt });
+      if (feature && index === 0 && !home) image.attr({ loading: 'eager', fetchpriority: 'high' });
+      const date = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeZone: 'UTC' }).format(new Date(story.date));
+      const copy = $('<div class="news-card-copy"></div>').append(
         $('<p class="publisher-editorial-meta"></p>').text(story.kind + ' · ')
-          .append($('<time>').attr('datetime', story.publishedAt!).text(story.date)),
+          .append($('<time>').attr('datetime', story.publishedAt!).text(date)),
         $('<h3>').text(story.title),
         $('<p>').text(story.answer),
       );
+      card.append(image, copy);
     }
     return section;
   };
@@ -184,7 +192,7 @@ export function publisherLayout(route: string, body: string) {
       card.append($('<h3>').text(title), $('<p>').text(label));
       cards.append(card);
     }
-    const jumps = $('<nav class="wrap publisher-jumpbar" aria-label="Explore IRPGUniverse"><a href="#reading-routes">Reading routes</a><a href="/walkthroughs/">All walkthroughs</a><a href="#dispatch-heading">Gaming news</a><a href="/settings/">Game settings</a><a href="/tools/" data-resume-home>Track your progress</a></nav>');
+    const jumps = $('<nav class="wrap publisher-jumpbar" aria-label="Explore IRPGUniverse"><a href="#reading-routes">Reading routes</a><a href="/walkthroughs/">All walkthroughs</a><a href="#editorial-title">Gaming news</a><a href="/settings/">Game settings</a><a href="/tools/" data-resume-home>Track your progress</a></nav>');
     $('.hero').after(jumps);
     const routes = $('<section id="reading-routes" class="wrap publisher-shelf" aria-labelledby="reading-routes-title"><div class="row"><h2 id="reading-routes-title">Follow a reading route</h2></div><div class="publisher-reading-grid"></div></section>');
     for (const route of readingRoutes) {
@@ -197,8 +205,8 @@ export function publisherLayout(route: string, body: string) {
       for (const [label, href] of route.stops) list.append($('<li>').append($('<a>').attr('href', href).text(label)));
     }
     const dispatch = studioDispatches();
-    const editorials = editorialShelf(4, true);
-    jumps.after(dispatch, spotlightCard, shelf, editorials, routes);
+    const editorials = editorialShelf(gamingEditorial.slice(0, 4), 'Latest gaming news and explainers', 'editorial-title', false, true);
+    jumps.after(editorials, dispatch, spotlightCard, shelf, routes);
     const notes = $('<section id="field-notes" class="wrap publisher-shelf"></section>');
     notes.append('<div class="row"><h2>Field notes</h2><a class="chip" href="/guides/">All field notes →</a></div>');
     const noteCards = $('<div class="publisher-shelf-grid publisher-note-grid"></div>').appendTo(notes);
@@ -252,10 +260,20 @@ export function publisherLayout(route: string, body: string) {
       card.append($('<h3>').text(story.title), $('<p>').text(story.answer));
       newsDesk.find('.publisher-briefing-grid').append(card);
     }
-    $('.nhero').after(editorialShelf(latestEditorial.length), newsDesk);
-    newsDesk.after(studioDispatches());
-    $('.nhero p').text('Publisher announcements, release briefings and practical guides for your next session.');
-    $('.ntop .lead .eyebrow').text('Release briefing');
+    const releases = gamingEditorial.filter(story => story.kind === 'News');
+    const explainers = gamingEditorial.filter(story => story.kind === 'Explainer');
+    const features = latestEditorial.filter(story => !gamingEditorial.includes(story));
+    const releasesShelf = editorialShelf(releases, 'Latest gaming news', 'editorial-title', true);
+    const dispatches = studioDispatches();
+    const explainersShelf = editorialShelf(explainers, 'PC gaming explainers', 'gaming-explainers');
+    const releaseCalendar = $('.ntop').attr('id', 'release-calendar').remove();
+    $('.nhero').after(releasesShelf, dispatches, explainersShelf, newsDesk, releaseCalendar,
+      editorialShelf(features, 'Science and technology', 'science-technology'));
+    $('.nhero').addClass('universe-news-header');
+    $('.nhero h1').text('Gaming News');
+    $('.nhero p').text('RPG updates, release coverage and practical PC gaming explainers.');
+    $('.nhero').append('<nav class="news-desk-nav" aria-label="News sections"><a href="#editorial-title">Latest news</a><a href="#dispatch-heading">Studio dispatches</a><a href="#gaming-explainers">Explainers</a><a href="#release-calendar">Release calendar</a></nav>');
+    $('.ntop .lead .eyebrow').text('Launch archive');
     $('.ntop .lead #cd').removeAttr('data-d').attr({ 'data-release-time': '2026-12-11T19:00:00Z', hidden: 'hidden', 'aria-label': 'Time until the scheduled release' });
     $('.ntop .lead ul').html('<li>Scheduled for <time datetime="2026-12-11T19:00:00Z">11 December, 11 a.m. PST</time>.</li><li>Check the version in your client before using a campaign route.</li>');
     $('.ntop .lead .btn').attr('href', '/news/briefings/path-of-exile-2-1-0-before-launch/').text('Read our launch briefing');

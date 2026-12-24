@@ -1,5 +1,159 @@
 [
   {
+    "game": "persona-3-reload",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T07:58:18.555Z",
+    "id": "persona5-phantom-x-elizabeth-version-5-1",
+    "kind": "News",
+    "title": "Persona 5: The Phantom X brings Elizabeth into version 5.1",
+    "answer": "SEGA and Atlus scheduled Persona 3 Reload’s Velvet Room attendant for the December 24 update. Version 5.1 introduces Elizabeth as a five-star recruit and opens a separate crossover story on PC and mobile.",
+    "keyPoints": [
+      {
+        "label": "Version",
+        "value": "5.1 · December 24, 2026"
+      },
+      {
+        "label": "New recruit",
+        "value": "Elizabeth · five-star Virtuoso"
+      },
+      {
+        "label": "Crossover story",
+        "value": "Visions in Velvet: Once in a Blue Moon"
+      },
+      {
+        "label": "Platforms",
+        "value": "PC, iOS and Android"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What comes with version 5.1",
+        "text": "The December 22 official broadcast and event trailer introduce Elizabeth as a playable character in Persona 5: The Phantom X. The crossover also includes a story event, Visions in Velvet: Once in a Blue Moon, which opens with Wonder encountering Elizabeth in Paulownia Mall. RPG Site reports that the rollout was planned for the Japanese, Global English, Southeast Asian, Korean, mainland Chinese and Traditional Chinese versions on the same date. Check your version’s announcement for the local time."
+      },
+      {
+        "heading": "Read the event and the recruitment banner separately",
+        "text": "Elizabeth was announced for a five-star recruitment banner. Siliconera identifies her as a Virtuoso that deals Almighty damage. If the story is what brought you back, look first for its entry in the event menu. Before spending currency on recruitment, read that banner’s availability and terms in your own client. The announcement of a playable character does not establish that the story awards her for free."
+      },
+      {
+        "heading": "If you are reinstalling for the crossover",
+        "text": "The Global English operations team originally scheduled maintenance to end at 07:00 UTC, then revised the estimate to 08:00 UTC after finding an issue. The status notice is the better source for availability than the trailer’s date alone. The same notice advises anyone who still plays on a guest account to bind it before changing devices or reinstalling. Look for Bind on the title screen under User, or under Settings and then Account."
+      },
+      {
+        "heading": "Where Persona 3 Reload fits",
+        "text": "The crossover runs inside The Phantom X. The standalone Persona 3 Reload has its own campaign and progression. If you are coming from that game, use the names and events here as context, then follow the live update’s own requirements for participation."
+      }
+    ],
+    "links": [
+      {
+        "label": "Open the Persona 3 Reload game hub",
+        "url": "/games/persona-3-reload/"
+      },
+      {
+        "label": "Browse Studio Dispatches",
+        "url": "/news/dispatch/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEGA’s official Visions in Velvet event trailer",
+        "url": "https://www.youtube.com/watch?v=Fw-l09jUkS4"
+      },
+      {
+        "label": "The official December 22 Persona X-Stream",
+        "url": "https://www.youtube.com/watch?v=I6vNIVSqhkE"
+      },
+      {
+        "label": "Official Global English maintenance and account-binding notice",
+        "url": "https://persona5x.com/news/details/001606uGXaKPk0.html"
+      },
+      {
+        "label": "RPG Site’s reporting on the rollout and platforms",
+        "url": "https://www.rpgsite.net/news/21995-persona-5-the-phantom-x-adds-p3rs-elizabeth-as-a-new-playable-character-on-december-24-worldwide"
+      },
+      {
+        "label": "Siliconera’s reporting on Elizabeth’s role",
+        "url": "https://www.siliconera.com/persona-5-the-phantom-x-gets-elizabeth-from-persona-3/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/persona5-phantom-x-elizabeth-version-5-1.webp",
+      "alt": "Original illustration of a moonlit station arch beside the Version 5.1 release details",
+      "source": "Original editorial graphic",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "pc-gaming",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T07:58:18.555Z",
+    "id": "steamos-3-9-10-stable-3-10-3-beta",
+    "kind": "News",
+    "title": "SteamOS 3.9.10 fixes charging alerts as 3.10.3 enters beta",
+    "answer": "Valve’s December 21 release notes describe two update channels. Stable 3.9.10 fixes false slow-charger warnings and a regression affecting certain Victrix controllers. The opt-in 3.10.3 beta carries broader display and handheld changes.",
+    "keyPoints": [
+      {
+        "label": "Stable 3.9.10",
+        "value": "Slow-charger warning and Victrix controller fixes"
+      },
+      {
+        "label": "Beta 3.10.3",
+        "value": "Broader graphics, display and device support"
+      },
+      {
+        "label": "Dock change in beta",
+        "value": "Improved DisplayPort stability when the official Dock is unpowered"
+      },
+      {
+        "label": "Find your channel",
+        "value": "Steam button → Settings → System → System Update Channel"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What the stable build fixes",
+        "text": "Valve says 3.9.10 deals with cases where SteamOS warned that a charger was too slow even though the warning was unnecessary. The notes call out charge limits and adapters supplying just enough power. The release also repairs a controller regression introduced in 3.9.8 for certain Victrix models made for Xbox. If you had either symptom, confirm the installed build and retest with the same adapter or controller before changing your setup."
+      },
+      {
+        "heading": "What belongs to the beta",
+        "text": "SteamOS 3.10.3 includes HDMI 2.1 features on supported AMD graphics, including variable refresh rate, along with DisplayPort stability work for the Steam Deck Dock when it is unpowered. Valve also lists improvements to Game Mode frame timing with VRR, Wi-Fi reconnection on some networks, and support for the MSI Claw A8’s built-in microphone. The complete notes describe changes accumulated since the 3.9 stable release, including work that had already appeared in preview."
+      },
+      {
+        "heading": "How to tell whether a fix applies to you",
+        "text": "On a Steam Deck, check System Update Channel under Settings and then System. If your only problem is a charging alert or the affected controller, test the stable fix first. If you opt into beta to investigate an external display, record the current channel, cable, port, refresh rate and whether the dock is powered. Change only one of those when repeating your test. Display support still depends on the complete connection, including the display and the equipment between it and the Deck."
+      },
+      {
+        "heading": "How this differs from a Steam client update",
+        "text": "An operating-system update changes device software such as graphics, audio and hardware support. Valve’s recent Offline Mode change was a Steam client update. Use the OS release notes for a dock or device symptom, and the Steam client notes for a problem that only appears in the Steam library interface."
+      }
+    ],
+    "links": [
+      {
+        "label": "Read our Steam Deck Offline Mode report",
+        "url": "/news/briefings/steam-deck-offline-mode-after-disconnect/"
+      },
+      {
+        "label": "Understand VRR and monitor refresh rate",
+        "url": "/news/briefings/vrr-monitor-hz-vs-game-fps/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve’s Steam Deck release notes for Stable 3.9.10 and Beta 3.10.3",
+        "url": "https://www.steamdeck.com/en/news"
+      },
+      {
+        "label": "SFF Geek’s independent breakdown of the two update channels",
+        "url": "https://sffgeek.com/2026/12/22/steamos-3-10-beta-hdmi-2-1/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/steamos-3-9-10-stable-3-10-3-beta.webp",
+      "alt": "Stable and Beta SteamOS update comparison showing two versions and example fixes for each",
+      "source": "Original editorial infographic",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
     "game": "space-science",
     "date": "2026-12-24",
     "publishedAt": "2026-12-24T07:10:55.047Z",

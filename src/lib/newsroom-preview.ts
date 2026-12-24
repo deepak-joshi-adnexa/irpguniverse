@@ -1,4 +1,5 @@
 import type { readNewsroom } from '../../scripts/newsroom-store.mjs';
+import { dispatchSummary } from '../../scripts/newsroom-facts.mjs';
 
 export function previewStory(story: Awaited<ReturnType<typeof readNewsroom>>[number]) {
   return {
@@ -9,7 +10,7 @@ export function previewStory(story: Awaited<ReturnType<typeof readNewsroom>>[num
     announced: story.announced,
     published: story.published,
     kind: story.kind,
-    summary: story.editorial?.answer ?? story.sourceTitle,
+    summary: story.editorial?.answer ?? (story.highlights ? dispatchSummary(story.highlights) : story.sourceTitle),
   };
 }
 

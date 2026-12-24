@@ -13,9 +13,11 @@ export async function getStaticPaths() {
 const { route, body, styles, scripts } = Astro.props;
 const segments = route.split('/').filter(Boolean);
 const title = route === '/' ? 'RPG Walkthroughs, Builds and Boss Guides'
-  : route === '/games/' ? 'RPG Game Library' : Astro.props.title;
+  : route === '/games/' ? 'RPG Game Library'
+  : route === '/news/' ? 'Gaming News, RPG Updates and PC Gaming Explainers' : Astro.props.title;
 const description = route === '/' ? 'Explore guides for 30 RPGs. Find your walkthrough, plan a build, get boss strategies, or read about your next game.'
   : route === '/games/' ? 'Browse the RPG guide library by genre and find walkthroughs, boss strategies, builds, and endings.'
+  : route === '/news/' ? 'Follow sourced RPG releases, studio patch notes and illustrated PC gaming explainers from IRPGUniverse.'
   : Astro.props.description;
 const breadcrumbs = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',

@@ -1,15 +1,19 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import GameBanner from '../../../components/GameBanner.astro';
+import { dispatchSummary } from '../../../../scripts/newsroom-facts.mjs';
 import { readNewsroom } from '../../../../scripts/newsroom-store.mjs';
+import codex from '../../../content/codex.json';
 export const prerender = false;
 const story = (await readNewsroom().catch(() => [])).find(item => item.id === Astro.params.id);
 if (!story) return new Response('Dispatch not found', { status: 404, headers: { 'X-Robots-Tag': 'noindex' } });
 const dateText = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(story.announced));
 const publishedText = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(story.published));
-const answer = story.editorial?.answer ?? `${story.name} published a ${story.kind.toLowerCase()} announcement on ${dateText}. Check the studio’s notes for platform availability and changes that affect your save, build, or next session.`;
+const highlights = story.highlights;
+const answer = story.editorial?.answer ?? (highlights ? dispatchSummary(highlights) : `${story.name} published a ${story.kind.toLowerCase()} announcement on ${dateText}. Check the studio’s notes for platform availability and changes that affect your save, build, or next session.`);
 const guide = '/games/' + story.game + '/';
-const ogPath = '/og/games--' + story.game + '.png';
+const hasGameHub = codex.some(game => game.slug === story.game);
+const ogPath = hasGameHub ? '/og/games--' + story.game + '.png' : '/game-art/' + story.game + '.webp';
 const schema = {
   '@context': 'https://schema.org', '@type': 'NewsArticle', headline: story.title,
   description: answer, datePublished: story.published, isBasedOn: story.source,
@@ -28,6 +32,12 @@ const schema = {
       <p class="publisher-answer">{answer}</p>
       <h2>What the studio announced</h2>
       <p><a href={story.source}>{story.sourceTitle}</a> · <time datetime={story.announced}>{dateText}</time></p>
+      {highlights && <section class="news-key-points" aria-labelledby="dispatch-highlight">
+        <h2 id="dispatch-highlight">From the patch notes</h2>
+        <blockquote cite={story.source}>{highlights.excerpt}</blockquote>
+        <ul aria-label="Affected systems">{highlights.topics.map(topic => <li>{topic}</li>)}</ul>
+        <p>{highlights.preview ? 'This is a test build. Check the required branch and save compatibility in the studio’s notes before opting in.' : 'Check the notes for platform-specific rollout details and compare the version with the one shown in your client.'}</p>
+      </section>}
       {story.editorial && <>
         {story.editorial.sections.map(section => <section><h2>{section.heading}</h2><p>{section.body}</p></section>)}
         <p><a href={story.editorial.source}>Read the publisher’s full release notes</a></p>
@@ -36,8 +46,9 @@ const schema = {
       {story.kind === 'Patch' ? <p>Compare the version shown in your game with the one in the notes. Scan the changes for the systems you use, especially if you’re following an older build or troubleshooting a save. If you play with mods, check their compatibility before loading a long-running save.</p>
         : story.kind === 'Release' ? <p>Check the announcement for the exact release time, regions, and platforms. Look for ownership or progression requirements before planning a session around the release, and distinguish base-game changes from any separate expansion requirements.</p>
         : <p>Start with the parts of the announcement that affect your current run. Check which changes are available now, which are scheduled later, and whether any access or platform restrictions apply.</p>}
-      <nav aria-label="Related guides"><h2>IRPGUniverse guides</h2>
-        <ul><li><a href={guide}>{story.name} walkthrough</a></li><li><a href={guide + 'build/'}>Character builds</a></li></ul>
+      <nav aria-label="Related guides"><h2>Explore the guide library</h2>
+        {hasGameHub ? <ul><li><a href={guide}>{story.name} walkthrough</a></li><li><a href={guide + 'build/'}>Character builds</a></li></ul>
+          : <ul><li><a href="/games/">Browse RPG and strategy guides</a></li></ul>}
       </nav>
     </article>
   </main>
