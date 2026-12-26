@@ -131,7 +131,7 @@
     "sources": [
       {
         "label": "Valve’s SteamPipe documentation on game pack updates",
-        "url": "https://partner.steamgames.com/doc/sdk/uploading#pack_files"
+        "url": "https://partner.steamgames.com/doc/sdk/uploading#AppStructureBestPractices"
       },
       {
         "label": "Steam Support’s guide to the Downloads view",
