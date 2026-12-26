@@ -1,5 +1,155 @@
 [
   {
+    "game": "where-winds-meet",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T05:32:52.871Z",
+    "id": "where-winds-meet-jiangnan-hangzhou-unlock",
+    "kind": "News",
+    "title": "Where Winds Meet opens Hangzhou in its free Jiangnan expansion",
+    "answer": "The December 25 update brings the first part of Jiangnan to Where Winds Meet. To enter Hangzhou, reach level 32, finish Qinghe’s For Whom Does He Return, then accept the prologue A View Once Known.",
+    "keyPoints": [
+      {
+        "label": "Update",
+        "value": "Version 2.5.2 · December 25, 2026"
+      },
+      {
+        "label": "Entry",
+        "value": "Level 32 and For Whom Does He Return completed"
+      },
+      {
+        "label": "First quest",
+        "value": "A View Once Known"
+      },
+      {
+        "label": "Next rollout",
+        "value": "Panlong Staff and Into the Green planned for January 14"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Check the quest before you travel",
+        "text": "Everstone’s December 25 update notes put two conditions on entry to Jiangnan. Your character needs to be level 32 and the Qinghe main-story chapter For Whom Does He Return needs to be complete. If the new region is still missing at level 32, check the chapter first. Once both conditions are met, follow A View Once Known, the prologue that leads into Memories of Jiangnan. The region arrived with the free 2.5.2 update."
+      },
+      {
+        "heading": "Choose between the main story and Blood and Silk",
+        "text": "Hangzhou is the first part of the Jiangnan rollout. NetEase’s publishing team describes a city organized around waterways, with the Memories of Jiangnan chapter leading into its local stories. Blood and Silk is a separate campaign set across six areas. The publisher also lists field boss Chen Zixi in the December release. Start with the prologue if your priority is opening the city, then use the campaign and boss as separate goals for later sessions."
+      },
+      {
+        "heading": "Update together before a co-op session",
+        "text": "The December 25 notice says players on the updated client cannot team up with players on the previous version. If one friend has already updated and the party fails to form, have everybody finish the update and log back in before troubleshooting their connection. Space4Games independently reported the same version requirement and entry conditions."
+      },
+      {
+        "heading": "What is planned for January",
+        "text": "NetEase’s Xbox Wire announcement puts the Panlong Staff and Into the Green campaign on January 14, 2027. Treat that date as the publisher’s plan. The Hangzhou chapter and Blood and Silk are the parts of the December rollout readers can plan around now."
+      }
+    ],
+    "links": [
+      {
+        "label": "Explore the RPG library",
+        "url": "/games/"
+      },
+      {
+        "label": "Read the latest studio dispatches",
+        "url": "/news/dispatch/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Everstone’s official version 2.5.2 update and entry requirements",
+        "url": "https://www.wherewindsmeetgame.com/news/official/Jiangnan1225.html"
+      },
+      {
+        "label": "NetEase’s expansion and rollout overview on Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/"
+      },
+      {
+        "label": "Space4Games’ independent check of entry and co-op requirements",
+        "url": "https://space4games.com/en/games-en/where-winds-meet-how-to-unlock-jiangnan-co-op-update/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/where-winds-meet-jiangnan-hangzhou-unlock.webp",
+      "alt": "Original illustration of a stone bridge and lantern-lit rooftops along a misty canal",
+      "source": "Original editorial illustration",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "pc-gaming",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T05:32:52.871Z",
+    "id": "steam-small-patch-large-disk-usage",
+    "kind": "Explainer",
+    "title": "Why can a small Steam update need so much disk space?",
+    "answer": "Steam can download only the changed data while rebuilding a much larger game file on your drive. During the rebuild, the old and new versions can sit side by side, so the space needed to install an update can exceed its download size.",
+    "keyPoints": [
+      {
+        "label": "Download size",
+        "value": "Data transferred over the internet"
+      },
+      {
+        "label": "Disk activity",
+        "value": "Local work to rebuild the affected files"
+      },
+      {
+        "label": "Free space",
+        "value": "Check the drive where the game is installed"
+      },
+      {
+        "label": "First check",
+        "value": "Watch Downloads for disk activity after the network transfer slows"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why the network and disk numbers differ",
+        "text": "Games often group textures, audio and other assets into large pack files. Valve’s SteamPipe documentation explains that the updater can reuse unchanged data from the old pack and download only the pieces it needs. It can then write a replacement pack beside the original. Once the new files are ready, Steam switches the installation to them and removes the old versions. For a hypothetical 20 GB pack, even a tiny download can therefore prompt Steam to rebuild a file roughly 20 GB in size."
+      },
+      {
+        "heading": "What to look for in the Downloads view",
+        "text": "Open Downloads and watch the network and disk indicators separately. A quiet network line with continuing disk activity can be normal while Steam patches or verifies the installation. Give that work time to finish. If Steam reports insufficient space, check Settings → Storage and identify the drive that holds this game. Free space on a different drive does not automatically become working room for that library."
+      },
+      {
+        "heading": "What to try if the update stops with an error",
+        "text": "Make room on the game’s drive or use Steam’s Storage controls to move the game to a library that has room. Preserve any local saves or mods you manage yourself before moving or repairing an installation. If Steam reports corrupt files, Valve’s support instructions point to Library → Properties → Installed Files → Verify Integrity of Game Files. Verification reads the installation and can take more time, so use it for a repeat error or a broken installation."
+      },
+      {
+        "heading": "Why there is no single free-space rule",
+        "text": "The temporary room depends on how the developer packaged the game and which files the update replaces. One release might add separate files, while another might rebuild several large packs. If you are scheduling a play session around a patch, budget time for both downloading and installing, especially on slower storage."
+      }
+    ],
+    "links": [
+      {
+        "label": "Read how to prepare Steam Deck games for offline play",
+        "url": "/news/briefings/steam-deck-offline-mode-after-disconnect/"
+      },
+      {
+        "label": "Find out which local save to keep after a Steam Cloud conflict",
+        "url": "/news/briefings/steam-cloud-save-conflict-which-file/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve’s SteamPipe documentation on game pack updates",
+        "url": "https://partner.steamgames.com/doc/sdk/uploading#pack_files"
+      },
+      {
+        "label": "Steam Support’s guide to the Downloads view",
+        "url": "https://help.steampowered.com/en/faqs/view/71AB-698D-57EB-178C"
+      },
+      {
+        "label": "Steam Support’s update and installation troubleshooting",
+        "url": "https://help.steampowered.com/en/faqs/view/21F5-8D5D-0141-7A5E"
+      }
+    ],
+    "image": {
+      "src": "/editorial/steam-small-patch-large-disk-usage.webp",
+      "alt": "Diagram showing a small network download, the old and rebuilt game files together, and the rebuilt file left after installation",
+      "source": "Original editorial diagram",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
     "game": "persona-3-reload",
     "date": "2026-12-24",
     "publishedAt": "2026-12-24T07:58:18.555Z",
