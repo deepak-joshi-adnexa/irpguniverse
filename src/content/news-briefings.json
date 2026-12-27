@@ -1,5 +1,155 @@
 [
   {
+    "game": "lost-ark",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T16:14:47.147Z",
+    "id": "lost-ark-smilegate-transfer-rewards-deadlines",
+    "kind": "News",
+    "title": "What Lost Ark players should claim before the Smilegate handover",
+    "answer": "Claim attachments in your in-game mail and free gifts in Product Inventory before Western Lost Ark goes into transfer maintenance on January 17, 2027 Pacific time (January 18 UTC). Smilegate is taking over from Amazon Games. Players who previously opted out and want their progress to carry over have an earlier deadline on January 11 Pacific time.",
+    "keyPoints": [
+      {
+        "label": "December 30",
+        "value": "New Royal Crystal purchases stop after maintenance"
+      },
+      {
+        "label": "January 11 PT",
+        "value": "Opt-out reversal deadline at 11:59 p.m. Pacific (January 12, 07:59 UTC)"
+      },
+      {
+        "label": "January 17 PT / 18 UTC",
+        "value": "Claim mail attachments and free gifts before transfer maintenance"
+      },
+      {
+        "label": "January 20",
+        "value": "Target date for reopening"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Open both your mailbox and Product Inventory",
+        "text": "Start with the in-game mailbox and claim any attached items. Copy any mail text you want to keep somewhere outside the game. Then open Product Inventory and collect free items such as compensation, monthly update gifts, grants from customer support and first-login rewards. Amazon Games says the transfer excludes mail text, chat history and those unclaimed gifts. Purchased items and Steam packs are included in the ordinary migration."
+      },
+      {
+        "heading": "If you opted out, check the earlier cutoff",
+        "text": "Amazon Games says character progress, inventory, currencies and entitlements are included for accounts in the ordinary migration. If you previously opted out, your data will be excluded. To reverse that choice, sign in at the official Lost Ark support site with your Amazon account and open a reversal ticket in support chat before 11:59 p.m. Pacific on January 11 (07:59 UTC on January 12)."
+      },
+      {
+        "heading": "Separate the December purchase pause from the January shop closure",
+        "text": "The transition FAQ says the December 30 maintenance disables purchases of new Royal Crystals. The in-game store and currency exchange are scheduled to close at midnight Pacific on January 13 (08:00 UTC). Existing crystal balances carry over. In its separate shop update, Amazon Games says any remaining Royal Crystals go to the region of your highest-level character."
+      },
+      {
+        "heading": "After maintenance, launch from the same Steam library",
+        "text": "Keep your existing Steam installation. Amazon Games says a separate application or signup is unnecessary. Once the servers reopen, launch your existing copy and follow the in-game prompt for Smilegate’s terms to continue with the transferred profile. January 20 is the publisher’s reopening target. The official notice says exact maintenance timing will be announced closer to the handover. PC Gamer independently reported the transfer schedule and the warning about unclaimed rewards."
+      }
+    ],
+    "links": [
+      {
+        "label": "Follow the gaming news desk",
+        "url": "/news/"
+      },
+      {
+        "label": "Browse RPG guides and game hubs",
+        "url": "/games/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Amazon Games’ Western transition FAQ and key dates",
+        "url": "https://www.playlostark.com/en-us/news/articles/transition-key-dates"
+      },
+      {
+        "label": "Amazon Games’ Part 2 shop and regional balance notes",
+        "url": "https://www.playlostark.com/en-us/news/articles/part-2-services-and-shop-changes"
+      },
+      {
+        "label": "PC Gamer’s independent reporting on the handover",
+        "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/lost-ark-smilegate-transfer-rewards-deadlines.webp",
+      "alt": "Lost Ark handover timeline. Royal Crystal purchases pause December 30. Opt-out reversals close January 11 Pacific. Claim gifts before January 17 Pacific or January 18 UTC maintenance. Reopening is targeted for January 20.",
+      "source": "Original editorial timeline",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "pc-gaming",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T16:14:47.147Z",
+    "id": "steam-demo-save-full-game",
+    "kind": "Explainer",
+    "title": "Can your Steam demo save carry over to the full game?",
+    "answer": "A Steam demo save can carry over when the developer supports it for that demo and release. Look for an explicit transfer promise in the publisher’s notes. Steam Cloud can sync a demo’s files without sharing them with the full game.",
+    "keyPoints": [
+      {
+        "label": "Before playing",
+        "value": "Check that the publisher confirms save transfer for the Steam demo"
+      },
+      {
+        "label": "Before switching",
+        "value": "Save at a confirmed checkpoint, exit normally and let any sync finish"
+      },
+      {
+        "label": "First full-game launch",
+        "value": "Use the same Steam account and check for Continue or Import Save"
+      },
+      {
+        "label": "Missing progress",
+        "value": "Keep the demo save and check the official instructions before starting over"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Check what the publisher promises for your exact demo",
+        "text": "Start with the demo’s store page, release notes or support FAQ. Look for a promise that your story progress or save file carries over. A bonus for having played the demo is a different promise. For example, Capcom’s Steam listing for the Monster Hunter Stories 3: Twisted Reflection trial explicitly confirms that the trial save transfers to the full version. Use the wording for the platform and version you played when checking another game."
+      },
+      {
+        "heading": "Understand what the Steam Cloud badge tells you",
+        "text": "Valve’s Steamworks documentation gives developers a way to share Cloud storage between a demo and the full game. When they configure that option, the full game can access the save uploaded by the demo. Steam Cloud support by itself tells you that sync is available for an app. It does not tell you whether both versions use the same Cloud storage or whether the release reads the demo’s file format."
+      },
+      {
+        "heading": "Try the transfer before choosing New Game",
+        "text": "Save at a checkpoint covered by the publisher’s instructions. Note the save slot or last quest, then exit the demo normally and let any ongoing Steam Cloud sync finish. Launch the full release on the same Steam account and look for Continue, Import Save or the specific prompt described by the publisher. If the save loads, compare the slot and chapter with what you noted before moving on."
+      },
+      {
+        "heading": "If the save is missing, keep both copies",
+        "text": "Confirm you used the supported Steam demo and release, update them if the developer’s instructions specify a version, and check whether a final checkpoint or import menu is required. Leave the demo installed and preserve its save while you check. Use a manual import only if the developer documents it. If Steam shows a conflict, compare the progress and timestamps of both saves before telling it which copy to use."
+      }
+    ],
+    "links": [
+      {
+        "label": "Choose the right copy during a Steam Cloud conflict",
+        "url": "/news/briefings/steam-cloud-save-conflict-which-file/"
+      },
+      {
+        "label": "Understand why a small Steam update needs more disk space",
+        "url": "/news/briefings/steam-small-patch-large-disk-usage/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve’s Steamworks demo setup and shared save documentation",
+        "url": "https://partner.steamgames.com/doc/store/application/demos"
+      },
+      {
+        "label": "Valve’s Steam Cloud implementation guide",
+        "url": "https://partner.steamgames.com/doc/features/cloud"
+      },
+      {
+        "label": "Capcom’s Monster Hunter Stories 3 trial listing on Steam",
+        "url": "https://store.steampowered.com/app/3470630/Monster_Hunter_Stories_3/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/steam-demo-save-full-game.webp",
+      "alt": "A Steam demo save reaches the full game when the developer supports transfer. Check the publisher’s instructions for Continue or Import Save. Steam Cloud support alone does not confirm transfer.",
+      "source": "Original editorial diagram",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
     "game": "where-winds-meet",
     "date": "2026-12-26",
     "publishedAt": "2026-12-26T05:32:52.871Z",
