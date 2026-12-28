@@ -364,7 +364,7 @@ test('the gaming news desk leads with illustrated reports and links to readable 
   await page.addInitScript(() => localStorage.setItem('irpg-consent', '{"analytics":false,"ads":false}'));
   await page.goto('/news/');
   await expect(page.getByRole('heading', { name: 'Gaming News', exact: true, level: 1 })).toBeVisible();
-  const lead = page.getByRole('region', { name: 'Latest gaming news', exact: true }).getByRole('link').first();
+  const lead = page.getByRole('region', { name: 'Latest gaming news', exact: true }).locator('a.publisher-pick').first();
   await expect(lead.locator('img')).toBeVisible();
   await expect(lead.locator('img')).toHaveAttribute('alt', /.+/);
   await page.getByRole('navigation', { name: 'News sections' }).getByRole('link', { name: 'Explainers' }).click();
