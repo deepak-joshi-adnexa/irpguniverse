@@ -12,11 +12,11 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 const previewId = Astro.url.pathname.split('/').filter(Boolean).join('--') || 'home';
 const image = new URL(ogPath ?? '/og/' + previewId + '.png', Astro.site);
 const stylesheets = ['/fonts/type.css', ...new Set(styles), '/runtime.css', '/publisher.css'];
-const homepage = canonical.pathname === '/';
+const stableFonts = canonical.pathname === '/' || canonical.pathname.startsWith('/news/');
 const css = stylesheets.map(file => {
   const css = readFileSync('public' + file, 'utf8')
     .replace(/@import\s+url\(["']?https:\/\/fonts\.googleapis\.com[^)]*\)\s*;/g, '');
-  return file === '/fonts/type.css' && homepage
+  return file === '/fonts/type.css' && stableFonts
     ? css.replaceAll('font-display: swap', 'font-display: optional') : css;
 }).join('\n');
 ---
