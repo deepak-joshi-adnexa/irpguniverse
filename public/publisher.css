@@ -643,6 +643,15 @@ body:has(.publisher-home) header {
 .news-key-points blockquote { margin: 0; font-size: 1.18rem; line-height: 1.45; }
 .news-key-points p:last-child { margin-bottom: 0; }
 .editorial-quick-topics { margin-block: 16px 24px; }
+.news-editorial-lead > .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 9px 16px;
+  margin-bottom: 12px;
+}
+.news-editorial-lead > .row h2 { margin: 0; }
 .editorial-quick-topics a, .editorial-topic-intro .news-desk-nav [aria-current=page] {
   border-color: var(--gold);
 }

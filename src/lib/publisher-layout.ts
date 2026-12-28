@@ -288,12 +288,13 @@ export function publisherLayout(route: string, body: string) {
     const releases = gamingEditorial.filter(story => story.kind === 'News');
     const explainers = gamingEditorial.filter(story => story.kind === 'Explainer');
     const features = latestEditorial.filter(story => !gamingEditorial.includes(story));
-    const releasesShelf = editorialShelf(releases, 'Latest gaming news', 'editorial-title', true);
+    const releasesShelf = editorialShelf(releases.slice(0, 3), 'Latest gaming news', 'editorial-title', true);
+    const moreReports = editorialShelf(releases.slice(3), 'More gaming reports', 'more-gaming-reports');
     const dispatches = studioDispatches();
     const explainersShelf = editorialShelf(explainers, 'PC gaming explainers', 'gaming-explainers');
     const releaseCalendar = $('.ntop').attr('id', 'release-calendar').remove();
     releasesShelf.find('.row').append('<a class="chip" href="/news/topics/">All news topics →</a>');
-    $('.nhero').after(releasesShelf, topicLinks(), releaseRadar(), dispatches, explainersShelf, newsDesk, releaseCalendar,
+    $('.nhero').after(topicLinks(), releasesShelf, releaseRadar(), dispatches, moreReports, explainersShelf, newsDesk, releaseCalendar,
       editorialShelf(features, 'Science and technology', 'science-technology'));
     $('.nhero').addClass('universe-news-header');
     $('.nhero .eyebrow').remove();
