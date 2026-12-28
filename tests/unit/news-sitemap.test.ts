@@ -45,3 +45,16 @@ it('publishes only the last two days in the news feed and escapes XML', () => {
   expect(xml).not.toContain('/news/dispatch/11/');
   expect(xml).not.toContain('/news/dispatch/12/');
 });
+
+it('includes recent original reports in the news feed and keeps the dispatch archive separate', () => {
+  const path = '/news/briefings/a-current-story/';
+  const originals = [
+    { path, title: 'A current story', published: '2026-12-08T10:00:00Z' },
+    { path: '/news/briefings/an-older-story/', title: 'An older story', published: '2026-12-06T10:00:00Z' },
+  ];
+  const latest = buildDispatchSitemap(stories, site, true, now, originals);
+  expect(latest).toContain(path);
+  expect(latest).toContain('<news:title>A current story</news:title>');
+  expect(latest).not.toContain('/news/briefings/an-older-story/');
+  expect(buildDispatchSitemap(stories, site, false, now, originals)).not.toContain('/news/briefings/');
+});

@@ -1,0 +1,70 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { editorialTopics, scheduledReleases, storiesForTopic, topicPath } from '../../../lib/editorial-topics';
+
+export function getStaticPaths() {
+  return editorialTopics.map(topic => ({ params: { topic: topic.id }, props: { topic } }));
+}
+
+const { topic } = Astro.props;
+const stories = storiesForTopic(topic);
+const upcoming = topic.id === 'upcoming' ? scheduledReleases(stories) : [];
+const storyPath = (id: string) => '/news/briefings/' + id + '/';
+const absolute = (path: string) => new URL(path, Astro.site).href;
+const dateLabel = (date: string) => new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeZone: 'UTC' }).format(new Date(date));
+const breadcrumbs = [
+  ['Home', '/'], ['Gaming news', '/news/'], ['Topics', '/news/topics/'], [topic.label, topicPath(topic.id)],
+];
+const schema = [{
+  '@context': 'https://schema.org', '@type': 'CollectionPage',
+  url: absolute(topicPath(topic.id)), name: topic.title, description: topic.description,
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: stories.map((story, index) => ({
+      '@type': 'ListItem', position: index + 1, name: story.title, url: absolute(storyPath(story.id)),
+    })),
+  },
+}, {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: breadcrumbs.map(([name, path], index) => ({
+    '@type': 'ListItem', position: index + 1, name, item: absolute(path),
+  })),
+}];
+---
+<Base title={topic.title} description={topic.description} {schema} styles={['/pages.css']}>
+  <main class="wrap runtime-section editorial-topic-page">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/news/">Gaming news</a> › <a href="/news/topics/">Topics</a> › {topic.label}</nav>
+    <header class="editorial-topic-intro">
+      <h1>{topic.title}</h1>
+      <p>{topic.description}</p>
+      <nav class="news-desk-nav" aria-label="News topics">
+        {editorialTopics.map(item => <a href={topicPath(item.id)} aria-current={item.id === topic.id ? 'page' : undefined}>{item.label}</a>)}
+      </nav>
+    </header>
+    {upcoming.length > 0 && <section class="editorial-release-radar" aria-labelledby="release-radar">
+      <h2 id="release-radar">Release radar</h2>
+      <ol>
+        {upcoming.map(story => <li>
+          <time datetime={story.release!.date}>{dateLabel(story.release!.date)}</time>
+          <div><a href={storyPath(story.id)}>{story.release!.name}</a><p>{story.release!.platforms}</p></div>
+          <span>{story.release!.stage}</span>
+        </li>)}
+      </ol>
+    </section>}
+    <section aria-labelledby="topic-stories">
+      <h2 id="topic-stories">{topic.id === 'upcoming' ? 'Release briefings' : 'Read the stories'}</h2>
+      <div class="publisher-briefing-grid editorial-topic-feed">
+        {stories.map(story => <article class="card publisher-pick">
+          <a href={storyPath(story.id)}>
+            {story.image && <img class="publisher-editorial-thumb" src={story.image.src} alt="" width="1200" height="630" loading="lazy" decoding="async" />}
+            <div class="editorial-topic-card-copy">
+              <p class="publisher-editorial-meta">{story.kind} · <time datetime={story.publishedAt}>{dateLabel(story.date)}</time></p>
+              <h3>{story.title}</h3>
+              <p>{story.deck ?? story.answer}</p>
+            </div>
+          </a>
+        </article>)}
+      </div>
+    </section>
+  </main>
+</Base>

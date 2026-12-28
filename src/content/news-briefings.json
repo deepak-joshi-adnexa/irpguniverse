@@ -1,5 +1,394 @@
 [
   {
+    "game": "pc-gaming",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T11:10:55.539Z",
+    "id": "steam-awards-2026-vote-deadline-winter-sale",
+    "kind": "News",
+    "topics": [
+      "whats-hot",
+      "updates",
+      "fan-questions"
+    ],
+    "title": "Steam Awards voting ends two days before the Winter Sale",
+    "deck": "Two countdowns are running on Steam. If you want a say in the awards, January 2 is the date to circle.",
+    "seoDescription": "Steam Awards 2026 voting closes January 2 at 10 a.m. Pacific. See the cutoff in UTC and India, who can vote, and when the Steam Winter Sale ends.",
+    "answer": "Vote in the 2026 Steam Awards by January 2, 2027 at 10 a.m. Pacific (18:00 UTC, 11:30 p.m. in India). Valve plans to reveal the winners at that same time. The Steam Winter Sale runs two days longer, until January 4 at 10 a.m. Pacific.",
+    "keyPoints": [
+      {
+        "label": "Ballot closes",
+        "value": "January 2, 10 a.m. PST · 18:00 UTC · 11:30 p.m. IST"
+      },
+      {
+        "label": "Winners",
+        "value": "Scheduled for the same time the ballot closes"
+      },
+      {
+        "label": "Winter Sale ends",
+        "value": "January 4, 10 a.m. PST · 18:00 UTC"
+      },
+      {
+        "label": "Voting",
+        "value": "A non-limited account can vote once per category and change its choices before closing"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Open the ballot before you open your wishlist",
+        "text": "Sign in on Valve’s official Steam Awards page and choose a finalist in any category you want to vote in. Valve allows one vote per category across 11 categories. It also allows players to change a vote until the ballot closes. Some finalists may be unavailable in particular regions, so use the choices displayed on your own signed-in ballot."
+      },
+      {
+        "heading": "Give handheld, co-op and story games their own tests",
+        "text": "The ballot includes categories for handheld play, games suited to playing with friends, and story-rich games. On a handheld, ask whether text stays readable and whether the controls make short sessions easy. For co-op, think about the actual setup your group used, including how invites and drop-ins worked. And for story, ask which game kept you thinking after the credits. These are editorial prompts for making a choice, rather than Valve’s eligibility rules."
+      },
+      {
+        "heading": "Use two reminders if you are voting and shopping",
+        "text": "Valve lists January 2 for the awards and January 4 for the sale. Set the ballot reminder first. Then use your wishlist to revisit the games you already planned to play. An award category can help you discover a game. Its store page is where you check if the edition, controller support, co-op mode, and hardware requirements fit your setup."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Who can vote in the 2026 Steam Awards?",
+        "answer": "Valve says a non-limited Steam account can vote. You can cast one vote in each of the 11 categories."
+      },
+      {
+        "question": "Can I change a Steam Awards vote?",
+        "answer": "Yes. Valve lets you change your selection until January 2, 2027 at 10 a.m. Pacific."
+      },
+      {
+        "question": "Do the Steam Awards and Winter Sale end together?",
+        "answer": "The awards ballot closes January 2 at 10 a.m. Pacific. The Winter Sale ends January 4 at 10 a.m. Pacific."
+      }
+    ],
+    "links": [
+      {
+        "label": "Compare one-copy Steam co-op options",
+        "url": "/news/briefings/steam-co-op-one-copy-remote-play-friends-pass/"
+      },
+      {
+        "label": "Prepare your Steam Deck library for offline play",
+        "url": "/news/briefings/steam-deck-offline-mode-after-disconnect/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve’s 2026 Steam Awards ballot and voting FAQ",
+        "url": "https://store.steampowered.com/steamawards/2026"
+      },
+      {
+        "label": "Valve’s official Steam Winter Sale 2026 schedule",
+        "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"
+      }
+    ],
+    "image": {
+      "src": "/editorial/steam-awards-2026-vote-deadline-winter-sale.webp",
+      "alt": "Two calendar cards show Steam Awards voting closing January 2 and the Winter Sale ending January 4, both at 10 a.m. Pacific.",
+      "source": "Original editorial deadline graphic",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "ananta",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T11:10:55.539Z",
+    "id": "ananta-release-date-platforms-character-unlocks",
+    "kind": "Preview",
+    "topics": [
+      "upcoming",
+      "whats-hot",
+      "fan-questions"
+    ],
+    "title": "ANANTA’s January launch: where to play and how characters unlock",
+    "deck": "Nova City is nearly open. Check your store’s date and separate character unlocks from cosmetic spending.",
+    "seoDescription": "ANANTA’s official global date is January 15, 2027. Check Steam, PS5 and mobile listings, character unlocks, and what remains unclear about cosmetics.",
+    "answer": "NetEase lists January 15, 2027 as ANANTA’s global release date for PC, PS5 and mobile. The English Steam listing shows January 14. Check the storefront on your device for the local unlock. PC Gamer reports that playable characters are earned through play, while details about how paid cosmetics are sold are still unclear.",
+    "release": {
+      "name": "ANANTA",
+      "date": "2027-01-15",
+      "platforms": "PC · PS5 · iOS · Android",
+      "stage": "Launch"
+    },
+    "keyPoints": [
+      {
+        "label": "Global date",
+        "value": "January 15, 2027 on the official site"
+      },
+      {
+        "label": "Steam listing",
+        "value": "Shows January 14 in the English listing checked December 28"
+      },
+      {
+        "label": "Platforms",
+        "value": "PC, PS5, iOS and Android"
+      },
+      {
+        "label": "Monetization",
+        "value": "Free-to-play entry. Verify cosmetic purchase terms at launch."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Use the date from the store you’ll actually launch",
+        "text": "NetEase’s global site gives January 15 and lists PC, PlayStation 5, App Store and Google Play. The English Steam listing showed January 14 when checked on December 28. The pages reviewed do not supply a common exact unlock timestamp that explains the difference. If you are planning to start with friends in different regions, compare the countdowns or timings in their own storefronts before agreeing on a time."
+      },
+      {
+        "heading": "Separate recruiting characters from buying cosmetics",
+        "text": "Recent fan discussion has asked how closely ANANTA will follow the routines of character-collecting games. PC Gamer reports that players unlock playable characters through the game instead of drawing them from paid character banners. Its report identifies clothing, vehicles and housing among cosmetic purchases, and says the purchase or draw mechanics were still unclear. Treat character access and cosmetic spending as separate questions, and check the live shop terms if cosmetics matter to you."
+      },
+      {
+        "heading": "Start with the city and the missions you want to try",
+        "text": "NetEase frames ANANTA as an urban open-world RPG in Nova City. Its official footage follows a task-force captain and shows city traversal and interacting with different characters. Use the trailer to see whether that mix appeals to you. The footage does not establish how often activities repeat, how progress is shared between devices, or how the game will perform on your hardware. Use your platform’s actual listing and launch tests for those decisions."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Is ANANTA free to play?",
+        "answer": "Yes. NetEase’s Steam listing identifies ANANTA as free to play. Cosmetic spending is a separate consideration."
+      },
+      {
+        "question": "Do you need to pull for playable characters?",
+        "answer": "PC Gamer reports that playable characters unlock through play. The report does not establish that the same rules apply to cosmetics."
+      },
+      {
+        "question": "Why does Steam show January 14 when the official site says January 15?",
+        "answer": "The storefront we checked and the global announcement show different calendar dates. Neither source reviewed provided a shared exact unlock time. Use the listing in your region."
+      }
+    ],
+    "links": [
+      {
+        "label": "Check the gaming release radar",
+        "url": "/news/topics/upcoming/"
+      },
+      {
+        "label": "Read how to unlock Hangzhou in Where Winds Meet",
+        "url": "/news/briefings/where-winds-meet-jiangnan-hangzhou-unlock/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NetEase’s official ANANTA global release announcement and footage",
+        "url": "https://www.anantagame.com/501/"
+      },
+      {
+        "label": "ANANTA’s Steam listing and PC release details",
+        "url": "https://store.steampowered.com/app/4814120/ANANTA/?l=english"
+      },
+      {
+        "label": "PC Gamer’s ANANTA reporting on characters and monetization",
+        "url": "https://www.pcgamer.com/games/rpg/ananta-guide/"
+      },
+      {
+        "label": "December community discussion about ANANTA’s progression systems",
+        "url": "https://www.reddit.com/r/AnantaOfficial/comments/1yt6kij/for_those_following_ananta_what_do_we_actually/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/ananta-release-date-platforms-character-unlocks.webp",
+      "alt": "An original neon city scene next to ANANTA’s January 15 global date and its PC, PS5 and mobile platforms.",
+      "source": "Original editorial illustration",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "witchbrook",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T11:10:55.539Z",
+    "id": "witchbrook-co-op-crossplay-release-platforms",
+    "kind": "Preview",
+    "topics": [
+      "upcoming",
+      "fan-questions",
+      "whats-hot"
+    ],
+    "title": "Witchbrook co-op: can friends on Steam and Switch play together?",
+    "deck": "Four friends can head to Mossport together. Agree on where you’ll play before anyone buys a copy.",
+    "seoDescription": "Witchbrook launches January 28, 2027 with online co-op for up to four. Check Steam and Switch crossplay, Switch Online, and physical edition timing.",
+    "answer": "Plan to play Witchbrook with friends on the same platform family at its January 28, 2027 launch. The game advertises online co-op for up to four, but a commenter identifying themselves as a porting producer said cross-platform play won’t be available at launch. Nintendo separately requires Switch Online for online play.",
+    "release": {
+      "name": "Witchbrook",
+      "date": "2027-01-28",
+      "platforms": "PC · Switch · Switch 2 · Xbox One and Series X|S · PS5",
+      "stage": "Launch"
+    },
+    "keyPoints": [
+      {
+        "label": "Launch date",
+        "value": "January 28, 2027 for the digital edition"
+      },
+      {
+        "label": "Online co-op",
+        "value": "Up to four players in the Steam and Nintendo listings"
+      },
+      {
+        "label": "Steam and Switch",
+        "value": "Do not plan on playing together at launch"
+      },
+      {
+        "label": "Physical edition",
+        "value": "Standard and collector’s editions are planned after digital launch"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Pick your platform around the group you want to play with",
+        "text": "A fan in r/Witchbrook asked whether to choose Switch 2 or Steam Deck so they could join a friend. A commenter identifying themselves as a porting producer replied that cross-platform play was outside launch plans, with no promised date later. In the same thread, that person said Switch and Switch 2 users could join each other. Treat those as reported launch plans and check the relevant store or developer support again before buying for a mixed-device group."
+      },
+      {
+        "heading": "Check the four-player promise against your setup",
+        "text": "Chucklefish and Robotality’s Steam page lists online co-op and single-player. Nintendo’s store lists online play and says each player using it needs a Nintendo Account and a Switch Online membership. Nintendo’s listing and the Steam page do not establish couch co-op or a one-copy guest pass. If one screen or one copy is part of your plan, look for a specific official feature listing before relying on it."
+      },
+      {
+        "heading": "Choose between digital launch and a later physical edition",
+        "text": "The publisher lists PC, Switch, Switch 2, Xbox One, Xbox Series X|S and PS5 for January 28. It says physical standard and collector’s editions are in development and will follow the digital release, with platform and special-edition details due later. If the box is what you want to collect, wait for that announcement. If the goal is a launch-night session, first settle which platform your group can use together."
+      }
+    ],
+    "questions": [
+      {
+        "question": "How many people can play Witchbrook together?",
+        "answer": "Steam and Nintendo advertise play for up to four players. The listings reviewed describe online co-op."
+      },
+      {
+        "question": "Can I use Steam to join a friend on Switch?",
+        "answer": "Plan on separate Steam and Switch sessions at launch. A commenter identifying themselves as a porting producer said cross-platform play would not be available at launch."
+      },
+      {
+        "question": "Will Witchbrook have a physical release on January 28?",
+        "answer": "Chucklefish announced January 28 for digital launch and said physical editions would follow. Platform and edition details are pending."
+      }
+    ],
+    "links": [
+      {
+        "label": "Understand when two players can share one Steam copy",
+        "url": "/news/briefings/steam-co-op-one-copy-remote-play-friends-pass/"
+      },
+      {
+        "label": "Explore Stardew Valley’s first-spring route",
+        "url": "/games/stardew-valley/stage/1/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Chucklefish and Robotality’s Witchbrook release announcement",
+        "url": "https://www.witchbrook.com/release-date/"
+      },
+      {
+        "label": "Witchbrook’s Steam listing and co-op feature details",
+        "url": "https://store.steampowered.com/app/1846700/Witchbrook/"
+      },
+      {
+        "label": "Nintendo’s Witchbrook listing and online play requirements",
+        "url": "https://www.nintendo.com/us/store/products/witchbrook-switch/"
+      },
+      {
+        "label": "Player crossplay question and the porting response on r/Witchbrook",
+        "url": "https://www.reddit.com/r/Witchbrook/comments/1xidgok/will_this_game_feature_crossplatform_play/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/witchbrook-co-op-crossplay-release-platforms.webp",
+      "alt": "Original illustration of a lamplit seaside town with labels for Witchbrook’s January 28 release and online co-op for up to four players.",
+      "source": "Original editorial illustration",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "emberville",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T11:10:55.539Z",
+    "id": "emberville-early-access-demo-january-7",
+    "kind": "Preview",
+    "topics": [
+      "upcoming",
+      "fan-questions"
+    ],
+    "title": "Emberville arrives January 7. What can you try before Early Access?",
+    "deck": "Try the dungeon first. If its combat earns a second trip, see whether the town-building loop gives you a reason to return.",
+    "seoDescription": "Emberville targets January 7, 2027 for PC Early Access. Compare the free Steam demo, planned launch features, single-player support and the roadmap.",
+    "answer": "Cygnus Cross plans to launch Emberville in PC Early Access on January 7, 2027. Steam already offers a free demo. The initial release is single-player, with dungeon combat and town rebuilding. Features such as Steam Workshop support are on the roadmap for the full version.",
+    "release": {
+      "name": "Emberville",
+      "date": "2027-01-07",
+      "platforms": "PC on Steam and GOG",
+      "stage": "Early Access"
+    },
+    "keyPoints": [
+      {
+        "label": "January 7",
+        "value": "Scheduled PC Early Access release, not version 1.0"
+      },
+      {
+        "label": "Try it now",
+        "value": "The official Steam page offers a free demo"
+      },
+      {
+        "label": "Initial release",
+        "value": "Single-player, with combat classes, farming, crafting and base building"
+      },
+      {
+        "label": "Roadmap",
+        "value": "Workshop mod support and more difficulty options are full-version plans"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Start with one dungeon run and one reason to return",
+        "text": "Cygnus Cross’s store description sets the adventure in the underground Vitromotus. In the developer’s outline, you rescue people while exploring, then use their help to rebuild Emberville and unlock more of the town’s activities. Try the demo before deciding whether you want both halves. See how the combat reads with your controls, then look at whether finding and helping survivors makes you want to go back underground."
+      },
+      {
+        "heading": "Check what the January build actually includes",
+        "text": "The Early Access outline lists gameplay through the early or middle portion, with equipment, combat classes and keyboard, mouse and controller support. It also lists gathering, base building, crafting, farming and cooking. The same outline describes Workshop mods, more difficulty options and expanded biomes as full-version goals. Buy into the January version only if its published feature list fits the game you want to play today."
+      },
+      {
+        "heading": "Confirm your store and save path before switching",
+        "text": "The Steam page has the demo download and January 7 date, and GOG lists the same day for PC. Kropp Gaming reported that Cygnus Cross said Steam demo progress would carry over. Check the launch notes for any build or version requirement, especially if you play on Steam and later get the game from a different store. Keep the demo save until you have confirmed that your progress loads."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Is Emberville playable before January 7?",
+        "answer": "The full game is scheduled to start Early Access on January 7. The free PC demo is available through Steam before then."
+      },
+      {
+        "question": "Does Emberville have co-op at Early Access launch?",
+        "answer": "Cygnus Cross lists single-player support for the initial Early Access release. The published launch outline does not promise co-op."
+      },
+      {
+        "question": "Will the Emberville demo save carry over?",
+        "answer": "Kropp Gaming reports that Cygnus Cross said the Steam demo’s progress carries over. Check the launch instructions for the supported version and storefront before switching."
+      }
+    ],
+    "links": [
+      {
+        "label": "Check how Steam demo save transfers work",
+        "url": "/news/briefings/steam-demo-save-full-game/"
+      },
+      {
+        "label": "Compare the January launch briefings",
+        "url": "/news/topics/upcoming/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cygnus Cross’s Steam demo and Early Access roadmap",
+        "url": "https://store.steampowered.com/app/2295170/Emberville/"
+      },
+      {
+        "label": "Emberville’s January 7 GOG listing",
+        "url": "https://www.gog.com/en/game/emberville"
+      },
+      {
+        "label": "Kropp Gaming’s reporting on the demo save transfer",
+        "url": "https://gaming.kroppmedia.com.au/news/emberville-early-access-january-7-2027-demo-progress-carries-over/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/emberville-early-access-demo-january-7.webp",
+      "alt": "Original cutaway illustration of a lantern-lit dungeon under a small village, with Emberville’s January 7 Early Access date.",
+      "source": "Original editorial illustration",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
     "game": "warstead",
     "date": "2026-12-28",
     "publishedAt": "2026-12-28T03:32:00.615Z",

@@ -2,8 +2,12 @@
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import { readFileSync } from 'node:fs';
-interface Props { title: string; description: string; styles?: string[]; scripts?: string[]; schema?: object[]; chrome?: boolean; article?: boolean; noindex?: boolean; ogPath?: string }
-const { title, description, styles = [], scripts = [], schema = [], chrome = true, article = false, noindex = false, ogPath } = Astro.props;
+interface Props {
+  title: string; description: string; styles?: string[]; scripts?: string[]; schema?: object[];
+  chrome?: boolean; article?: boolean; noindex?: boolean; ogPath?: string; ogAlt?: string;
+  articleMeta?: { published: string; updated: string; section: string };
+}
+const { title, description, styles = [], scripts = [], schema = [], chrome = true, article = false, noindex = false, ogPath, ogAlt, articleMeta } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const previewId = Astro.url.pathname.split('/').filter(Boolean).join('--') || 'home';
 const image = new URL(ogPath ?? '/og/' + previewId + '.png', Astro.site);
@@ -31,9 +35,14 @@ const css = stylesheets.map(file => {
   <meta property="og:image" content={image} />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content={title} />
+  <meta property="og:image:alt" content={ogAlt ?? title} />
   <meta property="og:type" content={article ? 'article' : 'website'} />
   <meta property="og:site_name" content="IRPGUniverse" />
+  {articleMeta && <>
+    <meta property="article:published_time" content={articleMeta.published} />
+    <meta property="article:modified_time" content={articleMeta.updated} />
+    <meta property="article:section" content={articleMeta.section} />
+  </>}
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/brand/favicon.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />

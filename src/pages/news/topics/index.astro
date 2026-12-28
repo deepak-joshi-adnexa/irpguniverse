@@ -1,0 +1,37 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { editorialTopics, storiesForTopic, topicPath } from '../../../lib/editorial-topics';
+
+const title = 'Gaming News Topics';
+const description = 'Find the latest gaming updates, upcoming releases, researched answers to fan questions and stories players are talking about.';
+const schema = {
+  '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description,
+  url: new URL(Astro.url.pathname, Astro.site).href,
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: editorialTopics.map((topic, index) => ({
+      '@type': 'ListItem', position: index + 1, name: topic.title,
+      url: new URL(topicPath(topic.id), Astro.site).href,
+    })),
+  },
+};
+---
+<Base {title} {description} schema={[schema]} styles={['/pages.css']}>
+  <main class="wrap runtime-section editorial-topic-page">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/news/">Gaming news</a> › Topics</nav>
+    <header class="editorial-topic-intro">
+      <h1>{title}</h1>
+      <p>{description}</p>
+    </header>
+    <div class="editorial-topic-index">
+      {editorialTopics.map((topic) => {
+        const latest = storiesForTopic(topic)[0];
+        return <section class="card editorial-topic-tile">
+          <h2><a href={topicPath(topic.id)}>{topic.label}</a></h2>
+          <p>{topic.summary}</p>
+          {latest && <a class="editorial-topic-story" href={'/news/briefings/' + latest.id + '/'}>{latest.title}</a>}
+        </section>;
+      })}
+    </div>
+  </main>
+</Base>

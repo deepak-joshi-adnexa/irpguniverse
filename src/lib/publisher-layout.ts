@@ -7,6 +7,7 @@ import newsroomSeed from '../content/newsroom-seed.json';
 import { newsroomIndex } from '../../scripts/newsroom-store.mjs';
 import { previewStory } from './newsroom-preview';
 import { dailySpotlight, spotlightLabel } from './daily-spotlight';
+import { editorialTopics, scheduledReleases, storiesForTopic, topicPath } from './editorial-topics';
 import { featuredWorldsMarkup, worldEdition } from '../../scripts/featured-worlds.mjs';
 import codex from '../content/codex.json';
 import publisherMenu from '../components/publisher-menu.html?raw';
@@ -106,6 +107,28 @@ export function publisherLayout(route: string, body: string) {
     }
     return section;
   };
+  const topicLinks = () => {
+    const nav = $('<nav class="news-desk-nav editorial-quick-topics" aria-label="News topics"></nav>');
+    for (const topic of editorialTopics) nav.append($('<a>').attr('href', topicPath(topic.id)).text(topic.label));
+    return nav;
+  };
+  const releaseRadar = () => {
+    const topic = editorialTopics.find(topic => topic.id === 'upcoming')!;
+    const upcoming = scheduledReleases(storiesForTopic(topic)).slice(0, 4);
+    if (!upcoming.length) return $('');
+    const section = $('<section class="editorial-release-radar" aria-labelledby="news-release-radar"><div class="row"><h2 id="news-release-radar">On the release radar</h2><a class="chip" href="/news/topics/upcoming/">All upcoming releases →</a></div><ol></ol></section>');
+    const list = section.find('ol');
+    const day = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeZone: 'UTC' });
+    for (const story of upcoming) {
+      const release = story.release!;
+      list.append($('<li>').append(
+        $('<time>').attr('datetime', release.date).text(day.format(new Date(release.date))),
+        $('<div>').append($('<a>').attr('href', '/news/briefings/' + story.id + '/').text(release.name), $('<p>').text(release.platforms)),
+        $('<span>').text(release.stage),
+      ));
+    }
+    return section;
+  };
   const editorialShelf = (stories: typeof latestEditorial, heading: string, id: string, feature = false, home = false) => {
     const section = $('<section class="publisher-briefing-shelf news-editorial"><div class="row"><h2></h2></div><div class="publisher-briefing-grid"></div></section>')
       .attr('aria-labelledby', id);
@@ -125,11 +148,12 @@ export function publisherLayout(route: string, body: string) {
         $('<p class="publisher-editorial-meta"></p>').text(story.kind + ' · ')
           .append($('<time>').attr('datetime', story.publishedAt!).text(date)),
         $('<h3>').text(story.title),
-        $('<p>').text(story.answer),
+        $('<p>').text(('deck' in story && story.deck) || story.answer),
       );
       if (feature && index === 0) card.append(copy, image);
       else card.append(image, copy);
     }
+    if (home) section.append(topicLinks());
     return section;
   };
 
@@ -268,12 +292,13 @@ export function publisherLayout(route: string, body: string) {
     const dispatches = studioDispatches();
     const explainersShelf = editorialShelf(explainers, 'PC gaming explainers', 'gaming-explainers');
     const releaseCalendar = $('.ntop').attr('id', 'release-calendar').remove();
-    $('.nhero').after(releasesShelf, dispatches, explainersShelf, newsDesk, releaseCalendar,
+    releasesShelf.find('.row').append('<a class="chip" href="/news/topics/">All news topics →</a>');
+    $('.nhero').after(releasesShelf, topicLinks(), releaseRadar(), dispatches, explainersShelf, newsDesk, releaseCalendar,
       editorialShelf(features, 'Science and technology', 'science-technology'));
     $('.nhero').addClass('universe-news-header');
     $('.nhero .eyebrow').remove();
     $('.nhero h1').text('Gaming News');
-    $('.nhero p').text('RPG updates, release coverage and practical PC gaming explainers.');
+    $('.nhero p').text('Follow fresh releases, check what changed in your games, and get answers to the questions players are asking.');
     $('.nhero').append('<nav class="news-desk-nav" aria-label="News sections"><a href="#editorial-title">Latest news</a><a href="#dispatch-heading">Studio dispatches</a><a href="#gaming-explainers">Explainers</a><a href="#release-calendar">Release calendar</a></nav>');
     $('.ntop .lead .eyebrow').text('Launch archive');
     $('.ntop .lead #cd').removeAttr('data-d').attr({ 'data-release-time': '2026-12-11T19:00:00Z', hidden: 'hidden', 'aria-label': 'Time until the scheduled release' });

@@ -72,11 +72,23 @@ export const fieldNoteSchema = z.object({
   links: z.array(z.object({ label: text, url: path }).strict()).min(1),
   sources: z.array(z.object({ label: text, url: z.url({ protocol: /^https$/ }) }).strict()).min(1),
 }).strict();
+export const editorialTopicIds = ['whats-hot', 'upcoming', 'fan-questions', 'updates'] as const;
 export const newsBriefingSchema = fieldNoteSchema.extend({
   date: z.iso.date(),
-  kind: z.enum(['News', 'Explainer']).optional(),
+  kind: z.enum(['News', 'Explainer', 'Preview']).optional(),
+  topics: z.array(z.enum(editorialTopicIds)).min(1).max(4)
+    .refine(items => new Set(items).size === items.length, 'Topics must be unique').optional(),
+  deck: text.max(200).optional(),
+  seoDescription: text.min(70).max(165).optional(),
+  questions: z.array(z.object({ question: text, answer: text }).strict()).min(2).max(5)
+    .refine(items => new Set(items.map(item => item.question.toLowerCase())).size === items.length, 'Questions must be unique').optional(),
+  release: z.object({
+    name: text, date: z.iso.date(), platforms: text,
+    stage: z.enum(['Early Access', 'Launch', 'Expansion']),
+  }).strict().optional(),
   keyPoints: z.array(z.object({ label: text, value: text }).strict()).min(2).max(4).optional(),
   publishedAt: z.iso.datetime({ offset: true }).optional(),
+  updatedAt: z.iso.datetime({ offset: true }).optional(),
   image: z.object({
     src: z.string().regex(/^\/editorial\/[a-z0-9-]+\.webp$/),
     alt: text, credit: text, source: text,
@@ -86,6 +98,9 @@ export const newsBriefingSchema = fieldNoteSchema.extend({
     ? Boolean(story.publishedAt?.startsWith(story.date + 'T') && story.image)
     : !story.publishedAt && !story.image,
   'Editorial stories require a type, publication time and credited image',
+).refine(
+  story => !story.updatedAt || Boolean(story.publishedAt && Date.parse(story.updatedAt) >= Date.parse(story.publishedAt)),
+  'An update timestamp cannot precede publication',
 );
 export const archivePostSchema = z.object({
   id: text, wpId: z.number().int().positive(), slug: z.string().regex(/^[a-z0-9-]+$/),

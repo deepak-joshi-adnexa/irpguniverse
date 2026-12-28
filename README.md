@@ -18,7 +18,11 @@ The delivered package is kept under source. Edit the matching walkthrough, mocku
 
 Edit published boss, build and ending guides in `src/content/combat-guides.json`. Keep each encounter ID stable so Boss Finder links continue to work. Each build needs gear, stat priorities, upgrade locations, play instructions and its own HTTPS references. The importer refreshes the generated guide inventory.
 
-For a new game, add its metadata, walkthrough, combat guides and corresponding mockup pages. Keep slug names consistent. For a news item, update the source news list and news mockup. Do not remove the unverified markers until a source check supports the change.
+For a new game, add its metadata, walkthrough, combat guides and corresponding mockup pages. Keep slug names consistent and retain unverified markers until the facts are sourced.
+
+Write original newsroom articles in `src/content/news-briefings.json` and add their credited 1200 × 630 WebP graphics to `public/editorial/`. Use a stable ID, an accurate publication timestamp, a direct answer, source links, and a distinct search description and card summary. Use `News` for reporting, `Preview` for announced releases, and `Explainer` for practical questions. Add relevant `topics`, and use `questions` for sourced answers displayed in the article. Add `release` with the publisher’s date, exact platforms, and release stage to place a story on the release radar.
+
+The sitemap index lists canonical articles and topic pages. `/news/sitemap.xml` lists original reports and Studio Dispatches published in the last 48 hours. Older stories remain in the regular sitemaps.
 
 ## Game imagery
 

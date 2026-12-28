@@ -9,7 +9,8 @@ const archive: { slug: string; title: string; image: string; wpId: number }[] = 
 const samples = ['/', '/games/', '/games/elden-ring/', '/games/elden-ring/stage/1/',
   '/games/elden-ring/boss/', '/games/elden-ring/build/', '/games/elden-ring/endings/',
   '/news/', '/legal/privacy/', '/legal/contact/', '/search/', '/walkthroughs/', '/guides/', '/guides/elden-ring-first-hour/', '/tools/',
-  '/archive/', '/how-edge-computing-is-redefining-data-processing/', '/settings/', '/games/elden-ring/settings/', '/missables/', '/games/elden-ring/missables/'];
+  '/archive/', '/how-edge-computing-is-redefining-data-processing/', '/settings/', '/games/elden-ring/settings/', '/missables/', '/games/elden-ring/missables/',
+  '/news/topics/', '/news/topics/upcoming/', '/news/briefings/witchbrook-co-op-crossplay-release-platforms/'];
 
 for (const url of samples) {
   test('serves ' + url, async ({ page }) => {

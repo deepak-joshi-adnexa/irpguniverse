@@ -7,7 +7,8 @@ import { legacyGuideRedirects } from './src/lib/crawl-paths.mjs';
 const site = new URL(process.env.SITE_URL || 'https://irpguniverse.com');
 const readContent = name => JSON.parse(readFileSync(new URL('./src/content/' + name + '.json', import.meta.url), 'utf8'));
 const archive = readContent('wordpress-posts');
-const notes = new Map([...readContent('field-notes'), ...readContent('news-briefings')].map(note => [note.id, note]));
+const fieldNotes = new Map(readContent('field-notes').map(note => [note.id, note]));
+const briefings = new Map(readContent('news-briefings').map(note => [note.id, note]));
 const archiveImages = new Map(archive.map(post => [post.slug, post.image]));
 const excluded = new Set([
   '/search/',
@@ -30,11 +31,16 @@ export default defineConfig({
     namespaces: { image: true, news: false, video: false, xhtml: false },
     serialize(item) {
       const [section, slug, id] = new URL(item.url).pathname.split('/').filter(Boolean);
-      const note = section === 'guides' ? notes.get(slug) : section === 'news' && slug === 'briefings' ? notes.get(id) : undefined;
+      const briefing = section === 'news' && slug === 'briefings' ? briefings.get(id) : undefined;
+      const note = section === 'guides' ? fieldNotes.get(slug) : briefing;
       const game = section === 'games' ? slug : note?.game;
       const image = note?.image?.src ?? (game ? '/game-art/' + game + '.webp' : archiveImages.get(section));
-      return image && existsSync(new URL('./public' + image, import.meta.url))
-        ? { ...item, img: [new URL(image, site).href] } : item;
+      const lastmod = briefing?.updatedAt ?? briefing?.publishedAt ?? briefing?.date;
+      return {
+        ...item,
+        ...(lastmod ? { lastmod } : {}),
+        ...(image && existsSync(new URL('./public' + image, import.meta.url)) ? { img: [new URL(image, site).href] } : {}),
+      };
     },
   })],
 });

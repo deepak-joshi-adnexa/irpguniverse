@@ -78,3 +78,31 @@ test('lists every missables guide with its checkpoints collapsed by default', as
     }
   }
 });
+
+test('topic and article canonicals, image discovery and answers are consistent', async ({ request }) => {
+  const topics = ['/news/topics/', ...['whats-hot', 'upcoming', 'fan-questions', 'updates'].map(id => '/news/topics/' + id + '/')];
+  const article = '/news/briefings/witchbrook-co-op-crossplay-release-platforms/';
+  const sitemap = load(await (await request.get('/sitemap-0.xml')).text(), { xml: true });
+  const urls = sitemap('url > loc').toArray().map(node => new URL(sitemap(node).text()).pathname);
+  expect(urls).toEqual(expect.arrayContaining([...topics, article]));
+  const entry = sitemap('url').filter((_, node) => sitemap(node).children('loc').text().endsWith(article));
+  expect(entry.children('lastmod').text()).toMatch(/^\d{4}-\d{2}-\d{2}/);
+  expect(entry.find('image\\:loc').text()).toMatch(/witchbrook-co-op-crossplay-release-platforms\.webp$/);
+
+  const desk = load(await (await request.get('/news/')).text());
+  for (const topic of topics) expect(desk('main a[href="' + topic + '"]').length, topic).toBeGreaterThan(0);
+  for (const path of [...topics, article]) {
+    const response = await request.get(path);
+    expect(response.ok(), path).toBe(true);
+    const page = load(await response.text());
+    expect(new URL(page('link[rel=canonical]').attr('href')!).pathname).toBe(path);
+    expect(page('meta[name=robots]').attr('content')).not.toContain('noindex');
+    if (path !== article) continue;
+    const schemas = page('script[type="application/ld+json"]').toArray().map(node => JSON.parse(page(node).text()));
+    const faq = schemas.find(item => item['@type'] === 'FAQPage');
+    expect(faq.mainEntity.map((item: { name: string }) => item.name)).toEqual(
+      page('.editorial-questions dt').toArray().map(node => page(node).text()),
+    );
+    expect(schemas.find(item => item['@type'] === 'Article').image).toBe(page('meta[property="og:image"]').attr('content'));
+  }
+});
