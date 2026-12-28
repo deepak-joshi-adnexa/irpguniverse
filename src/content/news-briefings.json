@@ -1,5 +1,159 @@
 [
   {
+    "game": "warstead",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T03:32:00.615Z",
+    "id": "warstead-multiplayer-three-maps-first-match",
+    "kind": "News",
+    "title": "Warstead opens Steam and LAN multiplayer and adds three maps",
+    "answer": "Warstead’s Early Access build now lets players host or join matches over Steam or LAN. The December 27 update added Zwillingsfjord for up to four players, plus two eight-player maps. Tannenbucht is medium and Eisenkrone is XXL.",
+    "keyPoints": [
+      {
+        "label": "Zwillingsfjord",
+        "value": "Medium map for up to four players"
+      },
+      {
+        "label": "Tannenbucht",
+        "value": "Medium map for up to eight players"
+      },
+      {
+        "label": "Eisenkrone",
+        "value": "XXL map for up to eight players"
+      },
+      {
+        "label": "Multiplayer",
+        "value": "Steam online or LAN. Automatic host migration is documented for Steam."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Pick a map by group size and scale",
+        "text": "Choose Zwillingsfjord for a group of four or fewer if you want a medium map. For five to eight players, Tannenbucht has the same size rating while Eisenkrone gives the group an XXL option. Those are size labels and player limits from Nighthaven Interactive’s map announcement. Start by opening the new map previews to compare where your group can expand. The studio says its five maps now have three neutral factions and two maritime trading posts apiece. It also doubled deposits in starting areas on the existing maps."
+      },
+      {
+        "heading": "Choose Steam for an online lobby or LAN for a local network",
+        "text": "The studio says players can now host and join both types of match. LAN with the Settlers faction can run without signing in to Steam, according to Nighthaven’s Alpha 1.2.4 notes. The host can choose normal or double speed in multiplayer. For a first session, pick normal speed while the group gets used to the economy and scouting. Vikings are still reserved for selected testers, so plan the public match around Settlers."
+      },
+      {
+        "heading": "Know what happens when someone disconnects",
+        "text": "Nighthaven documents automatic host migration for Steam matches. Another player takes over if the host drops, and the previous host can rejoin their original slot. The studio also says the AI temporarily runs an active settlement if its player is disconnected for more than a minute. Control returns when that player reconnects. Those recovery features are part of an Early Access alpha. The studio warns that joining, reconnecting and synchronization can still fail."
+      },
+      {
+        "heading": "Use the follow-up changes when planning your opening",
+        "text": "A later December 27 notice lists a queue for up to three research projects and shared map vision for allies and peace partners. For a session with friends, agree on diplomacy early and use shared vision to coordinate scouting once it is available. SteamDB independently records both December 27 builds. The new maps are available in Early Access."
+      }
+    ],
+    "links": [
+      {
+        "label": "Browse more studio patch notes",
+        "url": "/news/dispatch/"
+      },
+      {
+        "label": "Compare one-copy multiplayer options on Steam",
+        "url": "/news/briefings/steam-co-op-one-copy-remote-play-friends-pass/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nighthaven Interactive’s December 27 map announcement",
+        "url": "https://steamcommunity.com/games/5285650/announcements/detail/398169224348961648"
+      },
+      {
+        "label": "Nighthaven Interactive’s Alpha 1.2.4 multiplayer notes and current Warstead listing",
+        "url": "https://steamcommunity.com/app/5285650/"
+      },
+      {
+        "label": "Nighthaven Interactive’s research and shared vision update",
+        "url": "https://steamcommunity.com/games/5285650/announcements/detail/398169224348961656"
+      },
+      {
+        "label": "SteamDB’s independent record of the December 27 map build",
+        "url": "https://steamdb.info/patchnotes/27707577/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/warstead-multiplayer-three-maps-first-match.webp",
+      "alt": "Illustrated Warstead map selector showing Zwillingsfjord for four players at medium size, Tannenbucht for eight at medium size, and Eisenkrone for eight at XXL size.",
+      "source": "Original editorial illustration and map-size comparison",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "pc-gaming",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T03:32:00.615Z",
+    "id": "steam-co-op-one-copy-remote-play-friends-pass",
+    "kind": "Explainer",
+    "title": "Can two people play a Steam co-op game with one copy?",
+    "answer": "Yes, if the game supports Steam Remote Play Together or has a publisher’s guest pass. Remote Play Together streams one copy from the host’s PC. A guest pass typically gives the other player a separate client. Steam Families needs an available copy for each person running the same game at the same time.",
+    "keyPoints": [
+      {
+        "label": "Remote Play Together",
+        "value": "One Steam copy. The host runs and streams the game."
+      },
+      {
+        "label": "Friend’s Pass",
+        "value": "One full copy in supported games. The guest installs the game’s pass."
+      },
+      {
+        "label": "Steam Families",
+        "value": "Two simultaneous launches of the same shared game need two copies."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Try Remote Play Together for a supported local co-op game",
+        "text": "Check the Steam listing for Remote Play Together and check how many local players the game mode allows. On the host PC, launch the game and invite your friend from Steam’s Friends List using Remote Play Together. The guest accepts and joins the host’s session. Valve says the host sends the game’s video and audio while both players can use their own controllers. If you are using a shared keyboard, check who has keyboard and mouse access in the overlay. If inputs feel delayed, try a short session before committing to a long run, since the guest’s controls and display depend on the streamed connection."
+      },
+      {
+        "heading": "Download the publisher’s pass for supported online co-op",
+        "text": "For Split Fiction, the guest can install the free Friend’s Pass on Steam. The owner then invites them from the full game. EA says online play requires linked EA and platform accounts. EA’s guide says to use the in-game EA Friends List for cross-platform invitations and to check the relevant cross-play settings if the list is unavailable. Two users can try the demo together using the pass, while continuing through the full campaign requires one player to own the game. Check the specific publisher’s rules before assuming another game works the same way."
+      },
+      {
+        "heading": "Treat Steam Families as a shared library",
+        "text": "Valve’s Steam Families FAQ uses Portal 2 to show how the copy count works. If the family owns one copy, one member can run Portal 2 at a time while another can play a different available game. If the family owns two copies, two members can launch Portal 2 at the same time. A game can have local co-op features as a separate option, so check Remote Play Together before buying a second copy purely for simultaneous play."
+      },
+      {
+        "heading": "Check the multiplayer feature before you make plans",
+        "text": "Look for Remote Play Together or a named guest pass on the exact store listing. A label such as Online Co-op describes a mode. It does not promise that a guest can join without owning a copy. If you plan to rely on a guest pass, find the download or invite instructions and check whether both players must use the same platform. If you plan to stream, test that the host’s game recognizes the guest’s controller at the local player selection screen."
+      }
+    ],
+    "links": [
+      {
+        "label": "Check whether a Steam demo save carries over",
+        "url": "/news/briefings/steam-demo-save-full-game/"
+      },
+      {
+        "label": "Read about Warstead’s Steam and LAN multiplayer",
+        "url": "/news/briefings/warstead-multiplayer-three-maps-first-match/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve’s Steam Remote Play Together setup and controller guide",
+        "url": "https://store.steampowered.com/together"
+      },
+      {
+        "label": "Valve’s Steam Families FAQ and Portal 2 example",
+        "url": "https://help.steampowered.com/en/faqs/view/054C-3167-DD7F-49D4?l=english"
+      },
+      {
+        "label": "EA’s Split Fiction Friend’s Pass instructions for PC",
+        "url": "https://www.ea.com/games/split-fiction/split-fiction/features/friends-pass-pc"
+      },
+      {
+        "label": "The Split Fiction Friend’s Pass download on Steam",
+        "url": "https://store.steampowered.com/app/3052150/?l=english"
+      }
+    ],
+    "image": {
+      "src": "/editorial/steam-co-op-one-copy-remote-play-friends-pass.webp",
+      "alt": "Co-op comparison showing one copy streamed by the host in Remote Play Together, one full copy plus a guest client with a supported Friend’s Pass, and two copies for simultaneous Steam Families launches.",
+      "source": "Original editorial comparison diagram",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
     "game": "lost-ark",
     "date": "2026-12-27",
     "publishedAt": "2026-12-27T16:14:47.147Z",
