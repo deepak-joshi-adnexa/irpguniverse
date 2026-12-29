@@ -1,5 +1,206 @@
 [
   {
+    "game": "the-end-of-history",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T08:04:53.338Z",
+    "id": "the-end-of-history-1-0-console-controller-launch",
+    "kind": "News",
+    "topics": [
+      "updates",
+      "upcoming",
+      "fan-questions"
+    ],
+    "title": "The End of History sets January 11 for 1.0 and its console debut",
+    "deck": "The medieval sandbox is leaving Early Access. For returning PC players, the biggest launch-day change is gamepad support.",
+    "seoDescription": "The End of History leaves Steam Early Access January 11, 2027. Check the PC unlock time, PS5 and Xbox release date, and what arrives with version 1.0.",
+    "answer": "The End of History is scheduled to leave Steam Early Access on January 11, 2027 at 09:00 UTC (18:00 JST, 2:30 p.m. IST). WorldMap announced PS5 and Xbox Series X|S for the same day and says gamepad support is coming with version 1.0.",
+    "release": {
+      "name": "The End of History",
+      "date": "2027-01-11",
+      "platforms": "PC on Steam · PS5 · Xbox Series X|S",
+      "stage": "Launch"
+    },
+    "keyPoints": [
+      {
+        "label": "Steam 1.0",
+        "value": "January 11 at 09:00 UTC · 18:00 JST · 2:30 p.m. IST"
+      },
+      {
+        "label": "Console debut",
+        "value": "PS5 and Xbox Series X|S on January 11. Check the console store for its unlock time."
+      },
+      {
+        "label": "New with 1.0",
+        "value": "Gamepad support"
+      },
+      {
+        "label": "Already in Early Access",
+        "value": "Family tree, timeline, expanded battles and Steam Workshop support"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Use the right date for your platform",
+        "text": "WorldMap set the schedule in its December 28 developer letter. The listed time is in the Steam 1.0 section. The letter gives PS5 and Xbox Series X|S the same calendar date but doesn’t give a separate unlock time for either console store. Pixel Herald separately reported the date and platform list. Use the storefront for your edition to confirm when you can start."
+      },
+      {
+        "heading": "Check what a returning player will actually find",
+        "text": "If you last played early in the Steam release, the publisher’s recap gives you three useful places to start. Open the family tree and historical timeline to see how the game tracks relationships and events. Revisit conversations and realm management, both of which were reworked during Early Access. Then try a smaller battle to get used to formations, flanking and combat skills. Those systems are part of the Early Access work. The publication identifies gamepad support as the major addition scheduled for 1.0."
+      },
+      {
+        "heading": "Try the demo for the sandbox loop",
+        "text": "Tatamibeya’s Steam page describes a medieval simulation shaped by characters acting on their own interests. The Steam store offers a demo. In a short run, see whether changing a relationship or taking a different role produces a story you want to keep playing. Use the demo for that decision. Check the 1.0 notes for the new input setup and any compatibility details before planning around a controller or moving a save."
+      },
+      {
+        "heading": "Steam Workshop already arrived on PC",
+        "text": "WorldMap’s letter says December updates expanded what modders can change, including terrain, models and music. If you last played before Workshop support, browse the Steam Workshop for a small addition you can test on its own. The publisher’s console announcement does not include a console mod-sharing feature. Watch the separate 1.0 patch notes for the final list of fixes and adjustments."
+      }
+    ],
+    "questions": [
+      {
+        "question": "When does The End of History leave Early Access?",
+        "answer": "WorldMap lists January 11, 2027 at 09:00 UTC for Steam version 1.0. That is 6 p.m. in Japan and 2:30 p.m. in India."
+      },
+      {
+        "question": "Which consoles get The End of History?",
+        "answer": "WorldMap announced PS5 and Xbox Series X|S for January 11. Confirm the local unlock in your console storefront."
+      },
+      {
+        "question": "When does the PC version get gamepad support?",
+        "answer": "WorldMap says gamepad support is coming with Steam version 1.0."
+      }
+    ],
+    "links": [
+      {
+        "label": "See the January gaming release radar",
+        "url": "/news/topics/upcoming/"
+      },
+      {
+        "label": "Read about Warstead’s new strategy maps",
+        "url": "/news/briefings/warstead-multiplayer-three-maps-first-match/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "WorldMap’s official developer letter on the 1.0 and console launch",
+        "url": "https://store.steampowered.com/news/app/2953520/view/240543238432230651"
+      },
+      {
+        "label": "Tatamibeya’s Steam listing and PC demo",
+        "url": "https://store.steampowered.com/app/2953520/The_End_of_History/"
+      },
+      {
+        "label": "Pixel Herald’s coverage of the 1.0 and console announcement",
+        "url": "https://pixelherald.com/the-end-of-history-launches-january-11-on-ps5-xbox-and-pc/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/the-end-of-history-1-0-console-controller-launch.webp",
+      "alt": "Original illustration of a medieval town on a hill, beside The End of History’s January 11 launch date and PC, PS5 and Xbox Series X|S platforms.",
+      "source": "Original editorial illustration and launch graphic",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "pc-gaming",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T08:04:53.338Z",
+    "id": "steam-deck-verified-badge-change-after-update",
+    "kind": "Explainer",
+    "topics": [
+      "fan-questions",
+      "whats-hot"
+    ],
+    "title": "Can a game lose its Steam Deck Verified badge after an update?",
+    "deck": "The badge can change. Check Valve’s latest compatibility notes before trusting footage from an older build.",
+    "seoDescription": "Steam Deck Verified ratings can change. Learn why Valve retests games, what Playable and Unsupported mean, and how to check the build you want to play.",
+    "answer": "Yes. Valve can retest a Steam Deck game after a build update, a Proton update, or new reports. Open the game’s current Steam Deck compatibility details to check its latest rating and the reasons behind it.",
+    "keyPoints": [
+      {
+        "label": "Verified",
+        "value": "Valve’s review found the game works out of the box on Deck"
+      },
+      {
+        "label": "Playable",
+        "value": "Read the details for setup steps or workarounds Valve identified"
+      },
+      {
+        "label": "Unsupported",
+        "value": "Valve found an issue that prevents supported play on Deck"
+      },
+      {
+        "label": "Unknown",
+        "value": "Valve has yet to show a compatibility result"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why a badge you saw last month can change",
+        "text": "Valve’s Steamworks documentation says developers can request another review after updating a game. Valve may also retest after changing Proton or receiving reports that earlier results were incomplete. Recent discussion around 007 First Light is one example of why that matters. Players asked why the badge had changed, and Steam Deck HQ reported that it moved from Verified to Unsupported after observing lower performance. That is the outlet’s account of one game, while Valve’s documentation explains the general process."
+      },
+      {
+        "heading": "Open the notes for your actual device and game",
+        "text": "On the game’s Steam page, find the detail panel for Steam Deck compatibility and open the breakdown. Valve now documents separate results for Deck and Steam Machine, so make sure you are reading the one for your device. Valve applies the same tested rating to the LCD and OLED Deck. Look at the reason as well as the headline badge. Small text, touchscreen launcher steps and a performance issue have different effects on how you will use the game."
+      },
+      {
+        "heading": "Recheck older videos against the current build",
+        "text": "If a creator video conflicts with the listing, check when it was recorded and which game build and settings it used. Look for a test of the mode you actually play. A short tutorial clip may not show the slowdown in a busy level, and comfortable controller support says little about whether small text is readable from the couch. If there is a demo, try a representative section on your own device and keep the headline badge and the demo result separate."
+      },
+      {
+        "heading": "Repeat a short test after an update",
+        "text": "For a game you own, pick one repeatable section before changing several settings. Check that it starts, reaches a save point and runs acceptably with your normal controls. Write down the build and settings so you can compare after the next patch. A community report on a different build can still point you to an issue worth checking, but it is most useful when it records the same mode and device."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Does a Steam Deck Verified badge apply to both LCD and OLED?",
+        "answer": "Valve says tested Deck ratings apply to both the LCD and OLED models. Check the Deck result for your game."
+      },
+      {
+        "question": "Does Unknown mean Steam Deck cannot run the game?",
+        "answer": "Valve uses Unknown when it has not published a compatibility result. Open the listing to see whether a rating appears later."
+      },
+      {
+        "question": "Does adding gamepad support make a game Deck Verified?",
+        "answer": "Gamepad controls cover only one part of Valve’s review. The review also checks the display, whether the game works smoothly in the Deck interface, and system compatibility."
+      }
+    ],
+    "links": [
+      {
+        "label": "Get a Steam Deck library ready for offline play",
+        "url": "/news/briefings/steam-deck-offline-mode-after-disconnect/"
+      },
+      {
+        "label": "Check whether a Steam demo save will carry over",
+        "url": "/news/briefings/steam-demo-save-full-game/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve’s guide to Steam Deck Verified categories",
+        "url": "https://www.steamdeck.com/en/verified"
+      },
+      {
+        "label": "Valve’s Steam Hardware review criteria and retesting FAQ",
+        "url": "https://partner.steamgames.com/doc/steamhardware/compat"
+      },
+      {
+        "label": "Steam Deck HQ’s reporting on the 007 First Light rating change",
+        "url": "https://steamdeckhq.com/news/007-first-light-no-longer-steam-deck-verified/"
+      },
+      {
+        "label": "Steam Deck player discussion that raised the badge question",
+        "url": "https://www.reddit.com/r/SteamDeck/comments/1yr099q/007_first_light_has_lost_its_verified_status_on/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/steam-deck-verified-badge-change-after-update.webp",
+      "alt": "A handheld compatibility diagram shows a game update, Valve retesting, and a refreshed rating. It lists Verified, Playable, Unsupported and Unknown.",
+      "source": "Original editorial diagram",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
     "game": "pc-gaming",
     "date": "2026-12-28",
     "publishedAt": "2026-12-28T11:10:55.539Z",
