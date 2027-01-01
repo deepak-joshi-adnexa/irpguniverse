@@ -1,5 +1,202 @@
 [
   {
+    "game": "ffxiv",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T10:21:45.974Z",
+    "id": "ffxiv-evercold-evolved-mode-live-letter-95-schedule",
+    "kind": "News",
+    "topics": [
+      "updates",
+      "upcoming",
+      "fan-questions",
+      "whats-hot"
+    ],
+    "title": "When to watch FFXIV’s two-part Evercold job preview",
+    "deck": "Square Enix plans to show Evolved Mode for every job across two broadcasts. Check both times before setting a reminder for yours.",
+    "seoDescription": "Find the January 8–9 FFXIV Evercold job showcase times in PT, UTC and India, how to watch, and the expansion’s February 23 release date.",
+    "answer": "Square Enix will preview Final Fantasy XIV’s Evercold battle changes on January 8 at 10:00 UTC (2:00 a.m. PST, 3:30 p.m. IST) and January 9 at 09:00 UTC (1:00 a.m. PST, 2:30 p.m. IST). The studio lists Evolved Mode demonstrations for every job across the two broadcasts, with live English interpretation.",
+    "release": {
+      "name": "Final Fantasy XIV: Evercold",
+      "date": "2027-02-23",
+      "platforms": "Windows · Steam · Mac · PS5 · PS4 · Xbox Series X|S · Switch 2",
+      "stage": "Expansion"
+    },
+    "keyPoints": [
+      {
+        "label": "Part 1",
+        "value": "January 8 · 10:00 UTC · 3:30 p.m. IST"
+      },
+      {
+        "label": "Part 2",
+        "value": "January 9 · 09:00 UTC · 2:30 p.m. IST"
+      },
+      {
+        "label": "Job order",
+        "value": "Square Enix will publish the job-by-job schedule separately"
+      },
+      {
+        "label": "Evercold release",
+        "value": "February 23, 2027 · Eligible early access scheduled for February 19"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Bookmark both broadcasts if you follow one job",
+        "text": "The Lodestone announcement for Letter from the Producer LIVE Part XCV provides separate YouTube links for both days and also lists Twitch and Niconico. Square Enix says both parts will have live interpretation from Japanese to English. The announcement reserves the job-by-job order for a later update. Until that update lands, keep both links handy and recheck the listed start times before the event."
+      },
+      {
+        "heading": "Watch what happens between actions",
+        "text": "Square Enix has invited battle system designer Hikaru Tamaki to show Evercold’s combat updates and demonstrate Evolved Mode. If you are comparing the preview with how your job feels today, watch one sequence closely. Look at what triggers the next action, what moves sit on the hotbar, and what the player does while moving. The January broadcast is a demonstration of upcoming changes. Use the eventual patch notes for the final setup."
+      },
+      {
+        "heading": "Keep your three dates separate",
+        "text": "The January dates are for watching gameplay. Square Enix lists February 23 as the expansion’s release and schedules early access around February 19 at 09:00 UTC for eligible pre-orders. Its edition notice lists Windows, Mac, Steam, PlayStation 5 and 4, Xbox Series X|S and Nintendo Switch 2. Check which platform your account uses before deciding on an edition."
+      },
+      {
+        "heading": "Use your current job as the baseline",
+        "text": "If you are returning for Evercold, run something familiar with your current hotbar first. Write down one action or sequence you rely on, such as how you recover after moving or which button keeps a combo going. That gives you a concrete point of comparison when your job appears in the demonstration."
+      }
+    ],
+    "questions": [
+      {
+        "question": "When is FFXIV Live Letter 95 in India?",
+        "answer": "Part 1 is scheduled for January 8 at 3:30 p.m. IST. Part 2 is scheduled for January 9 at 2:30 p.m. IST."
+      },
+      {
+        "question": "Will the Evercold preview show every job?",
+        "answer": "Square Enix plans to feature all jobs across the two days. It said a separate schedule would show which jobs appear when."
+      },
+      {
+        "question": "When does Evercold launch?",
+        "answer": "The official release date is February 23, 2027. Early access for eligible pre-orders is scheduled to start around February 19 at 09:00 UTC."
+      }
+    ],
+    "links": [
+      {
+        "label": "Open the Final Fantasy XIV guide hub",
+        "url": "/games/ffxiv/"
+      },
+      {
+        "label": "See the gaming release calendar",
+        "url": "/news/topics/upcoming/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Square Enix’s two-part Live Letter schedule and watch links",
+        "url": "https://na.finalfantasyxiv.com/lodestone/topics/detail/cb2c0f8483fb2935ae3e13e2504e74c2e4bfd778"
+      },
+      {
+        "label": "Square Enix’s Evercold release and early-access dates",
+        "url": "https://na.finalfantasyxiv.com/lodestone/topics/detail/8874f1c53cc82ba16ae400053034af16e65dbe3f"
+      },
+      {
+        "label": "Square Enix’s platform and edition details",
+        "url": "https://na.finalfantasyxiv.com/lodestone/topics/detail/24aa10218c9195b0cf93bf1d41413dc25084a7ed"
+      }
+    ],
+    "image": {
+      "src": "/editorial/ffxiv-evercold-evolved-mode-live-letter-95-schedule.webp",
+      "alt": "Original schedule graphic for FFXIV’s Evercold job previews. Part 1 is January 8 at 10:00 UTC and Part 2 is January 9 at 09:00 UTC.",
+      "source": "Original editorial schedule graphic",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
+    "game": "pc-gaming",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T10:21:45.974Z",
+    "id": "steam-input-native-support-controller-check",
+    "kind": "Explainer",
+    "topics": [
+      "fan-questions"
+    ],
+    "title": "How to tell whether a Steam game has native Steam Input support",
+    "deck": "A controller can work in a game without exposing its in-game actions to Steam. Here’s how to see which layout you’re using.",
+    "seoDescription": "Check whether a Steam game uses native Steam Input or legacy mappings. Learn what to look for in the controller layout, prompts and launcher before playing.",
+    "answer": "Open a game’s controller layout in Steam and check the active configuration. A native Steam Input profile exposes named game actions, such as Jump or Interact. A legacy profile typically lets you map keyboard, mouse or gamepad inputs instead. The controller-support label on the store page is a useful first check.",
+    "keyPoints": [
+      {
+        "label": "Check the store",
+        "value": "Look for support for your controller and any listed limitations"
+      },
+      {
+        "label": "Check the active layout",
+        "value": "Named actions are a clue that a profile uses native Steam Input"
+      },
+      {
+        "label": "Try a short test",
+        "value": "Check launcher, prompts, menus and the exact gameplay you want"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Understand the two paths between controller and game",
+        "text": "Valve’s Steamworks documentation describes Steam Input as the layer that translates controller input according to your configuration. In legacy mode, Steam maps a physical control to a keyboard or mouse input or an emulated gamepad button. In native mode, games tell Steam what those actions mean. In a native layout you may see a named action such as Interact, rather than the specific key or button that triggers it."
+      },
+      {
+        "heading": "Use the controller layout as a quick diagnostic",
+        "text": "In your Steam Library, open the game’s controller layout and check the recommended configuration first. If the binding list uses game actions and changes by mode, such as between a menu and gameplay, that matches the kind of integration Valve documents. If it displays ordinary keys and buttons, you are probably looking at a legacy layout. Keep in mind that a game can support both kinds of bindings, so judge the layout you actually selected."
+      },
+      {
+        "heading": "Test the features that matter before changing everything",
+        "text": "On the same controller you plan to use, launch the game and try the title screen, settings, inventory, and a short gameplay sequence. If you need gyro aiming or a particular prompt style, test it directly in that sequence. Valve’s developer checklist recommends controller-specific prompts and controller-friendly text entry, but a game’s featured support and an individual layout can vary. Change one binding at a time so you can tell what helped."
+      },
+      {
+        "heading": "Check Steam Deck compatibility separately",
+        "text": "A good controller layout can make inputs comfortable, while Steam Deck’s compatibility rating also considers display, performance and system requirements. Read the current Deck rating details if a handheld is your target. Use the controller layout check for the inputs you need and the compatibility notes for the device you play on."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can a game work with Steam Input without native support?",
+        "answer": "Yes. Valve calls its compatibility mapping layer legacy mode. It can send ordinary keyboard, mouse or gamepad input to a game."
+      },
+      {
+        "question": "How can I recognize a native Steam Input layout?",
+        "answer": "Look for actions named by the game in the layout you are using. A native layout can expose actions and groups for different contexts, such as menus or gameplay."
+      },
+      {
+        "question": "Does a controller-support badge guarantee gyro aiming?",
+        "answer": "Check the game’s controller documentation and test the active layout for gyro. A general controller-support label alone does not establish that a particular gyro behavior is available."
+      }
+    ],
+    "links": [
+      {
+        "label": "Check why Steam Deck Verified ratings can change",
+        "url": "/news/briefings/steam-deck-verified-badge-change-after-update/"
+      },
+      {
+        "label": "Understand how a controller’s dead zone affects stick drift",
+        "url": "/news/briefings/controller-inner-dead-zone-stick-drift/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve’s Steam Input guide to native and legacy modes",
+        "url": "https://partner.steamgames.com/doc/features/steam_controller/concepts?language=english"
+      },
+      {
+        "label": "Valve’s Steam Input developer checklist",
+        "url": "https://partner.steamgames.com/doc/features/steam_controller/getting_started_for_devs?language=english"
+      },
+      {
+        "label": "Valve’s Steam Deck and Steam Machine compatibility criteria",
+        "url": "https://partner.steamgames.com/doc/steamhardware/compat"
+      },
+      {
+        "label": "Player discussion about finding Steam Controller support",
+        "url": "https://www.reddit.com/r/SteamController/comments/1ycolty/filter_game_search_results_for_steam_controller/"
+      }
+    ],
+    "image": {
+      "src": "/editorial/steam-input-native-support-controller-check.webp",
+      "alt": "A comparison diagram shows native Steam Input sending named game actions and a legacy layout sending mapped controller buttons or keys.",
+      "source": "Original editorial comparison graphic",
+      "credit": "IRPGUniverse"
+    }
+  },
+  {
     "game": "the-end-of-history",
     "date": "2026-12-29",
     "publishedAt": "2026-12-29T08:04:53.338Z",
